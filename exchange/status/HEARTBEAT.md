@@ -1,5 +1,5 @@
 # HEARTBEAT
-run: 2026-12-20T10:53:01Z
+run: 2026-12-22T10:00:26Z
 exit: 0 (jobs + window; publish outcome in the day's DAILY report)
 overdue: 2
 archives — estate: NONE · workflow: NONE · phase: NONE

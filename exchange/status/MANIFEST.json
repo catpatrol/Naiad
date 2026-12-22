@@ -1,6 +1,6 @@
 {
   "ahead_behind": {
-    "ahead": 0,
+    "ahead": 1,
     "behind": 0
   },
   "branch": "v12-v1-census",
@@ -10,8 +10,8 @@
     "gitattributes_present": true,
     "gitattributes_star_minus_text": false
   },
-  "generated_utc": "2026-12-20T10:07:31Z",
-  "head": "c8715612de20601aae5377d57664c7551b29becc",
+  "generated_utc": "2026-12-22T10:00:06Z",
+  "head": "fb8c1e83e40278d9b884547f82818be1caa32bd4",
   "lane_last_commit": {
     "brief": null,
     "docs": {
@@ -20,9 +20,9 @@
       "subject": "docs: closing 11-entry memory snapshot post-redraft + phase-archive relocation pointer (ruling B, archives to D:/Naiad)"
     },
     "exchange": {
-      "committed_iso": "2026-12-19T07:00:22-03:00",
-      "sha": "c8715612de20601aae5377d57664c7551b29becc",
-      "subject": "exchange: auto-publish 2026-12-19"
+      "committed_iso": "2026-12-20T07:53:01-03:00",
+      "sha": "fb8c1e83e40278d9b884547f82818be1caa32bd4",
+      "subject": "exchange: auto-publish 2026-12-20"
     },
     "ops": {
       "committed_iso": "2026-08-12T07:52:01-03:00",
@@ -75,7 +75,7 @@
       "match_head": false,
       "path": "exchange/status/HEARTBEAT.md",
       "sha256_head_blob": null,
-      "sha256_worktree": "0ec387d5e350b1557eec9df967138fd1e727e79fd93779da639c6439dfc9872f",
+      "sha256_worktree": "be9c4362692d9a9992a2326d46161e5c96faef064bff8ed77a4ff811e870a62d",
       "size": 175,
       "source_guess": null,
       "tracked": true
@@ -181,15 +181,6 @@
     },
     {
       "match_head": false,
-      "path": "exchange/status/daily/DAILY_2026-12-13.md",
-      "sha256_head_blob": null,
-      "sha256_worktree": "63d3b34cfb0046b132e8b1e151ba6354e11f6870b301687eb5576202c58e8cdb",
-      "size": 8957,
-      "source_guess": null,
-      "tracked": true
-    },
-    {
-      "match_head": false,
       "path": "exchange/status/daily/DAILY_2026-12-14.md",
       "sha256_head_blob": null,
       "sha256_worktree": "5b842e9bc36ead5a400c6d8b5f406a908b8dabf397809316269ebc940020375b",
@@ -244,10 +235,10 @@
     },
     {
       "match_head": false,
-      "path": "exchange/status/daily/MANIFEST_2026-12-13.json",
+      "path": "exchange/status/daily/DAILY_2026-12-20.md",
       "sha256_head_blob": null,
-      "sha256_worktree": "7c38f56e4b2f207510cf0bd2f42bab50439f99b8fbc8814f23c692ce02c49cfe",
-      "size": 26246,
+      "sha256_worktree": "957b7d26b2723c338331f80d135e78a6d3db7b8ccd8ec525c8cba2971a86bbb5",
+      "size": 7394,
       "source_guess": null,
       "tracked": true
     },
@@ -301,6 +292,15 @@
       "path": "exchange/status/daily/MANIFEST_2026-12-19.json",
       "sha256_head_blob": null,
       "sha256_worktree": "0354bb3121235082b2e45e1b6d67fd895a4d511e5b9fe0306fc1907fbc70bf77",
+      "size": 26246,
+      "source_guess": null,
+      "tracked": true
+    },
+    {
+      "match_head": false,
+      "path": "exchange/status/daily/MANIFEST_2026-12-20.json",
+      "sha256_head_blob": null,
+      "sha256_worktree": "f644695be4cff7a66214273f80d6986a697ad0b5dd910192cfc480aedc2cf9b4",
       "size": 26246,
       "source_guess": null,
       "tracked": true
@@ -693,7 +693,7 @@
     }
   ],
   "status_porcelain": [
-    " M exchange/status/daily/DAILY_2026-12-19.md",
+    " M exchange/status/daily/DAILY_2026-12-20.md",
     " M research_outputs/tierc10/close/FIXTURES_CLOSE_ledger_append_root.txt",
     " M scripts/tierc12_env_fixtures.py",
     " M scripts/tierc12_vendor.py",
