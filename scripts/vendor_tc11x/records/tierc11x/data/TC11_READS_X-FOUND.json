@@ -1,0 +1,186 @@
+{
+  "entries": {
+    "X-FOUND ranges · LX-0.8 the traverse candidates (certified names) and the scripts grep": {
+      "certified_candidates": [],
+      "class": "TC11-STATE (derived from PROGRESS; no file read but TC11's scripts)",
+      "progress_sha256": "87d12ebe29481c0b0b12424e155cf0e20b288e5b41844e829bb9a333692e2ce2",
+      "reader": "scripts/tc11x_ranges.py --first-act (plain process, before arming)",
+      "rule": "T is LANDED from TC11 iff a COMPLETE(-VERIFIED) TC11 stage certifies an artifact whose basename names a traverse (case-insensitive 'travers') (LX-X2.7: 'a traverse value in a stage TC11's PROGRESS marks COMPLETE, with its artifact sha'); no reading names such a file's schema, so a certified candidate HALTs the build for an AMENDMENT rather than being read; the grep of scripts/tierc11_*.py is printed beside and decides nothing",
+      "scripts_grep": {
+        "hits": {
+          "tierc11_data_fixtures.py": 3
+        },
+        "n_scripts": 34,
+        "pattern": "travers (case-insensitive)"
+      }
+    },
+    "research_outputs/tierc11/PROGRESS.json · X-FOUND ranges first act (LX-0.8)": {
+      "bytes": 80154,
+      "class": "TC11-FILE",
+      "path": "research_outputs/tierc11/PROGRESS.json",
+      "pin_key": "as_of_last_closed_4h_close_ms",
+      "pin_value": 1790294400000,
+      "reader": "scripts/tc11x_ranges.py --first-act (plain process, before arming)",
+      "resume_point": "TC11-LANES (instant columns + R3 nest on lane books), the scorer run, the 5-lens worktree-attested review, CLOSE",
+      "sha256": "87d12ebe29481c0b0b12424e155cf0e20b288e5b41844e829bb9a333692e2ce2",
+      "sha_law": "recorded at the read",
+      "stage_status": {
+        "STEP Q": "COMPLETE-VERIFIED",
+        "TC11-A": "COMPLETE-VERIFIED",
+        "TC11-BOOKS": "COMPLETE-VERIFIED",
+        "TC11-D": "COMPLETE-VERIFIED",
+        "TC11-ENV": "COMPLETE-VERIFIED",
+        "TC11-G": "COMPLETE-VERIFIED",
+        "TC11-H": "COMPLETE-VERIFIED",
+        "TC11-NEST": "COMPLETE-VERIFIED",
+        "TC11-R": "COMPLETE-VERIFIED",
+        "TC11-R4": "COMPLETE-VERIFIED",
+        "TC11-REG": "COMPLETE-VERIFIED",
+        "TC11-RIDE": "COMPLETE-VERIFIED",
+        "TC11-S": "COMPLETE-VERIFIED",
+        "TC11-SCORE": "COMPLETE-VERIFIED",
+        "TC11-SCORE-BUILD": "COMPLETE-VERIFIED",
+        "TC11-T-BRK": "COMPLETE-VERIFIED",
+        "TC11-T-RELAY": "COMPLETE-VERIFIED",
+        "TC11-W": "COMPLETE-VERIFIED"
+      },
+      "tree": "main (absolute, read-only)"
+    },
+    "research_outputs/tierc11/PROGRESS.json · tc11x_books": {
+      "bytes": 80154,
+      "class": "TC11-FILE",
+      "path": "research_outputs/tierc11/PROGRESS.json",
+      "pin_key": "as_of_last_closed_4h_close_ms",
+      "pin_value": 1790294400000,
+      "purpose": "the shas TC11-BOOKS certifies at X-FOUND [LX-0.3]",
+      "reader": "scripts/tc11x_books.py (armed; E.tc11_record)",
+      "sha256": "87d12ebe29481c0b0b12424e155cf0e20b288e5b41844e829bb9a333692e2ce2",
+      "sha_law": "recorded at the read",
+      "tree": "main (absolute, read-only)"
+    },
+    "research_outputs/tierc11/books/build_manifest.json · tc11x_books": {
+      "byte_source": "main working copy, absolute path (a comparator; never extracted)",
+      "certified_bytes": 7744,
+      "certified_sha256": "04f129b7731f700a3cf5eea0775e0a05792e7abd2ec458585feb4768a196bd24",
+      "certifying_stage": "TC11-BOOKS",
+      "class": "TC11-FILE",
+      "path": "research_outputs/tierc11/books/build_manifest.json",
+      "progress_sha256": "87d12ebe29481c0b0b12424e155cf0e20b288e5b41844e829bb9a333692e2ce2",
+      "reader": "scripts/tc11x_books.py (armed; E.tc11_record; sha asserted at every read)",
+      "tree": "main (absolute, read-only)",
+      "used_by": "F-CTRL (a) book_sha.v6; F-BOOKS-912 (b) book_sha.trg912"
+    },
+    "research_outputs/tierc11/books/v6_campaigns.parquet · tc11x_books": {
+      "byte_source": "main working copy, absolute path (a comparator; never extracted)",
+      "certified_bytes": 75048,
+      "certified_sha256": "aab06934ae92689ef2e0fcc6b857350cf397ddca7a0a57e180960c51669b28e5",
+      "certifying_stage": "TC11-BOOKS",
+      "class": "TC11-FILE",
+      "path": "research_outputs/tierc11/books/v6_campaigns.parquet",
+      "progress_sha256": "87d12ebe29481c0b0b12424e155cf0e20b288e5b41844e829bb9a333692e2ce2",
+      "reader": "scripts/tc11x_books.py (armed; E.tc11_record; sha asserted at every read)",
+      "tree": "main (absolute, read-only)",
+      "used_by": "F-TIDE-X referee (TC11's certified band per campaign)"
+    },
+    "research_outputs/tierc11/books/v6_journal.parquet · tc11x_books": {
+      "byte_source": "main working copy, absolute path (a comparator; never extracted)",
+      "certified_bytes": 70081,
+      "certified_sha256": "deb70b099593f0a8096f3437e0a1aa5dfb5d6a9835dc596d161303ee86b42a5c",
+      "certifying_stage": "TC11-BOOKS",
+      "class": "TC11-FILE",
+      "path": "research_outputs/tierc11/books/v6_journal.parquet",
+      "progress_sha256": "87d12ebe29481c0b0b12424e155cf0e20b288e5b41844e829bb9a333692e2ce2",
+      "reader": "scripts/tc11x_books.py (armed; E.tc11_record; sha asserted at every read)",
+      "tree": "main (absolute, read-only)",
+      "used_by": "F-CTRL (c) referee at 6 dp"
+    },
+    "research_outputs/tierc11/ranges/SCALE_GRID.parquet · X-FOUND ranges build read (armed)": {
+      "bytes": 75579,
+      "certified_sha256": "9072aeabd0bbcd2c5f26da2bcbad1e071173721ebda3b5db3211aeb7d1606919",
+      "certifying_stage": "TC11-NEST",
+      "class": "TC11-FILE",
+      "path": "research_outputs/tierc11/ranges/SCALE_GRID.parquet",
+      "reader": "scripts/tc11x_ranges.py --build (armed: E.tc11_record; the certified sha asserted at the read)",
+      "sha256": "9072aeabd0bbcd2c5f26da2bcbad1e071173721ebda3b5db3211aeb7d1606919",
+      "sha_law": "certified at X-FOUND (the first act's record); the bytes read hashed at the read",
+      "tree": "main (absolute, read-only)"
+    },
+    "research_outputs/tierc11/ranges/SCALE_GRID.parquet · X-FOUND ranges first act (LX-0.8)": {
+      "certified_by": [
+        {
+          "bytes": 75579,
+          "sha256": "9072aeabd0bbcd2c5f26da2bcbad1e071173721ebda3b5db3211aeb7d1606919",
+          "stage": "TC11-NEST"
+        }
+      ],
+      "certified_bytes": 75579,
+      "certified_sha256": "9072aeabd0bbcd2c5f26da2bcbad1e071173721ebda3b5db3211aeb7d1606919",
+      "certifying_stage": "TC11-NEST",
+      "class": "TC11-FILE",
+      "columns": [
+        "asset",
+        "lens",
+        "scale_mult",
+        "n_bars",
+        "n_confirmed",
+        "density_per_100",
+        "abs_err_to_target",
+        "coverage_pct",
+        "mean_confirmed_lifetime",
+        "density_quantum_per_100",
+        "is_frozen_pin",
+        "chosen",
+        "pick_at_grid_edge",
+        "target_bracketed",
+        "target_per_100",
+        "tie_break",
+        "calibrated_in_sample",
+        "window",
+        "window_bars",
+        "window_first_open_ms",
+        "window_last_close_ms",
+        "pick_of_window",
+        "in_sample_tuning",
+        "in_sample_holdout",
+        "is_window_of_record"
+      ],
+      "current_bytes": 75579,
+      "current_sha256": "9072aeabd0bbcd2c5f26da2bcbad1e071173721ebda3b5db3211aeb7d1606919",
+      "exists": true,
+      "has_died_count": false,
+      "landing_class": "LANDED",
+      "path": "research_outputs/tierc11/ranges/SCALE_GRID.parquet",
+      "progress_sha256": "87d12ebe29481c0b0b12424e155cf0e20b288e5b41844e829bb9a333692e2ce2",
+      "reader": "scripts/tc11x_ranges.py --first-act (plain process, before arming)",
+      "tree": "main (absolute, read-only)"
+    },
+    "research_outputs/tierc11/ranges/SCALE_PICKS.json": {
+      "byte_source": "main working copy",
+      "certified_by": [
+        {
+          "bytes": 59799,
+          "sha256": "cb5319c975e44df610c05f5917759b7b47d819fa095b8af26d174d79fcef454f",
+          "stage": "TC11-NEST"
+        }
+      ],
+      "certified_bytes": 59799,
+      "certified_sha256": "cb5319c975e44df610c05f5917759b7b47d819fa095b8af26d174d79fcef454f",
+      "certifying_stage": "TC11-NEST",
+      "class": "TC11-FILE",
+      "current_bytes": 59799,
+      "current_sha256": "cb5319c975e44df610c05f5917759b7b47d819fa095b8af26d174d79fcef454f",
+      "exists": true,
+      "extracted_sha256": "cb5319c975e44df610c05f5917759b7b47d819fa095b8af26d174d79fcef454f",
+      "extracted_to": "research_outputs/tierc11x/data/tc11_rec/ranges/SCALE_PICKS.json",
+      "extraction": "write-once",
+      "landing_class": "LANDED",
+      "path": "research_outputs/tierc11/ranges/SCALE_PICKS.json",
+      "progress_sha256": "87d12ebe29481c0b0b12424e155cf0e20b288e5b41844e829bb9a333692e2ce2",
+      "reader": "scripts/tc11x_ranges.py --first-act (plain process, before arming)",
+      "tree": "main (absolute, read-only)"
+    }
+  },
+  "law": "LX-0.3 THE SHA-FIRST READ LAW: a TC11 record is read only as bytes whose sha equals the sha TC11's PROGRESS certifies at the reading X stage (or, for PROGRESS itself and the amendments file, the sha recorded at the read); certified TEXT records are extracted into research_outputs/tierc11x/data/tc11_rec/ as the stage's first act, before the hook is armed; one file per reading stage, entries keyed and never rewritten",
+  "stage": "X-FOUND",
+  "tier": "TIER-C11-X"
+}

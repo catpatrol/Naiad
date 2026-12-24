@@ -1,0 +1,52 @@
+--- a/tc11x_forward.py
++++ b/tc11x_forward.py
+@@ -95,7 +95,7 @@
+ import sys
+ from pathlib import Path
+ 
+-ROOT = Path(__file__).resolve().parents[1]
++ROOT = Path(__file__).resolve().parents[2]
+ sys.path.insert(0, str(ROOT))
+ sys.path.insert(0, str(ROOT / "scripts"))
+ import tc11x_env as E                        # noqa: E402  (substrate guard + shim + hook, FIRST)
+--- a/tc11x_books.py
++++ b/tc11x_books.py
+@@ -104,7 +104,7 @@
+ import sys
+ from pathlib import Path
+ 
+-ROOT = Path(__file__).resolve().parents[1]
++ROOT = Path(__file__).resolve().parents[2]
+ sys.path.insert(0, str(ROOT))
+ sys.path.insert(0, str(ROOT / "scripts"))
+ import tc11x_env as E                        # noqa: E402  (substrate guard + shim + hook, FIRST)
+--- a/tc11x_env.py
++++ b/tc11x_env.py
+@@ -130,12 +130,12 @@
+ from pathlib import Path
+ 
+ # ══════════════════════════════════════════════════════ 0 · CONSTANTS OF RECORD
+-ROOT = Path(__file__).resolve().parents[1]
++ROOT = Path(__file__).resolve().parents[2]
+ HOME = Path.home()
+ SNAPSHOT = HOME / ".cache" / "naiad" / "snapshots" / "tc11_20260925"
+ TC10_SNAPSHOT = HOME / ".cache" / "naiad" / "snapshots" / "tc10_20260921"
+ LIVE_CACHE = HOME / ".cache" / "naiad" / "data_cache"
+-OUT = ROOT / "research_outputs" / "tierc11x"
++OUT = Path(__file__).resolve().parent / "records" / "tierc11x"
+ TC11_REC = OUT / "data" / "tc11_rec"    # X's extraction of TC11's records certified AT X-D [LX-0.3]
+ 
+ PIN_MS = 1_790_294_400_000          # 2026-09-25T00:00:00Z [L-0.1]
+--- a/tc11x_data.py
++++ b/tc11x_data.py
+@@ -77,8 +77,8 @@
+ from pathlib import Path
+ 
+ # ══════════════════════════════════════════════════════ 0 · CONSTANTS OF RECORD
+-ROOT = Path(__file__).resolve().parents[1]
+-OUT = ROOT / "research_outputs" / "tierc11x"
++ROOT = Path(__file__).resolve().parents[2]
++OUT = Path(__file__).resolve().parent / "records" / "tierc11x"
+ DATA = OUT / "data"
+ TC11_REC = DATA / "tc11_rec"
+ X_PREFIX = "research_outputs/tierc11x/"

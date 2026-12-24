@@ -1,0 +1,270 @@
+{
+  "abs_tide_cut": {
+    "source": "data/tc11_rec/registrations/REGISTRATIONS.json P-AGE-1",
+    "value": 206
+  },
+  "anchors": {
+    "f_books_912": {
+      "a_book_sha256_tc10_window": "b2276fa487119ef12a8e0434e54f9b77efbfb7ee387b3cb35d2955043c371a8f",
+      "a_n": 198,
+      "arm": "trg-9/12 vs card v6 \u00b7 CLASSIC5 \u00b7 full",
+      "b_book_sha256_tc11_corridor": "2c32fd60924336acc7c48852143d47661a5eb83f12c047ac8b041ad90046e030",
+      "b_tc11_certified_book_sha_trg912": "2c32fd60924336acc7c48852143d47661a5eb83f12c047ac8b041ad90046e030",
+      "base_v6_tc10_window": "2bd244bfa0a1349ee73aa51e61619e3dda1257eafe3f613df4524a4d87909acd",
+      "filed": "research_outputs/tierc10/registrations/P-TRG-2.scored.json"
+    },
+    "f_ctrl_a": {
+      "book_sha": "f3c68f544bcda52c909374105dabbdc773c9bffa4b66b2ef7e0f35ac9b369132",
+      "cell_law": "a cell differs unless x == y (NaN included); worst counts a NaN as inf [XFB-V1]",
+      "n": 200,
+      "n_cells_differ": 0,
+      "nan_cells_tierc6": 0,
+      "nan_cells_x": 0,
+      "tc11_certified_book_sha_v6": "f3c68f544bcda52c909374105dabbdc773c9bffa4b66b2ef7e0f35ac9b369132",
+      "window_ok": true,
+      "worst_full_float": 0.0
+    },
+    "f_ctrl_b": {
+      "continuations": [
+        {
+          "asset": "ETHUSDT",
+          "entry_ts": "2026-09-18T08:00:00Z",
+          "filed_exit": "2026-09-21T12:00:00Z corridor_end net +3.642965",
+          "live_exit": "2026-09-23T12:00:00Z stop net +2.707180"
+        }
+      ],
+      "filed": "research_outputs/tierc10/panel/control_journal.parquet",
+      "filed_bytes": 70102,
+      "filed_sha256": "fcbf5db0480416b0a5c7f704987980aea220650cb0764d5dd4095611fae64c1c",
+      "n_closed_compared": 199,
+      "n_filed": 200,
+      "nan_cells_filed": 0,
+      "nan_cells_live": 0,
+      "new": [],
+      "worst_6dp": 0.0
+    },
+    "f_ctrl_c": {
+      "all_shared_columns_equal": true,
+      "all_shared_columns_equal_gated": true,
+      "certified_sha256": "deb70b099593f0a8096f3437e0a1aa5dfb5d6a9835dc596d161303ee86b42a5c",
+      "n_shared": 200,
+      "nan_cells_tc11": 0,
+      "nan_cells_x": 0,
+      "tc11": "research_outputs/tierc11/books/v6_journal.parquet",
+      "worst_6dp": 0.0
+    },
+    "f_tide_x": {
+      "compared_columns": [
+        "n",
+        "n_assets",
+        "n_left_censored",
+        "streak_bars_at_entry_min",
+        "streak_bars_at_entry_median",
+        "streak_bars_at_entry_max"
+      ],
+      "n_campaigns_equal": 200,
+      "page1": "research_outputs/tierc10/close/P_AGE_1_TIDE_YOUTH.parquet",
+      "page1_reproduced": true,
+      "prefix_band_shared": 200,
+      "tc11_v6_campaigns": "research_outputs/tierc11/books/v6_campaigns.parquet",
+      "tide_columns": [
+        "tide_state_entry",
+        "tide_streak_entry",
+        "tide_left_censored",
+        "tide_trailing_edge_q25",
+        "tide_trailing_edge_q50",
+        "tide_trailing_edge_q75",
+        "tide_band",
+        "tide_band_label",
+        "tide_abs_gt206",
+        "tide_streak_age_arm",
+        "tide_streak_age_arm_censored"
+      ]
+    },
+    "referees": {
+      "as_of_close_ms": 1790294400000,
+      "filed_journal_rows": 200,
+      "filed_journal_rows_typed": 200,
+      "filed_journal_sha256_typed": "fcbf5db0480416b0a5c7f704987980aea220650cb0764d5dd4095611fae64c1c",
+      "held": true,
+      "tc10_pin_ms": 1790006400000,
+      "trg2_book_sha256_typed": "b2276fa487119ef12a8e0434e54f9b77efbfb7ee387b3cb35d2955043c371a8f"
+    },
+    "v6_inputs": {
+      "struct_stop_rederived": 200
+    }
+  },
+  "as_of": "2026-09-25T00:00:00Z",
+  "as_of_close_ms": 1790294400000,
+  "book_sha": {
+    "trg912": "2c32fd60924336acc7c48852143d47661a5eb83f12c047ac8b041ad90046e030",
+    "v6": "f3c68f544bcda52c909374105dabbdc773c9bffa4b66b2ef7e0f35ac9b369132"
+  },
+  "collar": {
+    "applies_to": "every descriptive table of BOOKS_X.md [LX-1.4]",
+    "gates": "nothing",
+    "m_looks_this_table": 0,
+    "m_note": "m is logged so a reader who later turns a cell into a claim can see how many ways the tape was cut first",
+    "selection_not_a_result": "a SELECTION, not a result",
+    "tier": "TIER-E",
+    "would_read_ci_only": "no CI: descriptive"
+  },
+  "column_notes": {
+    "*_hex": "the exact float (float.hex) of the 6-dp column of the same stem; X1's ride reads these [LX-X1.1]",
+    "bound_i": "min(window_end_i, hi_i): every X1 cell exits at or before it [LX-X1.2]",
+    "tide_abs_gt206": "streak > 206: the ABSOLUTE cut, a STAMP ONLY (read by object from TC11's P-AGE-1 text of record) [LX-X5.1]",
+    "tide_band": "B4 OLD = entry-bar tide_streak >= the trailing CLASSIC5 q75 (T9._trailing_edges, open <= the entry bar, >= RC.PROVISIONAL_MIN_N bars) [LX-X5.1]",
+    "window_end_i": "the window end AS KNOWN at the as-of (known_window_end): armings9's first counter 12/89 cross after arm_i if it is <= the ride's hi_i, else hi_i + 1 (OPEN; window_end_close_ms null) [LX-X1.2]"
+  },
+  "contract_sha256": "40e0c4b716b978ab913e3900db01502b0113b93ece16afa60a8079d7d0203c3d",
+  "corridor": {
+    "hi_close": "2026-09-25T00:00:00Z",
+    "lo": "2019-09-08T16:00:00Z",
+    "panel": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT",
+      "NEARUSDT",
+      "ZECUSDT"
+    ]
+  },
+  "float_precision": {
+    "dp": 6,
+    "law": "every float column of the five parquet tables is rounded to 6 dp at write (tierc2_baseline._round_floats via TP.make_put); flags and bands are computed at full precision before rounding; identity-law checks read the Trade objects (tc11x_books.v6_book / trg912_book) or the *_hex columns of v6_inputs"
+  },
+  "input_sha": {
+    "funding/BTCUSDT.parquet": "a3d21e1f1a78930b9ca27132d4973f4f4cd4d3ab0639d33d949f25ad8722a77b",
+    "funding/ETHUSDT.parquet": "31120f82bd515bf664acedacfa86cb0867d309686c2db508f4977edf981767ed",
+    "funding/NEARUSDT.parquet": "593ac29381ca6c6432d3ce59f3134de000c7a1a428286a832835733b09adad50",
+    "funding/SOLUSDT.parquet": "63f3b205c1a88345c9c72bd4d9694b6349b069ce0ebbff93badebb9eabc37f8d",
+    "funding/ZECUSDT.parquet": "19a0080a11c5b3194a7be1a01e61f0f5ae244fc26be9a0e848dfcbeb7c6fa700",
+    "klines/BTCUSDT_4h.parquet": "281c3ac3195e5bb8de6b211573f77919bb2af2a342f71162426085f54bf37bfb",
+    "klines/ETHUSDT_4h.parquet": "e78895774de7d30ae06528060d97896a846975e26e1ceb7bdc6245ef70993fab",
+    "klines/NEARUSDT_4h.parquet": "e3fdd23041ffcdd3a55a8c24c9473389051d2c95d20a8c2d1fcb136144d04098",
+    "klines/SOLUSDT_4h.parquet": "6dfc049478f6e5fb8752c6211ebbda3b0c222afd95933d13b12b4d63e541d021",
+    "klines/ZECUSDT_4h.parquet": "1e054d71061f18be429907a0331eb43eb1aa26fa511ca01af581f428b8844935"
+  },
+  "keys": {
+    "trg912_x_campaigns": [
+      "symbol",
+      "entry_ms"
+    ],
+    "trg912_x_journal": [
+      "asset",
+      "entry_ms"
+    ],
+    "v6_inputs": [
+      "symbol",
+      "entry_ms"
+    ],
+    "v6_x_campaigns": [
+      "symbol",
+      "entry_ms"
+    ],
+    "v6_x_journal": [
+      "asset",
+      "entry_ms"
+    ]
+  },
+  "leans_x_sha256": "74a989ee6357e2169f2ad88722b67f1174cf0d080783dc8c77f5f064e3468623",
+  "n": {
+    "trg912": 199,
+    "v6": 200
+  },
+  "net_r_sum": {
+    "trg912": 92.31844,
+    "v6": 40.807565
+  },
+  "part": "(b) trailing_pct and X's own books",
+  "pool_lo_iso": "2019-09-08T16:00:00Z",
+  "pool_lo_ms": 1567958400000,
+  "readings": [
+    "[LEAN-HEPHAESTUS] LX-1.1 (TC11 L-1.6 adopted as X's OWN twins) BASE v6 = TP.run_cell_n(TP.CONTROL_CARD, T9.V6_ROLES, CLASSIC5, lo, hi) over (lo, hi) = TP.corridor_n(CLASSIC5), clamped to the pin: hi + 1 == 1790294400000 (2026-09-25T00:00:00Z).",
+    "[LEAN-HEPHAESTUS] LX-1.1 (TC11 L-1.6) 9/12 = T9.replay9(s, TP.CONTROL_CARD, T9.SWEEP_CELLS[-1], lo, hi) per CLASSIC5 asset (SWEEP_CELLS[-1] must be Roles('trigger-9/12', trg_f=9, trg_s=12), else HALT); anchored by TP._book_sha over the TC10 window (hi + 1 = TC10's pin, READ from research_outputs/tierc10/STEP0_RECORD.json) == P-TRG-2.scored.json's full-arm book_sha256 b2276fa4\u2026.",
+    "[LEAN-HEPHAESTUS] LX-1.1 (TC11 L-1.7 + X's leg (c)) F-CTRL: (a) vs tierc6.run_cell(CARD_V6) at FULL FLOAT on the 12 CTRL_COLS (the Trade objects), n == 200, exit reasons identical, window == TP.control_window(), book sha f3c68f54\u20269132 == TC11's certified book_sha.v6; (b) vs TC10's filed control_journal.parquet (sha fcbf5db0\u2026, absolute main path) at 6 dp \u2014 closed campaigns exact, the corridor_end row a continuation (entry/stop/r_dist exact, live exit at or after TC10's pin, n_advances and mfe_r no smaller), entries after TC10's pin listed as new; (c) vs TC11's CERTIFIED books/v6_journal.parquet at 6 dp, its sha == the sha TC11's PROGRESS certifies at X-FOUND.  'Differs by > 0' is read per cell as NOT EXACTLY EQUAL (a NaN on either side differs; the worst |\u0394| counts it as inf); (a) also counts NaN cells in both frames; (c) also requires every shared column equal.  A RED anchor writes nothing.",
+    "[LEAN-HEPHAESTUS] LX-1.1 (TC11 L-1.3) era = the entry bar's CLOSE (E.era_of(entry_close_ms)); LX-X4.1 entry_ms is the entry-bar OPEN, entry_close_ms = entry_ms + 4h.",
+    "[LEAN-HEPHAESTUS] LX-X1.1 THE v6 INPUTS (books/v6_inputs.parquet), one row per v6 campaign: symbol, direction, entry_i, entry_px = close[entry_i], stop0, r_dist, hi_i, the arm fields (arm_i, arm_ms, disp_at_arming) and the anchor; struct_stop_4h RE-DERIVED at the entry bar (min_stop_atr = CONTROL_CARD.entry_rail_atr, forbidden=None, as replay9) and asserted equal to the book's (stop_px, r_dist) \u2014 HALT otherwise; every float ride_x needs rides beside its 6-dp column EXACTLY as float.hex() (the *_hex columns).",
+    "[LEAN-HEPHAESTUS] LX-X1.2 window_end_i = the first counter 12/89 cross after arm_i AS KNOWN at the as-of (a cross after hi_i is never written: the window is OPEN and carries hi_i + 1); bound_i = min(window_end_i, hi_i).",
+    "[LEAN-HEPHAESTUS] LX-X5.1 THE TIDE STAMPS: the ENTRY-bar tide_streak (tierc7_lab_regime); the trailing CLASSIC5 q25/q50/q75 of T9._trailing_edges over 4h bars with open <= the entry bar (>= RC.PROVISIONAL_MIN_N bars); the band by LR._streak_band, B4 OLD = streak >= trailing q75; the absolute cut (read BY OBJECT from TC11's P-AGE-1 text of record) as a STAMP ONLY; the arm-bar tierc9.tide_streak_age (the rival) as a stamp; pool_lo_ms = corridor_n's panel start, recorded for BOOK_SPECS (X5).",
+    "[LEAN-HEPHAESTUS] LX-0.3 THE SHA-FIRST READ LAW at X-FOUND: TC11's books/v6_journal.parquet, books/v6_campaigns.parquet, books/build_manifest.json read by ABSOLUTE MAIN path (TC11-FILE rows), each asserted at the sha TC11's PROGRESS certifies at X-FOUND (PROGRESS read once through the hook, its sha recorded), filed with tc11x_data.record_reads('X-FOUND', \u2026) under keys '<path> \u00b7 tc11x_books'; a resumed run never re-reads PROGRESS; a later TC11 re-certification is never re-read (HALT on drift). Comparators, never inputs.",
+    "[LEAN-HEPHAESTUS] LX-0.8 / LX-0.3 PROGRESS READ ONCE AT X-FOUND: every PROGRESS read filed in data/TC11_READS_X-FOUND.json (the ranges first act's and tc11x_books's) carries one sha and one pin; a fresh read that disagrees with a filed one HALTs before it is filed, and a resumed run HALTs on filed reads that disagree (PROGRESS-ONCE).",
+    "[LEAN-HEPHAESTUS] LX-1.4 THE COLLAR on every descriptive table of BOOKS_X.md: tier = 'TIER-E', selection_not_a_result = 'a SELECTION, not a result', gates = 'nothing', would_read_ci_only = 'no CI: descriptive', m_looks_this_table = 0, m_note = 'm is logged so a reader who later turns a cell into a claim can see how many ways the tape was cut first' (no table here carries a CI, so no cell is CI-bearing).",
+    "[LEAN-HEPHAESTUS] LX-0.9 COMPUTE: one process, no worker pool; no clock field is written.",
+    "[LEAN-HEPHAESTUS] DECLARED BEFORE THE LOOK: no X1 variant, SFP trade, VA event, era cut or gated book is computed here; of the gated book only its membership counts (the band counts) are printed; F-TIDE-X compares P_AGE_1 on its outcome-free columns ['n', 'n_assets', 'n_left_censored', 'streak_bars_at_entry_min', 'streak_bars_at_entry_median', 'streak_bars_at_entry_max']."
+  ],
+  "roles": {
+    "trg912": {
+      "name": "trigger-9/12",
+      "tide_f": 89,
+      "tide_s": 316,
+      "trg_f": 9,
+      "trg_s": 12,
+      "win_f": 12,
+      "win_s": 89
+    },
+    "v6": {
+      "name": "v6-roles",
+      "tide_f": 89,
+      "tide_s": 316,
+      "trg_f": 12,
+      "trg_s": 26,
+      "win_f": 12,
+      "win_s": 89
+    }
+  },
+  "seed": 20260925,
+  "sha": {
+    "trg912_x_campaigns": "61f6500c1a4fd5f43439f8b4d6125772e09755a10ac6513added3e8213314689",
+    "trg912_x_journal": "42060018fbceee721fa76e271841b0f955b72adaa249ca93541936531d740536",
+    "v6_inputs": "7478f2e9f43615a9838ee608f8de5ebf43549ae75b7d1ef6aa1c1a878178cafc",
+    "v6_x_campaigns": "c1d5440102d9bbf046df332c6158bb39bdc3738c6fa8e62c651ab829e255bf7c",
+    "v6_x_journal": "5952563c9d8fdc689c37fe481aba00459762b3b54628b93b1ec6fe4c79414894"
+  },
+  "skipped_empty": [],
+  "snapshot_files_opened": [
+    "funding/BTCUSDT.parquet",
+    "funding/ETHUSDT.parquet",
+    "funding/NEARUSDT.parquet",
+    "funding/SOLUSDT.parquet",
+    "funding/ZECUSDT.parquet",
+    "klines/BTCUSDT_4h.parquet",
+    "klines/ETHUSDT_4h.parquet",
+    "klines/NEARUSDT_4h.parquet",
+    "klines/SOLUSDT_4h.parquet",
+    "klines/ZECUSDT_4h.parquet"
+  ],
+  "stage": "X-FOUND",
+  "substrate": "tc11_20260925",
+  "tc10_window": {
+    "hi_close": "2026-09-21T16:00:00Z",
+    "lo": "2019-09-08T16:00:00Z",
+    "pin_ms": 1790006400000,
+    "pin_source": "research_outputs/tierc10/STEP0_RECORD.json"
+  },
+  "tc11_reads": {
+    "certified": {
+      "books/build_manifest.json": {
+        "sha256": "04f129b7731f700a3cf5eea0775e0a05792e7abd2ec458585feb4768a196bd24",
+        "stage": "TC11-BOOKS"
+      },
+      "books/v6_campaigns.parquet": {
+        "sha256": "aab06934ae92689ef2e0fcc6b857350cf397ddca7a0a57e180960c51669b28e5",
+        "stage": "TC11-BOOKS"
+      },
+      "books/v6_journal.parquet": {
+        "sha256": "deb70b099593f0a8096f3437e0a1aa5dfb5d6a9835dc596d161303ee86b42a5c",
+        "stage": "TC11-BOOKS"
+      }
+    },
+    "keys": [
+      "research_outputs/tierc11/PROGRESS.json \u00b7 tc11x_books",
+      "research_outputs/tierc11/books/build_manifest.json \u00b7 tc11x_books",
+      "research_outputs/tierc11/books/v6_campaigns.parquet \u00b7 tc11x_books",
+      "research_outputs/tierc11/books/v6_journal.parquet \u00b7 tc11x_books"
+    ],
+    "progress_read_once": "every PROGRESS read filed at X-FOUND carries this sha (PROGRESS-ONCE, checked at every run) [XFB-V6]",
+    "progress_sha256": "87d12ebe29481c0b0b12424e155cf0e20b288e5b41844e829bb9a333692e2ce2",
+    "record": "research_outputs/tierc11x/data/TC11_READS_X-FOUND.json"
+  },
+  "tier": "TIER-C11-X"
+}

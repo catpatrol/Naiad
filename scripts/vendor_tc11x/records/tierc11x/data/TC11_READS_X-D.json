@@ -1,0 +1,102 @@
+{
+  "entries": {
+    "research_outputs/tierc11/LEANS.md": {
+      "byte_source": "main working copy",
+      "certified_bytes": 40646,
+      "certified_sha256": "655e1605165e7a66c67f544e5cda421b46aa0b6fcd4cb97a6ad19654479f294f",
+      "certifying_stage": "TC11-REG",
+      "class": "TC11-FILE",
+      "extracted_sha256": "655e1605165e7a66c67f544e5cda421b46aa0b6fcd4cb97a6ad19654479f294f",
+      "extracted_to": "research_outputs/tierc11x/data/tc11_rec/LEANS.md",
+      "extraction": "write-once",
+      "path": "research_outputs/tierc11/LEANS.md",
+      "progress_sha256": "bb795bf4d33b88553990babfd684675ef7638d881e0afbd7941dbb9d3f0094d3",
+      "reader": "scripts/tc11x_data.py step 3 (plain process, before arming)",
+      "tree": "main (absolute, read-only)"
+    },
+    "research_outputs/tierc11/PROGRESS.json": {
+      "bytes": 16556,
+      "class": "TC11-FILE",
+      "path": "research_outputs/tierc11/PROGRESS.json",
+      "pin_key": "as_of_last_closed_4h_close_ms",
+      "pin_value": 1790294400000,
+      "reader": "scripts/tc11x_data.py step 2 (plain process, before arming)",
+      "sha256": "bb795bf4d33b88553990babfd684675ef7638d881e0afbd7941dbb9d3f0094d3",
+      "sha_law": "recorded at the read",
+      "tree": "main (absolute, read-only)"
+    },
+    "research_outputs/tierc11/data/AS_OF_PIN.json": {
+      "byte_source": "main working copy",
+      "certified_bytes": 1768,
+      "certified_sha256": "4f609ccfdf2bc61af2e9e2818ff3cd27aea3f88f7637bd73163b3947c977e4bd",
+      "certifying_stage": "TC11-D",
+      "class": "TC11-FILE",
+      "extracted_sha256": "4f609ccfdf2bc61af2e9e2818ff3cd27aea3f88f7637bd73163b3947c977e4bd",
+      "extracted_to": "research_outputs/tierc11x/data/tc11_rec/data/AS_OF_PIN.json",
+      "extraction": "write-once",
+      "path": "research_outputs/tierc11/data/AS_OF_PIN.json",
+      "progress_sha256": "bb795bf4d33b88553990babfd684675ef7638d881e0afbd7941dbb9d3f0094d3",
+      "reader": "scripts/tc11x_data.py step 3 (plain process, before arming)",
+      "tree": "main (absolute, read-only)"
+    },
+    "research_outputs/tierc11/data/CONTRACT_SPECS.json": {
+      "byte_source": "main working copy",
+      "certified_bytes": 57433,
+      "certified_sha256": "74d9d47b7177955237339eb417100581230efbaf13f2701677436df1c74a6b7e",
+      "certifying_stage": "TC11-D",
+      "class": "TC11-FILE",
+      "extracted_sha256": "74d9d47b7177955237339eb417100581230efbaf13f2701677436df1c74a6b7e",
+      "extracted_to": "research_outputs/tierc11x/data/tc11_rec/data/CONTRACT_SPECS.json",
+      "extraction": "write-once",
+      "path": "research_outputs/tierc11/data/CONTRACT_SPECS.json",
+      "progress_sha256": "bb795bf4d33b88553990babfd684675ef7638d881e0afbd7941dbb9d3f0094d3",
+      "reader": "scripts/tc11x_data.py step 3 (plain process, before arming)",
+      "tree": "main (absolute, read-only)"
+    },
+    "research_outputs/tierc11/data/STAGE_D_MANIFEST.json": {
+      "byte_source": "main working copy",
+      "certified_bytes": 591951,
+      "certified_sha256": "0d8da58739bddcbf8c5243ef05bda67151a7b4d3957e10af28a8506c8d0ec712",
+      "certifying_stage": "TC11-D",
+      "class": "TC11-FILE",
+      "extracted_sha256": "0d8da58739bddcbf8c5243ef05bda67151a7b4d3957e10af28a8506c8d0ec712",
+      "extracted_to": "research_outputs/tierc11x/data/tc11_rec/data/STAGE_D_MANIFEST.json",
+      "extraction": "write-once",
+      "path": "research_outputs/tierc11/data/STAGE_D_MANIFEST.json",
+      "progress_sha256": "bb795bf4d33b88553990babfd684675ef7638d881e0afbd7941dbb9d3f0094d3",
+      "reader": "scripts/tc11x_data.py step 3 (plain process, before arming)",
+      "tree": "main (absolute, read-only)"
+    },
+    "research_outputs/tierc11/data/fee_schedule.json": {
+      "byte_source": "main working copy",
+      "certified_bytes": 38721,
+      "certified_sha256": "6febe170d423b0ef37dca9fe95a7316e4259ef5a77e576cafa6781d581c1968b",
+      "certifying_stage": "TC11-D",
+      "class": "TC11-FILE",
+      "extracted_sha256": "6febe170d423b0ef37dca9fe95a7316e4259ef5a77e576cafa6781d581c1968b",
+      "extracted_to": "research_outputs/tierc11x/data/tc11_rec/data/fee_schedule.json",
+      "extraction": "write-once",
+      "path": "research_outputs/tierc11/data/fee_schedule.json",
+      "progress_sha256": "bb795bf4d33b88553990babfd684675ef7638d881e0afbd7941dbb9d3f0094d3",
+      "reader": "scripts/tc11x_data.py step 3 (plain process, before arming)",
+      "tree": "main (absolute, read-only)"
+    },
+    "research_outputs/tierc11/registrations/REGISTRATIONS.json": {
+      "byte_source": "main working copy",
+      "certified_bytes": 34228,
+      "certified_sha256": "648834bf30e20e92713bddef2374ddef1aae843f4d8ba152fc50166c8cc6f1ee",
+      "certifying_stage": "TC11-REG",
+      "class": "TC11-FILE",
+      "extracted_sha256": "648834bf30e20e92713bddef2374ddef1aae843f4d8ba152fc50166c8cc6f1ee",
+      "extracted_to": "research_outputs/tierc11x/data/tc11_rec/registrations/REGISTRATIONS.json",
+      "extraction": "write-once",
+      "path": "research_outputs/tierc11/registrations/REGISTRATIONS.json",
+      "progress_sha256": "bb795bf4d33b88553990babfd684675ef7638d881e0afbd7941dbb9d3f0094d3",
+      "reader": "scripts/tc11x_data.py step 3 (plain process, before arming)",
+      "tree": "main (absolute, read-only)"
+    }
+  },
+  "law": "LX-0.3 THE SHA-FIRST READ LAW: a TC11 record is read only as bytes whose sha equals the sha TC11's PROGRESS certifies at the reading X stage (or, for PROGRESS itself and the amendments file, the sha recorded at the read); certified TEXT records are extracted into research_outputs/tierc11x/data/tc11_rec/ as the stage's first act, before the hook is armed; one file per reading stage, entries keyed and never rewritten",
+  "stage": "X-D",
+  "tier": "TIER-C11-X"
+}
