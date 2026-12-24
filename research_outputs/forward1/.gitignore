@@ -1,0 +1,4 @@
+.lock
+.current
+*.tmp
+last_ride.log

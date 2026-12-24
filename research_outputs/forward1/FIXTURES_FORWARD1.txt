@@ -1,0 +1,6 @@
+as_of_last_closed_4h: 2026-12-24T20:00:00Z · snapshot fwd_20261224
+F1 CONTROL PASS · v6 at 2026-09-25T00:00:00Z: n 200, sum net_r 40.807566 · book shas (v6, trg912) equal TC11-X's: True
+F4 GATE PASS · kept 110 (+56.6072 R) / refused 90 of 200
+F3 UNSEEN PASS · every appended entry close > 2026-09-21T16:00:00Z · unseen v6 4, trg912 5, gated-v6-oldtide 3, gated-v6-combined 2
+F5 CHAIN PASS · 17 lines · head 009979468578afe70389dbd59713081d808d21849644819f88e2a08cb24fc31a
+F7 BOX PASS · FORWARD.md <= 8,192 B
