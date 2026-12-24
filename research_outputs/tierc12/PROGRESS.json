@@ -898,6 +898,101 @@
     },
     {
       "artifact_shas": {
+        "scripts/tierc12_env_fixtures.py": {
+          "bytes": 136138,
+          "sha256": "1b11122c49751095d6b6aee05a904b855dda18edadc9291f5ab5621c392d1436"
+        },
+        "scripts/tierc12_vendor.py": {
+          "bytes": 117364,
+          "sha256": "cf1749e9eb967d33fae07b283ebceb76c37a1be130186a1664d209814eec5602"
+        }
+      },
+      "as_of": "2026-10-08T20:00:00Z",
+      "blockers": [
+        "ABANDONED by operator ruling 2026-12-24 (FORWARD-1, veto name [\"tc12\"]): the tier closes at this record; nothing below it is built"
+      ],
+      "depends_on": [
+        "TC12-ENV.vendor"
+      ],
+      "fixtures": [],
+      "notes": [
+        "the two modified scripts were committed exactly as left on 2026-10-10 (c97b311); they were not run and not verified at the close",
+        "the stage's other files stand on disk UNCOMMITTED, listed in untracked_as_left with their shas; transcripts among them were left by the interrupted session and are not evidence of a gate",
+        "no gate ran for this record: no resume leg, no closure suite, no transcript sweep",
+        "five registrations stand filed and unbuilt (P-ADM-1, P-BRD-1, P-DIR-1, P-SFP-VA-1, P-SCALP-3); no book of theirs was ridden",
+        "carried forward: the fourth forward book gated-v6-combined (forward/BOOK_SPEC_COMBINED.json) and the snapshot tc12_20261008"
+      ],
+      "stage": "TC12-ENV",
+      "status": "PARTIAL",
+      "untracked_as_left": {
+        "research_outputs/tierc12/closure/FIXTURES_ATTEST.txt": {
+          "bytes": 9285,
+          "sha256": "9babb67eba4f149470abbeca782c586f885b5ab007b4c8abe3595ab572459416"
+        },
+        "research_outputs/tierc12/closure/FIXTURES_NOT_TC12-ENV.txt": {
+          "bytes": 43381,
+          "sha256": "a37ddc0f6eb9b1cfef0eaaaa4ccffb2e2116bd90fbb90e2244768bc9c42c22a1"
+        },
+        "research_outputs/tierc12/env/FIXTURES_ENV.txt": {
+          "bytes": 43201,
+          "sha256": "a0273625ada0c3e52b2c0322241dca930965f5239c754d5c7d4c4a16c41454a1"
+        },
+        "research_outputs/tierc12/env/FIXTURES_TABLES.txt": {
+          "bytes": 41561,
+          "sha256": "9d278343edafb822a20a132e81ff356be8faa02ff9697e2d954f0490fa361022"
+        },
+        "research_outputs/tierc12/env/LEAN_BLOCK.txt": {
+          "bytes": 26171,
+          "sha256": "96b63173b82e0fd8de2ea3ae7cd41e26b8c30ea5a569c4891e2d8347b06ee061"
+        },
+        "research_outputs/tierc12/env/SUBSTRATE_VERIFY.json": {
+          "bytes": 36227,
+          "sha256": "10c946ee819efa745e60a1942ee568bccaaab5cbcc529ef8e91031617e0413df"
+        },
+        "research_outputs/tierc12/sweep/FIXTURES_SWEEP_TC12-ENV.txt": {
+          "bytes": 8014,
+          "sha256": "b943eaff6af15699b6ace4f93ae70b14393671a91848732bc5a1da83069a763c"
+        },
+        "scripts/tierc12_asof.py": {
+          "bytes": 3573,
+          "sha256": "b96a491bd70b9330ac8e711e6ab980adca58048922ee6281e5cc2209cd21d46f"
+        },
+        "scripts/tierc12_attest_fixtures.py": {
+          "bytes": 37654,
+          "sha256": "79dafe87cee8d3ba9f9c11a93a624c3fde9da5180cddd5e830dbedbb07a3ea2d"
+        },
+        "scripts/tierc12_env.py": {
+          "bytes": 116007,
+          "sha256": "f1d3eec62ab4a5ac65a4f61ab615fc220f725499cbdb2aeeda834bde0b72b596"
+        },
+        "scripts/tierc12_not_fixtures.py": {
+          "bytes": 151446,
+          "sha256": "9e7e3175c03754ff55742c1f1cb0ddda2d12dae47e3a47d875e9ac07f2e63484"
+        },
+        "scripts/tierc12_sweep_fixtures.py": {
+          "bytes": 67563,
+          "sha256": "e3e85608508a9948235fa2986985d93a147984ef4fc6185cce743add7653af26"
+        },
+        "scripts/tierc12_tables.py": {
+          "bytes": 36867,
+          "sha256": "67b5a4e76e42281cbe9d4d0b9b9ae10e9644de5a9f3d70c9d4ed629b165a6d11"
+        },
+        "scripts/tierc12_tables_fixtures.py": {
+          "bytes": 146317,
+          "sha256": "17c3ee551fca83d045499a5fb646d99dd1c7a27258196654af878b974f8ca42f"
+        },
+        "scripts/tierc12_worktree_attest.py": {
+          "bytes": 32891,
+          "sha256": "2b5aa7d9e8745f3c118113841f0ba5c3213c3c6ea921b436a883fc3be25c5676"
+        }
+      },
+      "_record": {
+        "path": "research_outputs/tierc12/progress/TC12-ENV.json",
+        "sha256": "88ca4ed3d3eb2d57de6dde49b01c3b321096d8b463d9e70d792661ea736a3631"
+      }
+    },
+    {
+      "artifact_shas": {
         "research_outputs/tierc12/env/FIXTURES_ENV_VENDOR.txt": {
           "bytes": 4215,
           "sha256": "7c55b22abbde0e0b39b9c8f0bef88f8085189530c6e50db35199aecd689a8bd0"
