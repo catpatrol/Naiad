@@ -2424,3 +2424,19 @@ CLASS     IN-SAMPLE REOPENED BY OPERATOR WORD (ratified 2026-08-18), THIS
     (resample_ohlcv head bucket · two-modules-one-wall) both re-named;
     the head-bucket ruling now also gates wall_series_12h's deeper fix.
 === END ===
+
+=== STATUS_APOLLO — 2026-12-24 — FORWARD-1 · THE CLOCK STARTED ===
+NOW: the four frozen books are ridden to 2026-12-24T20:00Z and refresh daily; every tally is UNSCORED.
+LAST EVENT: FORWARD-1 built by HEPHAESTUS in one session; build document exchange/reports/BUILD_2026-12-24_FORWARD-1.md.
+FACTS (max 6):
+  [CONFIRMED] 15 closed campaign rows appended, all entered after 2026-09-21T16:00Z; unseen n: v6 4, trg912 5,
+    gated-v6-oldtide 3, gated-v6-combined 2; n 30 is needed per book. The books share campaigns; do not add them.
+  [CONFIRMED] without its best row every book's sum of net R is negative; that row is the ETH short of 2026-11-06.
+  [CONFIRMED] F1-F8 pass; the v6 control reproduces TC11 (n 200, 40.807566 R) and both book shas are equal.
+  [CONFIRMED] TIER-C12 is closed as abandoned at TC12-ENV; its five registrations stand unbuilt.
+  [CONFIRMED] a dry-run merge of tierc11x (7b24f83) has 0 conflicts; nothing was merged.
+  [CONFIRMED] the LaCie was not mounted: the snapshot mirror is NOT RUN.
+PENDING: the operator's close acts, in order TC10, TC11, X; the mirror of fwd_20261224.
+NEXT: read exchange/status/FORWARD.md after the 07:00 run; no build is needed for the sample to grow.
+METRICS: operator actions 1 (Sync) · files re-ingested 3 (FORWARD.md, the build document, this ledger).
+=== END STATUS ===
