@@ -1,0 +1,234 @@
+[LEAN-HEPHAESTUS] L-D.25 TC12 ENV SHIM (TC11's range-free shim, vendored by ten declared hunks) · substrate tc12_20261008 · pin 2026-10-08T20:00:00Z (1791489600000) · seed 20261008 (sensitivity 20260816) · n_boot 4000
+[LEAN-HEPHAESTUS] L-0.3 IMPORTS — tierc2_baseline FIRST under the TC12 env; every other module inside a TC10 env window restored in finally (17 windows):
+  window tierc2_baseline    env tc12_20261008  tc10-snapshot/live touches 0 · protected writes 0 · undeclared tc10 reads 0
+  window tierc10_data       env tc10_20260921  tc10-snapshot/live touches 0 · protected writes 0 · undeclared tc10 reads 0
+      source read (AST, never imported) engine/rangefinder.py
+  window tierc10_panel      env tc10_20260921  tc10-snapshot/live touches 0 · protected writes 0 · undeclared tc10 reads 0
+      data open  [tc10-import-read] research_outputs/tierc10/data/STAGE_D_MANIFEST.json
+  window tierc10_brk        env tc10_20260921  tc10-snapshot/live touches 0 · protected writes 0 · undeclared tc10 reads 0
+      source read (AST, never imported) engine/rangefinder.py
+  window tierc10_lanes      env tc10_20260921  tc10-snapshot/live touches 0 · protected writes 0 · undeclared tc10 reads 0
+  window tierc9             env tc10_20260921  tc10-snapshot/live touches 0 · protected writes 0 · undeclared tc10 reads 0
+  window tierc8             env tc10_20260921  tc10-snapshot/live touches 0 · protected writes 0 · undeclared tc10 reads 0
+  window tierc7             env tc10_20260921  tc10-snapshot/live touches 0 · protected writes 0 · undeclared tc10 reads 0
+  window tierc7_rules       env tc10_20260921  tc10-snapshot/live touches 0 · protected writes 0 · undeclared tc10 reads 0
+  window tierc7_lab_regime  env tc10_20260921  tc10-snapshot/live touches 0 · protected writes 0 · undeclared tc10 reads 0
+  window tierc6             env tc10_20260921  tc10-snapshot/live touches 0 · protected writes 0 · undeclared tc10 reads 0
+  window tierc6_rules       env tc10_20260921  tc10-snapshot/live touches 0 · protected writes 0 · undeclared tc10 reads 0
+  window tierc5             env tc10_20260921  tc10-snapshot/live touches 0 · protected writes 0 · undeclared tc10 reads 0
+  window tierc5_rules       env tc10_20260921  tc10-snapshot/live touches 0 · protected writes 0 · undeclared tc10 reads 0
+  window tierc4_rules       env tc10_20260921  tc10-snapshot/live touches 0 · protected writes 0 · undeclared tc10 reads 0
+  window tierc3_rules       env tc10_20260921  tc10-snapshot/live touches 0 · protected writes 0 · undeclared tc10 reads 0
+  window tierc2_rules       env tc10_20260921  tc10-snapshot/live touches 0 · protected writes 0 · undeclared tc10 reads 0
+[LEAN-HEPHAESTUS] L-0.3 RE-ROOTS (26; each verified to exist before assignment):
+  RE-ROOT D.SNAPSHOT
+      ~/.cache/naiad/snapshots/tc10_20260921
+   -> ~/.cache/naiad/snapshots/tc12_20261008   [L-0.3]
+  RE-ROOT D.OUT
+      research_outputs/tierc10/data
+   -> research_outputs/tierc12/data   [L-0.3]
+  RE-ROOT D.STEP_MS['15m']
+      '(absent)'
+   -> 900000   [L-0.3]
+  RE-ROOT D.SEED
+      20260921
+   -> 20261008   [L-0.3+ missed: Stage D's seed, bound at import]
+  RE-ROOT TP.OUT
+      research_outputs/tierc10
+   -> research_outputs/tierc12   [L-0.3]
+  RE-ROOT TP.OUT_RERUN
+      research_outputs/tierc10_run2
+   -> research_outputs/tierc12/_det_rerun   [L-0.3 (rerun twin under tierc12/_det_rerun)]
+  RE-ROOT TP.AS_OF_PIN
+      research_outputs/tierc10/data/AS_OF_PIN.json
+   -> research_outputs/tierc12/data/AS_OF_PIN.json   [L-0.3]
+  RE-ROOT TP.STAGE_D_MANIFEST
+      research_outputs/tierc10/data/STAGE_D_MANIFEST.json
+   -> research_outputs/tierc12/data/STAGE_D_MANIFEST.json   [L-0.3]
+  RE-ROOT TP.SEED
+      20260921
+   -> 20261008   [L-0.3]
+  RE-ROOT TP.SEEDS
+      (20260921, 20260816)
+   -> (20261008, 20260816)   [L-0.3+ missed: (SEED, SEED_LINEAGE) copied at import]
+  RE-ROOT BK.SEED
+      20260921
+   -> 20261008   [L-0.3]
+  RE-ROOT BK.OUT
+      research_outputs/tierc10/brk
+   -> research_outputs/tierc12/brk   [L-0.3]
+  RE-ROOT BK.OUT_RERUN
+      research_outputs/tierc10_run2/brk
+   -> research_outputs/tierc12/_det_rerun/brk   [L-0.3]
+  RE-ROOT BK.LENS_MS['15m']
+      '(absent)'
+   -> 900000   [L-0.3 (dict(D.STEP_MS) copied at import)]
+  RE-ROOT BK.TUNING_RESULT_FOR['5m']
+      research_outputs/tierc10/census/TUNING_RESULT.json
+   -> research_outputs/tierc12/census/TUNING_RESULT.json   [L-0.3]
+  RE-ROOT BK.TUNING_RESULT_FOR['1d']
+      research_outputs/tierc10/census/TUNING_RESULT_1d.json
+   -> research_outputs/tierc12/census/TUNING_RESULT_1d.json   [L-0.3]
+  RE-ROOT BK.TUNING_RESULT
+      research_outputs/tierc10/census/TUNING_RESULT.json
+   -> research_outputs/tierc12/census/TUNING_RESULT.json   [L-0.3+ missed: TUNING_RESULT_FOR['5m'] copied at import]
+  RE-ROOT BK.HEIGHT_VS_TOLL_PATH
+      research_outputs/tierc10/census/height_toll.parquet
+   -> research_outputs/tierc12/census/height_toll.parquet   [L-0.3]
+  RE-ROOT BK.HEIGHT_VS_TOLL_VERDICT_PATH
+      research_outputs/tierc10/census/height_toll_verdict.parquet
+   -> research_outputs/tierc12/census/height_toll_verdict.parquet   [L-0.3]
+  RE-ROOT BK.REGISTRY_PIN_PATH
+      research_outputs/tierc10/REGISTRY_PIN.json
+   -> research_outputs/tierc12/REGISTRY_PIN.json   [L-0.3]
+  RE-ROOT BK.REGISTRATION_TEXTS_PATH
+      research_outputs/tierc10/REGISTRATION_TEXTS.json
+   -> research_outputs/tierc12/REGISTRATION_TEXTS.json   [L-0.3]
+  RE-ROOT LN.SEED
+      20260921
+   -> 20261008   [L-0.3]
+  RE-ROOT LN.OUT
+      research_outputs/tierc10/lanes
+   -> research_outputs/tierc12/lanes   [L-0.3]
+  RE-ROOT LN.REGISTRY_PIN_PATH
+      research_outputs/tierc10/REGISTRY_PIN.json
+   -> research_outputs/tierc12/REGISTRY_PIN.json   [L-0.3]
+  RE-ROOT LN.REGISTRATION_TEXTS_PATH
+      research_outputs/tierc10/REGISTRATION_TEXTS.json
+   -> research_outputs/tierc12/REGISTRATION_TEXTS.json   [L-0.3]
+  RE-ROOT TP._U12 (+UNSEEN12_SOURCE/NAME_OF/UNRESOLVED, UNSEEN12, PANEL17)
+      resolved at import from research_outputs/tierc10/data/STAGE_D_MANIFEST.json
+   -> re-resolved from research_outputs/tierc12/data/STAGE_D_MANIFEST.json   [L-0.3+ missed: resolve_unseen12() runs at import on TC10's record]
+[LEAN-HEPHAESTUS] L-0.3 RE-ROOTED TARGETS THAT DO NOT EXIST — they FAIL CLOSED:
+  BK.REGISTRY_PIN_PATH = research_outputs/tierc12/REGISTRY_PIN.json · exists False
+  BK.REGISTRATION_TEXTS_PATH = research_outputs/tierc12/REGISTRATION_TEXTS.json · exists False
+  LN.REGISTRY_PIN_PATH = research_outputs/tierc12/REGISTRY_PIN.json · exists False
+  LN.REGISTRATION_TEXTS_PATH = research_outputs/tierc12/REGISTRATION_TEXTS.json · exists False
+      TC12's registry pin is research_outputs/tierc12/registrations/REGISTRY_PIN.json (another format), read only by TC12's own scorer; a BK/LN door that reads these paths raises FileNotFoundError — it can never fall back on a TC10 record.
+[LEAN-HEPHAESTUS] L-0.3 LEFT AS IS (declared; not re-rooted):
+  D.LIVE_CACHE = ~/.cache/naiad/data_cache  [live-cache] — a GUARD constant: the path assert_substrate refuses, never read
+  D.SPEND_EXCLUDED_DIRS[2] = research_outputs/tierc10  [tierc10-out] — TC10's data-spend audit EXCLUSION filter (directories its grep skips); not an output root, never written; TC12 never runs TC10's data-spend audit
+  D.SPEND_EXCLUDED_DIRS[3] = research_outputs/tierc10_run2  [tierc10-out] — TC10's data-spend audit EXCLUSION filter (directories its grep skips); not an output root, never written; TC12 never runs TC10's data-spend audit
+  TP.LIVE_CACHE = ~/.cache/naiad/data_cache  [live-cache] — a GUARD constant: the path TP.substrate() refuses, never read
+  TP.REG_DIR = research_outputs/tierc10/registrations  [tierc10-out] — L-1.4: TP.REG_DIR is left untouched — TC12 never routes through a TP registry door; the audit hook refuses any write there
+[LEAN-HEPHAESTUS] L-0.3 DEFAULTS BOUND AT DEF TIME ARE NOT RE-ROOTED: every TC12 call passes seed=20261008, n_boot=4000; no family_m default; no TP registry door [L-1.4].
+[LEAN-HEPHAESTUS] L-0.3 POST-SHIM ASSERTION (36 clauses):
+  ok  TB.KLINES/FUNDING: ~/.cache/naiad/snapshots/tc12_20261008/klines · ~/.cache/naiad/snapshots/tc12_20261008/funding
+  ok  every KLINES/FUNDING binding under the bound snapshot: 0 stray []
+  ok  TP._SUB empty after the windows: {}
+  ok  no bar memo filled during the windows: TP._OPEN 0 · LN._FIVE 0 · BK._FRAMES 0
+  ok  TP.substrate(): tc12_20261008
+  ok  D.load_pin(): 1791489600000 vs 1791489600000
+  ok  TP.stage_d_pin(): 1791489600000 vs 1791489600000
+  ok  D.kline_path('BTCUSDT','4h'): ~/.cache/naiad/snapshots/tc12_20261008/klines/BTCUSDT_4h.parquet
+  ok  D.funding_path('BTCUSDT'): ~/.cache/naiad/snapshots/tc12_20261008/funding/BTCUSDT.parquet
+  ok  D.STEP_MS == BK.LENS_MS == E.LENS_MS (15m in place): ['12h', '15m', '1d', '1h', '1w', '4h', '5m'] / ['12h', '15m', '1d', '1h', '1w', '4h', '5m']
+  ok  TP.ERA_CUT_MS: 1719791999000
+  ok  sensitivity seed / n_boot: T5.SEED 20260816 TP.SEED_LINEAGE 20260816 TP.N_BOOT 4000
+  ok  no undeclared TC10 or TC11 binding in the estate's module globals: 5 TC10 / TC11 binding(s), 0 undeclared
+  ok  panels == TC12 Stage D manifest (D.panel()): CLASSIC5 5 · UNSEEN12 12 · PANEL17 17
+  ok  the TC12 stems equal TC10's (copies taken at import stay valid): UNSEEN12 same=True PANEL17 same=True
+  ok  fee_schedule taker == tierc2_rules.FEE_BPS_SIDE, one row per PANEL17 stem: taker [5.0] vs 5.0; 17 stems
+  ok  RANGE-FREE: no range module in the process: 0 []
+  ok  P1 E.PIN_MS is no other tier's pin: 1791489600000
+  ok  P2 TC10's pin < TC11's pin < the pin, each a 4h close: 1790006400000 < 1790294400000 < 1791489600000
+  ok  P2 the look-back pins == the keys TC12's own pin record carries: tc10_pin_close_ms 1790006400000 · tc11_pin_close_ms 1790294400000
+  ok  P2 TC11's pin record is the bytes TC11's PROGRESS certifies: TC11_PIN_MS 1790294400000 (2026-09-25T00:00:00Z)
+  ok  P3 progress/TC12-D.json is COMPLETE-VERIFIED: 'COMPLETE-VERIFIED'
+  ok  P3 data/AS_OF_PIN.json at its certified sha (record TC12-D): equal
+  ok  P3 data/STAGE_D_MANIFEST.json at its certified sha (record TC12-D): equal
+  ok  P3 data/fee_schedule.json at its certified sha (record TC12-D): equal
+  ok  P3 data/CONTRACT_SPECS.json at its certified sha (record TC12-D): equal
+  ok  P3 pins/CONTRACT_PINS.json (the seed's record) at its certified sha: equal
+  ok  P4 fees(): hunk 4's eleven keys per stem, each maker equal to its venue block: 17 stems, 11 keys; odd []
+  ok  P5 ticks(): one price_tick string per PANEL17 stem, each a finite Decimal > 0: 17 stems; odd []
+  ok  P6 env/LINEAGE_PINS.json at its certified sha (record TC12-ENV.vendor): equal
+  ok  P6 every estate module loaded is a key of LINEAGE_PINS.json modules: 34 loaded; outside the static closure []
+  ok  P6 every lineage module loaded re-hashes to its pin (a drifted module HALTs the build): 34 re-hashed; drifted []
+  ok  P6 every pinned lineage module in the process is loaded from its pinned file: loaded from elsewhere []
+  ok  P6 X's path_modules: every main-tree key re-hashes to X's value, X's own to their copies: 21 keys; unequal []
+  ok  P7 no tierc11_* / tc11x_* module in the process: 0 []
+  ok  P7 no module and no sys.path entry under the X worktree: modules [] · sys.path []
+[LEAN-HEPHAESTUS] L-D.26 THE RANGE DOOR IS CLOSED FOR EVERY CALLER: NEST_MODULE is '', the empty string — no caller's name can equal it, and no TC12 module imports the range machine or the census. The slot '' therefore has no heir for the two census clauses TC11 handed to its nest module; they are printed as TC11 stated them, and nothing in TC12 asserts them:
+  (1) C.as_of_close_ms(s)[0] == 1791489600000 for every s in PANEL17 — at census import C.STAGE_D names research_outputs/tierc10/data, whose AS_OF_PIN.json is NOT on the allow-list: with the hook armed a skipped re-root HALTs [tc10-unlisted] instead of returning TC10's pin 1790006400000;
+  (2) C.RETEST_PINS == {margin_atr 1.0, hold_bars 3, ttl_bars 400, grid_sha 2135ca66…} (resolved at census import from the allow-listed census/TUNING_RESULT.json).
+  The range door tc10_import(name, allow_range=True) opens for NO caller: the one name it would open for is ''; every caller HALTs.
+[LEAN-HEPHAESTUS] L-0.3 AUDIT HOOK armed LAST. Paths judged CANONICALLY (realpath; the deepest existing ancestor matched by device+inode against the protected roots; NFC + casefold; the /System/Volumes/Data firmlink, /.nofollow and /.resolve/N prefixes stripped). AuditHalt on:
+  · any open / listing / mutation under the TC10 snapshot or the live cache;
+  · any write under research_outputs/tierc10[_run2]/, scripts/tierc10_*, exchange/status/LEDGER*, LEDGER.md, .gitignore (this tree and the main tree);
+  · [L-D.27] any write under research_outputs/tierc11/ (tierc11-write), scripts/tierc11_* and scripts/tc11x_*, research_outputs/tierc12/x_rec/ (x-rec-write), research_outputs/tierc12/data/ (stage-d-write), research_outputs/tierc12/vendor/ (vendor-write), exchange/ (exchange-write), ~/.cache/naiad (cache-write: the three snapshots, the live cache, the provenance directory), /Volumes/LaCie (mirror-write);
+  · any open / listing under research_outputs/tierc10 that is not one of the 8 records below;
+  · a relative open judged against the cwd AND every open directory fd (the event carries no dir_fd); a directory open of a protected root, of an ancestor of one, or inside write-protected space, when its anchor is unambiguous;
+  · at exit: ALLOW/BLOCKED printed on stderr; any BLOCKED attempt forces exit 70.
+  TC10 record allow-list (8 — the six L-0.3 names + two by AM-1; read by absolute main-tree path, logged ALLOW):
+  ALLOW research_outputs/tierc10/STEP0_RECORD.json · exists True — STEP0_RECORD — L-R.3 port shas + pins_of_record
+  ALLOW research_outputs/tierc10/census/TUNING_RESULT.json · exists True — TUNING_RESULT — C.RETEST_PINS at census import (tierc11_nest) [L-R.3/L-R.6]
+  ALLOW research_outputs/tierc10/census/height_toll_verdict.parquet · exists True — AM-1 · L-R.4 disclosure: TC10's per-era [Q-R3] verdicts (continuity column beside TC11's R2)
+  ALLOW research_outputs/tierc10/census/outcome_grid.parquet · exists True — AM-1 · L-T.1 selection_hazard + R4 continuity anchor: TC10's 7,920-cell census grid
+  ALLOW research_outputs/tierc10/close/P_AGE_1_TIDE_YOUTH.parquet · exists True — the P_AGE_1 table — L-G.1 pre_seen anchor
+  ALLOW research_outputs/tierc10/panel/control_journal.parquet · exists True — the control journal — L-1.7 F-CTRL(b) referee (200 rows, sha fcbf5db0…)
+  ALLOW research_outputs/tierc10/registrations/P-TRG-2.scored.json · exists True — the P-TRG-2 scored json — L-1.6 9/12 anchor, full-arm book_sha256 b2276fa4…
+  ALLOW research_outputs/tierc10/stamps/control_entry_by_state.parquet · exists True — the five-row table — L-R.7 anchor of R5
+  AMENDMENT CANDIDATES (3; NOT allowed — refused until ruled in):
+  REFUSED research_outputs/tierc10/PROGRESS.json — L-1.7 the sha of record of the filed control journal (stage PANEL/gate)
+  REFUSED research_outputs/tierc10/close/P_AGE_1_TIDE_YOUTH.md — L-G.1 pre_seen: the P_AGE_1 narrative that prints B4 OLD n 59 / −22.6566 R
+  REFUSED research_outputs/tierc10/data/STAGE_D_MANIFEST.json — L-0.2 clone provenance; read BEFORE ARMING by tierc10_panel's import (IMPORT_TC10_READS); refused after arming
+  Declared import-window reads (before arming; any other TC10 read in a window HALTs):
+  IMPORT-READ research_outputs/tierc10/data/STAGE_D_MANIFEST.json by window tierc10_panel — TP.resolve_unseen12() runs at import on TC10's record; TP._U12 is re-resolved from TC12's manifest after the windows
+[LEAN-HEPHAESTUS] L-D.27 READ JUDGES (hunk 6). READ-NEVER, any open / listing / mutation: live-cache · tc10-snapshot · tc11-snapshot · x-merged · x-worktree. Refused reads: tc12-snapshot-out-of-scope (a path of the bound snapshot outside the 124 in-scope files of Stage D's manifest) · tc10-unlisted · tc11-unlisted and x-rec-unlisted (a file off its list, and ANY listing of a directory there) · tc11-unverified and x-rec-unverified (a raw open before tc11_record / x_rec asserted the sha in this process) · tc12-quarantine (one reader: tierc12_score, of _det_partial_*/regbooks/<id>/scored.json).
+  TC11_ALLOW_FILE (43 rows under research_outputs/tierc11/, read by absolute main-tree path through tc11_record, the sha asserted against TC11's PROGRESS, logged ALLOW): PROGRESS.json, LEANS.md, data/AS_OF_PIN.json, data/fee_schedule.json, data/STAGE_D_MANIFEST.json, data/CONTRACT_SPECS.json, books/v6_journal.parquet, books/v6_campaigns.parquet, books/trg912_journal.parquet, books/trg912_campaigns.parquet, books/build_manifest.json, scores/BASE_IDENT.json, scores/SCORES.json, registrations/REGISTRATIONS.json, registrations/REGISTRY_PIN.json, stage_g/g_campaign_gates.parquet, stage_g/g_grid_books.parquet, stage_g/g_grid_partition.parquet, stage_g/build_manifest.json, stage_g/STAGE_G.md, stage_r/NEST_v6.parquet, stage_r/NEST_trg912.parquet, stage_r/R5_CHOP_DIRECTION.parquet, stage_r/R5_CHOP.md, ranges/SCALE_GRID.parquet, ranges/SCALE_PICKS.json, stage_r4/R4_NULL_BOXES.parquet, stage_r4/build_manifest.json, stage_h/tp_bars.parquet, forward/FORWARD_LEDGER.jsonl, forward/FORWARD_LEDGER.md, regbooks/P-AGE-1/base.parquet, regbooks/P-AGE-1/base.json, regbooks/P-AGE-1/scored.parquet, regbooks/P-AGE-1/scored.json, regbooks/P-AGE-1/tierE__shadow_abs206.parquet, regbooks/P-AGE-1/tierE__shadow_abs206.json, regbooks/P-WIN-1/scored.parquet, regbooks/P-WIN-1/scored.json, regbooks/P-TP-RNG/scored.parquet, regbooks/P-TP-RNG/scored.json, regbooks/P-BRK-4H/scored.parquet, regbooks/P-BRK-4H/scored.json
+  X records: the `copy` paths of research_outputs/tierc12/x_rec/X_REC_MANIFEST.json (its own sha held by tierc12_progress.certified), read through x_rec, the sha asserted against the row.
+  read_set(): every READ open since the hook was armed, by class ['tc12-snapshot', 'tc10-allow', 'tc11-allow', 'x-rec', 'tc12-record'] — what a stage files as READ_SET.json.
+[LEAN-HEPHAESTUS] L-0.3 LIMIT OF THE HOOK (AMENDMENT CANDIDATE text): Python-level opens only. Unseen: pyarrow native readers/writers (pq.read_table, pq.ParquetFile, pq.write_table, pa.memory_map, pyarrow.dataset, pyarrow.fs); pd.read_parquet(filesystem=…) and to_parquet(partition_cols=…); out-of-process I/O (subprocess, os.system, ctypes). hook_escapes(src) is the AST ban.
+[LEAN-HEPHAESTUS] L-1.3 ERA = the entry/anchor bar's CLOSE: tuning <= 2024-06-30T23:59:59Z (1719791999000), holdout after; TP.in_era / BK.require_era (bar OPEN) are not used for TC12 era gating.
+[LEAN-HEPHAESTUS] L-D.26 TOLLS (research_outputs/tierc12/data/fee_schedule.json): taker [5.0] bps/side of record; maker [2.0] bps/side, the venue pin (its kind is in the file); slippage twin by tier A 2.0, B 5.0, C 10.0
+PROBE · TIER-C12 ENV SHIM (deterministic; no book is ridden at this record)
+D.load_pin: close_ms 1791489600000 (2026-10-08T20:00:00Z) · TP.stage_d_pin 1791489600000 · E.PIN_MS 1791489600000
+look-back pins: E.TC11_PIN_MS 1790294400000 (2026-09-25T00:00:00Z) · E.TC10_PIN_MS 1790006400000 · E.ERA_CUT_MS 1719791999000 (2024-06-30T23:59:59Z)
+TP.corridor_n(CLASSIC5) to the pin: 2019-09-08T16:00:00Z -> 2026-10-08T20:00:00Z · binding ['BTCUSDT', 'ETHUSDT', 'NEARUSDT', 'SOLUSDT', 'ZECUSDT'] · substrate tc12_20261008 · stage_d_as_of_pin 2026-10-08T20:00:00Z
+TP.corridor_n(CLASSIC5) to TC11's pin (the look-back): 2019-09-08T16:00:00Z -> 2026-09-25T00:00:00Z · binding ['BTCUSDT', 'ETHUSDT', 'NEARUSDT', 'SOLUSDT', 'ZECUSDT'] · substrate tc12_20261008 · stage_d_as_of_pin 2026-10-08T20:00:00Z
+  BTCUSDT: n_4h 15523 · first 2019-09-08T16:00:00Z · last open 2026-10-08T16:00:00Z · floor 2019-10-31T08:00:00Z
+  ETHUSDT: n_4h 15046 · first 2019-11-27T04:00:00Z · last open 2026-10-08T16:00:00Z · floor 2020-01-18T20:00:00Z
+  SOLUSDT: n_4h 13294 · first 2020-09-14T04:00:00Z · last open 2026-10-08T16:00:00Z · floor 2020-11-05T20:00:00Z
+  NEARUSDT: n_4h 13107 · first 2020-10-15T08:00:00Z · last open 2026-10-08T16:00:00Z · floor 2020-12-07T00:00:00Z
+  ZECUSDT: n_4h 14625 · first 2020-02-05T08:00:00Z · last open 2026-10-08T16:00:00Z · floor 2020-03-29T00:00:00Z
+BTCUSDT  5m: D.load_asof 745081 rows, last close 2026-10-08T20:00:00Z · load_asof_at(TC11_PIN_MS) 741097 rows, last close 2026-09-25T00:00:00Z · load_asof_at(ERA_CUT_MS) 506088 rows, last close 2024-06-30T23:55:00Z
+BTCUSDT 15m: D.load_asof 248361 rows, last close 2026-10-08T20:00:00Z · load_asof_at(TC11_PIN_MS) 247033 rows, last close 2026-09-25T00:00:00Z · load_asof_at(ERA_CUT_MS) 168696 rows, last close 2024-06-30T23:45:00Z
+BTCUSDT  1h: D.load_asof 62091 rows, last close 2026-10-08T20:00:00Z · load_asof_at(TC11_PIN_MS) 61759 rows, last close 2026-09-25T00:00:00Z · load_asof_at(ERA_CUT_MS) 42174 rows, last close 2024-06-30T23:00:00Z
+BTCUSDT  4h: D.load_asof 15523 rows, last close 2026-10-08T20:00:00Z · load_asof_at(TC11_PIN_MS) 15440 rows, last close 2026-09-25T00:00:00Z · load_asof_at(ERA_CUT_MS) 10543 rows, last close 2024-06-30T20:00:00Z
+BTCUSDT 12h: D.load_asof 5174 rows, last close 2026-10-08T12:00:00Z · load_asof_at(TC11_PIN_MS) 5147 rows, last close 2026-09-25T00:00:00Z · load_asof_at(ERA_CUT_MS) 3514 rows, last close 2024-06-30T12:00:00Z
+BTCUSDT  1d: D.load_asof 2586 rows, last close 2026-10-08T00:00:00Z · load_asof_at(TC11_PIN_MS) 2573 rows, last close 2026-09-25T00:00:00Z · load_asof_at(ERA_CUT_MS) 1756 rows, last close 2024-06-30T00:00:00Z
+BTCUSDT  1w: D.load_asof 369 rows, last close 2026-10-05T00:00:00Z · load_asof_at(TC11_PIN_MS) 367 rows, last close 2026-09-21T00:00:00Z · load_asof_at(ERA_CUT_MS) 250 rows, last close 2024-06-24T00:00:00Z
+BTCUSDT funding: load_funding_asof_at(TC11_PIN_MS) 7716 prints, last hour 2026-09-25T00:00:00Z
+  BTCUSDT: tick 0.10 · taker 5.0/side (10.0 rt) · maker 2.0/side (4.0 rt; ON FILE — NOT RE-CONFIRMED; BINANCE_USDTM) · slippage tier A 2.0/side
+  ETHUSDT: tick 0.01 · taker 5.0/side (10.0 rt) · maker 2.0/side (4.0 rt; ON FILE — NOT RE-CONFIRMED; BINANCE_USDTM) · slippage tier A 2.0/side
+  SOLUSDT: tick 0.0100 · taker 5.0/side (10.0 rt) · maker 2.0/side (4.0 rt; ON FILE — NOT RE-CONFIRMED; BINANCE_USDTM) · slippage tier B 5.0/side
+  NEARUSDT: tick 0.0010 · taker 5.0/side (10.0 rt) · maker 2.0/side (4.0 rt; ON FILE — NOT RE-CONFIRMED; BINANCE_USDTM) · slippage tier B 5.0/side
+  ZECUSDT: tick 0.01 · taker 5.0/side (10.0 rt) · maker 2.0/side (4.0 rt; ON FILE — NOT RE-CONFIRMED; BINANCE_USDTM) · slippage tier B 5.0/side
+  ENAUSDT: tick 0.0000100 · taker 5.0/side (10.0 rt) · maker 2.0/side (4.0 rt; ON FILE — NOT RE-CONFIRMED; BINANCE_USDTM) · slippage tier C 10.0/side
+  PUMPUSDT: tick 0.0000010 · taker 5.0/side (10.0 rt) · maker 2.0/side (4.0 rt; ON FILE — NOT RE-CONFIRMED; BINANCE_USDTM) · slippage tier C 10.0/side
+  HYPEUSDT: tick 0.00100 · taker 5.0/side (10.0 rt) · maker 2.0/side (4.0 rt; ON FILE — NOT RE-CONFIRMED; BINANCE_USDTM) · slippage tier C 10.0/side
+  MNTUSDT_BYBIT: tick 0.00010 · taker 5.0/side (10.0 rt) · maker 2.0/side (4.0 rt; ASSUMPTION — NOT RE-CONFIRMED; no Bybit figure is on file; BYBIT_V5_LINEAR) · slippage tier C 10.0/side
+  SUIUSDT: tick 0.000100 · taker 5.0/side (10.0 rt) · maker 2.0/side (4.0 rt; ON FILE — NOT RE-CONFIRMED; BINANCE_USDTM) · slippage tier B 5.0/side
+  LTCUSDT: tick 0.01 · taker 5.0/side (10.0 rt) · maker 2.0/side (4.0 rt; ON FILE — NOT RE-CONFIRMED; BINANCE_USDTM) · slippage tier B 5.0/side
+  XMRUSDT: tick 0.01 · taker 5.0/side (10.0 rt) · maker 2.0/side (4.0 rt; ON FILE — NOT RE-CONFIRMED; BINANCE_USDTM) · slippage tier B 5.0/side
+  BNBUSDT: tick 0.010 · taker 5.0/side (10.0 rt) · maker 2.0/side (4.0 rt; ON FILE — NOT RE-CONFIRMED; BINANCE_USDTM) · slippage tier B 5.0/side
+  UNIUSDT: tick 0.0010 · taker 5.0/side (10.0 rt) · maker 2.0/side (4.0 rt; ON FILE — NOT RE-CONFIRMED; BINANCE_USDTM) · slippage tier B 5.0/side
+  1000PEPEUSDT: tick 0.0000001 · taker 5.0/side (10.0 rt) · maker 2.0/side (4.0 rt; ON FILE — NOT RE-CONFIRMED; BINANCE_USDTM) · slippage tier C 10.0/side
+  DOGEUSDT: tick 0.000010 · taker 5.0/side (10.0 rt) · maker 2.0/side (4.0 rt; ON FILE — NOT RE-CONFIRMED; BINANCE_USDTM) · slippage tier B 5.0/side
+  1000BONKUSDT: tick 0.0000010 · taker 5.0/side (10.0 rt) · maker 2.0/side (4.0 rt; ON FILE — NOT RE-CONFIRMED; BINANCE_USDTM) · slippage tier C 10.0/side
+  era_of(close 1719791999000 = 2024-06-30T23:59:59Z) = tuning
+  era_of(close 1719791999001 = 2024-06-30T23:59:59Z +1 ms) = holdout
+  era_of(close 1790294400000 = 2026-09-25T00:00:00Z) = holdout
+  era_of(close 1791489600000 = 2026-10-08T20:00:00Z) = holdout
+E.LENS_MS {'5m': 300000, '15m': 900000, '1h': 3600000, '4h': 14400000, '12h': 43200000, '1d': 86400000, '1w': 604800000}
+E.UNSEEN12 ['ENAUSDT', 'PUMPUSDT', 'HYPEUSDT', 'MNTUSDT_BYBIT', 'SUIUSDT', 'LTCUSDT', 'XMRUSDT', 'BNBUSDT', 'UNIUSDT', '1000PEPEUSDT', 'DOGEUSDT', '1000BONKUSDT']
+E.PANEL17 ['BTCUSDT', 'ETHUSDT', 'SOLUSDT', 'NEARUSDT', 'ZECUSDT', 'ENAUSDT', 'PUMPUSDT', 'HYPEUSDT', 'MNTUSDT_BYBIT', 'SUIUSDT', 'LTCUSDT', 'XMRUSDT', 'BNBUSDT', 'UNIUSDT', '1000PEPEUSDT', 'DOGEUSDT', '1000BONKUSDT']
+E.SEED 20261008 · E.SEED_SENS 20260816 · E.N_BOOT 4000 · E.OUT research_outputs/tierc12
+E.lineage_shas(): 34 lineage modules loaded, each re-hashed equal to its row of env/LINEAGE_PINS.json
+E.verified_reads(): ['research_outputs/tierc11/PROGRESS.json', 'research_outputs/tierc11/data/AS_OF_PIN.json', 'research_outputs/tierc12/x_rec/X_REC_MANIFEST.json', 'research_outputs/tierc12/x_rec/tierc11x/forward/BOOK_SPECS.json']
+E.read_set()['tc12-snapshot']: ['funding/BTCUSDT.parquet', 'klines/BTCUSDT_12h.parquet', 'klines/BTCUSDT_15m.parquet', 'klines/BTCUSDT_1d.parquet', 'klines/BTCUSDT_1h.parquet', 'klines/BTCUSDT_1w.parquet', 'klines/BTCUSDT_4h.parquet', 'klines/BTCUSDT_5m.parquet', 'klines/ETHUSDT_4h.parquet', 'klines/NEARUSDT_4h.parquet', 'klines/SOLUSDT_4h.parquet', 'klines/ZECUSDT_4h.parquet']
+E.read_set()['tc10-allow']: []
+E.read_set()['tc11-allow']: []
+E.read_set()['x-rec']: []
+E.read_set()['tc12-record']: ['research_outputs/tierc12/data/AS_OF_PIN.json']
