@@ -1,4 +1,5 @@
 .lock
+.setups.lock
 .current
 *.tmp
 last_ride.log
