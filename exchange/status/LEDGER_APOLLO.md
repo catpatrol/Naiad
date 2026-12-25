@@ -2440,3 +2440,18 @@ PENDING: the operator's close acts, in order TC10, TC11, X; the mirror of fwd_20
 NEXT: read exchange/status/FORWARD.md after the 07:00 run; no build is needed for the sample to grow.
 METRICS: operator actions 1 (Sync) · files re-ingested 3 (FORWARD.md, the build document, this ledger).
 === END STATUS ===
+
+=== STATUS_APOLLO — 2026-12-25 — TIER-C13 · THE NEW SETUPS ===
+NOW: the reviewer's setups are audited; BREAK and CARRY passed their declared tests on thirty new coins; paper books run daily.
+LAST EVENT: TIER-C13 built by HEPHAESTUS in one session; build document exchange/reports/BUILD_2026-12-25_TC13.md.
+FACTS (max 6):
+  [CONFIRMED] the reviewer's numbers reproduce blind: 84 of 84 rows; his funding defect is real and moves only CARRY.
+  [CONFIRMED] BREAK SUPPORTED: EXCESS over the null from 2025 on, thirty new coins, +1.51 (90 % +0.66 to +2.38).
+  [CONFIRMED] CARRY-FULL SUPPORTED: Sharpe +1.50 on the thirty (90 % +0.72 to +2.35); its stale twin +1.45.
+  [CONFIRMED] on the 79 unseen days BREAK lost (z -0.43) and did worse per held bar than the null; too short to decide.
+  [CONFIRMED] six paper streams start 2026-12-26 in LEDGER_SETUPS.jsonl; the four card books are untouched.
+  [CONFIRMED] TIER-C12 tied down: leftovers committed as left, five registrations WITHDRAWN UNBUILT, queue stamped.
+PENDING: the operator's close acts TC10, TC11, X; 28 scratch worktrees (operator decision); no mirror of the new snapshots.
+NEXT: read exchange/status/FORWARD_SETUPS.md from 2026-12-27; nothing was tuned and nothing is live.
+METRICS: operator actions 1 (Sync) · files re-ingested 3 (the build document, FORWARD_SETUPS.md, this ledger).
+=== END STATUS ===

@@ -168,3 +168,4 @@ WHAT THIS PASTE IS NOT: no re-draft of any reading · no second review before bu
 VETOES BY NAME (this paste): "reading-cap" · "stop-rail" · "deep-floor" · "loao-kill" · "share" ·
  "closure-reach" · "breadth-den" · "1w-axis" · "1d-era" · "book4-origin" · "tc11-stamp" · "mirror" ·
  "maker-bps" · "ratr-rows" · "report-cap" · "tier-e-never-halts" · "push-route" · "box-hold".
+BUILT: ABANDONED 2026-12-24 — research_outputs/tierc12/CLOSED_2026-12-24.md
