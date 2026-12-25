@@ -1,0 +1,13 @@
+{
+ "bytes": 21307872,
+ "copied_this_run": 85,
+ "destination": "/Volumes/LaCie/Naiad/snapshots/tc13_20261225",
+ "every_destination_file_reread_and_equal_to_its_seal": true,
+ "file_set_equal": true,
+ "files": 85,
+ "filesystem": "exFAT (case-insensitive); a plain byte copy, no clone",
+ "limit": "a read served from the OS cache cannot be told from a read off the platter",
+ "sha256sums_sha256": "f0ebca3e30a164259846d3cd8ca0aa3f2674f57193a6e3e04a161fca9d9bcdd5",
+ "snapshot": "tc13_20261225",
+ "verified_utc": "2026-12-25T23:11:26Z"
+}
