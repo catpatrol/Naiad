@@ -1,0 +1,1147 @@
+{
+ "bench": {
+  "campaigns": 196,
+  "card_mtm_sum_all_bars": 38.804402,
+  "card_mtm_sum_in_window_past_warmup": 29.019075,
+  "card_reading": "the panel mean is over the coins past the 1,300-bar warm-up at that bar; a campaign's bars before a coin's warm-up are outside the series",
+  "card_sum_net_r_journal": 38.804401999999996,
+  "coin_bars_in_window": 63660,
+  "window_open_ms": [
+   1586678400000,
+   1787342400000
+  ]
+ },
+ "contract": "exchange/queue/2026-12-25_TC13_APOLLO.md",
+ "funding_stamps": {
+  "contract_says": {
+   "exact": 57946,
+   "plus_1ms": 11242,
+   "plus_2ms_or_more": 31705,
+   "prints": 100893
+  },
+  "prints": 100893,
+  "vs_4h_boundary": {
+   "exact": 57927,
+   "plus_1ms": 11241,
+   "plus_2ms_or_more": 31725
+  },
+  "vs_hour_mark": {
+   "exact": 57946,
+   "plus_1ms": 11242,
+   "plus_2ms_or_more": 31705
+  }
+ },
+ "panels": {
+  "ALL17": {
+   "days": {
+    "ALWAYS LONG": 2566,
+    "BREAK": 2566,
+    "BREAK-LATE": 2566,
+    "CARRY-FULL": 2566,
+    "CARRY-FULL stale": 2566,
+    "CARRY-TAILS": 2566,
+    "CARRY-TAILS stale": 2566,
+    "NULL": 2566,
+    "SPRING": 2566,
+    "TREND BASE": 2449
+   },
+   "excess_ci90": {
+    "BREAK": [
+     0.5825255276557844,
+     1.4808134336523737
+    ],
+    "BREAK-LATE": [
+     0.42665654052135155,
+     1.3166933395150462
+    ],
+    "SPRING-LONG-20": [
+     -0.36913241732347335,
+     0.6648843404485152
+    ]
+   },
+   "excess_spring_long_20": 0.1413157473151967,
+   "funding_rule_moves_sharpe_by": {
+    "ALWAYS LONG": -0.0004056774406128172,
+    "BREAK": 0.00048304656054476425,
+    "BREAK-LATE": -0.001827415992214254,
+    "CARRY-FULL": -0.11899939903101364,
+    "CARRY-FULL stale": 0.030020058362534185,
+    "CARRY-TAILS": 0.16042773582172365,
+    "CARRY-TAILS stale": 0.08415305255025829,
+    "NULL": 0.00040494377647748436,
+    "SPRING": 0.0006098016750990531,
+    "TREND BASE": -0.0006950811420818326
+   },
+   "gross_sharpe": {
+    "ALWAYS LONG": 0.8945100854432054,
+    "BREAK": 1.9786601021835175,
+    "BREAK-LATE": 1.8226277268369653,
+    "CARRY-FULL": 1.0249787868095743,
+    "CARRY-FULL stale": 0.8222119539903007,
+    "CARRY-TAILS": 0.9214328852240705,
+    "CARRY-TAILS stale": 1.1527852141477357,
+    "NULL": 1.6621011185535175,
+    "SPRING": 0.9259628104176887,
+    "TREND BASE": 1.2581013092920101
+   },
+   "sharpe_ci90": {
+    "ALWAYS LONG": [
+     0.033244759840905115,
+     1.4846982771661508
+    ],
+    "BREAK": [
+     1.056342267398961,
+     2.379128701638394
+    ],
+    "BREAK-LATE": [
+     0.9101427555820812,
+     2.213345507593139
+    ],
+    "CARRY-FULL": [
+     0.38173834681283775,
+     1.6640007515534856
+    ],
+    "CARRY-FULL stale": [
+     0.16585177060438636,
+     1.3858044763059714
+    ],
+    "CARRY-TAILS": [
+     0.27513506333069865,
+     1.5714293656569993
+    ],
+    "CARRY-TAILS stale": [
+     0.39444179138321533,
+     1.822140649277264
+    ],
+    "NULL": [
+     0.6900339211381732,
+     2.0421385606558657
+    ],
+    "SPRING": [
+     0.10807757209521796,
+     1.3178854738697103
+    ],
+    "TREND BASE": [
+     0.40655952547799284,
+     1.5047876667922915
+    ]
+   },
+   "stack": {
+    "ci90": [
+     1.4845501028322055,
+     2.64686805200209
+    ],
+    "days": 2449,
+    "days_before_2025": 1725,
+    "minus_trend": 1.1092237330131995,
+    "minus_trend_ci90": [
+     0.6787074055454474,
+     1.5301203035550304
+    ],
+    "sharpe": 2.0673963921403242,
+    "trend_on_common_days": 0.9581726591271246
+   }
+  },
+  "HOME5": {
+   "days": {
+    "ALWAYS LONG": 2566,
+    "BREAK": 2566,
+    "BREAK-LATE": 2566,
+    "CARRY-FULL": 2566,
+    "CARRY-FULL stale": 2566,
+    "CARRY-TAILS": 2566,
+    "CARRY-TAILS stale": 2566,
+    "NULL": 2566,
+    "SPRING": 2566,
+    "TREND BASE": 2449
+   },
+   "excess_ci90": {
+    "BREAK": [
+     0.4209011004025864,
+     1.5125436849174207
+    ],
+    "BREAK-LATE": [
+     0.22410712590917928,
+     1.365930160196354
+    ],
+    "SPRING-LONG-20": [
+     -0.26202556610366856,
+     1.0364351437292445
+    ]
+   },
+   "excess_spring_long_20": 0.40071334005503423,
+   "funding_rule_moves_sharpe_by": {
+    "ALWAYS LONG": -0.0004803650844079632,
+    "BREAK": 0.00032208279867917966,
+    "BREAK-LATE": -0.0017983457140453574,
+    "CARRY-FULL": -0.06808642702441248,
+    "CARRY-FULL stale": -0.034592408097708804,
+    "CARRY-TAILS": 0.10552004519211344,
+    "CARRY-TAILS stale": -0.1847149935425767,
+    "NULL": 0.0005594287624932637,
+    "SPRING": 0.0008230715656414311,
+    "TREND BASE": -0.0011983257793346525
+   },
+   "gross_sharpe": {
+    "ALWAYS LONG": 0.9391840029569632,
+    "BREAK": 1.9290284086481857,
+    "BREAK-LATE": 1.814133152081904,
+    "CARRY-FULL": 0.8966725972427062,
+    "CARRY-FULL stale": 0.8184847256234581,
+    "CARRY-TAILS": 0.8865010299249483,
+    "CARRY-TAILS stale": 1.0192455995010512,
+    "NULL": 1.8324694373345438,
+    "SPRING": 1.0595814608665939,
+    "TREND BASE": 1.4035049920278628
+   },
+   "sharpe_ci90": {
+    "ALWAYS LONG": [
+     0.05778078599384907,
+     1.5145312008944278
+    ],
+    "BREAK": [
+     1.075244736800482,
+     2.278363393405958
+    ],
+    "BREAK-LATE": [
+     0.94551985943734,
+     2.168889311089362
+    ],
+    "CARRY-FULL": [
+     0.1983333111002568,
+     1.3124033189567403
+    ],
+    "CARRY-FULL stale": [
+     0.13526996535387753,
+     1.1711076997986327
+    ],
+    "CARRY-TAILS": [
+     0.20186935040910634,
+     1.2720851101325454
+    ],
+    "CARRY-TAILS stale": [
+     0.3405761912221876,
+     1.3646669942866354
+    ],
+    "NULL": [
+     0.8972132474145038,
+     2.194578060972399
+    ],
+    "SPRING": [
+     0.22303249669608363,
+     1.4428889305636912
+    ],
+    "TREND BASE": [
+     0.561080893235914,
+     1.6346731990226895
+    ]
+   },
+   "stack": {
+    "ci90": [
+     1.4687638121399766,
+     2.494182176711741
+    ],
+    "days": 2449,
+    "days_before_2025": 1725,
+    "minus_trend": 0.8839024302707041,
+    "minus_trend_ci90": [
+     0.46068407201320344,
+     1.2831881899610995
+    ],
+    "sharpe": 1.9933372863040923,
+    "trend_on_common_days": 1.1094348560333882
+   }
+  },
+  "OTHER12": {
+   "days": {
+    "ALWAYS LONG": 2365,
+    "BREAK": 2365,
+    "BREAK-LATE": 2365,
+    "CARRY-FULL": 2365,
+    "CARRY-FULL stale": 2365,
+    "CARRY-TAILS": 2365,
+    "CARRY-TAILS stale": 2365,
+    "NULL": 2365,
+    "SPRING": 2365,
+    "TREND BASE": 2248
+   },
+   "excess_ci90": {
+    "BREAK": [
+     0.5691443812066328,
+     1.5881459986615432
+    ],
+    "BREAK-LATE": [
+     0.3634178798978663,
+     1.4079357248949598
+    ],
+    "SPRING-LONG-20": [
+     -0.5588260775428717,
+     0.5871115976449017
+    ]
+   },
+   "excess_spring_long_20": -0.006468641140583875,
+   "funding_rule_moves_sharpe_by": {
+    "ALWAYS LONG": -0.000442520916495992,
+    "BREAK": 0.0002527532197094118,
+    "BREAK-LATE": -0.0017855526030514657,
+    "CARRY-FULL": -0.11537610570520501,
+    "CARRY-FULL stale": 0.038339396857900054,
+    "CARRY-TAILS": 0.055008410414222886,
+    "CARRY-TAILS stale": 0.0041052240210525115,
+    "NULL": 0.000327204985431262,
+    "SPRING": 0.00019756083569227867,
+    "TREND BASE": -0.0003657105659283788
+   },
+   "gross_sharpe": {
+    "ALWAYS LONG": 1.0162273842784275,
+    "BREAK": 1.7451630301227903,
+    "BREAK-LATE": 1.6134379560671548,
+    "CARRY-FULL": 0.4423939307391645,
+    "CARRY-FULL stale": 0.2938453282126614,
+    "CARRY-TAILS": 0.44123366854260243,
+    "CARRY-TAILS stale": 0.7133832578461863,
+    "NULL": 1.317402687800232,
+    "SPRING": 0.504744744744797,
+    "TREND BASE": 0.8242864905618328
+   },
+   "sharpe_ci90": {
+    "ALWAYS LONG": [
+     0.19452960996133495,
+     1.648616902922058
+    ],
+    "BREAK": [
+     0.7809881739235373,
+     2.2804501567068125
+    ],
+    "BREAK-LATE": [
+     0.6816485097098192,
+     2.0989134524247843
+    ],
+    "CARRY-FULL": [
+     -0.2712375958685484,
+     1.1916067900355696
+    ],
+    "CARRY-FULL stale": [
+     -0.3515571423324307,
+     0.939417901526123
+    ],
+    "CARRY-TAILS": [
+     -0.2500500159710712,
+     1.2543860356955359
+    ],
+    "CARRY-TAILS stale": [
+     0.05256231247050025,
+     1.3603587771324857
+    ],
+    "NULL": [
+     0.2949088023024649,
+     1.796363639042737
+    ],
+    "SPRING": [
+     -0.25896291428956353,
+     0.9738206830229371
+    ],
+    "TREND BASE": [
+     -0.053958114083016456,
+     1.1617253435805475
+    ]
+   },
+   "stack": {
+    "ci90": [
+     0.6525396180555151,
+     2.1345096815701354
+    ],
+    "days": 2248,
+    "days_before_2025": 1602,
+    "minus_trend": 0.8334539903467233,
+    "minus_trend_ci90": [
+     0.3211983243909307,
+     1.3504646354148695
+    ],
+    "sharpe": 1.3880370311306873,
+    "trend_on_common_days": 0.554583040783964
+   }
+  }
+ },
+ "part": "A — blind reproduction",
+ "readings": {
+  "bootstrap": "stationary block bootstrap over UTC days, mean block 30 days, 1000 draws, seed 20261225; 90 % = the 5th and 95th percentiles",
+  "carry_F": "F_k needs k bars of the coin's own tape; a bar with no print has f = 0",
+  "carry_hold": "the value taken at the bar opening 20:00 UTC is held to the next such bar; a coin with no value at that bar (not past warm-up, or fewer than 4 ranked) holds 0",
+  "counts": "events and holding periods are counted on bars past warm-up (index >= 600)",
+  "days": "a day is the UTC date of the bar's open; every day from the first scored bar to the last counts",
+  "funding_on_boundary": "a print stamped exactly ON a boundary is 'within one minute after' it: it belongs to the bar that ENDS there (0 <= stamp - boundary <= 60 s)",
+  "funding_outside_tape": "a print that belongs to no bar of the coin's tape is dropped",
+  "new_holding_period": "a bar where the signal is non-zero and was zero at the bar before",
+  "stack": "the four daily series on their common days, each divided by its own population sd over the common days before 2025-01-01, then added",
+  "true_range_first_bar": "at a coin's first bar there is no previous close: true range = high - low",
+  "windows": "a window of N prior bars needs all N bars; before that there is no event"
+ },
+ "rows": [
+  {
+   "builder": 0.7368037094323612,
+   "difference": -0.0031962905676388154,
+   "panel": "ALL17",
+   "result": "PASS",
+   "row": "sharpe ALWAYS LONG",
+   "target": 0.74,
+   "tolerance": 0.03
+  },
+  {
+   "builder": 1.3597787117629598,
+   "difference": -0.00022128823704026246,
+   "panel": "ALL17",
+   "result": "PASS",
+   "row": "sharpe NULL",
+   "target": 1.36,
+   "tolerance": 0.03
+  },
+  {
+   "builder": 0.9581726591271246,
+   "difference": -0.0018273408728753937,
+   "panel": "ALL17",
+   "result": "PASS",
+   "row": "sharpe TREND BASE",
+   "target": 0.96,
+   "tolerance": 0.03
+  },
+  {
+   "builder": 1.7391485393163446,
+   "difference": -0.0008514606836553806,
+   "panel": "ALL17",
+   "result": "PASS",
+   "row": "sharpe BREAK",
+   "target": 1.74,
+   "tolerance": 0.03
+  },
+  {
+   "builder": 1.577684475812935,
+   "difference": -0.0023155241870651544,
+   "panel": "ALL17",
+   "result": "PASS",
+   "row": "sharpe BREAK-LATE",
+   "target": 1.58,
+   "tolerance": 0.03
+  },
+  {
+   "builder": 0.7123546798702093,
+   "difference": 0.0023546798702093197,
+   "panel": "ALL17",
+   "result": "PASS",
+   "row": "sharpe SPRING",
+   "target": 0.71,
+   "tolerance": 0.03
+  },
+  {
+   "builder": 1.0212752743481475,
+   "difference": 0.0012752743481474482,
+   "panel": "ALL17",
+   "result": "PASS",
+   "row": "sharpe CARRY-FULL",
+   "target": 1.02,
+   "tolerance": 0.03
+  },
+  {
+   "builder": 0.9196630931913066,
+   "difference": -0.0003369068086934712,
+   "panel": "ALL17",
+   "result": "PASS",
+   "row": "sharpe CARRY-TAILS",
+   "target": 0.92,
+   "tolerance": 0.03
+  },
+  {
+   "builder": 0.7896032688716292,
+   "difference": -0.0003967311283707975,
+   "panel": "ALL17",
+   "result": "PASS",
+   "row": "sharpe CARRY-FULL stale",
+   "target": 0.79,
+   "tolerance": 0.03
+  },
+  {
+   "builder": 1.11792788809922,
+   "difference": -0.0020721119007800493,
+   "panel": "ALL17",
+   "result": "PASS",
+   "row": "sharpe CARRY-TAILS stale",
+   "target": 1.12,
+   "tolerance": 0.03
+  },
+  {
+   "builder": 2.3168378692772085,
+   "difference": -0.0031621307227913675,
+   "panel": "ALL17",
+   "result": "PASS",
+   "row": "RA BREAK",
+   "target": 2.32,
+   "tolerance": 0.03
+  },
+  {
+   "builder": 1.2778781233905745,
+   "difference": -0.0021218766094255326,
+   "panel": "ALL17",
+   "result": "PASS",
+   "row": "RA NULL",
+   "target": 1.28,
+   "tolerance": 0.03
+  },
+  {
+   "builder": 1.038959745886634,
+   "difference": -0.001040254113366057,
+   "panel": "ALL17",
+   "result": "PASS",
+   "row": "EXCESS BREAK",
+   "target": 1.04,
+   "tolerance": 0.05
+  },
+  {
+   "builder": 0.871988687148793,
+   "difference": 0.001988687148792967,
+   "panel": "ALL17",
+   "result": "PASS",
+   "row": "EXCESS BREAK-LATE",
+   "target": 0.87,
+   "tolerance": 0.05
+  },
+  {
+   "builder": 2.0673963921403242,
+   "difference": -0.0026036078596756163,
+   "panel": "ALL17",
+   "result": "PASS",
+   "row": "sharpe STACK",
+   "target": 2.07,
+   "tolerance": 0.03
+  },
+  {
+   "builder": 1.1092237330131995,
+   "difference": -0.0007762669868005556,
+   "panel": "ALL17",
+   "result": "PASS",
+   "row": "STACK minus TREND BASE",
+   "target": 1.11,
+   "tolerance": 0.03
+  },
+  {
+   "builder": 173889,
+   "difference": 0.0,
+   "panel": "ALL17",
+   "result": "PASS",
+   "row": "count coin-bars past warm-up",
+   "target": 173889,
+   "tolerance": 0
+  },
+  {
+   "builder": 2813,
+   "difference": 0.0,
+   "panel": "ALL17",
+   "result": "PASS",
+   "row": "count BREAK events",
+   "target": 2813,
+   "tolerance": 0
+  },
+  {
+   "builder": 1391,
+   "difference": 0.0,
+   "panel": "ALL17",
+   "result": "PASS",
+   "row": "count BREAK new holding periods",
+   "target": 1391,
+   "tolerance": 0
+  },
+  {
+   "builder": 33045,
+   "difference": 0.0,
+   "panel": "ALL17",
+   "result": "PASS",
+   "row": "count held coin-bars BREAK",
+   "target": 33045,
+   "tolerance": 0
+  },
+  {
+   "builder": 87028,
+   "difference": 0.0,
+   "panel": "ALL17",
+   "result": "PASS",
+   "row": "count held coin-bars NULL",
+   "target": 87028,
+   "tolerance": 0
+  },
+  {
+   "builder": 3291,
+   "difference": 0.0,
+   "panel": "ALL17",
+   "result": "PASS",
+   "row": "count SPRING N=20 long events",
+   "target": 3291,
+   "tolerance": 0
+  },
+  {
+   "builder": 3666,
+   "difference": 0.0,
+   "panel": "ALL17",
+   "result": "PASS",
+   "row": "count SPRING N=20 short events",
+   "target": 3666,
+   "tolerance": 0
+  },
+  {
+   "builder": 0.9022758753171338,
+   "difference": 0.002275875317133802,
+   "panel": "ALL17",
+   "result": "PASS",
+   "row": "defective funding: sharpe CARRY-FULL",
+   "target": 0.9,
+   "tolerance": 0.03
+  },
+  {
+   "builder": 1.0800908290130302,
+   "difference": 9.082901303014701e-05,
+   "panel": "ALL17",
+   "result": "PASS",
+   "row": "defective funding: sharpe CARRY-TAILS",
+   "target": 1.08,
+   "tolerance": 0.03
+  },
+  {
+   "builder": 0.7751586694856535,
+   "difference": -0.004841330514346542,
+   "panel": "HOME5",
+   "result": "PASS",
+   "row": "sharpe ALWAYS LONG",
+   "target": 0.78,
+   "tolerance": 0.03
+  },
+  {
+   "builder": 1.5464945613157401,
+   "difference": -0.0035054386842598984,
+   "panel": "HOME5",
+   "result": "PASS",
+   "row": "sharpe NULL",
+   "target": 1.55,
+   "tolerance": 0.03
+  },
+  {
+   "builder": 1.1094348560333882,
+   "difference": -0.0005651439666118918,
+   "panel": "HOME5",
+   "result": "PASS",
+   "row": "sharpe TREND BASE",
+   "target": 1.11,
+   "tolerance": 0.03
+  },
+  {
+   "builder": 1.7025919154228335,
+   "difference": 0.002591915422833546,
+   "panel": "HOME5",
+   "result": "PASS",
+   "row": "sharpe BREAK",
+   "target": 1.7,
+   "tolerance": 0.03
+  },
+  {
+   "builder": 1.5839358512870456,
+   "difference": 0.003935851287045544,
+   "panel": "HOME5",
+   "result": "PASS",
+   "row": "sharpe BREAK-LATE",
+   "target": 1.58,
+   "tolerance": 0.03
+  },
+  {
+   "builder": 0.8492094468268833,
+   "difference": -0.0007905531731167148,
+   "panel": "HOME5",
+   "result": "PASS",
+   "row": "sharpe SPRING",
+   "target": 0.85,
+   "tolerance": 0.03
+  },
+  {
+   "builder": 0.7558563527882389,
+   "difference": -0.004143647211761081,
+   "panel": "HOME5",
+   "result": "PASS",
+   "row": "sharpe CARRY-FULL",
+   "target": 0.76,
+   "tolerance": 0.03
+  },
+  {
+   "builder": 0.7517738599023696,
+   "difference": 0.0017738599023695567,
+   "panel": "HOME5",
+   "result": "PASS",
+   "row": "sharpe CARRY-TAILS",
+   "target": 0.75,
+   "tolerance": 0.03
+  },
+  {
+   "builder": 0.6618498429624579,
+   "difference": 0.001849842962457826,
+   "panel": "HOME5",
+   "result": "PASS",
+   "row": "sharpe CARRY-FULL stale",
+   "target": 0.66,
+   "tolerance": 0.03
+  },
+  {
+   "builder": 0.8680384502264543,
+   "difference": -0.001961549773545679,
+   "panel": "HOME5",
+   "result": "PASS",
+   "row": "sharpe CARRY-TAILS stale",
+   "target": 0.87,
+   "tolerance": 0.03
+  },
+  {
+   "builder": 2.6277976535212115,
+   "difference": -0.002202346478788364,
+   "panel": "HOME5",
+   "result": "PASS",
+   "row": "RA BREAK",
+   "target": 2.63,
+   "tolerance": 0.03
+  },
+  {
+   "builder": 1.6565367923754215,
+   "difference": -0.0034632076245784127,
+   "panel": "HOME5",
+   "result": "PASS",
+   "row": "RA NULL",
+   "target": 1.66,
+   "tolerance": 0.03
+  },
+  {
+   "builder": 0.97126086114579,
+   "difference": 0.0012608611457900487,
+   "panel": "HOME5",
+   "result": "PASS",
+   "row": "EXCESS BREAK",
+   "target": 0.97,
+   "tolerance": 0.05
+  },
+  {
+   "builder": 0.7968288161308672,
+   "difference": -0.003171183869132843,
+   "panel": "HOME5",
+   "result": "PASS",
+   "row": "EXCESS BREAK-LATE",
+   "target": 0.8,
+   "tolerance": 0.05
+  },
+  {
+   "builder": 1.9933372863040923,
+   "difference": 0.0033372863040923573,
+   "panel": "HOME5",
+   "result": "PASS",
+   "row": "sharpe STACK",
+   "target": 1.99,
+   "tolerance": 0.03
+  },
+  {
+   "builder": 0.8839024302707041,
+   "difference": 0.003902430270704138,
+   "panel": "HOME5",
+   "result": "PASS",
+   "row": "STACK minus TREND BASE",
+   "target": 0.88,
+   "tolerance": 0.03
+  },
+  {
+   "builder": 70920,
+   "difference": 0.0,
+   "panel": "HOME5",
+   "result": "PASS",
+   "row": "count coin-bars past warm-up",
+   "target": 70920,
+   "tolerance": 0
+  },
+  {
+   "builder": 1240,
+   "difference": 0.0,
+   "panel": "HOME5",
+   "result": "PASS",
+   "row": "count BREAK events",
+   "target": 1240,
+   "tolerance": 0
+  },
+  {
+   "builder": 596,
+   "difference": 0.0,
+   "panel": "HOME5",
+   "result": "PASS",
+   "row": "count BREAK new holding periods",
+   "target": 596,
+   "tolerance": 0
+  },
+  {
+   "builder": 14379,
+   "difference": 0.0,
+   "panel": "HOME5",
+   "result": "PASS",
+   "row": "count held coin-bars BREAK",
+   "target": 14379,
+   "tolerance": 0
+  },
+  {
+   "builder": 36052,
+   "difference": 0.0,
+   "panel": "HOME5",
+   "result": "PASS",
+   "row": "count held coin-bars NULL",
+   "target": 36052,
+   "tolerance": 0
+  },
+  {
+   "builder": 1289,
+   "difference": 0.0,
+   "panel": "HOME5",
+   "result": "PASS",
+   "row": "count SPRING N=20 long events",
+   "target": 1289,
+   "tolerance": 0
+  },
+  {
+   "builder": 1467,
+   "difference": 0.0,
+   "panel": "HOME5",
+   "result": "PASS",
+   "row": "count SPRING N=20 short events",
+   "target": 1467,
+   "tolerance": 0
+  },
+  {
+   "builder": 0.6877699257638265,
+   "difference": -0.002230074236173496,
+   "panel": "HOME5",
+   "result": "PASS",
+   "row": "defective funding: sharpe CARRY-FULL",
+   "target": 0.69,
+   "tolerance": 0.03
+  },
+  {
+   "builder": 0.857293905094483,
+   "difference": -0.002706094905516987,
+   "panel": "HOME5",
+   "result": "PASS",
+   "row": "defective funding: sharpe CARRY-TAILS",
+   "target": 0.86,
+   "tolerance": 0.03
+  },
+  {
+   "builder": 0.8838080445470133,
+   "difference": 0.003808044547013334,
+   "panel": "OTHER12",
+   "result": "PASS",
+   "row": "sharpe ALWAYS LONG",
+   "target": 0.88,
+   "tolerance": 0.03
+  },
+  {
+   "builder": 1.0519236934351661,
+   "difference": 0.001923693435166074,
+   "panel": "OTHER12",
+   "result": "PASS",
+   "row": "sharpe NULL",
+   "target": 1.05,
+   "tolerance": 0.03
+  },
+  {
+   "builder": 0.554583040783964,
+   "difference": 0.0045830407839639875,
+   "panel": "OTHER12",
+   "result": "PASS",
+   "row": "sharpe TREND BASE",
+   "target": 0.55,
+   "tolerance": 0.03
+  },
+  {
+   "builder": 1.5390125297338535,
+   "difference": -0.0009874702661465395,
+   "panel": "OTHER12",
+   "result": "PASS",
+   "row": "sharpe BREAK",
+   "target": 1.54,
+   "tolerance": 0.03
+  },
+  {
+   "builder": 1.4051952861383803,
+   "difference": 0.005195286138380384,
+   "panel": "OTHER12",
+   "result": "PASS",
+   "row": "sharpe BREAK-LATE",
+   "target": 1.4,
+   "tolerance": 0.03
+  },
+  {
+   "builder": 0.33103145443285403,
+   "difference": 0.0010314544328540176,
+   "panel": "OTHER12",
+   "result": "PASS",
+   "row": "sharpe SPRING",
+   "target": 0.33,
+   "tolerance": 0.03
+  },
+  {
+   "builder": 0.47911539870561437,
+   "difference": -0.0008846012943856119,
+   "panel": "OTHER12",
+   "result": "PASS",
+   "row": "sharpe CARRY-FULL",
+   "target": 0.48,
+   "tolerance": 0.03
+  },
+  {
+   "builder": 0.4764319277704028,
+   "difference": -0.003568072229597208,
+   "panel": "OTHER12",
+   "result": "PASS",
+   "row": "sharpe CARRY-TAILS",
+   "target": 0.48,
+   "tolerance": 0.03
+  },
+  {
+   "builder": 0.31275779576764295,
+   "difference": 0.0027577957676429565,
+   "panel": "OTHER12",
+   "result": "PASS",
+   "row": "sharpe CARRY-FULL stale",
+   "target": 0.31,
+   "tolerance": 0.03
+  },
+  {
+   "builder": 0.7267866473221102,
+   "difference": -0.0032133526778898025,
+   "panel": "OTHER12",
+   "result": "PASS",
+   "row": "sharpe CARRY-TAILS stale",
+   "target": 0.73,
+   "tolerance": 0.03
+  },
+  {
+   "builder": 2.102688631260318,
+   "difference": 0.0026886312603178197,
+   "panel": "OTHER12",
+   "result": "PASS",
+   "row": "RA BREAK",
+   "target": 2.1,
+   "tolerance": 0.03
+  },
+  {
+   "builder": 1.0286709169827841,
+   "difference": -0.001329083017215904,
+   "panel": "OTHER12",
+   "result": "PASS",
+   "row": "RA NULL",
+   "target": 1.03,
+   "tolerance": 0.03
+  },
+  {
+   "builder": 1.0740177142775338,
+   "difference": 0.004017714277533724,
+   "panel": "OTHER12",
+   "result": "PASS",
+   "row": "EXCESS BREAK",
+   "target": 1.07,
+   "tolerance": 0.05
+  },
+  {
+   "builder": 0.9037582872135304,
+   "difference": 0.0037582872135303313,
+   "panel": "OTHER12",
+   "result": "PASS",
+   "row": "EXCESS BREAK-LATE",
+   "target": 0.9,
+   "tolerance": 0.05
+  },
+  {
+   "builder": 1.3880370311306873,
+   "difference": -0.0019629688693125757,
+   "panel": "OTHER12",
+   "result": "PASS",
+   "row": "sharpe STACK",
+   "target": 1.39,
+   "tolerance": 0.03
+  },
+  {
+   "builder": 0.8334539903467233,
+   "difference": 0.0034539903467233346,
+   "panel": "OTHER12",
+   "result": "PASS",
+   "row": "STACK minus TREND BASE",
+   "target": 0.83,
+   "tolerance": 0.03
+  },
+  {
+   "builder": 102969,
+   "difference": 0.0,
+   "panel": "OTHER12",
+   "result": "PASS",
+   "row": "count coin-bars past warm-up",
+   "target": 102969,
+   "tolerance": 0
+  },
+  {
+   "builder": 1573,
+   "difference": 0.0,
+   "panel": "OTHER12",
+   "result": "PASS",
+   "row": "count BREAK events",
+   "target": 1573,
+   "tolerance": 0
+  },
+  {
+   "builder": 795,
+   "difference": 0.0,
+   "panel": "OTHER12",
+   "result": "PASS",
+   "row": "count BREAK new holding periods",
+   "target": 795,
+   "tolerance": 0
+  },
+  {
+   "builder": 18666,
+   "difference": 0.0,
+   "panel": "OTHER12",
+   "result": "PASS",
+   "row": "count held coin-bars BREAK",
+   "target": 18666,
+   "tolerance": 0
+  },
+  {
+   "builder": 50976,
+   "difference": 0.0,
+   "panel": "OTHER12",
+   "result": "PASS",
+   "row": "count held coin-bars NULL",
+   "target": 50976,
+   "tolerance": 0
+  },
+  {
+   "builder": 2002,
+   "difference": 0.0,
+   "panel": "OTHER12",
+   "result": "PASS",
+   "row": "count SPRING N=20 long events",
+   "target": 2002,
+   "tolerance": 0
+  },
+  {
+   "builder": 2199,
+   "difference": 0.0,
+   "panel": "OTHER12",
+   "result": "PASS",
+   "row": "count SPRING N=20 short events",
+   "target": 2199,
+   "tolerance": 0
+  },
+  {
+   "builder": 0.36373929300040936,
+   "difference": 0.0037392930004093716,
+   "panel": "OTHER12",
+   "result": "PASS",
+   "row": "defective funding: sharpe CARRY-FULL",
+   "target": 0.36,
+   "tolerance": 0.03
+  },
+  {
+   "builder": 0.5314403381846257,
+   "difference": 0.0014403381846256336,
+   "panel": "OTHER12",
+   "result": "PASS",
+   "row": "defective funding: sharpe CARRY-TAILS",
+   "target": 0.53,
+   "tolerance": 0.03
+  },
+  {
+   "builder": 0.9665707685540191,
+   "difference": -0.0034292314459808404,
+   "panel": "HOME5",
+   "result": "PASS",
+   "row": "bench sharpe TIDE",
+   "target": 0.97,
+   "tolerance": 0.05
+  },
+  {
+   "builder": 1.1178913667000479,
+   "difference": -0.002108633299952256,
+   "panel": "HOME5",
+   "result": "PASS",
+   "row": "bench sharpe 42-signal average",
+   "target": 1.12,
+   "tolerance": 0.05
+  },
+  {
+   "builder": 0.8248292367279665,
+   "difference": 0.004829236727966535,
+   "panel": "HOME5",
+   "result": "PASS",
+   "row": "bench sharpe ALWAYS LONG",
+   "target": 0.82,
+   "tolerance": 0.05
+  },
+  {
+   "builder": 196,
+   "difference": 0.0,
+   "panel": "HOME5",
+   "result": "PASS",
+   "row": "card: journal entry bar close equals entry_px (of 196)",
+   "target": 196,
+   "tolerance": 0
+  },
+  {
+   "builder": 5.945648759032359,
+   "difference": 0.045648759032358655,
+   "panel": "HOME5",
+   "result": "PASS",
+   "row": "card holds a position, % of coin-bars",
+   "target": 5.9,
+   "tolerance": 0.3
+  },
+  {
+   "builder": 86.55827835375432,
+   "difference": -0.041721646245676425,
+   "panel": "HOME5",
+   "result": "PASS",
+   "row": "TIDE non-zero, % of coin-bars",
+   "target": 86.6,
+   "tolerance": 0.5
+  },
+  {
+   "builder": 92.403229947762,
+   "difference": 0.0032299477619943673,
+   "panel": "HOME5",
+   "result": "PASS",
+   "row": "TIDE P&L on coin-bars where the card holds nothing, %",
+   "target": 92.4,
+   "tolerance": 2.0
+  },
+  {
+   "builder": 0.8966259560624134,
+   "difference": -0.003374043937586668,
+   "panel": "HOME5",
+   "result": "PASS",
+   "row": "TIDE sharpe on the window",
+   "target": 0.9,
+   "tolerance": 0.05
+  },
+  {
+   "builder": 0.25634951988299487,
+   "difference": -0.0036504801170051393,
+   "panel": "HOME5",
+   "result": "PASS",
+   "row": "card marked to market in R, sharpe (best effort)",
+   "target": 0.26,
+   "tolerance": 0.08
+  }
+ ],
+ "sealed": {
+  "HOME5": "fwd_20261225",
+  "OTHER12": "tc12_20261008"
+ },
+ "summary": {
+  "fail": [],
+  "pass": 84,
+  "rows": 84
+ }
+}

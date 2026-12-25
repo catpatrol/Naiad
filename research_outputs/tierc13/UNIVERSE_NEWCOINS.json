@@ -1,0 +1,1241 @@
+{
+ "chosen": [
+  {
+   "bars": 15273,
+   "base": "XRP",
+   "days_2024": 366,
+   "first": "2020-01-06T08:00:00Z",
+   "gaps": 0,
+   "last": "2026-12-25T16:00:00Z",
+   "onboard": "2020-01-06T08:20:00Z",
+   "onboard_ms": 1578298800000,
+   "quote_volume_2024": 449243564767.9387,
+   "rank_2024_volume": 1,
+   "symbol": "XRPUSDT"
+  },
+  {
+   "bars": 7502,
+   "base": "WLD",
+   "days_2024": 366,
+   "first": "2023-07-24T12:00:00Z",
+   "gaps": 0,
+   "last": "2026-12-25T16:00:00Z",
+   "onboard": "2023-07-24T12:00:00Z",
+   "onboard_ms": 1690200000000,
+   "quote_volume_2024": 169603812193.61,
+   "rank_2024_volume": 2,
+   "symbol": "WLDUSDT"
+  },
+  {
+   "bars": 6866,
+   "base": "ORDI",
+   "days_2024": 366,
+   "first": "2023-11-07T12:00:00Z",
+   "gaps": 0,
+   "last": "2026-12-25T16:00:00Z",
+   "onboard": "2023-11-07T12:30:00Z",
+   "onboard_ms": 1699360200000,
+   "quote_volume_2024": 167626176063.1091,
+   "rank_2024_volume": 3,
+   "symbol": "ORDIUSDT"
+  },
+  {
+   "bars": 12331,
+   "base": "1000SHIB",
+   "days_2024": 366,
+   "first": "2021-05-10T16:00:00Z",
+   "gaps": 0,
+   "last": "2026-12-25T16:00:00Z",
+   "onboard": "2021-05-10T07:00:00Z",
+   "onboard_ms": 1620630000000,
+   "quote_volume_2024": 167199756405.20346,
+   "rank_2024_volume": 4,
+   "symbol": "1000SHIBUSDT"
+  },
+  {
+   "bars": 13708,
+   "base": "AVAX",
+   "days_2024": 366,
+   "first": "2020-09-23T04:00:00Z",
+   "gaps": 0,
+   "last": "2026-12-25T16:00:00Z",
+   "onboard": "2020-09-23T07:00:00Z",
+   "onboard_ms": 1600844400000,
+   "quote_volume_2024": 137987152750.594,
+   "rank_2024_volume": 5,
+   "symbol": "AVAXUSDT"
+  },
+  {
+   "bars": 15123,
+   "base": "ADA",
+   "days_2024": 366,
+   "first": "2020-01-31T08:00:00Z",
+   "gaps": 0,
+   "last": "2026-12-25T16:00:00Z",
+   "onboard": "2020-01-31T08:00:00Z",
+   "onboard_ms": 1580457600000,
+   "quote_volume_2024": 135262633448.8808,
+   "rank_2024_volume": 6,
+   "symbol": "ADAUSDT"
+  },
+  {
+   "bars": 15207,
+   "base": "LINK",
+   "days_2024": 366,
+   "first": "2020-01-17T08:00:00Z",
+   "gaps": 0,
+   "last": "2026-12-25T16:00:00Z",
+   "onboard": "2020-01-17T08:00:00Z",
+   "onboard_ms": 1579248000000,
+   "quote_volume_2024": 117418621274.03714,
+   "rank_2024_volume": 7,
+   "symbol": "LINKUSDT"
+  },
+  {
+   "bars": 13570,
+   "base": "FIL",
+   "days_2024": 366,
+   "first": "2020-10-16T04:00:00Z",
+   "gaps": 0,
+   "last": "2026-12-25T16:00:00Z",
+   "onboard": "2020-10-16T06:00:00Z",
+   "onboard_ms": 1602828000000,
+   "quote_volume_2024": 102803728598.8026,
+   "rank_2024_volume": 8,
+   "symbol": "FILUSDT"
+  },
+  {
+   "bars": 10966,
+   "base": "PEOPLE",
+   "days_2024": 366,
+   "first": "2021-12-24T04:00:00Z",
+   "gaps": 0,
+   "last": "2026-12-25T16:00:00Z",
+   "onboard": "2021-12-23T07:00:00Z",
+   "onboard_ms": 1640242800000,
+   "quote_volume_2024": 100593536210.31218,
+   "rank_2024_volume": 9,
+   "symbol": "PEOPLEUSDT"
+  },
+  {
+   "bars": 15381,
+   "base": "BCH",
+   "days_2024": 366,
+   "first": "2019-12-19T08:00:00Z",
+   "gaps": 0,
+   "last": "2026-12-25T16:00:00Z",
+   "onboard": "2019-12-19T08:55:00Z",
+   "onboard_ms": 1576745700000,
+   "quote_volume_2024": 97515699169.56055,
+   "rank_2024_volume": 10,
+   "symbol": "BCHUSDT"
+  },
+  {
+   "bars": 8240,
+   "base": "ARB",
+   "days_2024": 366,
+   "first": "2023-03-23T12:00:00Z",
+   "gaps": 0,
+   "last": "2026-12-25T16:00:00Z",
+   "onboard": "2023-03-23T07:00:00Z",
+   "onboard_ms": 1679554800000,
+   "quote_volume_2024": 95651442375.80592,
+   "rank_2024_volume": 11,
+   "symbol": "ARBUSDT"
+  },
+  {
+   "bars": 6907,
+   "base": "TIA",
+   "days_2024": 366,
+   "first": "2023-10-31T16:00:00Z",
+   "gaps": 0,
+   "last": "2026-12-25T16:00:00Z",
+   "onboard": "2023-10-31T16:30:00Z",
+   "onboard_ms": 1698769800000,
+   "quote_volume_2024": 92074259269.556,
+   "rank_2024_volume": 12,
+   "symbol": "TIAUSDT"
+  },
+  {
+   "bars": 7975,
+   "base": "1000FLOKI",
+   "days_2024": 366,
+   "first": "2023-05-06T16:00:00Z",
+   "gaps": 0,
+   "last": "2026-12-25T16:00:00Z",
+   "onboard": "2023-05-06T00:00:00Z",
+   "onboard_ms": 1683331200000,
+   "quote_volume_2024": 82753008121.18945,
+   "rank_2024_volume": 13,
+   "symbol": "1000FLOKIUSDT"
+  },
+  {
+   "bars": 6656,
+   "base": "1000SATS",
+   "days_2024": 366,
+   "first": "2023-12-12T12:00:00Z",
+   "gaps": 0,
+   "last": "2026-12-25T16:00:00Z",
+   "onboard": "2023-12-12T14:00:00Z",
+   "onboard_ms": 1702389600000,
+   "quote_volume_2024": 82176038227.12573,
+   "rank_2024_volume": 14,
+   "symbol": "1000SATSUSDT"
+  },
+  {
+   "bars": 9173,
+   "base": "APT",
+   "days_2024": 366,
+   "first": "2022-10-19T00:00:00Z",
+   "gaps": 0,
+   "last": "2026-12-25T16:00:00Z",
+   "onboard": "2022-10-18T07:00:00Z",
+   "onboard_ms": 1666076400000,
+   "quote_volume_2024": 79192469768.40524,
+   "rank_2024_volume": 15,
+   "symbol": "APTUSDT"
+  },
+  {
+   "bars": 13900,
+   "base": "DOT",
+   "days_2024": 366,
+   "first": "2020-08-22T04:00:00Z",
+   "gaps": 0,
+   "last": "2026-12-25T16:00:00Z",
+   "onboard": "2020-08-22T07:00:00Z",
+   "onboard_ms": 1598079600000,
+   "quote_volume_2024": 76946689279.8362,
+   "rank_2024_volume": 16,
+   "symbol": "DOTUSDT"
+  },
+  {
+   "bars": 10010,
+   "base": "OP",
+   "days_2024": 366,
+   "first": "2022-06-01T12:00:00Z",
+   "gaps": 0,
+   "last": "2026-12-25T16:00:00Z",
+   "onboard": "2022-06-01T07:00:00Z",
+   "onboard_ms": 1654066800000,
+   "quote_volume_2024": 76688148140.74545,
+   "rank_2024_volume": 17,
+   "symbol": "OPUSDT"
+  },
+  {
+   "bars": 13828,
+   "base": "TRB",
+   "days_2024": 366,
+   "first": "2020-09-03T04:00:00Z",
+   "gaps": 0,
+   "last": "2026-12-25T16:00:00Z",
+   "onboard": "2020-09-03T07:00:00Z",
+   "onboard_ms": 1599116400000,
+   "quote_volume_2024": 75496671095.6235,
+   "rank_2024_volume": 18,
+   "symbol": "TRBUSDT"
+  },
+  {
+   "bars": 15213,
+   "base": "ETC",
+   "days_2024": 366,
+   "first": "2020-01-16T08:00:00Z",
+   "gaps": 0,
+   "last": "2026-12-25T16:00:00Z",
+   "onboard": "2020-01-16T08:00:00Z",
+   "onboard_ms": 1579161600000,
+   "quote_volume_2024": 73376458921.607,
+   "rank_2024_volume": 19,
+   "symbol": "ETCUSDT"
+  },
+  {
+   "bars": 8633,
+   "base": "FET",
+   "days_2024": 366,
+   "first": "2023-01-17T00:00:00Z",
+   "gaps": 0,
+   "last": "2026-12-25T16:00:00Z",
+   "onboard": "2023-01-15T07:00:00Z",
+   "onboard_ms": 1673766000000,
+   "quote_volume_2024": 72341213047.0778,
+   "rank_2024_volume": 20,
+   "symbol": "FETUSDT"
+  },
+  {
+   "bars": 7361,
+   "base": "SEI",
+   "days_2024": 366,
+   "first": "2023-08-17T00:00:00Z",
+   "gaps": 0,
+   "last": "2026-12-25T16:00:00Z",
+   "onboard": "2023-08-17T02:30:00Z",
+   "onboard_ms": 1692239400000,
+   "quote_volume_2024": 70329297791.438,
+   "rank_2024_volume": 21,
+   "symbol": "SEIUSDT"
+  },
+  {
+   "bars": 9551,
+   "base": "INJ",
+   "days_2024": 366,
+   "first": "2022-08-17T00:00:00Z",
+   "gaps": 0,
+   "last": "2026-12-25T16:00:00Z",
+   "onboard": "2022-08-16T07:00:00Z",
+   "onboard_ms": 1660633200000,
+   "quote_volume_2024": 62011097358.2045,
+   "rank_2024_volume": 22,
+   "symbol": "INJUSDT"
+  },
+  {
+   "bars": 11549,
+   "base": "GALA",
+   "days_2024": 366,
+   "first": "2021-09-18T00:00:00Z",
+   "gaps": 0,
+   "last": "2026-12-25T16:00:00Z",
+   "onboard": "2021-09-17T07:00:00Z",
+   "onboard_ms": 1631862000000,
+   "quote_volume_2024": 58745270674.6943,
+   "rank_2024_volume": 23,
+   "symbol": "GALAUSDT"
+  },
+  {
+   "bars": 11111,
+   "base": "ENS",
+   "days_2024": 366,
+   "first": "2021-11-30T00:00:00Z",
+   "gaps": 0,
+   "last": "2026-12-25T16:00:00Z",
+   "onboard": "2021-11-29T07:00:00Z",
+   "onboard_ms": 1638169200000,
+   "quote_volume_2024": 57895935102.0187,
+   "rank_2024_volume": 24,
+   "symbol": "ENSUSDT"
+  },
+  {
+   "bars": 15189,
+   "base": "XLM",
+   "days_2024": 366,
+   "first": "2020-01-20T08:00:00Z",
+   "gaps": 0,
+   "last": "2026-12-25T16:00:00Z",
+   "onboard": "2020-01-20T08:00:00Z",
+   "onboard_ms": 1579507200000,
+   "quote_volume_2024": 55293316217.32939,
+   "rank_2024_volume": 25,
+   "symbol": "XLMUSDT"
+  },
+  {
+   "bars": 12658,
+   "base": "HBAR",
+   "days_2024": 366,
+   "first": "2021-03-17T04:00:00Z",
+   "gaps": 0,
+   "last": "2026-12-25T16:00:00Z",
+   "onboard": "2021-03-17T07:00:00Z",
+   "onboard_ms": 1615964400000,
+   "quote_volume_2024": 55212959205.96892,
+   "rank_2024_volume": 26,
+   "symbol": "HBARUSDT"
+  },
+  {
+   "bars": 13570,
+   "base": "AAVE",
+   "days_2024": 366,
+   "first": "2020-10-16T04:00:00Z",
+   "gaps": 0,
+   "last": "2026-12-25T16:00:00Z",
+   "onboard": "2020-10-16T07:00:00Z",
+   "onboard_ms": 1602831600000,
+   "quote_volume_2024": 52386089728.859,
+   "rank_2024_volume": 27,
+   "symbol": "AAVEUSDT"
+  },
+  {
+   "bars": 13840,
+   "base": "CRV",
+   "days_2024": 366,
+   "first": "2020-09-01T04:00:00Z",
+   "gaps": 0,
+   "last": "2026-12-25T16:00:00Z",
+   "onboard": "2020-09-01T07:00:00Z",
+   "onboard_ms": 1598943600000,
+   "quote_volume_2024": 51284353472.3264,
+   "rank_2024_volume": 28,
+   "symbol": "CRVUSDT"
+  },
+  {
+   "bars": 10466,
+   "base": "APE",
+   "days_2024": 366,
+   "first": "2022-03-17T12:00:00Z",
+   "gaps": 0,
+   "last": "2026-12-25T16:00:00Z",
+   "onboard": "2022-03-17T07:00:00Z",
+   "onboard_ms": 1647500400000,
+   "quote_volume_2024": 49850034742.6863,
+   "rank_2024_volume": 29,
+   "symbol": "APEUSDT"
+  },
+  {
+   "bars": 8420,
+   "base": "STX",
+   "days_2024": 366,
+   "first": "2023-02-21T12:00:00Z",
+   "gaps": 0,
+   "last": "2026-12-25T16:00:00Z",
+   "onboard": "2023-02-20T07:00:00Z",
+   "onboard_ms": 1676876400000,
+   "quote_volume_2024": 49127626444.5222,
+   "rank_2024_volume": 30,
+   "symbol": "STXUSDT"
+  }
+ ],
+ "drops": [
+  {
+   "symbol": "BTCUSDT",
+   "why": "a contract on BTC, one of the seventeen"
+  },
+  {
+   "symbol": "ETHUSDT",
+   "why": "a contract on ETH, one of the seventeen"
+  },
+  {
+   "symbol": "LTCUSDT",
+   "why": "a contract on LTC, one of the seventeen"
+  },
+  {
+   "symbol": "XMRUSDT",
+   "why": "a contract on XMR, one of the seventeen"
+  },
+  {
+   "symbol": "ZECUSDT",
+   "why": "a contract on ZEC, one of the seventeen"
+  },
+  {
+   "symbol": "BNBUSDT",
+   "why": "a contract on BNB, one of the seventeen"
+  },
+  {
+   "symbol": "DOGEUSDT",
+   "why": "a contract on DOGE, one of the seventeen"
+  },
+  {
+   "symbol": "SOLUSDT",
+   "why": "a contract on SOL, one of the seventeen"
+  },
+  {
+   "symbol": "UNIUSDT",
+   "why": "a contract on UNI, one of the seventeen"
+  },
+  {
+   "symbol": "NEARUSDT",
+   "why": "a contract on NEAR, one of the seventeen"
+  },
+  {
+   "symbol": "USDCUSDT",
+   "why": "pegged or wrapped base USDC"
+  },
+  {
+   "symbol": "SUIUSDT",
+   "why": "a contract on SUI, one of the seventeen"
+  },
+  {
+   "symbol": "1000PEPEUSDT",
+   "why": "a contract on PEPE, one of the seventeen"
+  },
+  {
+   "symbol": "1000BONKUSDT",
+   "why": "a contract on BONK, one of the seventeen"
+  }
+ ],
+ "exchange_info_sha256": "af311240ef17cecbdbbbc856ef28a55b4701d7c32a3de2b2ac503c9ed9cb97ef",
+ "n_candidates": 155,
+ "pin": "2026-12-25T20:00:00Z",
+ "ranked_not_taken": [
+  {
+   "onboard": "2021-01-18T07:00:00Z",
+   "quote_volume_2024": 43029137294.44356,
+   "rank_2024_volume": 31,
+   "symbol": "SANDUSDT"
+  },
+  {
+   "onboard": "2023-12-08T10:00:00Z",
+   "quote_volume_2024": 42978283116.5458,
+   "rank_2024_volume": 32,
+   "symbol": "JTOUSDT"
+  },
+  {
+   "onboard": "2022-04-19T07:00:00Z",
+   "quote_volume_2024": 41842237076.74969,
+   "rank_2024_volume": 33,
+   "symbol": "JASMYUSDT"
+  },
+  {
+   "onboard": "2020-01-15T08:05:00Z",
+   "quote_volume_2024": 41795660111.72567,
+   "rank_2024_volume": 34,
+   "symbol": "TRXUSDT"
+  },
+  {
+   "onboard": "2020-02-07T12:10:00Z",
+   "quote_volume_2024": 39348924829.14676,
+   "rank_2024_volume": 35,
+   "symbol": "ATOMUSDT"
+  },
+  {
+   "onboard": "2023-12-15T14:00:00Z",
+   "quote_volume_2024": 38137689103.47345,
+   "rank_2024_volume": 36,
+   "symbol": "1000RATSUSDT"
+  },
+  {
+   "onboard": "2022-09-21T07:00:00Z",
+   "quote_volume_2024": 37301400739.156,
+   "rank_2024_volume": 37,
+   "symbol": "LDOUSDT"
+  },
+  {
+   "onboard": "2022-03-14T07:00:00Z",
+   "quote_volume_2024": 37001577120.46146,
+   "rank_2024_volume": 38,
+   "symbol": "GMTUSDT"
+  },
+  {
+   "onboard": "2021-09-09T07:00:00Z",
+   "quote_volume_2024": 36187415367.427,
+   "rank_2024_volume": 39,
+   "symbol": "DYDXUSDT"
+  },
+  {
+   "onboard": "2023-07-28T02:30:00Z",
+   "quote_volume_2024": 34620995813.7985,
+   "rank_2024_volume": 40,
+   "symbol": "PENDLEUSDT"
+  },
+  {
+   "onboard": "2021-07-30T07:00:00Z",
+   "quote_volume_2024": 32491879255.266,
+   "rank_2024_volume": 41,
+   "symbol": "ICPUSDT"
+  },
+  {
+   "onboard": "2021-07-16T07:00:00Z",
+   "quote_volume_2024": 32240045987.3769,
+   "rank_2024_volume": 42,
+   "symbol": "MASKUSDT"
+  },
+  {
+   "onboard": "2023-02-27T07:00:00Z",
+   "quote_volume_2024": 31941596696.075066,
+   "rank_2024_volume": 43,
+   "symbol": "CKBUSDT"
+  },
+  {
+   "onboard": "2020-09-04T07:10:00Z",
+   "quote_volume_2024": 31753932808.474,
+   "rank_2024_volume": 44,
+   "symbol": "RUNEUSDT"
+  },
+  {
+   "onboard": "2023-10-12T14:30:00Z",
+   "quote_volume_2024": 31711197611.43587,
+   "rank_2024_volume": 45,
+   "symbol": "BIGTIMEUSDT"
+  },
+  {
+   "onboard": "2023-07-28T02:45:00Z",
+   "quote_volume_2024": 29559608917.769,
+   "rank_2024_volume": 46,
+   "symbol": "ARKMUSDT"
+  },
+  {
+   "onboard": "2023-02-19T07:00:00Z",
+   "quote_volume_2024": 29104667601.86945,
+   "rank_2024_volume": 47,
+   "symbol": "CFXUSDT"
+  },
+  {
+   "onboard": "2023-11-03T12:00:00Z",
+   "quote_volume_2024": 28890007390.38342,
+   "rank_2024_volume": 48,
+   "symbol": "MEMEUSDT"
+  },
+  {
+   "onboard": "2023-05-09T00:00:00Z",
+   "quote_volume_2024": 27458273472.004,
+   "rank_2024_volume": 49,
+   "symbol": "UMAUSDT"
+  },
+  {
+   "onboard": "2023-11-22T14:30:00Z",
+   "quote_volume_2024": 27348595980.15335,
+   "rank_2024_volume": 50,
+   "symbol": "PYTHUSDT"
+  },
+  {
+   "onboard": "2023-04-27T00:00:00Z",
+   "quote_volume_2024": 27217728487.38181,
+   "rank_2024_volume": 51,
+   "symbol": "BLURUSDT"
+  },
+  {
+   "onboard": "2021-09-28T07:00:00Z",
+   "quote_volume_2024": 25885823691.2784,
+   "rank_2024_volume": 52,
+   "symbol": "ARUSDT"
+  },
+  {
+   "onboard": "2023-10-25T02:30:00Z",
+   "quote_volume_2024": 25835862665.145508,
+   "rank_2024_volume": 53,
+   "symbol": "POLYXUSDT"
+  },
+  {
+   "onboard": "2021-11-10T07:00:00Z",
+   "quote_volume_2024": 24026869842.2326,
+   "rank_2024_volume": 54,
+   "symbol": "LPTUSDT"
+  },
+  {
+   "onboard": "2020-06-16T09:00:00Z",
+   "quote_volume_2024": 23644113845.72173,
+   "rank_2024_volume": 55,
+   "symbol": "ALGOUSDT"
+  },
+  {
+   "onboard": "2020-05-27T08:00:00Z",
+   "quote_volume_2024": 22739370267.75327,
+   "rank_2024_volume": 56,
+   "symbol": "THETAUSDT"
+  },
+  {
+   "onboard": "2022-09-08T07:00:00Z",
+   "quote_volume_2024": 22546664607.10589,
+   "rank_2024_volume": 57,
+   "symbol": "1000LUNCUSDT"
+  },
+  {
+   "onboard": "2020-02-17T08:45:00Z",
+   "quote_volume_2024": 22447607004.42078,
+   "rank_2024_volume": 58,
+   "symbol": "NEOUSDT"
+  },
+  {
+   "onboard": "2021-01-21T07:00:00Z",
+   "quote_volume_2024": 21626697915.65693,
+   "rank_2024_volume": 59,
+   "symbol": "CHZUSDT"
+  },
+  {
+   "onboard": "2023-08-05T03:30:00Z",
+   "quote_volume_2024": 21343403445.474598,
+   "rank_2024_volume": 60,
+   "symbol": "YGGUSDT"
+  },
+  {
+   "onboard": "2020-12-18T07:00:00Z",
+   "quote_volume_2024": 20911839600.9873,
+   "rank_2024_volume": 61,
+   "symbol": "GRTUSDT"
+  },
+  {
+   "onboard": "2023-03-23T00:00:00Z",
+   "quote_volume_2024": 20389768500.34403,
+   "rank_2024_volume": 62,
+   "symbol": "IDUSDT"
+  },
+  {
+   "onboard": "2022-02-21T07:00:00Z",
+   "quote_volume_2024": 20148752440.70525,
+   "rank_2024_volume": 63,
+   "symbol": "API3USDT"
+  },
+  {
+   "onboard": "2020-11-20T07:00:00Z",
+   "quote_volume_2024": 19795636881.485,
+   "rank_2024_volume": 64,
+   "symbol": "AXSUSDT"
+  },
+  {
+   "onboard": "2020-10-19T07:05:00Z",
+   "quote_volume_2024": 18532774357.18535,
+   "rank_2024_volume": 65,
+   "symbol": "RSRUSDT"
+  },
+  {
+   "onboard": "2020-06-24T09:00:00Z",
+   "quote_volume_2024": 18191715718.78748,
+   "rank_2024_volume": 66,
+   "symbol": "ZRXUSDT"
+  },
+  {
+   "onboard": "2020-11-24T07:00:00Z",
+   "quote_volume_2024": 17522196784.4255,
+   "rank_2024_volume": 67,
+   "symbol": "ZENUSDT"
+  },
+  {
+   "onboard": "2021-03-14T07:00:00Z",
+   "quote_volume_2024": 17145540591.3225,
+   "rank_2024_volume": 68,
+   "symbol": "MANAUSDT"
+  },
+  {
+   "onboard": "2020-09-04T07:00:00Z",
+   "quote_volume_2024": 16573408204.0278,
+   "rank_2024_volume": 69,
+   "symbol": "SUSHIUSDT"
+  },
+  {
+   "onboard": "2021-09-26T07:00:00Z",
+   "quote_volume_2024": 16502788027.9304,
+   "rank_2024_volume": 70,
+   "symbol": "CELOUSDT"
+  },
+  {
+   "onboard": "2023-07-05T12:00:00Z",
+   "quote_volume_2024": 16268350890.356258,
+   "rank_2024_volume": 71,
+   "symbol": "XVGUSDT"
+  },
+  {
+   "onboard": "2020-02-14T08:00:00Z",
+   "quote_volume_2024": 16204213723.526773,
+   "rank_2024_volume": 72,
+   "symbol": "VETUSDT"
+  },
+  {
+   "onboard": "2023-02-03T07:00:00Z",
+   "quote_volume_2024": 15863959395.306099,
+   "rank_2024_volume": 73,
+   "symbol": "MINAUSDT"
+  },
+  {
+   "onboard": "2023-10-27T02:30:00Z",
+   "quote_volume_2024": 15279090324.7406,
+   "rank_2024_volume": 74,
+   "symbol": "POWRUSDT"
+  },
+  {
+   "onboard": "2023-12-18T10:00:00Z",
+   "quote_volume_2024": 15254137312.568134,
+   "rank_2024_volume": 75,
+   "symbol": "ACEUSDT"
+  },
+  {
+   "onboard": "2023-11-27T13:00:00Z",
+   "quote_volume_2024": 15204524715.00868,
+   "rank_2024_volume": 76,
+   "symbol": "ONGUSDT"
+  },
+  {
+   "onboard": "2021-03-09T07:00:00Z",
+   "quote_volume_2024": 15091751333.94081,
+   "rank_2024_volume": 77,
+   "symbol": "COTIUSDT"
+  },
+  {
+   "onboard": "2023-12-15T13:00:00Z",
+   "quote_volume_2024": 14940295903.4621,
+   "rank_2024_volume": 78,
+   "symbol": "AUCTIONUSDT"
+  },
+  {
+   "onboard": "2022-02-10T07:00:00Z",
+   "quote_volume_2024": 14053172683.6058,
+   "rank_2024_volume": 79,
+   "symbol": "IMXUSDT"
+  },
+  {
+   "onboard": "2023-07-29T02:30:00Z",
+   "quote_volume_2024": 13774375136.9836,
+   "rank_2024_volume": 80,
+   "symbol": "AGLDUSDT"
+  },
+  {
+   "onboard": "2022-09-09T07:00:00Z",
+   "quote_volume_2024": 13564829467.9476,
+   "rank_2024_volume": 81,
+   "symbol": "LUNA2USDT"
+  },
+  {
+   "onboard": "2023-02-23T07:00:00Z",
+   "quote_volume_2024": 13351928367.06459,
+   "rank_2024_volume": 82,
+   "symbol": "SSVUSDT"
+  },
+  {
+   "onboard": "2023-09-19T14:30:00Z",
+   "quote_volume_2024": 12956718999.4556,
+   "rank_2024_volume": 83,
+   "symbol": "ARKUSDT"
+  },
+  {
+   "onboard": "2020-02-11T08:05:00Z",
+   "quote_volume_2024": 12762908815.12304,
+   "rank_2024_volume": 84,
+   "symbol": "ONTUSDT"
+  },
+  {
+   "onboard": "2020-02-12T08:00:00Z",
+   "quote_volume_2024": 12637423946.35543,
+   "rank_2024_volume": 85,
+   "symbol": "IOTAUSDT"
+  },
+  {
+   "onboard": "2020-02-06T08:00:00Z",
+   "quote_volume_2024": 12138693789.3017,
+   "rank_2024_volume": 86,
+   "symbol": "XTZUSDT"
+  },
+  {
+   "onboard": "2023-10-25T02:45:00Z",
+   "quote_volume_2024": 11483417745.2873,
+   "rank_2024_volume": 87,
+   "symbol": "GASUSDT"
+  },
+  {
+   "onboard": "2020-06-30T09:00:00Z",
+   "quote_volume_2024": 11329778005.20768,
+   "rank_2024_volume": 88,
+   "symbol": "COMPUSDT"
+  },
+  {
+   "onboard": "2023-11-17T02:00:00Z",
+   "quote_volume_2024": 11289047614.5154,
+   "rank_2024_volume": 89,
+   "symbol": "KASUSDT"
+  },
+  {
+   "onboard": "2023-11-17T13:30:00Z",
+   "quote_volume_2024": 11253751035.653893,
+   "rank_2024_volume": 90,
+   "symbol": "BEAMXUSDT"
+  },
+  {
+   "onboard": "2023-11-26T13:00:00Z",
+   "quote_volume_2024": 11016979852.7999,
+   "rank_2024_volume": 91,
+   "symbol": "SUPERUSDT"
+  },
+  {
+   "onboard": "2020-12-25T07:00:00Z",
+   "quote_volume_2024": 10758077981.468,
+   "rank_2024_volume": 92,
+   "symbol": "1INCHUSDT"
+  },
+  {
+   "onboard": "2023-10-20T12:30:00Z",
+   "quote_volume_2024": 10538521350.75,
+   "rank_2024_volume": 93,
+   "symbol": "BSVUSDT"
+  },
+  {
+   "onboard": "2022-02-09T07:00:00Z",
+   "quote_volume_2024": 10429582454.9792,
+   "rank_2024_volume": 94,
+   "symbol": "FLOWUSDT"
+  },
+  {
+   "onboard": "2022-09-05T07:00:00Z",
+   "quote_volume_2024": 10282604892.031536,
+   "rank_2024_volume": 95,
+   "symbol": "SPELLUSDT"
+  },
+  {
+   "onboard": "2020-11-18T07:00:00Z",
+   "quote_volume_2024": 10222549722.6038,
+   "rank_2024_volume": 96,
+   "symbol": "BELUSDT"
+  },
+  {
+   "onboard": "2023-11-27T12:30:00Z",
+   "quote_volume_2024": 10112223956.343292,
+   "rank_2024_volume": 97,
+   "symbol": "USTCUSDT"
+  },
+  {
+   "onboard": "2020-08-14T07:00:00Z",
+   "quote_volume_2024": 9956272223.9778,
+   "rank_2024_volume": 98,
+   "symbol": "SNXUSDT"
+  },
+  {
+   "onboard": "2021-12-31T07:00:00Z",
+   "quote_volume_2024": 9893554035.00081,
+   "rank_2024_volume": 99,
+   "symbol": "ROSEUSDT"
+  },
+  {
+   "onboard": "2023-04-28T00:00:00Z",
+   "quote_volume_2024": 9664901829.1518,
+   "rank_2024_volume": 100,
+   "symbol": "EDUUSDT"
+  },
+  {
+   "onboard": "2021-03-31T07:00:00Z",
+   "quote_volume_2024": 9456973515.6177,
+   "rank_2024_volume": 101,
+   "symbol": "MTLUSDT"
+  },
+  {
+   "onboard": "2021-01-25T07:00:00Z",
+   "quote_volume_2024": 9448458872.62923,
+   "rank_2024_volume": 102,
+   "symbol": "ANKRUSDT"
+  },
+  {
+   "onboard": "2023-01-31T07:00:00Z",
+   "quote_volume_2024": 9427710676.06756,
+   "rank_2024_volume": 103,
+   "symbol": "TUSDT"
+  },
+  {
+   "onboard": "2023-08-21T12:00:00Z",
+   "quote_volume_2024": 9398485893.8701,
+   "rank_2024_volume": 104,
+   "symbol": "CYBERUSDT"
+  },
+  {
+   "onboard": "2020-10-14T07:00:00Z",
+   "quote_volume_2024": 9340377945.4917,
+   "rank_2024_volume": 105,
+   "symbol": "KSMUSDT"
+  },
+  {
+   "onboard": "2023-02-13T07:00:00Z",
+   "quote_volume_2024": 9143804212.796457,
+   "rank_2024_volume": 106,
+   "symbol": "ASTRUSDT"
+  },
+  {
+   "onboard": "2020-09-14T07:00:00Z",
+   "quote_volume_2024": 9089144264.0739,
+   "rank_2024_volume": 107,
+   "symbol": "EGLDUSDT"
+  },
+  {
+   "onboard": "2023-11-02T12:45:00Z",
+   "quote_volume_2024": 9087775494.6195,
+   "rank_2024_volume": 108,
+   "symbol": "CAKEUSDT"
+  },
+  {
+   "onboard": "2021-03-12T07:00:00Z",
+   "quote_volume_2024": 8907016643.266,
+   "rank_2024_volume": 109,
+   "symbol": "CHRUSDT"
+  },
+  {
+   "onboard": "2023-06-29T12:00:00Z",
+   "quote_volume_2024": 8685834506.51988,
+   "rank_2024_volume": 110,
+   "symbol": "MAVUSDT"
+  },
+  {
+   "onboard": "2021-10-25T07:00:00Z",
+   "quote_volume_2024": 8521604407.9971,
+   "rank_2024_volume": 111,
+   "symbol": "CTSIUSDT"
+  },
+  {
+   "onboard": "2021-03-15T07:00:00Z",
+   "quote_volume_2024": 8461047690.9254,
+   "rank_2024_volume": 112,
+   "symbol": "ALICEUSDT"
+  },
+  {
+   "onboard": "2021-09-16T07:00:00Z",
+   "quote_volume_2024": 8347715262.65287,
+   "rank_2024_volume": 113,
+   "symbol": "1000XECUSDT"
+  },
+  {
+   "onboard": "2021-10-18T07:00:00Z",
+   "quote_volume_2024": 8254168491.03944,
+   "rank_2024_volume": 114,
+   "symbol": "ARPAUSDT"
+  },
+  {
+   "onboard": "2020-06-18T09:00:00Z",
+   "quote_volume_2024": 8006867556.83584,
+   "rank_2024_volume": 115,
+   "symbol": "ZILUSDT"
+  },
+  {
+   "onboard": "2023-01-23T07:00:00Z",
+   "quote_volume_2024": 7952879990.80993,
+   "rank_2024_volume": 116,
+   "symbol": "MAGICUSDT"
+  },
+  {
+   "onboard": "2020-02-20T08:05:00Z",
+   "quote_volume_2024": 7736915818.8667,
+   "rank_2024_volume": 117,
+   "symbol": "QTUMUSDT"
+  },
+  {
+   "onboard": "2021-02-23T07:00:00Z",
+   "quote_volume_2024": 7545209683.02132,
+   "rank_2024_volume": 118,
+   "symbol": "RVNUSDT"
+  },
+  {
+   "onboard": "2020-07-28T07:05:00Z",
+   "quote_volume_2024": 7410010536.05375,
+   "rank_2024_volume": 119,
+   "symbol": "KAVAUSDT"
+  },
+  {
+   "onboard": "2020-08-31T07:00:00Z",
+   "quote_volume_2024": 7330941672.3880005,
+   "rank_2024_volume": 120,
+   "symbol": "YFIUSDT"
+  },
+  {
+   "onboard": "2020-07-31T07:00:00Z",
+   "quote_volume_2024": 7311469793.33632,
+   "rank_2024_volume": 121,
+   "symbol": "RLCUSDT"
+  },
+  {
+   "onboard": "2023-03-08T07:00:00Z",
+   "quote_volume_2024": 7293235393.49103,
+   "rank_2024_volume": 122,
+   "symbol": "LQTYUSDT"
+  },
+  {
+   "onboard": "2022-04-07T07:00:00Z",
+   "quote_volume_2024": 7290160362.23892,
+   "rank_2024_volume": 123,
+   "symbol": "WOOUSDT"
+  },
+  {
+   "onboard": "2022-01-06T07:00:00Z",
+   "quote_volume_2024": 7219807105.06531,
+   "rank_2024_volume": 124,
+   "symbol": "DUSKUSDT"
+  },
+  {
+   "onboard": "2020-09-29T07:00:00Z",
+   "quote_volume_2024": 7181450531.77183,
+   "rank_2024_volume": 125,
+   "symbol": "ENJUSDT"
+  },
+  {
+   "onboard": "2020-08-24T07:00:00Z",
+   "quote_volume_2024": 7089009048.88866,
+   "rank_2024_volume": 126,
+   "symbol": "SKLUSDT"
+  },
+  {
+   "onboard": "2021-03-31T07:00:00Z",
+   "quote_volume_2024": 7043060495.7744,
+   "rank_2024_volume": 127,
+   "symbol": "OGNUSDT"
+  },
+  {
+   "onboard": "2021-03-30T07:00:00Z",
+   "quote_volume_2024": 6877736023.356037,
+   "rank_2024_volume": 128,
+   "symbol": "HOTUSDT"
+  },
+  {
+   "onboard": "2023-02-21T07:00:00Z",
+   "quote_volume_2024": 6616393234.29357,
+   "rank_2024_volume": 129,
+   "symbol": "ACHUSDT"
+  },
+  {
+   "onboard": "2021-08-11T07:00:00Z",
+   "quote_volume_2024": 6559287056.17655,
+   "rank_2024_volume": 130,
+   "symbol": "IOTXUSDT"
+  },
+  {
+   "onboard": "2023-02-16T07:00:00Z",
+   "quote_volume_2024": 6532964484.99452,
+   "rank_2024_volume": 131,
+   "symbol": "GMXUSDT"
+  },
+  {
+   "onboard": "2023-09-28T12:30:00Z",
+   "quote_volume_2024": 6488330571.0142,
+   "rank_2024_volume": 132,
+   "symbol": "BICOUSDT"
+  },
+  {
+   "onboard": "2021-03-17T07:00:00Z",
+   "quote_volume_2024": 6452275424.31563,
+   "rank_2024_volume": 133,
+   "symbol": "ONEUSDT"
+  },
+  {
+   "onboard": "2023-06-22T12:00:00Z",
+   "quote_volume_2024": 6260368163.2979,
+   "rank_2024_volume": 134,
+   "symbol": "NMRUSDT"
+  },
+  {
+   "onboard": "2023-10-21T12:30:00Z",
+   "quote_volume_2024": 5994066615.68328,
+   "rank_2024_volume": 135,
+   "symbol": "RIFUSDT"
+  },
+  {
+   "onboard": "2023-11-08T14:30:00Z",
+   "quote_volume_2024": 5647551987.37455,
+   "rank_2024_volume": 136,
+   "symbol": "STEEMUSDT"
+  },
+  {
+   "onboard": "2021-08-23T07:00:00Z",
+   "quote_volume_2024": 5646991441.3326,
+   "rank_2024_volume": 137,
+   "symbol": "C98USDT"
+  },
+  {
+   "onboard": "2023-03-28T00:00:00Z",
+   "quote_volume_2024": 5475446567.97558,
+   "rank_2024_volume": 138,
+   "symbol": "JOEUSDT"
+  },
+  {
+   "onboard": "2023-11-28T12:30:00Z",
+   "quote_volume_2024": 5466590209.5522995,
+   "rank_2024_volume": 139,
+   "symbol": "ETHWUSDT"
+  },
+  {
+   "onboard": "2021-03-15T07:00:00Z",
+   "quote_volume_2024": 5461585746.3602,
+   "rank_2024_volume": 140,
+   "symbol": "GTCUSDT"
+  },
+  {
+   "onboard": "2023-11-10T16:30:00Z",
+   "quote_volume_2024": 5023070105.7215,
+   "rank_2024_volume": 141,
+   "symbol": "ILVUSDT"
+  },
+  {
+   "onboard": "2020-02-13T08:05:00Z",
+   "quote_volume_2024": 4861592096.45545,
+   "rank_2024_volume": 142,
+   "symbol": "BATUSDT"
+  },
+  {
+   "onboard": "2020-06-22T08:50:00Z",
+   "quote_volume_2024": 4852025923.7187,
+   "rank_2024_volume": 143,
+   "symbol": "KNCUSDT"
+  },
+  {
+   "onboard": "2020-02-04T08:05:00Z",
+   "quote_volume_2024": 4815580267.8523,
+   "rank_2024_volume": 144,
+   "symbol": "DASHUSDT"
+  },
+  {
+   "onboard": "2022-10-18T07:00:00Z",
+   "quote_volume_2024": 4809460272.394,
+   "rank_2024_volume": 145,
+   "symbol": "QNTUSDT"
+  },
+  {
+   "onboard": "2023-03-29T00:00:00Z",
+   "quote_volume_2024": 4668482111.300293,
+   "rank_2024_volume": 146,
+   "symbol": "TLMUSDT"
+  },
+  {
+   "onboard": "2020-07-29T07:00:00Z",
+   "quote_volume_2024": 4563442387.13951,
+   "rank_2024_volume": 147,
+   "symbol": "BANDUSDT"
+  },
+  {
+   "onboard": "2020-02-21T08:05:00Z",
+   "quote_volume_2024": 4301018691.144779,
+   "rank_2024_volume": 148,
+   "symbol": "IOSTUSDT"
+  },
+  {
+   "onboard": "2021-03-29T07:00:00Z",
+   "quote_volume_2024": 4135514986.41461,
+   "rank_2024_volume": 149,
+   "symbol": "CELRUSDT"
+  },
+  {
+   "onboard": "2021-02-24T07:00:00Z",
+   "quote_volume_2024": 3930416266.6422,
+   "rank_2024_volume": 150,
+   "symbol": "SFPUSDT"
+  },
+  {
+   "onboard": "2023-10-18T14:45:00Z",
+   "quote_volume_2024": 3872118459.59433,
+   "rank_2024_volume": 151,
+   "symbol": "WAXPUSDT"
+  },
+  {
+   "onboard": "2023-04-12T00:00:00Z",
+   "quote_volume_2024": 3689844658.6917,
+   "rank_2024_volume": 152,
+   "symbol": "XVSUSDT"
+  },
+  {
+   "onboard": "2023-11-03T14:30:00Z",
+   "quote_volume_2024": 3439965675.8977,
+   "rank_2024_volume": 153,
+   "symbol": "TWTUSDT"
+  },
+  {
+   "onboard": "2023-08-08T12:00:00Z",
+   "quote_volume_2024": 2938099869.866474,
+   "rank_2024_volume": 154,
+   "symbol": "DODOXUSDT"
+  },
+  {
+   "onboard": "2023-08-10T12:00:00Z",
+   "quote_volume_2024": 2321069773.49119,
+   "rank_2024_volume": 155,
+   "symbol": "BNTUSDT"
+  }
+ ],
+ "rule": "Binance USDT-M exchangeInfo: PERPETUAL, quote USDT, TRADING, underlyingType COIN, onboardDate <= 2023-12-31; minus the seventeen (with or without a 1000 prefix) and pegged or wrapped bases; ranked by total quote volume over calendar 2024 from daily candles; top 30; a coin with a missing 4h bar is dropped and the next taken",
+ "universe": [
+  "XRPUSDT",
+  "WLDUSDT",
+  "ORDIUSDT",
+  "1000SHIBUSDT",
+  "AVAXUSDT",
+  "ADAUSDT",
+  "LINKUSDT",
+  "FILUSDT",
+  "PEOPLEUSDT",
+  "BCHUSDT",
+  "ARBUSDT",
+  "TIAUSDT",
+  "1000FLOKIUSDT",
+  "1000SATSUSDT",
+  "APTUSDT",
+  "DOTUSDT",
+  "OPUSDT",
+  "TRBUSDT",
+  "ETCUSDT",
+  "FETUSDT",
+  "SEIUSDT",
+  "INJUSDT",
+  "GALAUSDT",
+  "ENSUSDT",
+  "XLMUSDT",
+  "HBARUSDT",
+  "AAVEUSDT",
+  "CRVUSDT",
+  "APEUSDT",
+  "STXUSDT"
+ ],
+ "written": "before any signal or P&L was computed on these coins"
+}

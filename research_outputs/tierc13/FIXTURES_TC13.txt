@@ -1,0 +1,59 @@
+TIER-C13 · FIXTURES · contract exchange/queue/2026-12-25_TC13_APOLLO.md
+
+F-13-1 NO PEEKING
+  RED   a signal reading close[t+1]: 16 of 51 cuts differ -> the check FAILS it: True
+  GREEN 12 streams + the unit, 17 coins x 3 random bars = 51 cuts: 0 differ
+  => GREEN
+
+F-13-2 COUNTS
+  RED   N = 21: BREAK events 2780 (target 2,813), SPRING long events 3148 (target 3,291) -> does not match: True
+  GREEN ALL17: (173889, 2813, 1391, 33045, 87028, 3291, 3666) == the contract's counts: True
+  GREEN HOME5: (70920, 1240, 596, 14379, 36052, 1289, 1467) == the contract's counts: True
+  GREEN OTHER12: (102969, 1573, 795, 18666, 50976, 2002, 2199) == the contract's counts: True
+  => GREEN
+
+F-13-3 ARITHMETIC
+  RED   funding sign flipped: bar 5 gives +0.0002 against the hand's -0.0002 -> FAILS: True
+  GREEN twelve-bar tape equals the hand calculation on every bar (sum +0.0177970485): True
+  => GREEN
+
+F-13-4 FUNDING INSTANT
+  RED   the reviewer's (-2 ms) rule puts the print on bar 3; the position held into the instant pays -0.0000 -> FAILS: True
+  GREEN the canonical rule puts it on bar 2; that position pays 0.0010: True
+  => GREEN
+
+F-13-5 SAME TWICE
+  RED   one byte changed in the rerun -> digests differ: True
+  GREEN first  e616f51a9feb999092987d597e01e32cf76f391b93c92f9001d3b450ea345fdf
+        second e616f51a9feb999092987d597e01e32cf76f391b93c92f9001d3b450ea345fdf  (rerun copy deleted: True)
+  => GREEN
+
+F-13-6 ONE LOOK
+  RED   no latch (a rehearsal on sealed bars, in a temp folder): it computes -> the latch is what refuses: True
+  GREEN UNSEEN: exit 1 · "REFUSED: UNSEEN.latch exists — UNSEEN.json was written once and is not recomputed (I6)" · file unchanged and equal to its latch: True
+  GREEN NEWCOINS: exit 1 · "REFUSED: NEWCOINS.latch exists — NEWCOINS.json was written once and is not recomputed (I6)" · file unchanged and equal to its latch: True
+  => GREEN
+
+F-13-7 THE OLD BOOKS
+  RED   one row fewer -> the ledger digest differs: True
+  GREEN forward_refresh.py d46dcbd316c0e33b… and the 18 existing rows 544d1b8d82ffdc3b… equal the session-start digests: True
+  GREEN a same-day rerun of forward_setups: exit 0 · "forward_setups · pin 2026-12-25T20:00:00Z · appended 0 row(s) · days elapsed 0 · ledger lines 1" · ledger unchanged: True
+  RED   scratch ledger with its last day removed: the next run appends 6 again -> the rows are the guard: True
+  GREEN scratch ledger opened six days earlier: first run 30 rows, rerun appends 0, same digest: True
+  GREEN doctored spec (rule changed): exit 1 · "HALT: REFUSED: the spec of BREAK does not match its sha256": True
+  GREEN doctored spec (sha changed): exit 1 · "HALT: REFUSED: the spec of BREAK does not match its sha256": True
+  => GREEN
+
+F-13-8 SEALS
+  RED   one bit flipped in a copy of klines/ENAUSDT_4h.parquet -> the seal check FAILS it: True
+  GREEN tc12_20261008: 24 files read by TIER-C13, 24 match their seal
+  GREEN fwd_20261225: 10 files read by TIER-C13, 10 match their seal
+  GREEN tc13_20261225: sealed at pin 2026-12-25T20:00:00Z, 84 files, all match; no unsealed tape: True
+  REPORT prefix check: 174,028 sealed OTHER12 rows compared with the fresh fetch; REVISED or missing (a finding, not a halt): {'1000BONKUSDT': {'funding_time': (0, 0), 'open_time': (4, 0)}, '1000PEPEUSDT': {'funding_time': (0, 0), 'open_time': (6, 0)}, 'BNBUSDT': {'funding_time': (0, 0), 'open_time': (4, 0)}, 'DOGEUSDT': {'funding_time': (0, 0), 'open_time': (5, 0)}, 'ENAUSDT': {'funding_time': (0, 0), 'open_time': (1, 0)}, 'UNIUSDT': {'funding_time': (0, 0), 'open_time': (6, 0)}, 'XMRUSDT': {'funding_time': (0, 0), 'open_time': (4, 0)}}
+  => GREEN
+
+F-13-9 REPRODUCTION
+  REPORT 84 of 84 rows PASS; FAIL: none  (reported, never forced)
+  => GREEN
+
+SUMMARY 9/9 GREEN · F-13-1 GREEN · F-13-2 GREEN · F-13-3 GREEN · F-13-4 GREEN · F-13-5 GREEN · F-13-6 GREEN · F-13-7 GREEN · F-13-8 GREEN · F-13-9 GREEN

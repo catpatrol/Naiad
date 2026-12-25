@@ -1,0 +1,397 @@
+{
+ "contract": "exchange/queue/2026-12-25_TC13_APOLLO.md",
+ "first_day": "2026-12-26",
+ "first_day_number": 20813,
+ "not_given_a_book": [],
+ "part": "C1",
+ "ruler_sha256": "b38210637491ba47b541d58e5684e5145898f4e11dba12af85e9ae59ad83609c",
+ "seed": {
+  "HOME5": "fwd_20261225",
+  "note": "the live folder is seeded once from these sealed tapes, then refreshed in place",
+  "the_eleven": "tc13_20261225"
+ },
+ "session_pin": "2026-12-25T20:00:00Z",
+ "streams": [
+  {
+   "ranks_within": "the sixteen",
+   "rule": {
+    "close_vs_ema": [
+     26,
+     89,
+     200,
+     316
+    ],
+    "donchian": [
+     20,
+     55,
+     120,
+     240,
+     480
+    ],
+    "ema_pairs": [
+     [
+      9,
+      12
+     ],
+     [
+      6,
+      26
+     ],
+     [
+      6,
+      50
+     ],
+     [
+      6,
+      89
+     ],
+     [
+      6,
+      200
+     ],
+     [
+      6,
+      316
+     ],
+     [
+      6,
+      423
+     ],
+     [
+      12,
+      26
+     ],
+     [
+      12,
+      50
+     ],
+     [
+      12,
+      89
+     ],
+     [
+      12,
+      200
+     ],
+     [
+      12,
+      316
+     ],
+     [
+      12,
+      423
+     ],
+     [
+      26,
+      50
+     ],
+     [
+      26,
+      89
+     ],
+     [
+      26,
+      200
+     ],
+     [
+      26,
+      316
+     ],
+     [
+      26,
+      423
+     ],
+     [
+      50,
+      89
+     ],
+     [
+      50,
+      200
+     ],
+     [
+      50,
+      316
+     ],
+     [
+      50,
+      423
+     ],
+     [
+      89,
+      200
+     ],
+     [
+      89,
+      316
+     ],
+     [
+      89,
+      423
+     ]
+    ],
+    "momentum_lookbacks": [
+     6,
+     12,
+     24,
+     42,
+     84,
+     180,
+     360,
+     540
+    ],
+    "signal": "the plain average of 42 trend signals",
+    "warmup_bars": 1300
+   },
+   "ruler": {
+    "cost_per_unit_turnover": 0.0005,
+    "funding": "canonical: a print within one minute after a boundary belongs to the bar ending there",
+    "unit": "clip(0.01 / ewm(span=180, min_periods=30).std of returns, 0.25, 4.0)"
+   },
+   "sealed_history": {
+    "daily_sd": 0.013068404215509699,
+    "data": "HOME5 from fwd_20261225, the eleven from tc12_20261008",
+    "days": 2449,
+    "sharpe": 0.9210428530812131
+   },
+   "sha256": "434a554983b17663521133b658bf222099d0788f8021e0abfff2d42ac5e7ef68",
+   "stream": "TREND BASE long/short",
+   "universe": [
+    "BTCUSDT",
+    "ETHUSDT",
+    "SOLUSDT",
+    "NEARUSDT",
+    "ZECUSDT",
+    "ENAUSDT",
+    "PUMPUSDT",
+    "HYPEUSDT",
+    "SUIUSDT",
+    "LTCUSDT",
+    "XMRUSDT",
+    "BNBUSDT",
+    "UNIUSDT",
+    "1000PEPEUSDT",
+    "DOGEUSDT",
+    "1000BONKUSDT"
+   ]
+  },
+  {
+   "ranks_within": "the sixteen",
+   "rule": {
+    "signal": "TREND BASE long/short with negative values set to zero",
+    "warmup_bars": 1300
+   },
+   "ruler": {
+    "cost_per_unit_turnover": 0.0005,
+    "funding": "canonical: a print within one minute after a boundary belongs to the bar ending there",
+    "unit": "clip(0.01 / ewm(span=180, min_periods=30).std of returns, 0.25, 4.0)"
+   },
+   "sealed_history": {
+    "daily_sd": 0.009501278059481375,
+    "data": "HOME5 from fwd_20261225, the eleven from tc12_20261008",
+    "days": 2449,
+    "sharpe": 1.2799693772307026
+   },
+   "sha256": "66835f46b4f0af5c5cd1cd3ad5626186181ed557d616b2d9574b986be8623653",
+   "stream": "TREND BASE long/flat",
+   "universe": [
+    "BTCUSDT",
+    "ETHUSDT",
+    "SOLUSDT",
+    "NEARUSDT",
+    "ZECUSDT",
+    "ENAUSDT",
+    "PUMPUSDT",
+    "HYPEUSDT",
+    "SUIUSDT",
+    "LTCUSDT",
+    "XMRUSDT",
+    "BNBUSDT",
+    "UNIUSDT",
+    "1000PEPEUSDT",
+    "DOGEUSDT",
+    "1000BONKUSDT"
+   ]
+  },
+  {
+   "ranks_within": "the sixteen",
+   "rule": {
+    "close_position_min": "2/3",
+    "hold_bars": 18,
+    "lookback": 20,
+    "month_bars": 180,
+    "range_multiple": 1.5,
+    "signal": "long only; event: month up AND close above the highest high of the prior 20 bars AND range >= 1.5 x mean true range of the prior 20 bars AND close in the top third of the bar",
+    "warmup_bars": 600
+   },
+   "ruler": {
+    "cost_per_unit_turnover": 0.0005,
+    "funding": "canonical: a print within one minute after a boundary belongs to the bar ending there",
+    "unit": "clip(0.01 / ewm(span=180, min_periods=30).std of returns, 0.25, 4.0)"
+   },
+   "sealed_history": {
+    "daily_sd": 0.007273880537017412,
+    "data": "HOME5 from fwd_20261225, the eleven from tc12_20261008",
+    "days": 2566,
+    "sharpe": 1.7332949724535507
+   },
+   "sha256": "98cd5537e04e935cceac25a9fe98633518867c8a54621fe410517ef028b03d05",
+   "stream": "BREAK",
+   "universe": [
+    "BTCUSDT",
+    "ETHUSDT",
+    "SOLUSDT",
+    "NEARUSDT",
+    "ZECUSDT",
+    "ENAUSDT",
+    "PUMPUSDT",
+    "HYPEUSDT",
+    "SUIUSDT",
+    "LTCUSDT",
+    "XMRUSDT",
+    "BNBUSDT",
+    "UNIUSDT",
+    "1000PEPEUSDT",
+    "DOGEUSDT",
+    "1000BONKUSDT"
+   ]
+  },
+  {
+   "ranks_within": "the sixteen",
+   "rule": {
+    "hold_bars": [
+     6,
+     18
+    ],
+    "lookbacks": [
+     20,
+     55,
+     120
+    ],
+    "month_bars": 180,
+    "signal": "the plain average of six: N in {20,55,120} x hold in {6,18}; long event: month up AND low below the prior N-bar low AND close back above it; short event mirrored",
+    "warmup_bars": 600
+   },
+   "ruler": {
+    "cost_per_unit_turnover": 0.0005,
+    "funding": "canonical: a print within one minute after a boundary belongs to the bar ending there",
+    "unit": "clip(0.01 / ewm(span=180, min_periods=30).std of returns, 0.25, 4.0)"
+   },
+   "sealed_history": {
+    "daily_sd": 0.003964465046053204,
+    "data": "HOME5 from fwd_20261225, the eleven from tc12_20261008",
+    "days": 2566,
+    "sharpe": 0.7109635155188647
+   },
+   "sha256": "bac9e7465ab9af6e053a05bb4e29cb6cef969c6fd69b381b7e9b454d5c409ad6",
+   "stream": "SPRING",
+   "universe": [
+    "BTCUSDT",
+    "ETHUSDT",
+    "SOLUSDT",
+    "NEARUSDT",
+    "ZECUSDT",
+    "ENAUSDT",
+    "PUMPUSDT",
+    "HYPEUSDT",
+    "SUIUSDT",
+    "LTCUSDT",
+    "XMRUSDT",
+    "BNBUSDT",
+    "UNIUSDT",
+    "1000PEPEUSDT",
+    "DOGEUSDT",
+    "1000BONKUSDT"
+   ]
+  },
+  {
+   "ranks_within": "the sixteen",
+   "rule": {
+    "funding_windows": [
+     6,
+     18,
+     42
+    ],
+    "min_ranked": 4,
+    "signal": "minus the mean rank score of mean funding over 6, 18 and 42 bars, ranked within the sixteen; taken at the bar opening 20:00 UTC and held to the next",
+    "warmup_bars": 600
+   },
+   "ruler": {
+    "cost_per_unit_turnover": 0.0005,
+    "funding": "canonical: a print within one minute after a boundary belongs to the bar ending there",
+    "unit": "clip(0.01 / ewm(span=180, min_periods=30).std of returns, 0.25, 4.0)"
+   },
+   "sealed_history": {
+    "daily_sd": 0.0030380838611989186,
+    "data": "HOME5 from fwd_20261225, the eleven from tc12_20261008",
+    "days": 2566,
+    "sharpe": 0.9804148979736387
+   },
+   "sha256": "47fb5823699c07bb621d790f2e0376a9b3c259b921b5c7b4eecaeaad22855f61",
+   "stream": "CARRY-FULL",
+   "universe": [
+    "BTCUSDT",
+    "ETHUSDT",
+    "SOLUSDT",
+    "NEARUSDT",
+    "ZECUSDT",
+    "ENAUSDT",
+    "PUMPUSDT",
+    "HYPEUSDT",
+    "SUIUSDT",
+    "LTCUSDT",
+    "XMRUSDT",
+    "BNBUSDT",
+    "UNIUSDT",
+    "1000PEPEUSDT",
+    "DOGEUSDT",
+    "1000BONKUSDT"
+   ]
+  },
+  {
+   "ranks_within": "the sixteen",
+   "rule": {
+    "funding_windows": [
+     6,
+     18,
+     42
+    ],
+    "min_ranked": 4,
+    "signal": "sign of CARRY-FULL's raw value where its size is at least 0.5, else 0; same clock",
+    "threshold": 0.5,
+    "warmup_bars": 600
+   },
+   "ruler": {
+    "cost_per_unit_turnover": 0.0005,
+    "funding": "canonical: a print within one minute after a boundary belongs to the bar ending there",
+    "unit": "clip(0.01 / ewm(span=180, min_periods=30).std of returns, 0.25, 4.0)"
+   },
+   "sealed_history": {
+    "daily_sd": 0.003942088045848003,
+    "data": "HOME5 from fwd_20261225, the eleven from tc12_20261008",
+    "days": 2566,
+    "sharpe": 0.9429646605521839
+   },
+   "sha256": "965fb5ecfa372cccb8bf9daafb611a90e85cd431a2654830aa78adb181261d1e",
+   "stream": "CARRY-TAILS",
+   "universe": [
+    "BTCUSDT",
+    "ETHUSDT",
+    "SOLUSDT",
+    "NEARUSDT",
+    "ZECUSDT",
+    "ENAUSDT",
+    "PUMPUSDT",
+    "HYPEUSDT",
+    "SUIUSDT",
+    "LTCUSDT",
+    "XMRUSDT",
+    "BNBUSDT",
+    "UNIUSDT",
+    "1000PEPEUSDT",
+    "DOGEUSDT",
+    "1000BONKUSDT"
+   ]
+  }
+ ]
+}

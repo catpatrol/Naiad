@@ -1,0 +1,304 @@
+{
+ "caveats": [
+  "The thirty are survivors still trading today, which flatters anything long — NULL shares that flattery, which is why EXCESS is the statistic.",
+  "They were chosen by 2024 volume, which flatters breakouts before 2025 and nothing after — which is why BREAK's verdict rests on 2025 onward.",
+  "Carry is long one coin against another, so the choice of coins does not lean on it the same way."
+ ],
+ "coins": [
+  "XRPUSDT",
+  "WLDUSDT",
+  "ORDIUSDT",
+  "1000SHIBUSDT",
+  "AVAXUSDT",
+  "ADAUSDT",
+  "LINKUSDT",
+  "FILUSDT",
+  "PEOPLEUSDT",
+  "BCHUSDT",
+  "ARBUSDT",
+  "TIAUSDT",
+  "1000FLOKIUSDT",
+  "1000SATSUSDT",
+  "APTUSDT",
+  "DOTUSDT",
+  "OPUSDT",
+  "TRBUSDT",
+  "ETCUSDT",
+  "FETUSDT",
+  "SEIUSDT",
+  "INJUSDT",
+  "GALAUSDT",
+  "ENSUSDT",
+  "XLMUSDT",
+  "HBARUSDT",
+  "AAVEUSDT",
+  "CRVUSDT",
+  "APEUSDT",
+  "STXUSDT"
+ ],
+ "contract": "exchange/queue/2026-12-25_TC13_APOLLO.md",
+ "counts": {
+  "break_events": 3989,
+  "break_new_holding_periods": 2036,
+  "coin_bars_past_warmup": 322177,
+  "held_break": 46898,
+  "held_null": 132931,
+  "spring20_long_events": 5395,
+  "spring20_short_events": 7598
+ },
+ "excess": {
+  "BREAK": {
+   "from_2025": {
+    "ci90": [
+     0.6622333946142809,
+     2.380704386796295
+    ],
+    "days": 724,
+    "excess": 1.51457631831232,
+    "held": 14627,
+    "held_null": 43001,
+    "mean_held": 0.00029250810424959515,
+    "mean_held_null": -9.76553596276361e-05,
+    "ra": 1.085950991392329,
+    "ra_null": -0.428625326919991
+   },
+   "to_2024": {
+    "ci90": [
+     0.5228786356251797,
+     1.495614153165057
+    ],
+    "days": 1740,
+    "excess": 0.9738717756666118,
+    "held": 32271,
+    "held_null": 89930,
+    "mean_held": 0.0005615782235965426,
+    "mean_held_null": 0.0002840225796266054,
+    "ra": 2.104691690207468,
+    "ra_null": 1.1308199145408562
+   },
+   "whole_record": {
+    "ci90": [
+     0.7044271456717789,
+     1.5587352839628543
+    ],
+    "days": 2464,
+    "excess": 1.1264731288690926,
+    "held": 46898,
+    "held_null": 132931,
+    "mean_held": 0.00047765804287054576,
+    "mean_held_null": 0.00016055602129279583,
+    "ra": 1.784780745039019,
+    "ra_null": 0.6583076161699264
+   }
+  },
+  "BREAK-LATE": {
+   "from_2025": {
+    "ci90": [
+     0.7999262680032141,
+     2.286613917863186
+    ],
+    "days": 724,
+    "excess": 1.5613257115585655,
+    "held": 14626,
+    "held_null": 43001,
+    "mean_held": 0.00029833417506437986,
+    "mean_held_null": -9.76553596276361e-05,
+    "ra": 1.1327003846385746,
+    "ra_null": -0.428625326919991
+   },
+   "to_2024": {
+    "ci90": [
+     0.38916174731825887,
+     1.3643732203252348
+    ],
+    "days": 1740,
+    "excess": 0.8392731075373501,
+    "held": 32278,
+    "held_null": 89930,
+    "mean_held": 0.0005136768177345751,
+    "mean_held_null": 0.0002840225796266054,
+    "ra": 1.9700930220782062,
+    "ra_null": 1.1308199145408562
+   },
+   "whole_record": {
+    "ci90": [
+     0.636832998155853,
+     1.452147226179112
+    ],
+    "days": 2464,
+    "excess": 1.0487694599645252,
+    "held": 46904,
+    "held_null": 132931,
+    "mean_held": 0.00044652686268395513,
+    "mean_held_null": 0.00016055602129279583,
+    "ra": 1.7070770761344516,
+    "ra_null": 0.6583076161699264
+   }
+  },
+  "SPRING-LONG-20": {
+   "whole_record": {
+    "ci90": [
+     -0.20890130463745266,
+     0.9848188231866674
+    ],
+    "days": 2464,
+    "excess": 0.3897263145626815,
+    "held": 53980,
+    "held_null": 132931,
+    "mean_held": 0.00022653226245102632,
+    "mean_held_null": 0.00016055602129279583,
+    "ra": 1.0480339307326079,
+    "ra_null": 0.6583076161699264
+   }
+  }
+ },
+ "funding_rule": "canonical",
+ "part": "B3 — thirty new coins, ONE LOOK",
+ "ranks": "within these coins only",
+ "snapshot": "tc13_20261225",
+ "stack": {
+  "ci90": [
+   1.0570297435678107,
+   2.4439226450284663
+  ],
+  "days": 2347,
+  "days_before_2025": 1623,
+  "minus_trend": 1.0370321022260263,
+  "minus_trend_ci90": [
+   0.49673350057335164,
+   1.550641865393255
+  ],
+  "sharpe": 1.7624501282917753,
+  "trend_on_common_days": 0.7254180260657489
+ },
+ "streams": {
+  "ALWAYS LONG": {
+   "ci90": [
+    -0.3091445732099943,
+    1.0615237105620723
+   ],
+   "days": 2464,
+   "gross_sharpe": 0.488349585259428,
+   "sharpe": 0.3691336908194491,
+   "sharpe_2025_on": -0.6994729911311196,
+   "sharpe_to_2024": 0.8525778296519865
+  },
+  "BREAK": {
+   "ci90": [
+    0.9892082575301451,
+    2.209629379933972
+   ],
+   "days": 2464,
+   "gross_sharpe": 1.8048969946990623,
+   "sharpe": 1.6121189894473478,
+   "sharpe_2025_on": 0.658238833665141,
+   "sharpe_to_2024": 1.9619145893932741
+  },
+  "BREAK-LATE": {
+   "ci90": [
+    0.9583360516008865,
+    2.2071731762931863
+   ],
+   "days": 2464,
+   "gross_sharpe": 1.783497825117761,
+   "sharpe": 1.5873040650786885,
+   "sharpe_2025_on": 0.7147017680714423,
+   "sharpe_to_2024": 1.8975877762018738
+  },
+  "CARRY-FULL": {
+   "ci90": [
+    0.7248975064665675,
+    2.3539270976016304
+   ],
+   "days": 2464,
+   "gross_sharpe": 1.3775606623251788,
+   "sharpe": 1.4976782028527094,
+   "sharpe_2025_on": 1.2175899001497692,
+   "sharpe_to_2024": 1.6089567491438277
+  },
+  "CARRY-FULL stale": {
+   "ci90": [
+    0.6699176911037422,
+    2.273925807743534
+   ],
+   "days": 2464,
+   "gross_sharpe": 1.3468530641119059,
+   "sharpe": 1.4464654938073027,
+   "sharpe_2025_on": 1.2587789185403222,
+   "sharpe_to_2024": 1.5288603243716972
+  },
+  "CARRY-TAILS": {
+   "ci90": [
+    0.7324146963351531,
+    2.269011306924779
+   ],
+   "days": 2464,
+   "gross_sharpe": 1.3625993000534091,
+   "sharpe": 1.4701948525887925,
+   "sharpe_2025_on": 1.0023018762687392,
+   "sharpe_to_2024": 1.626701539563987
+  },
+  "CARRY-TAILS stale": {
+   "ci90": [
+    0.8418901380859422,
+    2.259296909371825
+   ],
+   "days": 2464,
+   "gross_sharpe": 1.4302691559960228,
+   "sharpe": 1.5173899247015163,
+   "sharpe_2025_on": 1.2340677521162786,
+   "sharpe_to_2024": 1.621719883401338
+  },
+  "NULL": {
+   "ci90": [
+    0.2075180434638531,
+    1.5388098432573767
+   ],
+   "days": 2464,
+   "gross_sharpe": 1.1588966822841282,
+   "sharpe": 0.9129558768888469,
+   "sharpe_2025_on": -0.415022932915366,
+   "sharpe_to_2024": 1.3813120477058123
+  },
+  "SPRING": {
+   "ci90": [
+    -0.37489180654414006,
+    0.7824657055220301
+   ],
+   "days": 2464,
+   "gross_sharpe": 0.33042149027720613,
+   "sharpe": 0.18255679956346843,
+   "sharpe_2025_on": 0.420123223582588,
+   "sharpe_to_2024": 0.06158976015784197
+  },
+  "TREND BASE": {
+   "ci90": [
+    0.24123378348531826,
+    1.2036309891743386
+   ],
+   "days": 2347,
+   "gross_sharpe": 0.9567404649288196,
+   "sharpe": 0.7254180260657489,
+   "sharpe_2025_on": 0.2972082067727126,
+   "sharpe_to_2024": 0.9285648561915775
+  }
+ },
+ "verdicts": {
+  "BREAK": {
+   "flattered_by_the_choice_of_coins": {
+    "to_2024": 0.9738717756666118,
+    "whole_record": 1.1264731288690926
+   },
+   "rests_on": "EXCESS from 2025-01-01 onward",
+   "word": "SUPPORTED"
+  },
+  "CARRY-FULL": {
+   "rests_on": "Sharpe on the whole record",
+   "word": "SUPPORTED"
+  },
+  "SPRING": {
+   "prediction": "a positive stream whose entries are no better than the null",
+   "prediction_held": true
+  }
+ }
+}

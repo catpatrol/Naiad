@@ -1,0 +1,129 @@
+{
+ "break": {
+  "held_coin_bars": 315,
+  "mean_net_pnl_per_held_coin_bar": -0.001049535002235511,
+  "new_holding_periods": 16,
+  "null_held_coin_bars": 1183,
+  "null_mean_net_pnl_per_held_coin_bar": -0.0005795173028599968
+ },
+ "coins": [
+  "ENAUSDT",
+  "PUMPUSDT",
+  "HYPEUSDT",
+  "MNTUSDT_BYBIT",
+  "SUIUSDT",
+  "LTCUSDT",
+  "XMRUSDT",
+  "BNBUSDT",
+  "UNIUSDT",
+  "1000PEPEUSDT",
+  "DOGEUSDT",
+  "1000BONKUSDT"
+ ],
+ "contract": "exchange/queue/2026-12-25_TC13_APOLLO.md",
+ "part": "B2 — the unseen bars, ONE LOOK",
+ "scored_from": 1791489600000,
+ "sentence": "About eleven weeks: too short to prove anything, long enough to embarrass.",
+ "snapshot": "tc13_20261225",
+ "streams": {
+  "ALWAYS LONG": {
+   "days": 79,
+   "gross_sharpe_of_slice": -2.7270804716104826,
+   "gross_sum_daily_pnl": -0.21885470380756436,
+   "sealed_daily_sd": 0.020555532232666707,
+   "sharpe_of_slice": -2.783210524653972,
+   "sum_daily_pnl": -0.2232573298561045,
+   "z": -1.221978189477252
+  },
+  "BREAK": {
+   "days": 79,
+   "gross_sharpe_of_slice": -3.180359301102213,
+   "gross_sum_daily_pnl": -0.026753327022467,
+   "sealed_daily_sd": 0.0072863805569103055,
+   "sharpe_of_slice": -3.300009792973914,
+   "sum_daily_pnl": -0.027827387129494164,
+   "z": -0.4296818746872357
+  },
+  "BREAK-LATE": {
+   "days": 79,
+   "gross_sharpe_of_slice": -2.19841244507118,
+   "gross_sum_daily_pnl": -0.017902501846325244,
+   "sealed_daily_sd": 0.007068629166107455,
+   "sharpe_of_slice": -2.3249524392909287,
+   "sum_daily_pnl": -0.018972773689530577,
+   "z": -0.3019827129629049
+  },
+  "CARRY-FULL": {
+   "days": 79,
+   "gross_sharpe_of_slice": -1.7113310960734849,
+   "gross_sum_daily_pnl": -0.022790326597753163,
+   "sealed_daily_sd": 0.004542536953363241,
+   "sharpe_of_slice": -1.7563087319125548,
+   "sum_daily_pnl": -0.023398965239568425,
+   "z": -0.5795416296115249
+  },
+  "CARRY-FULL stale": {
+   "days": 79,
+   "gross_sharpe_of_slice": -2.278314349993528,
+   "gross_sum_daily_pnl": -0.031106719167769657,
+   "sealed_daily_sd": 0.004470387379011729,
+   "sharpe_of_slice": -2.3546924484769307,
+   "sum_daily_pnl": -0.032160577654784486,
+   "z": -0.8094036095410811
+  },
+  "CARRY-TAILS": {
+   "days": 79,
+   "gross_sharpe_of_slice": -2.3770705672249774,
+   "gross_sum_daily_pnl": -0.03983171314498954,
+   "sealed_daily_sd": 0.005443481251845575,
+   "sharpe_of_slice": -2.385077309777308,
+   "sum_daily_pnl": -0.0400062437246038,
+   "z": -0.8268705024158738
+  },
+  "CARRY-TAILS stale": {
+   "days": 79,
+   "gross_sharpe_of_slice": -2.2672580306388435,
+   "gross_sum_daily_pnl": -0.042866933291336916,
+   "sealed_daily_sd": 0.005445615552374978,
+   "sharpe_of_slice": -2.3299949342225172,
+   "sum_daily_pnl": -0.044116994689625794,
+   "z": -0.9114763330817259
+  },
+  "NULL": {
+   "days": 79,
+   "gross_sharpe_of_slice": -2.3664422934696834,
+   "gross_sum_daily_pnl": -0.054120622077623436,
+   "sealed_daily_sd": 0.013053654440938303,
+   "sharpe_of_slice": -2.5557196424135302,
+   "sum_daily_pnl": -0.05852855225868087,
+   "z": -0.5044546437390222
+  },
+  "SPRING": {
+   "days": 79,
+   "gross_sharpe_of_slice": 2.9682349787930637,
+   "gross_sum_daily_pnl": 0.03493180811203059,
+   "sealed_daily_sd": 0.004056983081025245,
+   "sharpe_of_slice": 2.7623081860680743,
+   "sum_daily_pnl": 0.03253509104567627,
+   "z": 0.9022674376489277
+  },
+  "STACK": {
+   "days": 79,
+   "sealed_daily_sd": 2.163202623309992,
+   "sharpe_of_slice": 0.7395186694009263,
+   "sum_daily_pnl": 4.148030999954687,
+   "unit": "sums of streams each divided by its sealed pre-2025 daily sd",
+   "z": 0.2157402843555223
+  },
+  "TREND BASE": {
+   "days": 79,
+   "gross_sharpe_of_slice": 1.1574668514779591,
+   "gross_sum_daily_pnl": 0.07144872996679782,
+   "sealed_daily_sd": 0.012956102437436015,
+   "sharpe_of_slice": 1.0483312217285308,
+   "sum_daily_pnl": 0.0647218612798547,
+   "z": 0.562034635053314
+  }
+ },
+ "verdict": "none — by contract no verdict word attaches to this slice"
+}

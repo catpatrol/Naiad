@@ -1,0 +1,8 @@
+{
+ "as_of_last_closed_4h": "2026-12-25T20:00:00Z",
+ "as_of_last_closed_4h_close_ms": 1798228800000,
+ "law": "the latest 4h bar closed by the venue clock at step start; write-once",
+ "snapshot": "tc13_20261225",
+ "venue_server_time": "2026-12-25T22:42:55Z",
+ "venue_server_time_ms": 1798238575390
+}

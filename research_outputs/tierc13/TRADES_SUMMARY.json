@@ -1,0 +1,30 @@
+{
+ "BREAK": {
+  "best_move_pct": 98.334097508788,
+  "count": 596,
+  "csv_sha256": "fc7383fe167bc4ee1b97735340bb7b7a1f76e2d766932fc164973fa6bd6261c7",
+  "mean_move_over_vol_sqrt18": 0.463526102070868,
+  "mean_move_pct": 3.3437633286170216,
+  "median_move_pct": 0.691734125223975,
+  "note": "price moves of one unit, before costs and funding; a period restarted by a new event is one trade; sealed HOME5 data",
+  "sum_move_pct": 1992.882943855745,
+  "sum_without_best": 1894.5488463469567,
+  "sum_without_best_five": 1638.3218304958746,
+  "win_rate_pct": 53.85906040268457,
+  "worst_move_pct": -26.579525846786588
+ },
+ "SPRING-LONG-20": {
+  "best_move_pct": 82.31486476073052,
+  "count": 580,
+  "csv_sha256": "3d304d4614885dca5294fb348372e9ecd23aa3f14e4e39f395e968bf4ab2a9d2",
+  "mean_move_over_vol_sqrt18": 0.2748976707606974,
+  "mean_move_pct": 2.5378083983465167,
+  "median_move_pct": 1.5578827569454279,
+  "note": "price moves of one unit, before costs and funding; a period restarted by a new event is one trade; sealed HOME5 data",
+  "sum_move_pct": 1471.9288710409796,
+  "sum_without_best": 1389.6140062802494,
+  "sum_without_best_five": 1169.5037150742671,
+  "win_rate_pct": 61.724137931034484,
+  "worst_move_pct": -41.759820782042
+ }
+}

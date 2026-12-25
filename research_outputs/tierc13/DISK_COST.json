@@ -1,0 +1,15 @@
+{
+ "part": "C4 \u2014 measured, nothing changed",
+ "compared": [
+  "fwd_20261224",
+  "fwd_20261225"
+ ],
+ "files_per_clone": 176,
+ "identical_files": 166,
+ "files_that_differ": 10,
+ "bytes_that_differ_per_day": 3359912,
+ "apparent_bytes_per_clone": 859362001,
+ "days_until_10_GB_at_the_real_cost": 2976,
+ "days_until_10_GB_if_clones_were_full_copies": 12,
+ "note": "an APFS clone shares the blocks of identical files; only the ten rewritten tapes (five 4h, five funding) cost new space. A full copy \u2014 a backup to a non-APFS disk, or a mirror \u2014 pays the apparent size. Pruning is an operator decision; nothing was pruned."
+}

@@ -1,0 +1,547 @@
+{
+ "1000BONKUSDT": {
+  "funding_time": {
+   "fresh_rows": 6775,
+   "fresh_rows_inside_the_sealed_range_not_in_the_seal": [],
+   "missing_from_fresh": 0,
+   "of_those_before_the_first_bar": 0,
+   "revised": 0,
+   "revised_fields_are": "[sealed, fresh, relative change]",
+   "revised_rows": [],
+   "sealed_rows": 6307
+  },
+  "open_time": {
+   "fresh_rows": 6776,
+   "fresh_rows_inside_the_sealed_range_not_in_the_seal": [],
+   "missing_from_fresh": 0,
+   "of_those_before_the_first_bar": 0,
+   "revised": 4,
+   "revised_fields_are": "[sealed, fresh, relative change]",
+   "revised_rows": [
+    {
+     "open_time": "2024-03-27T12:00:00Z",
+     "volume": [
+      1935059574.0,
+      1915545173.0,
+      -0.010084651274927636
+     ]
+    },
+    {
+     "open_time": "2024-03-28T08:00:00Z",
+     "volume": [
+      1172280484.0,
+      1161239467.0,
+      -0.009418408947939105
+     ]
+    },
+    {
+     "open_time": "2024-03-28T12:00:00Z",
+     "volume": [
+      3610978479.0,
+      3610917186.0,
+      -1.6974069592667895e-05
+     ]
+    },
+    {
+     "open_time": "2025-01-14T12:00:00Z",
+     "volume": [
+      572702541.0,
+      599194465.0,
+      0.046257737836717494
+     ]
+    }
+   ],
+   "sealed_rows": 6308
+  }
+ },
+ "1000PEPEUSDT": {
+  "funding_time": {
+   "fresh_rows": 3991,
+   "fresh_rows_inside_the_sealed_range_not_in_the_seal": [],
+   "missing_from_fresh": 0,
+   "of_those_before_the_first_bar": 0,
+   "revised": 0,
+   "revised_fields_are": "[sealed, fresh, relative change]",
+   "revised_rows": [],
+   "sealed_rows": 3757
+  },
+  "open_time": {
+   "fresh_rows": 7981,
+   "fresh_rows_inside_the_sealed_range_not_in_the_seal": [],
+   "missing_from_fresh": 0,
+   "of_those_before_the_first_bar": 0,
+   "revised": 6,
+   "revised_fields_are": "[sealed, fresh, relative change]",
+   "revised_rows": [
+    {
+     "open_time": "2023-11-10T08:00:00Z",
+     "volume": [
+      46217123984.0,
+      45990784342.0,
+      -0.004897311266671589
+     ]
+    },
+    {
+     "close": [
+      0.0012873,
+      0.0012576,
+      -0.023071545094383472
+     ],
+     "high": [
+      0.0013219,
+      0.001309,
+      -0.009758680686890009
+     ],
+     "open_time": "2023-11-10T12:00:00Z",
+     "volume": [
+      71816958278.0,
+      49643823424.0,
+      -0.3087451123753927
+     ]
+    },
+    {
+     "open_time": "2024-03-27T12:00:00Z",
+     "volume": [
+      31604220583.0,
+      31237091755.0,
+      -0.011616449361117276
+     ]
+    },
+    {
+     "open_time": "2024-03-28T08:00:00Z",
+     "volume": [
+      22874957413.0,
+      22718338514.0,
+      -0.0068467405718968255
+     ]
+    },
+    {
+     "open_time": "2024-03-28T12:00:00Z",
+     "volume": [
+      29142537551.0,
+      29142181949.0,
+      -1.2202163225394358e-05
+     ]
+    },
+    {
+     "open_time": "2025-01-14T12:00:00Z",
+     "volume": [
+      7807303972.0,
+      8095715728.0,
+      0.03694127409850512
+     ]
+    }
+   ],
+   "sealed_rows": 7513
+  }
+ },
+ "BNBUSDT": {
+  "funding_time": {
+   "fresh_rows": 7532,
+   "fresh_rows_inside_the_sealed_range_not_in_the_seal": [],
+   "missing_from_fresh": 0,
+   "of_those_before_the_first_bar": 0,
+   "revised": 0,
+   "revised_fields_are": "[sealed, fresh, relative change]",
+   "revised_rows": [],
+   "sealed_rows": 7298
+  },
+  "open_time": {
+   "fresh_rows": 15063,
+   "fresh_rows_inside_the_sealed_range_not_in_the_seal": [],
+   "missing_from_fresh": 0,
+   "of_those_before_the_first_bar": 0,
+   "revised": 4,
+   "revised_fields_are": "[sealed, fresh, relative change]",
+   "revised_rows": [
+    {
+     "open_time": "2023-11-10T08:00:00Z",
+     "volume": [
+      198587.28,
+      197666.68,
+      -0.004635745048726214
+     ]
+    },
+    {
+     "close": [
+      249.93,
+      249.05,
+      -0.003520985876045324
+     ],
+     "open_time": "2023-11-10T12:00:00Z",
+     "volume": [
+      323963.18,
+      265290.88,
+      -0.18110792714159674
+     ]
+    },
+    {
+     "open_time": "2024-03-28T08:00:00Z",
+     "volume": [
+      147015.29,
+      146420.09,
+      -0.004048558486671738
+     ]
+    },
+    {
+     "open_time": "2025-01-14T12:00:00Z",
+     "volume": [
+      110131.59,
+      115360.57,
+      0.04747938352656145
+     ]
+    }
+   ],
+   "sealed_rows": 14595
+  }
+ },
+ "DOGEUSDT": {
+  "funding_time": {
+   "fresh_rows": 7079,
+   "fresh_rows_inside_the_sealed_range_not_in_the_seal": [],
+   "missing_from_fresh": 0,
+   "of_those_before_the_first_bar": 0,
+   "revised": 0,
+   "revised_fields_are": "[sealed, fresh, relative change]",
+   "revised_rows": [],
+   "sealed_rows": 6845
+  },
+  "open_time": {
+   "fresh_rows": 14157,
+   "fresh_rows_inside_the_sealed_range_not_in_the_seal": [],
+   "missing_from_fresh": 0,
+   "of_those_before_the_first_bar": 0,
+   "revised": 5,
+   "revised_fields_are": "[sealed, fresh, relative change]",
+   "revised_rows": [
+    {
+     "close": [
+      0.0733,
+      0.07332,
+      0.0002728512960434859
+     ],
+     "open_time": "2023-11-10T12:00:00Z",
+     "volume": [
+      1392644739.0,
+      1170003058.0,
+      -0.15986968877638508
+     ]
+    },
+    {
+     "open_time": "2024-03-27T12:00:00Z",
+     "volume": [
+      5313297160.0,
+      5248917608.0,
+      -0.012116685752994849
+     ]
+    },
+    {
+     "open_time": "2024-03-28T08:00:00Z",
+     "volume": [
+      4454080283.0,
+      4403525468.0,
+      -0.011350225363685906
+     ]
+    },
+    {
+     "open_time": "2024-03-28T12:00:00Z",
+     "volume": [
+      5595903103.0,
+      5595817821.0,
+      -1.5240078041101057e-05
+     ]
+    },
+    {
+     "open_time": "2025-01-14T12:00:00Z",
+     "volume": [
+      1196404234.0,
+      1238056008.0,
+      0.034814131224480516
+     ]
+    }
+   ],
+   "sealed_rows": 13689
+  }
+ },
+ "ENAUSDT": {
+  "funding_time": {
+   "fresh_rows": 5983,
+   "fresh_rows_inside_the_sealed_range_not_in_the_seal": [],
+   "missing_from_fresh": 0,
+   "of_those_before_the_first_bar": 0,
+   "revised": 0,
+   "revised_fields_are": "[sealed, fresh, relative change]",
+   "revised_rows": [],
+   "sealed_rows": 5515
+  },
+  "open_time": {
+   "fresh_rows": 5984,
+   "fresh_rows_inside_the_sealed_range_not_in_the_seal": [],
+   "missing_from_fresh": 0,
+   "of_those_before_the_first_bar": 0,
+   "revised": 1,
+   "revised_fields_are": "[sealed, fresh, relative change]",
+   "revised_rows": [
+    {
+     "open_time": "2025-01-14T12:00:00Z",
+     "volume": [
+      193601366.0,
+      202035795.0,
+      0.04356595810382857
+     ]
+    }
+   ],
+   "sealed_rows": 5516
+  }
+ },
+ "HYPEUSDT": {
+  "funding_time": {
+   "fresh_rows": 3446,
+   "fresh_rows_inside_the_sealed_range_not_in_the_seal": [],
+   "missing_from_fresh": 0,
+   "of_those_before_the_first_bar": 0,
+   "revised": 0,
+   "revised_fields_are": "[sealed, fresh, relative change]",
+   "revised_rows": [],
+   "sealed_rows": 2978
+  },
+  "open_time": {
+   "fresh_rows": 3447,
+   "fresh_rows_inside_the_sealed_range_not_in_the_seal": [],
+   "missing_from_fresh": 0,
+   "of_those_before_the_first_bar": 0,
+   "revised": 0,
+   "revised_fields_are": "[sealed, fresh, relative change]",
+   "revised_rows": [],
+   "sealed_rows": 2979
+  }
+ },
+ "LTCUSDT": {
+  "funding_time": {
+   "fresh_rows": 7628,
+   "fresh_rows_inside_the_sealed_range_not_in_the_seal": [],
+   "missing_from_fresh": 0,
+   "of_those_before_the_first_bar": 0,
+   "revised": 0,
+   "revised_fields_are": "[sealed, fresh, relative change]",
+   "revised_rows": [],
+   "sealed_rows": 7394
+  },
+  "open_time": {
+   "fresh_rows": 15255,
+   "fresh_rows_inside_the_sealed_range_not_in_the_seal": [],
+   "missing_from_fresh": 0,
+   "of_those_before_the_first_bar": 0,
+   "revised": 0,
+   "revised_fields_are": "[sealed, fresh, relative change]",
+   "revised_rows": [],
+   "sealed_rows": 14787
+  }
+ },
+ "MNTUSDT_BYBIT": {
+  "funding_time": {
+   "fresh_rows": 3543,
+   "fresh_rows_inside_the_sealed_range_not_in_the_seal": [],
+   "missing_from_fresh": 0,
+   "of_those_before_the_first_bar": 0,
+   "revised": 0,
+   "revised_fields_are": "[sealed, fresh, relative change]",
+   "revised_rows": [],
+   "sealed_rows": 3309
+  },
+  "open_time": {
+   "fresh_rows": 7084,
+   "fresh_rows_inside_the_sealed_range_not_in_the_seal": [],
+   "missing_from_fresh": 0,
+   "of_those_before_the_first_bar": 0,
+   "revised": 0,
+   "revised_fields_are": "[sealed, fresh, relative change]",
+   "revised_rows": [],
+   "sealed_rows": 6616
+  }
+ },
+ "PUMPUSDT": {
+  "funding_time": {
+   "fresh_rows": 3201,
+   "fresh_rows_inside_the_sealed_range_not_in_the_seal": [],
+   "missing_from_fresh": 0,
+   "of_those_before_the_first_bar": 0,
+   "revised": 0,
+   "revised_fields_are": "[sealed, fresh, relative change]",
+   "revised_rows": [],
+   "sealed_rows": 2733
+  },
+  "open_time": {
+   "fresh_rows": 3202,
+   "fresh_rows_inside_the_sealed_range_not_in_the_seal": [],
+   "missing_from_fresh": 0,
+   "of_those_before_the_first_bar": 0,
+   "revised": 0,
+   "revised_fields_are": "[sealed, fresh, relative change]",
+   "revised_rows": [],
+   "sealed_rows": 2734
+  }
+ },
+ "SUIUSDT": {
+  "funding_time": {
+   "fresh_rows": 3997,
+   "fresh_rows_inside_the_sealed_range_not_in_the_seal": [],
+   "missing_from_fresh": 0,
+   "of_those_before_the_first_bar": 0,
+   "revised": 0,
+   "revised_fields_are": "[sealed, fresh, relative change]",
+   "revised_rows": [],
+   "sealed_rows": 3763
+  },
+  "open_time": {
+   "fresh_rows": 7993,
+   "fresh_rows_inside_the_sealed_range_not_in_the_seal": [],
+   "missing_from_fresh": 0,
+   "of_those_before_the_first_bar": 0,
+   "revised": 0,
+   "revised_fields_are": "[sealed, fresh, relative change]",
+   "revised_rows": [],
+   "sealed_rows": 7525
+  }
+ },
+ "UNIUSDT": {
+  "funding_time": {
+   "fresh_rows": 6872,
+   "fresh_rows_inside_the_sealed_range_not_in_the_seal": [],
+   "missing_from_fresh": 0,
+   "of_those_before_the_first_bar": 0,
+   "revised": 0,
+   "revised_fields_are": "[sealed, fresh, relative change]",
+   "revised_rows": [],
+   "sealed_rows": 6638
+  },
+  "open_time": {
+   "fresh_rows": 13738,
+   "fresh_rows_inside_the_sealed_range_not_in_the_seal": [],
+   "missing_from_fresh": 0,
+   "of_those_before_the_first_bar": 0,
+   "revised": 6,
+   "revised_fields_are": "[sealed, fresh, relative change]",
+   "revised_rows": [
+    {
+     "open_time": "2023-11-10T08:00:00Z",
+     "volume": [
+      5589554.0,
+      5583498.0,
+      -0.0010834495918636833
+     ]
+    },
+    {
+     "close": [
+      5.197,
+      5.199,
+      0.00038483740619588147
+     ],
+     "open_time": "2023-11-10T12:00:00Z",
+     "volume": [
+      5066404.0,
+      4568930.0,
+      -0.09819074830984664
+     ]
+    },
+    {
+     "open_time": "2024-03-27T12:00:00Z",
+     "volume": [
+      4095959.0,
+      4041279.0,
+      -0.013349743002798564
+     ]
+    },
+    {
+     "open_time": "2024-03-28T08:00:00Z",
+     "volume": [
+      745310.0,
+      742337.0,
+      -0.003988944197716338
+     ]
+    },
+    {
+     "open_time": "2024-03-28T12:00:00Z",
+     "volume": [
+      1033219.0,
+      1033218.0,
+      -9.67849023258971e-07
+     ]
+    },
+    {
+     "open_time": "2025-01-14T12:00:00Z",
+     "volume": [
+      1471993.0,
+      1589054.0,
+      0.07952551404796093
+     ]
+    }
+   ],
+   "sealed_rows": 13270
+  }
+ },
+ "XMRUSDT": {
+  "funding_time": {
+   "fresh_rows": 7559,
+   "fresh_rows_inside_the_sealed_range_not_in_the_seal": [
+    "2020-02-01T08:00:00Z",
+    "2020-02-01T16:00:00Z",
+    "2020-02-02T00:00:00Z"
+   ],
+   "missing_from_fresh": 0,
+   "of_those_before_the_first_bar": 3,
+   "revised": 0,
+   "revised_fields_are": "[sealed, fresh, relative change]",
+   "revised_rows": [],
+   "sealed_rows": 7322
+  },
+  "open_time": {
+   "fresh_rows": 15105,
+   "fresh_rows_inside_the_sealed_range_not_in_the_seal": [],
+   "missing_from_fresh": 0,
+   "of_those_before_the_first_bar": 0,
+   "revised": 4,
+   "revised_fields_are": "[sealed, fresh, relative change]",
+   "revised_rows": [
+    {
+     "close": [
+      169.39,
+      169.46,
+      0.00041324753527383074
+     ],
+     "open_time": "2023-11-10T12:00:00Z",
+     "volume": [
+      42388.168,
+      34906.322,
+      -0.1765078877671712
+     ]
+    },
+    {
+     "open_time": "2024-03-27T12:00:00Z",
+     "volume": [
+      41241.457,
+      40578.127,
+      -0.01608405832994697
+     ]
+    },
+    {
+     "open_time": "2024-03-28T08:00:00Z",
+     "volume": [
+      13641.915,
+      13597.453,
+      -0.0032592198382705995
+     ]
+    },
+    {
+     "open_time": "2025-01-14T12:00:00Z",
+     "volume": [
+      25939.288,
+      26708.366,
+      0.029649156137207866
+     ]
+    }
+   ],
+   "sealed_rows": 14637
+  }
+ }
+}

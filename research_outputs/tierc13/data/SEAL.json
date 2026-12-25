@@ -1,0 +1,627 @@
+{
+ "files": {
+  "funding/1000BONKUSDT.parquet": {
+   "bytes": 90387,
+   "first": "2023-11-22T16:00:00Z",
+   "last": "2026-12-25T20:00:00Z",
+   "rows": 6775,
+   "sha256": "f2c936472e91c22f55a9f22d086b5204caf8b56d8706899606c4e0b62b37c3f3"
+  },
+  "funding/1000FLOKIUSDT.parquet": {
+   "bytes": 57995,
+   "first": "2023-05-06T16:00:00Z",
+   "last": "2026-12-25T16:00:00Z",
+   "rows": 3988,
+   "sha256": "008fa4bb8c431d070de2f71f4bb29c9b9d3f87cb7d77d1253624ac94196b8d08"
+  },
+  "funding/1000PEPEUSDT.parquet": {
+   "bytes": 55919,
+   "first": "2023-05-05T16:00:00Z",
+   "last": "2026-12-25T16:00:00Z",
+   "rows": 3991,
+   "sha256": "0a7b3b7eb0721e47fd3413738ce0733750a9b1dfdcad2e4d3daec14157f97186"
+  },
+  "funding/1000SATSUSDT.parquet": {
+   "bytes": 73630,
+   "first": "2023-12-12T16:00:00Z",
+   "last": "2026-12-25T20:00:00Z",
+   "rows": 6655,
+   "sha256": "16f364a79458147e1f23884d05ff7e80c0c76b7259cd54720db780efa404eb00"
+  },
+  "funding/1000SHIBUSDT.parquet": {
+   "bytes": 88167,
+   "first": "2021-05-10T16:00:00Z",
+   "last": "2026-12-25T16:00:00Z",
+   "rows": 6166,
+   "sha256": "f7a6c2fdb9e5c631d95bf7026f171a04092d8965f7afdff4297300578c3f7184"
+  },
+  "funding/AAVEUSDT.parquet": {
+   "bytes": 93738,
+   "first": "2020-10-16T08:00:00Z",
+   "last": "2026-12-25T16:00:00Z",
+   "rows": 6785,
+   "sha256": "adb2c4aa3316fc394f7d6ce6e782d93cc5bfa016b3e914dc5b9ff38b0f10cf10"
+  },
+  "funding/ADAUSDT.parquet": {
+   "bytes": 104924,
+   "first": "2020-01-29T08:00:00Z",
+   "last": "2026-12-25T16:00:00Z",
+   "rows": 7568,
+   "sha256": "7e7aaf99e8989c44d6eb640dd0e398e68da972db52961322fb8ea85537ff567d"
+  },
+  "funding/APEUSDT.parquet": {
+   "bytes": 79637,
+   "first": "2022-03-17T16:00:00Z",
+   "last": "2026-12-25T16:00:00Z",
+   "rows": 5233,
+   "sha256": "74c2eedb70c6a697486735962c4ea4d3d3d5015163dc98e3860c5f9a8f650b7b"
+  },
+  "funding/APTUSDT.parquet": {
+   "bytes": 69640,
+   "first": "2022-10-18T16:00:00Z",
+   "last": "2026-12-25T16:00:00Z",
+   "rows": 4588,
+   "sha256": "caceffdb2179b62e8c3a513d11f3a863de9ac2d488a5a5495b470a11ccd84ae9"
+  },
+  "funding/ARBUSDT.parquet": {
+   "bytes": 60399,
+   "first": "2023-03-23T08:00:00Z",
+   "last": "2026-12-25T16:00:00Z",
+   "rows": 4121,
+   "sha256": "c423007889f0b87356f0b5e21ccc6484d87c5f87dd3028bb1e3b3acfae75486a"
+  },
+  "funding/AVAXUSDT.parquet": {
+   "bytes": 99389,
+   "first": "2020-09-22T16:00:00Z",
+   "last": "2026-12-25T16:00:00Z",
+   "rows": 6856,
+   "sha256": "533abe3333557522304da6595f67fa9419319e1829c0fe3ef9e69addd1588787"
+  },
+  "funding/BCHUSDT.parquet": {
+   "bytes": 114093,
+   "first": "2019-12-19T16:00:00Z",
+   "last": "2026-12-25T16:00:00Z",
+   "rows": 7690,
+   "sha256": "5632726522d1157fff94fd41e01f6e0175214c6a7410a661fc107f492f38abbc"
+  },
+  "funding/BNBUSDT.parquet": {
+   "bytes": 101860,
+   "first": "2020-02-10T08:00:00Z",
+   "last": "2026-12-25T16:00:00Z",
+   "rows": 7532,
+   "sha256": "73ceda73b3508807730cdce1055ff9a6c02ff4ece6eabf3cb76ba29d64d65780"
+  },
+  "funding/CRVUSDT.parquet": {
+   "bytes": 93118,
+   "first": "2020-09-01T08:00:00Z",
+   "last": "2026-12-25T16:00:00Z",
+   "rows": 6920,
+   "sha256": "1b5046ae9701863829294102b2df3060378aa9841214311698485f3dc34addd3"
+  },
+  "funding/DOGEUSDT.parquet": {
+   "bytes": 100488,
+   "first": "2020-07-10T08:00:00Z",
+   "last": "2026-12-25T16:00:00Z",
+   "rows": 7079,
+   "sha256": "f655f0707813449e03c5b6384e149c7a2aed623af76fc95b432378a228f26861"
+  },
+  "funding/DOTUSDT.parquet": {
+   "bytes": 102928,
+   "first": "2020-08-20T08:00:00Z",
+   "last": "2026-12-25T16:00:00Z",
+   "rows": 6956,
+   "sha256": "9a84d47070cc2165608dba175cc4035d0931d99c3676483d693ce21cef747315"
+  },
+  "funding/ENAUSDT.parquet": {
+   "bytes": 84116,
+   "first": "2024-04-02T16:00:00Z",
+   "last": "2026-12-25T20:00:00Z",
+   "rows": 5983,
+   "sha256": "ca528f7cc6996c4694a43c338436017304f07417ffb1b4b6642272e4b1db2610"
+  },
+  "funding/ENSUSDT.parquet": {
+   "bytes": 74864,
+   "first": "2021-11-29T16:00:00Z",
+   "last": "2026-12-25T16:00:00Z",
+   "rows": 5557,
+   "sha256": "3d0bbf6e6c4c8ce741f22d04ca15142144d4c37bc9f9d6378f9d34e05cb1c72a"
+  },
+  "funding/ETCUSDT.parquet": {
+   "bytes": 107540,
+   "first": "2020-01-16T08:00:00Z",
+   "last": "2026-12-25T16:00:00Z",
+   "rows": 7607,
+   "sha256": "f122a00ad1efb04b32b416b29083d430c5cc455759dfba7913eb6e085830ca84"
+  },
+  "funding/FETUSDT.parquet": {
+   "bytes": 60310,
+   "first": "2023-01-16T08:00:00Z",
+   "last": "2026-12-25T16:00:00Z",
+   "rows": 4319,
+   "sha256": "899fa4e49d64107cf370b4c95129131cfae6cfaa9f020f955b2fc0807410370b"
+  },
+  "funding/FILUSDT.parquet": {
+   "bytes": 91919,
+   "first": "2020-10-16T08:00:00Z",
+   "last": "2026-12-25T16:00:00Z",
+   "rows": 6785,
+   "sha256": "eee77892e112b114a641573c07ba30ad7e883789770f53f0538aa6b2f5be19d7"
+  },
+  "funding/GALAUSDT.parquet": {
+   "bytes": 78001,
+   "first": "2021-09-17T16:00:00Z",
+   "last": "2026-12-25T16:00:00Z",
+   "rows": 5776,
+   "sha256": "b4c66af2e058cf1d3f6d8f0e2e36160f5c1b04d358d914c7555a5cc541cc78b0"
+  },
+  "funding/HBARUSDT.parquet": {
+   "bytes": 86856,
+   "first": "2021-03-17T08:00:00Z",
+   "last": "2026-12-25T16:00:00Z",
+   "rows": 6329,
+   "sha256": "a208dd42d23f4b0af682c8ce08ffa57bedc09566b9cbc8c9408ff6d690112084"
+  },
+  "funding/HYPEUSDT.parquet": {
+   "bytes": 43785,
+   "first": "2025-05-30T12:00:00Z",
+   "last": "2026-12-25T20:00:00Z",
+   "rows": 3446,
+   "sha256": "b9ffca360d3c06899c7ef0888fc031bce0694452cf8833548a86826845730e9f"
+  },
+  "funding/INJUSDT.parquet": {
+   "bytes": 71593,
+   "first": "2022-08-16T16:00:00Z",
+   "last": "2026-12-25T16:00:00Z",
+   "rows": 4777,
+   "sha256": "57a78a9f8a368ad6994f8c6a8daae79b3d61d7786673e8b86fdee60b2b0aefd9"
+  },
+  "funding/LINKUSDT.parquet": {
+   "bytes": 103157,
+   "first": "2020-01-17T08:00:00Z",
+   "last": "2026-12-25T16:00:00Z",
+   "rows": 7604,
+   "sha256": "0a40524f2531e72f810cc093ce954c4e9f117a66edc52c22e75e3fcdc8fe5e5f"
+  },
+  "funding/LTCUSDT.parquet": {
+   "bytes": 108629,
+   "first": "2020-01-09T08:00:00Z",
+   "last": "2026-12-25T16:00:00Z",
+   "rows": 7628,
+   "sha256": "17b3f4603b9cda0be26eee3cb0a266eec3eec94baa0d7d411357bfe0203bcb35"
+  },
+  "funding/MNTUSDT_BYBIT.parquet": {
+   "bytes": 46560,
+   "first": "2023-10-02T00:00:00Z",
+   "last": "2026-12-25T16:00:00Z",
+   "rows": 3543,
+   "sha256": "adf785cf6faca5c61e59de6bda600262c5271450eb870bcde2b4c1bbda08e5da"
+  },
+  "funding/OPUSDT.parquet": {
+   "bytes": 72166,
+   "first": "2022-06-01T08:00:00Z",
+   "last": "2026-12-25T16:00:00Z",
+   "rows": 5006,
+   "sha256": "b61f350936ef26b1dfff5a9666a3af942ad6f3dc5abdca7f3cb9865df90f925d"
+  },
+  "funding/ORDIUSDT.parquet": {
+   "bytes": 89185,
+   "first": "2023-11-07T16:00:00Z",
+   "last": "2026-12-25T20:00:00Z",
+   "rows": 6865,
+   "sha256": "eed5e1e3bcaf57ab4dc05895dcbb82445ff98adc525c550f2c3ef91a715ee2d4"
+  },
+  "funding/PEOPLEUSDT.parquet": {
+   "bytes": 70794,
+   "first": "2021-12-23T16:00:00Z",
+   "last": "2026-12-25T16:00:00Z",
+   "rows": 5485,
+   "sha256": "3155b32be0074387a8dd3d0896aa0332b98668a82ced508e6aa3bb216acf9f33"
+  },
+  "funding/PUMPUSDT.parquet": {
+   "bytes": 42759,
+   "first": "2025-07-10T08:00:00Z",
+   "last": "2026-12-25T20:00:00Z",
+   "rows": 3201,
+   "sha256": "eef7fefafe7d225d4e2d313d671baa876463aeaaaf25c46833d5276a26ca9777"
+  },
+  "funding/SEIUSDT.parquet": {
+   "bytes": 57139,
+   "first": "2023-08-16T16:00:00Z",
+   "last": "2026-12-25T16:00:00Z",
+   "rows": 3682,
+   "sha256": "69da2581c9a491962639d6e03bc761fc029af91c98fff67a84afaa11bda34ba7"
+  },
+  "funding/STXUSDT.parquet": {
+   "bytes": 59727,
+   "first": "2023-02-21T08:00:00Z",
+   "last": "2026-12-25T16:00:00Z",
+   "rows": 4211,
+   "sha256": "af727814d629a7dfcec77f3e68d10ea4879b367d9064026129f16eb35d753534"
+  },
+  "funding/SUIUSDT.parquet": {
+   "bytes": 60694,
+   "first": "2023-05-03T16:00:00Z",
+   "last": "2026-12-25T16:00:00Z",
+   "rows": 3997,
+   "sha256": "837a11093bf0fcb1c42f4b87e5087215352cab2f3f3e785e69092c5a584d99d5"
+  },
+  "funding/TIAUSDT.parquet": {
+   "bytes": 97500,
+   "first": "2023-10-31T20:00:00Z",
+   "last": "2026-12-25T20:00:00Z",
+   "rows": 6906,
+   "sha256": "4d27efe03483a6f2548a9106844f2f15d878eac3e13b966abdf3bb1e889467e8"
+  },
+  "funding/TRBUSDT.parquet": {
+   "bytes": 126646,
+   "first": "2020-09-03T08:00:00Z",
+   "last": "2026-12-25T20:00:00Z",
+   "rows": 10425,
+   "sha256": "10e01688434fb97e064c3855874fc875c1422369e48aa021d755d931170aa6fd"
+  },
+  "funding/UNIUSDT.parquet": {
+   "bytes": 92804,
+   "first": "2020-09-17T08:00:00Z",
+   "last": "2026-12-25T16:00:00Z",
+   "rows": 6872,
+   "sha256": "13411118e8d85198e9c5e2bcb20c5c8ab2afc76fc8efec4e0348ece9bc1443e6"
+  },
+  "funding/WLDUSDT.parquet": {
+   "bytes": 54965,
+   "first": "2023-07-24T16:00:00Z",
+   "last": "2026-12-25T16:00:00Z",
+   "rows": 3751,
+   "sha256": "e7ea92ef287496e340e4c4d6cbc6c600835ea4f9a6323618e849596a46438831"
+  },
+  "funding/XLMUSDT.parquet": {
+   "bytes": 107802,
+   "first": "2020-01-19T16:00:00Z",
+   "last": "2026-12-25T16:00:00Z",
+   "rows": 7597,
+   "sha256": "c9568b47e183e3c0d5760654677bd2dc181edadcc38d4370ee0831a132191f76"
+  },
+  "funding/XMRUSDT.parquet": {
+   "bytes": 97070,
+   "first": "2020-02-01T08:00:00Z",
+   "last": "2026-12-25T16:00:00Z",
+   "rows": 7559,
+   "sha256": "f063dbdafda6434932db0c440e2d931469310555e8b4f892cac7b3cda567978a"
+  },
+  "funding/XRPUSDT.parquet": {
+   "bytes": 109701,
+   "first": "2020-01-06T08:00:00Z",
+   "last": "2026-12-25T16:00:00Z",
+   "rows": 7637,
+   "sha256": "31283d96bc15a66cc263137de9900a3f914da0e2f6aa715e43024d9a497f116e"
+  },
+  "klines/1000BONKUSDT_4h.parquet": {
+   "bytes": 343731,
+   "first": "2023-11-22T12:00:00Z",
+   "last": "2026-12-25T16:00:00Z",
+   "rows": 6776,
+   "sha256": "488892b8f0f6172f58d541b739225536c777161c2179afd1978ebbcacd799ec3"
+  },
+  "klines/1000FLOKIUSDT_4h.parquet": {
+   "bytes": 339470,
+   "first": "2023-05-06T16:00:00Z",
+   "last": "2026-12-25T16:00:00Z",
+   "rows": 7975,
+   "sha256": "9ab149cc40c07d20da15cfb207c5481a5a0c705e9197ea696a24b9be174ea911"
+  },
+  "klines/1000PEPEUSDT_4h.parquet": {
+   "bytes": 427417,
+   "first": "2023-05-05T16:00:00Z",
+   "last": "2026-12-25T16:00:00Z",
+   "rows": 7981,
+   "sha256": "b7a1e5f4d04edf8bace150534956501445de6c853fa7b98bad97e71791928854"
+  },
+  "klines/1000SATSUSDT_4h.parquet": {
+   "bytes": 246980,
+   "first": "2023-12-12T12:00:00Z",
+   "last": "2026-12-25T16:00:00Z",
+   "rows": 6656,
+   "sha256": "066a8150fb16765430ee0d1e785d5ffb47f05b981feec3721a156e641d5f443e"
+  },
+  "klines/1000SHIBUSDT_4h.parquet": {
+   "bytes": 579700,
+   "first": "2021-05-10T16:00:00Z",
+   "last": "2026-12-25T16:00:00Z",
+   "rows": 12331,
+   "sha256": "82b8d6619585fa185ffbb1609341108ea11a4bb67085f8b6c82c12077770069c"
+  },
+  "klines/AAVEUSDT_4h.parquet": {
+   "bytes": 487713,
+   "first": "2020-10-16T04:00:00Z",
+   "last": "2026-12-25T16:00:00Z",
+   "rows": 13570,
+   "sha256": "53c5a08055b11db7e42d260dd008722b3f6725dad121732ff721f4d196f4dae0"
+  },
+  "klines/ADAUSDT_4h.parquet": {
+   "bytes": 619726,
+   "first": "2020-01-31T08:00:00Z",
+   "last": "2026-12-25T16:00:00Z",
+   "rows": 15123,
+   "sha256": "459e2fb5564fe7ef29df8bc75cdd5678765c0655e066f286dba8f6245fd9083f"
+  },
+  "klines/APEUSDT_4h.parquet": {
+   "bytes": 373760,
+   "first": "2022-03-17T12:00:00Z",
+   "last": "2026-12-25T16:00:00Z",
+   "rows": 10466,
+   "sha256": "18c0808c58cb37b744a002aa95447c6ab6d9028a2104db0658f4a3ed84c60b25"
+  },
+  "klines/APTUSDT_4h.parquet": {
+   "bytes": 375416,
+   "first": "2022-10-19T00:00:00Z",
+   "last": "2026-12-25T16:00:00Z",
+   "rows": 9173,
+   "sha256": "c48ed49b70482832f36ec10979de25f21e35b874be2e358d347f0dc8768d5821"
+  },
+  "klines/ARBUSDT_4h.parquet": {
+   "bytes": 327247,
+   "first": "2023-03-23T12:00:00Z",
+   "last": "2026-12-25T16:00:00Z",
+   "rows": 8240,
+   "sha256": "5447e0f3c342c8b3740881ec707ac686e81f1f701686bf5d004baaf9a9d1dc90"
+  },
+  "klines/AVAXUSDT_4h.parquet": {
+   "bytes": 540839,
+   "first": "2020-09-23T04:00:00Z",
+   "last": "2026-12-25T16:00:00Z",
+   "rows": 13708,
+   "sha256": "50ebb5697de9e3d61d88c8a81a429cf69e94dd96cd7d4e2a4f8bf2666fc18b42"
+  },
+  "klines/BCHUSDT_4h.parquet": {
+   "bytes": 583832,
+   "first": "2019-12-19T08:00:00Z",
+   "last": "2026-12-25T16:00:00Z",
+   "rows": 15381,
+   "sha256": "e43e76aede2ba3a85cd5d3e8efe25955a350999fcaf255008ab25826a432fffa"
+  },
+  "klines/BNBUSDT_4h.parquet": {
+   "bytes": 577667,
+   "first": "2020-02-10T08:00:00Z",
+   "last": "2026-12-25T16:00:00Z",
+   "rows": 15063,
+   "sha256": "313169a25762b0e851dbcaf372dfdaebc7a498bf57997153bfbfdbbc9231e16e"
+  },
+  "klines/CRVUSDT_4h.parquet": {
+   "bytes": 380432,
+   "first": "2020-09-01T04:00:00Z",
+   "last": "2026-12-25T16:00:00Z",
+   "rows": 13840,
+   "sha256": "9c139e393426dde84fac71071c3d7995bf279c1d10eea81015a5aec96c2352a3"
+  },
+  "klines/DOGEUSDT_4h.parquet": {
+   "bytes": 652090,
+   "first": "2020-07-10T08:00:00Z",
+   "last": "2026-12-25T16:00:00Z",
+   "rows": 14157,
+   "sha256": "c05ada7116ab71f7b13c76c1f514bfa1f8262c3486ec38e68eb69cf2f86807f6"
+  },
+  "klines/DOTUSDT_4h.parquet": {
+   "bytes": 490577,
+   "first": "2020-08-22T04:00:00Z",
+   "last": "2026-12-25T16:00:00Z",
+   "rows": 13900,
+   "sha256": "4b4c61612b74eb598c0c0695b658005b88a0914410bfa0a444580934179e658a"
+  },
+  "klines/ENAUSDT_4h.parquet": {
+   "bytes": 241340,
+   "first": "2024-04-02T12:00:00Z",
+   "last": "2026-12-25T16:00:00Z",
+   "rows": 5984,
+   "sha256": "4d614c3e8bee6fdec5e41f9ebd58ee07433abd9bd9c516ebabe4ab15fe95c58f"
+  },
+  "klines/ENSUSDT_4h.parquet": {
+   "bytes": 421798,
+   "first": "2021-11-30T00:00:00Z",
+   "last": "2026-12-25T16:00:00Z",
+   "rows": 11111,
+   "sha256": "d49291c53993c24d05df2d8e71544c8aea458da0b4dc7ff04c544c45e9c7e551"
+  },
+  "klines/ETCUSDT_4h.parquet": {
+   "bytes": 580832,
+   "first": "2020-01-16T08:00:00Z",
+   "last": "2026-12-25T16:00:00Z",
+   "rows": 15213,
+   "sha256": "a8c92fe810c5880cffa0576b822a13e80c0381f449632a497be672d94e3133a7"
+  },
+  "klines/FETUSDT_4h.parquet": {
+   "bytes": 312668,
+   "first": "2023-01-17T00:00:00Z",
+   "last": "2026-12-25T16:00:00Z",
+   "rows": 8633,
+   "sha256": "351bcac548304ef90bf9403ca22af6b0f39e9d42ec0c58c5528551e1ffd3e8ed"
+  },
+  "klines/FILUSDT_4h.parquet": {
+   "bytes": 485937,
+   "first": "2020-10-16T04:00:00Z",
+   "last": "2026-12-25T16:00:00Z",
+   "rows": 13570,
+   "sha256": "745b9665f87c1029dd80b37256d01bf878eb95e2ed60fabefd571ba9d717cbe3"
+  },
+  "klines/GALAUSDT_4h.parquet": {
+   "bytes": 457831,
+   "first": "2021-09-18T00:00:00Z",
+   "last": "2026-12-25T16:00:00Z",
+   "rows": 11549,
+   "sha256": "c8c103e1d118fa0a633d5be10a619420fa47e8518cbeffe428ce54a845186f45"
+  },
+  "klines/HBARUSDT_4h.parquet": {
+   "bytes": 538862,
+   "first": "2021-03-17T04:00:00Z",
+   "last": "2026-12-25T16:00:00Z",
+   "rows": 12658,
+   "sha256": "3fc6a8fa062481f74ef0252cfb378b04850e75eea8fc232a2d09aae78efb438e"
+  },
+  "klines/HYPEUSDT_4h.parquet": {
+   "bytes": 145312,
+   "first": "2025-05-30T08:00:00Z",
+   "last": "2026-12-25T16:00:00Z",
+   "rows": 3447,
+   "sha256": "5932b0ac51815c895e3e1d565625f4cec306e96ac84ab55efc428ef06f3f41fa"
+  },
+  "klines/INJUSDT_4h.parquet": {
+   "bytes": 354643,
+   "first": "2022-08-17T00:00:00Z",
+   "last": "2026-12-25T16:00:00Z",
+   "rows": 9551,
+   "sha256": "a33e76b3d9c66a6583a9ae486c41760e387d70cf95c8ac6dba28f58644e37806"
+  },
+  "klines/LINKUSDT_4h.parquet": {
+   "bytes": 561849,
+   "first": "2020-01-17T08:00:00Z",
+   "last": "2026-12-25T16:00:00Z",
+   "rows": 15207,
+   "sha256": "36345fd33c6c23070889b92b2352638890274e158af3a0db1e292805e3f64a64"
+  },
+  "klines/LTCUSDT_4h.parquet": {
+   "bytes": 508957,
+   "first": "2020-01-09T08:00:00Z",
+   "last": "2026-12-25T16:00:00Z",
+   "rows": 15255,
+   "sha256": "a64040d21e3781bd1dbfc9307c734322768a9232f22680f580731a1f243bc1ee"
+  },
+  "klines/MNTUSDT_BYBIT_4h.parquet": {
+   "bytes": 298539,
+   "first": "2023-10-02T04:00:00Z",
+   "last": "2026-12-25T16:00:00Z",
+   "rows": 7084,
+   "sha256": "4bc9ce3a60539895a19739a4e267d559a4ffdc392b757a0384c5cadb4b80649f"
+  },
+  "klines/OPUSDT_4h.parquet": {
+   "bytes": 405822,
+   "first": "2022-06-01T12:00:00Z",
+   "last": "2026-12-25T16:00:00Z",
+   "rows": 10010,
+   "sha256": "ebae5ed0a7ad1aa6e14722d20df466db6c21cc3500d7b36dcd3b63ed04437312"
+  },
+  "klines/ORDIUSDT_4h.parquet": {
+   "bytes": 260284,
+   "first": "2023-11-07T12:00:00Z",
+   "last": "2026-12-25T16:00:00Z",
+   "rows": 6866,
+   "sha256": "0595f961d163b1334c657b22d98a8859cca3f488c12c973f9ff251942fdc89e2"
+  },
+  "klines/PEOPLEUSDT_4h.parquet": {
+   "bytes": 414690,
+   "first": "2021-12-24T04:00:00Z",
+   "last": "2026-12-25T16:00:00Z",
+   "rows": 10966,
+   "sha256": "039747ab824e490bb39d5208320742e9452a1b1c1f4dd2011390de16c23f653f"
+  },
+  "klines/PUMPUSDT_4h.parquet": {
+   "bytes": 142887,
+   "first": "2025-07-10T04:00:00Z",
+   "last": "2026-12-25T16:00:00Z",
+   "rows": 3202,
+   "sha256": "8f2ce02f3f0cfc3cac2c8ce4a5ea02ebf75a40f61d5e16833816edceb0080498"
+  },
+  "klines/SEIUSDT_4h.parquet": {
+   "bytes": 280884,
+   "first": "2023-08-17T00:00:00Z",
+   "last": "2026-12-25T16:00:00Z",
+   "rows": 7361,
+   "sha256": "f82e8bac68f9a3ec79a9c75d91e67df0b313ed82abe399c743fa00baa0f021ec"
+  },
+  "klines/STXUSDT_4h.parquet": {
+   "bytes": 316553,
+   "first": "2023-02-21T12:00:00Z",
+   "last": "2026-12-25T16:00:00Z",
+   "rows": 8420,
+   "sha256": "2ade4f5d37af4c4dd6a7a7f4c5da8db973494c974b3b0954b63d4dbab4557758"
+  },
+  "klines/SUIUSDT_4h.parquet": {
+   "bytes": 324003,
+   "first": "2023-05-03T16:00:00Z",
+   "last": "2026-12-25T16:00:00Z",
+   "rows": 7993,
+   "sha256": "ab2be62b28c40c00672a18cb39827a1873e912d125d96637639ad2bf9a0417b5"
+  },
+  "klines/TIAUSDT_4h.parquet": {
+   "bytes": 294687,
+   "first": "2023-10-31T16:00:00Z",
+   "last": "2026-12-25T16:00:00Z",
+   "rows": 6907,
+   "sha256": "d80e933aeb2a01c95e723e5f9774822cc492bad636ff9598151ab4dfe846ed54"
+  },
+  "klines/TRBUSDT_4h.parquet": {
+   "bytes": 509617,
+   "first": "2020-09-03T04:00:00Z",
+   "last": "2026-12-25T16:00:00Z",
+   "rows": 13828,
+   "sha256": "c4b3e7a1bf5070479a4e990323e87216389149b74519067184afb200d0dc8f72"
+  },
+  "klines/UNIUSDT_4h.parquet": {
+   "bytes": 478676,
+   "first": "2020-09-18T04:00:00Z",
+   "last": "2026-12-25T16:00:00Z",
+   "rows": 13738,
+   "sha256": "b3280d21d2e79877deb9cc590c81c7197d71a6a5932d0b365887de65e04cf228"
+  },
+  "klines/WLDUSDT_4h.parquet": {
+   "bytes": 304510,
+   "first": "2023-07-24T12:00:00Z",
+   "last": "2026-12-25T16:00:00Z",
+   "rows": 7502,
+   "sha256": "a3dc566cecba1ed72749a1dd8117f03fd5908554902d67b7a29b51bf9ed98256"
+  },
+  "klines/XLMUSDT_4h.parquet": {
+   "bytes": 714419,
+   "first": "2020-01-20T08:00:00Z",
+   "last": "2026-12-25T16:00:00Z",
+   "rows": 15189,
+   "sha256": "2041ceb6b1f57f26c2328a205787f989d4083cc94282f64bd0c6ac6d13d218fe"
+  },
+  "klines/XMRUSDT_4h.parquet": {
+   "bytes": 542288,
+   "first": "2020-02-03T08:00:00Z",
+   "last": "2026-12-25T16:00:00Z",
+   "rows": 15105,
+   "sha256": "b476d34f94800ad8fdde7cfba847196ef7230b485e6b12b9da86fa8e956d1818"
+  },
+  "klines/XRPUSDT_4h.parquet": {
+   "bytes": 561269,
+   "first": "2020-01-06T08:00:00Z",
+   "last": "2026-12-25T16:00:00Z",
+   "rows": 15273,
+   "sha256": "70b47b60ae3d6f1f71228e4e3c6081ef41e3a8dec4e707eb960ce95ae39516b1"
+  }
+ },
+ "other12_failed": [],
+ "pin": "2026-12-25T20:00:00Z",
+ "snapshot": "tc13_20261225",
+ "universe_newcoins": [
+  "XRPUSDT",
+  "WLDUSDT",
+  "ORDIUSDT",
+  "1000SHIBUSDT",
+  "AVAXUSDT",
+  "ADAUSDT",
+  "LINKUSDT",
+  "FILUSDT",
+  "PEOPLEUSDT",
+  "BCHUSDT",
+  "ARBUSDT",
+  "TIAUSDT",
+  "1000FLOKIUSDT",
+  "1000SATSUSDT",
+  "APTUSDT",
+  "DOTUSDT",
+  "OPUSDT",
+  "TRBUSDT",
+  "ETCUSDT",
+  "FETUSDT",
+  "SEIUSDT",
+  "INJUSDT",
+  "GALAUSDT",
+  "ENSUSDT",
+  "XLMUSDT",
+  "HBARUSDT",
+  "AAVEUSDT",
+  "CRVUSDT",
+  "APEUSDT",
+  "STXUSDT"
+ ]
+}

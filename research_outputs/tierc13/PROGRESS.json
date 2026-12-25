@@ -1,0 +1,53 @@
+{
+ "tier": "TIER-C13",
+ "parts": [
+  {
+   "part": "0",
+   "status": "DONE \u2014 gate passed; contract filed sha256 17eab440cef3fee5",
+   "utc": "2026-12-25T22:41:21Z"
+  },
+  {
+   "part": "A",
+   "status": "DONE \u2014 84/84 rows PASS, blind",
+   "utc": "2026-12-25T22:41:24Z"
+  },
+  {
+   "part": "D",
+   "status": "DONE \u2014 leftovers 24412b4; five withdrawn; queue stamped; probe deleted",
+   "utc": "2026-12-25T22:43:33Z"
+  },
+  {
+   "part": "B0",
+   "status": "DONE \u2014 tc13_20261225 sealed, 84 files; thirty coins; prefix check: revised bars reported as a finding",
+   "utc": "2026-12-25T22:51:27Z"
+  },
+  {
+   "part": "B2",
+   "status": "DONE \u2014 UNSEEN.json latched",
+   "utc": "2026-12-25T22:51:28Z"
+  },
+  {
+   "part": "B3",
+   "status": "DONE \u2014 NEWCOINS.json latched",
+   "utc": "2026-12-25T22:51:30Z"
+  },
+  {
+   "part": "B4",
+   "status": "DONE \u2014 trade lists written",
+   "utc": "2026-12-25T22:51:30Z"
+  },
+  {
+   "part": "C",
+   "status": "DONE \u2014 six paper streams; jobs forward_setups + forward_commit registered (registry 7); first day 2026-12-26",
+   "utc": "2026-12-25T23:09:04Z"
+  },
+  {
+   "part": "E",
+   "status": "DONE \u2014 exchange/reports/BUILD_2026-12-25_TC13.md; BREAK SUPPORTED \u00b7 CARRY-FULL SUPPORTED \u00b7 SPRING prediction held",
+   "utc": "2026-12-25T23:09:04Z"
+  }
+ ],
+ "part": "E",
+ "status": "DONE \u2014 exchange/reports/BUILD_2026-12-25_TC13.md; BREAK SUPPORTED \u00b7 CARRY-FULL SUPPORTED \u00b7 SPRING prediction held",
+ "utc": "2026-12-25T23:09:04Z"
+}
