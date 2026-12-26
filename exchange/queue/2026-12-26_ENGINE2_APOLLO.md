@@ -172,4 +172,4 @@ In `~/NaiadEngine`, by promotion only: new and changed code; `keel.json`, `keel.
 Elsewhere: `~/Library/LaunchAgents/com.naiad.engine.watch.plist`, loaded; the scratch label of F-E2-14, loaded and removed.
 Authorized: the commits named in Part H; one `publish()`; local commits in the copy and, by Part G, in `~/NaiadEngine`; loading one launch agent; removing the copy after promotion; the rerun and scratch copies of the fixtures deleted. Nothing else is committed, pushed, moved, deleted, installed or loaded. No key, account or wallet is created, requested or read. The Mac's power settings are not changed.
 
-BUILT: PENDING
+BUILT: exchange/reports/BUILD_2026-12-26_ENGINE2.md

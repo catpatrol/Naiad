@@ -2485,3 +2485,18 @@ PENDING: operator rulings on the readings listed in section 9; close acts TC10, 
 NEXT: type ~/NaiadEngine/bin/naiad status after the morning routine; make a first paper call when a range is seen; ENGINE-2 is not started.
 METRICS: operator actions 1 (Sync) · files re-ingested 2 (the build document, this ledger).
 === END STATUS ===
+
+=== STATUS_APOLLO — 2026-12-26 — ENGINE-2 · THE KEEL, THE CLOCK AND THE HELM ===
+NOW: the paper engine runs itself on this Mac every five minutes; a sealed keel, a shadow book S-1, six helm verbs; nothing is live, no key exists.
+LAST EVENT: ENGINE-2 built aside, promoted to ~/NaiadEngine at 7aa9baa, timer com.naiad.engine.watch loaded; exchange/reports/BUILD_2026-12-26_ENGINE2.md.
+FACTS (max 6):
+  [CONFIRMED] fixtures 14 of 14 GREEN in one pass on committed code, each with its break shown; three blind checkers' findings fixed first.
+  [CONFIRMED] blind audit of the reviewer's sleep and keel tables: 53 of 53 rows within tolerance; no DIFFERS row.
+  [CONFIRMED] promotion by fast-forward a2207c3 -> 7aa9baa; verify ALL INTACT; every earlier page and row kept its sha256.
+  [CONFIRMED] first keel seal a06d1a26… and the shadow's OPEN page at 2026-12-26T10:48:44Z; books flat; first bell 12:00Z.
+  [CONFIRMED] timer loaded 10:49Z; three runs seen, each "nothing due", no request; a run's commit works under the timer.
+  [CONFIRMED] with every bell attended the shadow book equals the twin to 7e-18 a bar on 15,988 sealed bells.
+PENDING: no tick on a real close seen yet; no notification raised under the timer yet; rulings on section 11's readings; close acts TC10, TC11, X.
+NEXT: type ~/NaiadEngine/bin/naiad status after 09:00 Buenos Aires; stage 1 can first be judged on 2027-01-10 with stage1 --fresh; ENGINE-3 not started.
+METRICS: operator actions 1 (Sync) · files re-ingested 2 (the build document, this ledger).
+=== END STATUS ===
