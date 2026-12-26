@@ -2500,3 +2500,18 @@ PENDING: no tick on a real close seen yet; no notification raised under the time
 NEXT: type ~/NaiadEngine/bin/naiad status after 09:00 Buenos Aires; stage 1 can first be judged on 2027-01-10 with stage1 --fresh; ENGINE-3 not started.
 METRICS: operator actions 1 (Sync) · files re-ingested 2 (the build document, this ledger).
 === END STATUS ===
+
+=== STATUS_APOLLO — 2026-12-26 — ENGINE-3 · THE ORDER DESK, AGAINST A PRETEND EXCHANGE ===
+NOW: the paper engine also rehearses an order desk on a pretend exchange with 1,000 play dollars, keeps a paper stop line and a daily second copy; nothing is live, no key exists.
+LAST EVENT: ENGINE-3 built aside, promoted to ~/NaiadEngine at 2635bf0 (from bc3250f); exchange/reports/BUILD_2026-12-26_ENGINE3.md.
+FACTS (max 6):
+  [CONFIRMED] fixtures 19 of 19 GREEN in one pass on committed code afdef92; 452 legs, 116 of them red legs that failed as they must.
+  [CONFIRMED] two blind audits: 51 of 55 rows within tolerance; the 4 DIFFERS rows are one reading (which coins count on the twenty most violent days).
+  [CONFIRMED] three blind checkers proved 40 findings, 5 of them serious; 28 fixed, 7 partly, 5 not, each named in section 13.
+  [CONFIRMED] promotion by fast-forward at 16:25:31Z; verify ALL INTACT; 39 earlier record files kept their sha256; restore point fa280e38….
+  [CONFIRMED] rehearsal and stop line opened 16:25:44Z; the timer's next three runs: backup ok, nothing due, nothing due; first set 2026-12-26_dff51d7.
+  [CONFIRMED] on the sealed tape the desk tracks the twin to 0.59 % a year (T-1) and the paper stop line costs 0.153 of Sharpe at its mildest fill.
+PENDING: the first desk tick on a real close (20:00Z); rulings on section 13's readings and the DIFFERS reading; the revert and the way back unrehearsed on the real folders; close acts TC10, TC11, X.
+NEXT: type ~/NaiadEngine/bin/naiad status after 17:00 Buenos Aires; stage 1 day 1 is 2026-12-27; ENGINE-4 reads the rule of the hand again before any key.
+METRICS: operator actions 1 (Sync) · files re-ingested 2 (the build document, this ledger).
+=== END STATUS ===
