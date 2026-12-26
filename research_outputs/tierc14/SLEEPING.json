@@ -1,0 +1,787 @@
+{
+ "census_sha256": "367c6a7aa69ab7ee6ad5401bf1f382c3580722da51104e08e08c4f8c43f5eb9a",
+ "classes": {
+  "COMMODITIES": {
+   "bars": 10289,
+   "break_events": 118,
+   "break_events_on_reopening_bars": 9,
+   "by_chance": 0.047619047619047616,
+   "by_market": {
+    "xyz:BRENTOIL": {
+     "bars": 1777,
+     "break_events": 21,
+     "break_events_on_reopening": 0,
+     "true_range_ratio": 0.40108391912468105,
+     "weekend_volume_share": 0.07333420143699577
+    },
+    "xyz:CL": {
+     "bars": 2120,
+     "break_events": 31,
+     "break_events_on_reopening": 2,
+     "true_range_ratio": 0.3969754159670642,
+     "weekend_volume_share": 0.07131561048872638
+    },
+    "xyz:GOLD": {
+     "bars": 2210,
+     "break_events": 20,
+     "break_events_on_reopening": 3,
+     "true_range_ratio": 0.2017668286904765,
+     "weekend_volume_share": 0.06165191686266064
+    },
+    "xyz:PLATINUM": {
+     "bars": 1993,
+     "break_events": 24,
+     "break_events_on_reopening": 1,
+     "true_range_ratio": 0.18605343834899063,
+     "weekend_volume_share": 0.020347770268102947
+    },
+    "xyz:SILVER": {
+     "bars": 2189,
+     "break_events": 22,
+     "break_events_on_reopening": 3,
+     "true_range_ratio": 0.1550041828359358,
+     "weekend_volume_share": 0.0271404912302867
+    }
+   },
+   "markets": 5,
+   "median_true_range_other_pct": 1.342243627192535,
+   "median_true_range_weekend_over_other": 0.23866895581733202,
+   "median_true_range_weekend_pct": 0.3203518849545106,
+   "sentence": "No: 8% of BREAK's 118 events fall on a reopening bar, against 4.8 % by chance.",
+   "share_of_break_events_on_reopening": 0.07627118644067797,
+   "weekend_bars": 2673,
+   "weekend_share_of_bars": 0.2597920108854116,
+   "weekend_share_of_volume": 0.05735547784170851
+  },
+  "CURRENCIES": {
+   "bars": 2203,
+   "break_events": 18,
+   "break_events_on_reopening_bars": 2,
+   "by_chance": 0.047619047619047616,
+   "by_market": {
+    "xyz:EUR": {
+     "bars": 2203,
+     "break_events": 18,
+     "break_events_on_reopening": 2,
+     "true_range_ratio": 0.4491382539777233,
+     "weekend_volume_share": 0.15553821598748435
+    }
+   },
+   "markets": 1,
+   "median_true_range_other_pct": 0.18227587844194332,
+   "median_true_range_weekend_over_other": 0.4491382539777233,
+   "median_true_range_weekend_pct": 0.08186706978567015,
+   "sentence": "Not mostly, but the reopening is over-represented: 11% of BREAK's 18 events against 4.8 % by chance.",
+   "share_of_break_events_on_reopening": 0.1111111111111111,
+   "weekend_bars": 572,
+   "weekend_share_of_bars": 0.259645937358148,
+   "weekend_share_of_volume": 0.15553821598748435
+  },
+  "INDICES-AND-FUNDS": {
+   "bars": 10572,
+   "break_events": 138,
+   "break_events_on_reopening_bars": 13,
+   "by_chance": 0.047619047619047616,
+   "by_market": {
+    "xyz:DRAM": {
+     "bars": 1411,
+     "break_events": 16,
+     "break_events_on_reopening": 3,
+     "true_range_ratio": 0.33554106653249144,
+     "weekend_volume_share": 0.039035265562080125
+    },
+    "xyz:EWY": {
+     "bars": 1790,
+     "break_events": 36,
+     "break_events_on_reopening": 5,
+     "true_range_ratio": 0.2993211198673201,
+     "weekend_volume_share": 0.06217359099733076
+    },
+    "xyz:KORU": {
+     "bars": 853,
+     "break_events": 6,
+     "break_events_on_reopening": 1,
+     "true_range_ratio": 0.2625588688876926,
+     "weekend_volume_share": 0.026602537788420724
+    },
+    "xyz:SMH": {
+     "bars": 1159,
+     "break_events": 10,
+     "break_events_on_reopening": 0,
+     "true_range_ratio": 0.3505568187393413,
+     "weekend_volume_share": 0.04986165291354699
+    },
+    "xyz:SOXL": {
+     "bars": 847,
+     "break_events": 7,
+     "break_events_on_reopening": 2,
+     "true_range_ratio": 0.2781217882740054,
+     "weekend_volume_share": 0.029249895582556796
+    },
+    "xyz:SOXS": {
+     "bars": 188,
+     "break_events": 0,
+     "break_events_on_reopening": 0,
+     "true_range_ratio": 0.30555415349120996,
+     "weekend_volume_share": 0.04580470941839178
+    },
+    "xyz:SP500": {
+     "bars": 1694,
+     "break_events": 25,
+     "break_events_on_reopening": 1,
+     "true_range_ratio": 0.49493113811387696,
+     "weekend_volume_share": 0.050020568911228296
+    },
+    "xyz:XYZ100": {
+     "bars": 2630,
+     "break_events": 38,
+     "break_events_on_reopening": 1,
+     "true_range_ratio": 0.34304562842158,
+     "weekend_volume_share": 0.059347909923674766
+    }
+   },
+   "markets": 8,
+   "median_true_range_other_pct": 1.2687662178857566,
+   "median_true_range_weekend_over_other": 0.3366656880178419,
+   "median_true_range_weekend_pct": 0.4271500516783034,
+   "sentence": "No: 9% of BREAK's 138 events fall on a reopening bar, against 4.8 % by chance.",
+   "share_of_break_events_on_reopening": 0.09420289855072464,
+   "weekend_bars": 2728,
+   "weekend_share_of_bars": 0.2580401059402194,
+   "weekend_share_of_volume": 0.052228109470997874
+  },
+  "OUTSIDE": {
+   "bars": 67932,
+   "break_events": 847,
+   "break_events_on_reopening_bars": 68,
+   "by_chance": 0.047619047619047616,
+   "by_market": {
+    "xyz:AAPL": {
+     "bars": 2396,
+     "break_events": 34,
+     "break_events_on_reopening": 0,
+     "true_range_ratio": 0.3854473249657865,
+     "weekend_volume_share": 0.04267792565371475
+    },
+    "xyz:AMZN": {
+     "bars": 2413,
+     "break_events": 35,
+     "break_events_on_reopening": 1,
+     "true_range_ratio": 0.3462058518200966,
+     "weekend_volume_share": 0.04571371511429252
+    },
+    "xyz:ANT": {
+     "bars": 362,
+     "break_events": 6,
+     "break_events_on_reopening": 0,
+     "true_range_ratio": 0.3954664561101575,
+     "weekend_volume_share": 0.044078322684251645
+    },
+    "xyz:BRENTOIL": {
+     "bars": 1777,
+     "break_events": 21,
+     "break_events_on_reopening": 0,
+     "true_range_ratio": 0.40108391912468105,
+     "weekend_volume_share": 0.07333420143699577
+    },
+    "xyz:CL": {
+     "bars": 2120,
+     "break_events": 31,
+     "break_events_on_reopening": 2,
+     "true_range_ratio": 0.3969754159670642,
+     "weekend_volume_share": 0.07131561048872638
+    },
+    "xyz:COIN": {
+     "bars": 2371,
+     "break_events": 16,
+     "break_events_on_reopening": 1,
+     "true_range_ratio": 0.37380071911156804,
+     "weekend_volume_share": 0.08139063854371525
+    },
+    "xyz:CRCL": {
+     "bars": 2252,
+     "break_events": 26,
+     "break_events_on_reopening": 1,
+     "true_range_ratio": 0.36843722219554326,
+     "weekend_volume_share": 0.05514665050655684
+    },
+    "xyz:CXMT": {
+     "bars": 983,
+     "break_events": 5,
+     "break_events_on_reopening": 2,
+     "true_range_ratio": 0.33467851159904655,
+     "weekend_volume_share": 0.04499549424918833
+    },
+    "xyz:DRAM": {
+     "bars": 1411,
+     "break_events": 16,
+     "break_events_on_reopening": 3,
+     "true_range_ratio": 0.33554106653249144,
+     "weekend_volume_share": 0.039035265562080125
+    },
+    "xyz:EUR": {
+     "bars": 2203,
+     "break_events": 18,
+     "break_events_on_reopening": 2,
+     "true_range_ratio": 0.4491382539777233,
+     "weekend_volume_share": 0.15553821598748435
+    },
+    "xyz:EWY": {
+     "bars": 1790,
+     "break_events": 36,
+     "break_events_on_reopening": 5,
+     "true_range_ratio": 0.2993211198673201,
+     "weekend_volume_share": 0.06217359099733076
+    },
+    "xyz:GIGADEV": {
+     "bars": 941,
+     "break_events": 0,
+     "break_events_on_reopening": 0,
+     "true_range_ratio": 0.4294168962586281,
+     "weekend_volume_share": 0.04868742634714848
+    },
+    "xyz:GOLD": {
+     "bars": 2210,
+     "break_events": 20,
+     "break_events_on_reopening": 3,
+     "true_range_ratio": 0.2017668286904765,
+     "weekend_volume_share": 0.06165191686266064
+    },
+    "xyz:GOOGL": {
+     "bars": 2413,
+     "break_events": 35,
+     "break_events_on_reopening": 2,
+     "true_range_ratio": 0.3369731986910015,
+     "weekend_volume_share": 0.05036508246332291
+    },
+    "xyz:HOOD": {
+     "bars": 2366,
+     "break_events": 39,
+     "break_events_on_reopening": 3,
+     "true_range_ratio": 0.28614119920351283,
+     "weekend_volume_share": 0.057126490088258396
+    },
+    "xyz:INTC": {
+     "bars": 2324,
+     "break_events": 34,
+     "break_events_on_reopening": 1,
+     "true_range_ratio": 0.28846117800254906,
+     "weekend_volume_share": 0.04120746418899144
+    },
+    "xyz:IREN": {
+     "bars": 776,
+     "break_events": 4,
+     "break_events_on_reopening": 2,
+     "true_range_ratio": 0.2927390247460917,
+     "weekend_volume_share": 0.04866828363272505
+    },
+    "xyz:KIOXIA": {
+     "bars": 1103,
+     "break_events": 9,
+     "break_events_on_reopening": 2,
+     "true_range_ratio": 0.3308667728568597,
+     "weekend_volume_share": 0.0289229132159487
+    },
+    "xyz:KORU": {
+     "bars": 853,
+     "break_events": 6,
+     "break_events_on_reopening": 1,
+     "true_range_ratio": 0.2625588688876926,
+     "weekend_volume_share": 0.026602537788420724
+    },
+    "xyz:META": {
+     "bars": 2402,
+     "break_events": 31,
+     "break_events_on_reopening": 1,
+     "true_range_ratio": 0.31287648792970113,
+     "weekend_volume_share": 0.031693993970974096
+    },
+    "xyz:MINIMAX": {
+     "bars": 1145,
+     "break_events": 9,
+     "break_events_on_reopening": 1,
+     "true_range_ratio": 0.3411775943915364,
+     "weekend_volume_share": 0.03759501415719278
+    },
+    "xyz:MSTR": {
+     "bars": 2330,
+     "break_events": 16,
+     "break_events_on_reopening": 2,
+     "true_range_ratio": 0.40711567102150154,
+     "weekend_volume_share": 0.08772218620880808
+    },
+    "xyz:MU": {
+     "bars": 2227,
+     "break_events": 48,
+     "break_events_on_reopening": 7,
+     "true_range_ratio": 0.31265576264762057,
+     "weekend_volume_share": 0.03741948984595114
+    },
+    "xyz:NBIS": {
+     "bars": 1196,
+     "break_events": 12,
+     "break_events_on_reopening": 2,
+     "true_range_ratio": 0.3077254714569148,
+     "weekend_volume_share": 0.03267736377380608
+    },
+    "xyz:NVDA": {
+     "bars": 2448,
+     "break_events": 44,
+     "break_events_on_reopening": 0,
+     "true_range_ratio": 0.30216899328396474,
+     "weekend_volume_share": 0.046286976679537774
+    },
+    "xyz:PLATINUM": {
+     "bars": 1993,
+     "break_events": 24,
+     "break_events_on_reopening": 1,
+     "true_range_ratio": 0.18605343834899063,
+     "weekend_volume_share": 0.020347770268102947
+    },
+    "xyz:SILVER": {
+     "bars": 2189,
+     "break_events": 22,
+     "break_events_on_reopening": 3,
+     "true_range_ratio": 0.1550041828359358,
+     "weekend_volume_share": 0.0271404912302867
+    },
+    "xyz:SKHX": {
+     "bars": 1854,
+     "break_events": 34,
+     "break_events_on_reopening": 2,
+     "true_range_ratio": 0.35280115773967546,
+     "weekend_volume_share": 0.02967303482301955
+    },
+    "xyz:SMH": {
+     "bars": 1159,
+     "break_events": 10,
+     "break_events_on_reopening": 0,
+     "true_range_ratio": 0.3505568187393413,
+     "weekend_volume_share": 0.04986165291354699
+    },
+    "xyz:SMSN": {
+     "bars": 1853,
+     "break_events": 27,
+     "break_events_on_reopening": 3,
+     "true_range_ratio": 0.3415377685073682,
+     "weekend_volume_share": 0.029178462610288416
+    },
+    "xyz:SNDK": {
+     "bars": 2084,
+     "break_events": 38,
+     "break_events_on_reopening": 6,
+     "true_range_ratio": 0.29192367008626896,
+     "weekend_volume_share": 0.029915051344534992
+    },
+    "xyz:SOXL": {
+     "bars": 847,
+     "break_events": 7,
+     "break_events_on_reopening": 2,
+     "true_range_ratio": 0.2781217882740054,
+     "weekend_volume_share": 0.029249895582556796
+    },
+    "xyz:SOXS": {
+     "bars": 188,
+     "break_events": 0,
+     "break_events_on_reopening": 0,
+     "true_range_ratio": 0.30555415349120996,
+     "weekend_volume_share": 0.04580470941839178
+    },
+    "xyz:SP500": {
+     "bars": 1694,
+     "break_events": 25,
+     "break_events_on_reopening": 1,
+     "true_range_ratio": 0.49493113811387696,
+     "weekend_volume_share": 0.050020568911228296
+    },
+    "xyz:SPCX": {
+     "bars": 1332,
+     "break_events": 15,
+     "break_events_on_reopening": 0,
+     "true_range_ratio": 0.31864566552254997,
+     "weekend_volume_share": 0.03162988185314527
+    },
+    "xyz:TSLA": {
+     "bars": 2444,
+     "break_events": 33,
+     "break_events_on_reopening": 1,
+     "true_range_ratio": 0.28706417221154285,
+     "weekend_volume_share": 0.04392242009051376
+    },
+    "xyz:UNITREE": {
+     "bars": 854,
+     "break_events": 11,
+     "break_events_on_reopening": 3,
+     "true_range_ratio": 0.3680148121872359,
+     "weekend_volume_share": 0.023601321198747728
+    },
+    "xyz:USAR": {
+     "bars": 1999,
+     "break_events": 12,
+     "break_events_on_reopening": 1,
+     "true_range_ratio": 0.3184957789716092,
+     "weekend_volume_share": 0.04513046902753428
+    },
+    "xyz:XYZ100": {
+     "bars": 2630,
+     "break_events": 38,
+     "break_events_on_reopening": 1,
+     "true_range_ratio": 0.34304562842158,
+     "weekend_volume_share": 0.059347909923674766
+    }
+   },
+   "markets": 39,
+   "median_true_range_other_pct": 1.502120640904801,
+   "median_true_range_weekend_over_other": 0.3120001970071387,
+   "median_true_range_weekend_pct": 0.46866193589078736,
+   "sentence": "No: 8% of BREAK's 847 events fall on a reopening bar, against 4.8 % by chance.",
+   "share_of_break_events_on_reopening": 0.08028335301062574,
+   "weekend_bars": 17622,
+   "weekend_share_of_bars": 0.2594064652888182,
+   "weekend_share_of_volume": 0.04826218470731961
+  },
+  "RATES": {
+   "markets": 0,
+   "sentence": "No eligible market in this class at the census."
+  },
+  "STOCKS": {
+   "bars": 44868,
+   "break_events": 573,
+   "break_events_on_reopening_bars": 44,
+   "by_chance": 0.047619047619047616,
+   "by_market": {
+    "xyz:AAPL": {
+     "bars": 2396,
+     "break_events": 34,
+     "break_events_on_reopening": 0,
+     "true_range_ratio": 0.3854473249657865,
+     "weekend_volume_share": 0.04267792565371475
+    },
+    "xyz:AMZN": {
+     "bars": 2413,
+     "break_events": 35,
+     "break_events_on_reopening": 1,
+     "true_range_ratio": 0.3462058518200966,
+     "weekend_volume_share": 0.04571371511429252
+    },
+    "xyz:ANT": {
+     "bars": 362,
+     "break_events": 6,
+     "break_events_on_reopening": 0,
+     "true_range_ratio": 0.3954664561101575,
+     "weekend_volume_share": 0.044078322684251645
+    },
+    "xyz:COIN": {
+     "bars": 2371,
+     "break_events": 16,
+     "break_events_on_reopening": 1,
+     "true_range_ratio": 0.37380071911156804,
+     "weekend_volume_share": 0.08139063854371525
+    },
+    "xyz:CRCL": {
+     "bars": 2252,
+     "break_events": 26,
+     "break_events_on_reopening": 1,
+     "true_range_ratio": 0.36843722219554326,
+     "weekend_volume_share": 0.05514665050655684
+    },
+    "xyz:CXMT": {
+     "bars": 983,
+     "break_events": 5,
+     "break_events_on_reopening": 2,
+     "true_range_ratio": 0.33467851159904655,
+     "weekend_volume_share": 0.04499549424918833
+    },
+    "xyz:GIGADEV": {
+     "bars": 941,
+     "break_events": 0,
+     "break_events_on_reopening": 0,
+     "true_range_ratio": 0.4294168962586281,
+     "weekend_volume_share": 0.04868742634714848
+    },
+    "xyz:GOOGL": {
+     "bars": 2413,
+     "break_events": 35,
+     "break_events_on_reopening": 2,
+     "true_range_ratio": 0.3369731986910015,
+     "weekend_volume_share": 0.05036508246332291
+    },
+    "xyz:HOOD": {
+     "bars": 2366,
+     "break_events": 39,
+     "break_events_on_reopening": 3,
+     "true_range_ratio": 0.28614119920351283,
+     "weekend_volume_share": 0.057126490088258396
+    },
+    "xyz:INTC": {
+     "bars": 2324,
+     "break_events": 34,
+     "break_events_on_reopening": 1,
+     "true_range_ratio": 0.28846117800254906,
+     "weekend_volume_share": 0.04120746418899144
+    },
+    "xyz:IREN": {
+     "bars": 776,
+     "break_events": 4,
+     "break_events_on_reopening": 2,
+     "true_range_ratio": 0.2927390247460917,
+     "weekend_volume_share": 0.04866828363272505
+    },
+    "xyz:KIOXIA": {
+     "bars": 1103,
+     "break_events": 9,
+     "break_events_on_reopening": 2,
+     "true_range_ratio": 0.3308667728568597,
+     "weekend_volume_share": 0.0289229132159487
+    },
+    "xyz:META": {
+     "bars": 2402,
+     "break_events": 31,
+     "break_events_on_reopening": 1,
+     "true_range_ratio": 0.31287648792970113,
+     "weekend_volume_share": 0.031693993970974096
+    },
+    "xyz:MINIMAX": {
+     "bars": 1145,
+     "break_events": 9,
+     "break_events_on_reopening": 1,
+     "true_range_ratio": 0.3411775943915364,
+     "weekend_volume_share": 0.03759501415719278
+    },
+    "xyz:MSTR": {
+     "bars": 2330,
+     "break_events": 16,
+     "break_events_on_reopening": 2,
+     "true_range_ratio": 0.40711567102150154,
+     "weekend_volume_share": 0.08772218620880808
+    },
+    "xyz:MU": {
+     "bars": 2227,
+     "break_events": 48,
+     "break_events_on_reopening": 7,
+     "true_range_ratio": 0.31265576264762057,
+     "weekend_volume_share": 0.03741948984595114
+    },
+    "xyz:NBIS": {
+     "bars": 1196,
+     "break_events": 12,
+     "break_events_on_reopening": 2,
+     "true_range_ratio": 0.3077254714569148,
+     "weekend_volume_share": 0.03267736377380608
+    },
+    "xyz:NVDA": {
+     "bars": 2448,
+     "break_events": 44,
+     "break_events_on_reopening": 0,
+     "true_range_ratio": 0.30216899328396474,
+     "weekend_volume_share": 0.046286976679537774
+    },
+    "xyz:SKHX": {
+     "bars": 1854,
+     "break_events": 34,
+     "break_events_on_reopening": 2,
+     "true_range_ratio": 0.35280115773967546,
+     "weekend_volume_share": 0.02967303482301955
+    },
+    "xyz:SMSN": {
+     "bars": 1853,
+     "break_events": 27,
+     "break_events_on_reopening": 3,
+     "true_range_ratio": 0.3415377685073682,
+     "weekend_volume_share": 0.029178462610288416
+    },
+    "xyz:SNDK": {
+     "bars": 2084,
+     "break_events": 38,
+     "break_events_on_reopening": 6,
+     "true_range_ratio": 0.29192367008626896,
+     "weekend_volume_share": 0.029915051344534992
+    },
+    "xyz:SPCX": {
+     "bars": 1332,
+     "break_events": 15,
+     "break_events_on_reopening": 0,
+     "true_range_ratio": 0.31864566552254997,
+     "weekend_volume_share": 0.03162988185314527
+    },
+    "xyz:TSLA": {
+     "bars": 2444,
+     "break_events": 33,
+     "break_events_on_reopening": 1,
+     "true_range_ratio": 0.28706417221154285,
+     "weekend_volume_share": 0.04392242009051376
+    },
+    "xyz:UNITREE": {
+     "bars": 854,
+     "break_events": 11,
+     "break_events_on_reopening": 3,
+     "true_range_ratio": 0.3680148121872359,
+     "weekend_volume_share": 0.023601321198747728
+    },
+    "xyz:USAR": {
+     "bars": 1999,
+     "break_events": 12,
+     "break_events_on_reopening": 1,
+     "true_range_ratio": 0.3184957789716092,
+     "weekend_volume_share": 0.04513046902753428
+    }
+   },
+   "markets": 25,
+   "median_true_range_other_pct": 1.6968516205123796,
+   "median_true_range_weekend_over_other": 0.3226180475701832,
+   "median_true_range_weekend_pct": 0.5474349568260053,
+   "sentence": "No: 8% of BREAK's 573 events fall on a reopening bar, against 4.8 % by chance.",
+   "share_of_break_events_on_reopening": 0.07678883071553229,
+   "weekend_bars": 11649,
+   "weekend_share_of_bars": 0.25962824284568065,
+   "weekend_share_of_volume": 0.03790351131615722
+  }
+ },
+ "contract": "exchange/queue/2026-12-25_TC14_APOLLO.md",
+ "control_crypto_replay_coins": {
+  "bars": 77455,
+  "break_events": 1098,
+  "break_events_on_reopening_bars": 95,
+  "by_chance": 0.047619047619047616,
+  "by_market": {
+   "BNB": {
+    "bars": 4999,
+    "break_events": 83,
+    "break_events_on_reopening": 6,
+    "true_range_ratio": 0.7377016629436525,
+    "weekend_volume_share": 0.18532468922277687
+   },
+   "BTC": {
+    "bars": 4999,
+    "break_events": 75,
+    "break_events_on_reopening": 12,
+    "true_range_ratio": 0.5292270197586402,
+    "weekend_volume_share": 0.14016136115625644
+   },
+   "DOGE": {
+    "bars": 4999,
+    "break_events": 58,
+    "break_events_on_reopening": 4,
+    "true_range_ratio": 0.7216820120038965,
+    "weekend_volume_share": 0.2013499072697088
+   },
+   "ENA": {
+    "bars": 4999,
+    "break_events": 76,
+    "break_events_on_reopening": 6,
+    "true_range_ratio": 0.782262958755941,
+    "weekend_volume_share": 0.1900390235790869
+   },
+   "ETH": {
+    "bars": 4999,
+    "break_events": 80,
+    "break_events_on_reopening": 12,
+    "true_range_ratio": 0.6024763201437656,
+    "weekend_volume_share": 0.1558372287383031
+   },
+   "HYPE": {
+    "bars": 4503,
+    "break_events": 77,
+    "break_events_on_reopening": 8,
+    "true_range_ratio": 0.759341944587549,
+    "weekend_volume_share": 0.1765149255367319
+   },
+   "LTC": {
+    "bars": 4999,
+    "break_events": 62,
+    "break_events_on_reopening": 7,
+    "true_range_ratio": 0.7582229170000294,
+    "weekend_volume_share": 0.19692316123774378
+   },
+   "MNT": {
+    "bars": 4999,
+    "break_events": 72,
+    "break_events_on_reopening": 4,
+    "true_range_ratio": 0.7830799353273015,
+    "weekend_volume_share": 0.2114635796059093
+   },
+   "NEAR": {
+    "bars": 4999,
+    "break_events": 69,
+    "break_events_on_reopening": 5,
+    "true_range_ratio": 0.7322459347931531,
+    "weekend_volume_share": 0.19531765799869127
+   },
+   "PUMP": {
+    "bars": 3203,
+    "break_events": 44,
+    "break_events_on_reopening": 7,
+    "true_range_ratio": 0.801194882809765,
+    "weekend_volume_share": 0.21313839812569807
+   },
+   "SOL": {
+    "bars": 4999,
+    "break_events": 75,
+    "break_events_on_reopening": 8,
+    "true_range_ratio": 0.6982003852371731,
+    "weekend_volume_share": 0.16977744941243192
+   },
+   "SUI": {
+    "bars": 4999,
+    "break_events": 69,
+    "break_events_on_reopening": 6,
+    "true_range_ratio": 0.7462134091472149,
+    "weekend_volume_share": 0.1840988426543067
+   },
+   "UNI": {
+    "bars": 4999,
+    "break_events": 66,
+    "break_events_on_reopening": 2,
+    "true_range_ratio": 0.7483989682578127,
+    "weekend_volume_share": 0.16836184211213356
+   },
+   "XMR": {
+    "bars": 2067,
+    "break_events": 28,
+    "break_events_on_reopening": 1,
+    "true_range_ratio": 0.839612176656535,
+    "weekend_volume_share": 0.23555070643506715
+   },
+   "ZEC": {
+    "bars": 2696,
+    "break_events": 50,
+    "break_events_on_reopening": 3,
+    "true_range_ratio": 0.7772182930080079,
+    "weekend_volume_share": 0.19839329519123927
+   },
+   "kBONK": {
+    "bars": 4998,
+    "break_events": 51,
+    "break_events_on_reopening": 1,
+    "true_range_ratio": 0.7591741962511158,
+    "weekend_volume_share": 0.2021680954740546
+   },
+   "kPEPE": {
+    "bars": 4999,
+    "break_events": 63,
+    "break_events_on_reopening": 3,
+    "true_range_ratio": 0.748255396584251,
+    "weekend_volume_share": 0.18256873090196893
+   }
+  },
+  "markets": 17,
+  "median_true_range_other_pct": 2.4366944432197277,
+  "median_true_range_weekend_over_other": 0.7367818502057678,
+  "median_true_range_weekend_pct": 1.7953122402615442,
+  "sentence": "No: 9% of BREAK's 1098 events fall on a reopening bar, against 4.8 % by chance.",
+  "share_of_break_events_on_reopening": 0.08652094717668488,
+  "weekend_bars": 20273,
+  "weekend_share_of_bars": 0.26173907430120713,
+  "weekend_share_of_volume": 0.153767978945217
+ },
+ "definitions": {
+  "break_events": "every event the frozen rule makes on the tape (the rule itself needs 180 prior bars); no P&L is computed",
+  "reopening": "the bars opening Sunday 20:00Z and Monday 00:00Z",
+  "true_range": "true range as a share of the previous close, pooled over markets",
+  "volume": "notional: contracts x close",
+  "weekend": "bars opening Saturday 00:00Z through Sunday 16:00Z"
+ },
+ "dropped_for_missing_bars": [],
+ "part": "D",
+ "pin": "2026-12-25T20:00:00Z"
+}

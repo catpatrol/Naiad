@@ -1,0 +1,7 @@
+{
+ "local_clock_at_pin_request": "2026-12-25T23:57:50Z",
+ "meaning": "the last bar read opens 4 hours before the pin and closed at it; taken as the open time of the venue's newest BTC 4h candle",
+ "pin": "2026-12-25T20:00:00Z",
+ "pin_ms": 1798228800000,
+ "snapshot": "hl_20261225"
+}

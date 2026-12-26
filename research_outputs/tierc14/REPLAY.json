@@ -1,0 +1,679 @@
+{
+ "cause": [
+  "BREAK: Hyperliquid's Sharpe is -0.157 against Binance's and the interval excludes zero. Of that gap -0.093 is there before funding (90 % -0.212 to +0.015) — prices and events — and -0.065 is funding: the stream paid +0.43 bps a day on Hyperliquid against +0.17 on Binance"
+ ],
+ "census_sha256": "367c6a7aa69ab7ee6ad5401bf1f382c3580722da51104e08e08c4f8c43f5eb9a",
+ "coins": {
+  "BNB": {
+   "binance_first_bar": "2020-02-10T08:00:00Z",
+   "binance_symbol": "BNBUSDT",
+   "break_bars_compared": 2150,
+   "break_events_only_binance": 0,
+   "break_events_only_hyperliquid": 1,
+   "break_events_same_bar": 31,
+   "common_bars": 4995,
+   "corr_4h_returns_all_common_bars": 0.9993208765490733,
+   "corr_4h_returns_window": 0.999413464365692,
+   "funding_bps_per_day_binance": 0.7839647441860463,
+   "funding_bps_per_day_difference_hl_minus_binance": 0.8773649944186049,
+   "funding_bps_per_day_hyperliquid": 1.6613297386046513,
+   "hyperliquid_bars": 4996,
+   "hyperliquid_bars_filled_flat": 0,
+   "hyperliquid_bars_served_before_first_trade": 0,
+   "hyperliquid_first_bar": "2024-09-13T16:00:00Z",
+   "trend_bars_compared": 2150,
+   "trend_sign_agreement": 0.9967441860465116
+  },
+  "BTC": {
+   "binance_first_bar": "2019-09-08T16:00:00Z",
+   "binance_symbol": "BTCUSDT",
+   "break_bars_compared": 2150,
+   "break_events_only_binance": 0,
+   "break_events_only_hyperliquid": 2,
+   "break_events_same_bar": 28,
+   "common_bars": 4995,
+   "corr_4h_returns_all_common_bars": 0.9996513680895346,
+   "corr_4h_returns_window": 0.9998233967181931,
+   "funding_bps_per_day_binance": 0.9401201860465115,
+   "funding_bps_per_day_difference_hl_minus_binance": 0.6255824037209304,
+   "funding_bps_per_day_hyperliquid": 1.5657025897674421,
+   "hyperliquid_bars": 4996,
+   "hyperliquid_bars_filled_flat": 0,
+   "hyperliquid_bars_served_before_first_trade": 0,
+   "hyperliquid_first_bar": "2024-09-13T16:00:00Z",
+   "trend_bars_compared": 2150,
+   "trend_sign_agreement": 0.9962790697674418
+  },
+  "DOGE": {
+   "binance_first_bar": "2020-07-10T08:00:00Z",
+   "binance_symbol": "DOGEUSDT",
+   "break_bars_compared": 2150,
+   "break_events_only_binance": 0,
+   "break_events_only_hyperliquid": 3,
+   "break_events_same_bar": 17,
+   "common_bars": 4995,
+   "corr_4h_returns_all_common_bars": 0.9996539385467706,
+   "corr_4h_returns_window": 0.9995637819673838,
+   "funding_bps_per_day_binance": 0.9139163720930232,
+   "funding_bps_per_day_difference_hl_minus_binance": 0.586709829767442,
+   "funding_bps_per_day_hyperliquid": 1.5006262018604652,
+   "hyperliquid_bars": 4996,
+   "hyperliquid_bars_filled_flat": 0,
+   "hyperliquid_bars_served_before_first_trade": 0,
+   "hyperliquid_first_bar": "2024-09-13T16:00:00Z",
+   "trend_bars_compared": 2150,
+   "trend_sign_agreement": 0.9893023255813953
+  },
+  "ENA": {
+   "binance_first_bar": "2024-04-02T12:00:00Z",
+   "binance_symbol": "ENAUSDT",
+   "break_bars_compared": 2150,
+   "break_events_only_binance": 1,
+   "break_events_only_hyperliquid": 2,
+   "break_events_same_bar": 35,
+   "common_bars": 4995,
+   "corr_4h_returns_all_common_bars": 0.9994747312254628,
+   "corr_4h_returns_window": 0.9995217953029294,
+   "funding_bps_per_day_binance": 0.9201990697674421,
+   "funding_bps_per_day_difference_hl_minus_binance": 1.0942025888372093,
+   "funding_bps_per_day_hyperliquid": 2.014401658604651,
+   "hyperliquid_bars": 4996,
+   "hyperliquid_bars_filled_flat": 0,
+   "hyperliquid_bars_served_before_first_trade": 0,
+   "hyperliquid_first_bar": "2024-09-13T16:00:00Z",
+   "trend_bars_compared": 2150,
+   "trend_sign_agreement": 0.9972093023255814
+  },
+  "ETH": {
+   "binance_first_bar": "2019-11-27T04:00:00Z",
+   "binance_symbol": "ETHUSDT",
+   "break_bars_compared": 2150,
+   "break_events_only_binance": 0,
+   "break_events_only_hyperliquid": 0,
+   "break_events_same_bar": 32,
+   "common_bars": 4995,
+   "corr_4h_returns_all_common_bars": 0.9997882318695037,
+   "corr_4h_returns_window": 0.9998537329113347,
+   "funding_bps_per_day_binance": 0.6342410232558139,
+   "funding_bps_per_day_difference_hl_minus_binance": 0.9707533841860467,
+   "funding_bps_per_day_hyperliquid": 1.604994407441861,
+   "hyperliquid_bars": 4996,
+   "hyperliquid_bars_filled_flat": 0,
+   "hyperliquid_bars_served_before_first_trade": 0,
+   "hyperliquid_first_bar": "2024-09-13T16:00:00Z",
+   "trend_bars_compared": 2150,
+   "trend_sign_agreement": 0.998139534883721
+  },
+  "HYPE": {
+   "binance_first_bar": "2025-05-30T08:00:00Z",
+   "binance_symbol": "HYPEUSDT",
+   "break_bars_compared": 2150,
+   "break_events_only_binance": 2,
+   "break_events_only_hyperliquid": 1,
+   "break_events_same_bar": 41,
+   "common_bars": 3443,
+   "corr_4h_returns_all_common_bars": 0.999746238782272,
+   "corr_4h_returns_window": 0.999803211686568,
+   "funding_bps_per_day_binance": 1.4348427906976746,
+   "funding_bps_per_day_difference_hl_minus_binance": 1.1320630353488372,
+   "funding_bps_per_day_hyperliquid": 2.5669058260465123,
+   "hyperliquid_bars": 4500,
+   "hyperliquid_bars_filled_flat": 0,
+   "hyperliquid_bars_served_before_first_trade": 0,
+   "hyperliquid_first_bar": "2024-12-05T08:00:00Z",
+   "trend_bars_compared": 2144,
+   "trend_sign_agreement": 0.9953358208955224
+  },
+  "LTC": {
+   "binance_first_bar": "2020-01-09T08:00:00Z",
+   "binance_symbol": "LTCUSDT",
+   "break_bars_compared": 2150,
+   "break_events_only_binance": 0,
+   "break_events_only_hyperliquid": 2,
+   "break_events_same_bar": 21,
+   "common_bars": 4995,
+   "corr_4h_returns_all_common_bars": 0.9992072909808157,
+   "corr_4h_returns_window": 0.9991115605333806,
+   "funding_bps_per_day_binance": 0.8731487441860466,
+   "funding_bps_per_day_difference_hl_minus_binance": 0.8397954446511627,
+   "funding_bps_per_day_hyperliquid": 1.7129441888372094,
+   "hyperliquid_bars": 4996,
+   "hyperliquid_bars_filled_flat": 0,
+   "hyperliquid_bars_served_before_first_trade": 0,
+   "hyperliquid_first_bar": "2024-09-13T16:00:00Z",
+   "trend_bars_compared": 2150,
+   "trend_sign_agreement": 0.9948837209302326
+  },
+  "MNT": {
+   "binance_first_bar": "2023-10-02T04:00:00Z",
+   "binance_symbol": "MNTUSDT_BYBIT",
+   "break_bars_compared": 2150,
+   "break_events_only_binance": 1,
+   "break_events_only_hyperliquid": 3,
+   "break_events_same_bar": 27,
+   "common_bars": 4995,
+   "corr_4h_returns_all_common_bars": 0.9974765481241183,
+   "corr_4h_returns_window": 0.9978837316088618,
+   "funding_bps_per_day_binance": 0.4551064186046513,
+   "funding_bps_per_day_difference_hl_minus_binance": 1.36860164372093,
+   "funding_bps_per_day_hyperliquid": 1.8237080623255815,
+   "hyperliquid_bars": 4996,
+   "hyperliquid_bars_filled_flat": 0,
+   "hyperliquid_bars_served_before_first_trade": 0,
+   "hyperliquid_first_bar": "2024-09-13T16:00:00Z",
+   "trend_bars_compared": 2150,
+   "trend_sign_agreement": 0.9930232558139535
+  },
+  "NEAR": {
+   "binance_first_bar": "2020-10-15T08:00:00Z",
+   "binance_symbol": "NEARUSDT",
+   "break_bars_compared": 2150,
+   "break_events_only_binance": 0,
+   "break_events_only_hyperliquid": 3,
+   "break_events_same_bar": 40,
+   "common_bars": 4995,
+   "corr_4h_returns_all_common_bars": 0.9984596985959038,
+   "corr_4h_returns_window": 0.999404098758507,
+   "funding_bps_per_day_binance": 1.201049023255814,
+   "funding_bps_per_day_difference_hl_minus_binance": 1.7449165758139538,
+   "funding_bps_per_day_hyperliquid": 2.9459655990697677,
+   "hyperliquid_bars": 4996,
+   "hyperliquid_bars_filled_flat": 0,
+   "hyperliquid_bars_served_before_first_trade": 0,
+   "hyperliquid_first_bar": "2024-09-13T16:00:00Z",
+   "trend_bars_compared": 2150,
+   "trend_sign_agreement": 0.9953488372093023
+  },
+  "PUMP": {
+   "binance_first_bar": "2025-07-10T04:00:00Z",
+   "binance_symbol": "PUMPUSDT",
+   "break_bars_compared": 2150,
+   "break_events_only_binance": 2,
+   "break_events_only_hyperliquid": 2,
+   "break_events_same_bar": 29,
+   "common_bars": 3198,
+   "corr_4h_returns_all_common_bars": 0.9988592956354819,
+   "corr_4h_returns_window": 0.9994230470170754,
+   "funding_bps_per_day_binance": 1.452954697674419,
+   "funding_bps_per_day_difference_hl_minus_binance": 1.1783311869767443,
+   "funding_bps_per_day_hyperliquid": 2.631285884651163,
+   "hyperliquid_bars": 3200,
+   "hyperliquid_bars_filled_flat": 0,
+   "hyperliquid_bars_served_before_first_trade": 0,
+   "hyperliquid_first_bar": "2025-07-10T00:00:00Z",
+   "trend_bars_compared": 1899,
+   "trend_sign_agreement": 0.9931542917324908
+  },
+  "SOL": {
+   "binance_first_bar": "2020-09-14T04:00:00Z",
+   "binance_symbol": "SOLUSDT",
+   "break_bars_compared": 2150,
+   "break_events_only_binance": 0,
+   "break_events_only_hyperliquid": 1,
+   "break_events_same_bar": 26,
+   "common_bars": 4995,
+   "corr_4h_returns_all_common_bars": 0.9997363872021987,
+   "corr_4h_returns_window": 0.9997790913493917,
+   "funding_bps_per_day_binance": 0.0009404651162791002,
+   "funding_bps_per_day_difference_hl_minus_binance": 0.2951387358139536,
+   "funding_bps_per_day_hyperliquid": 0.2960792009302327,
+   "hyperliquid_bars": 4996,
+   "hyperliquid_bars_filled_flat": 0,
+   "hyperliquid_bars_served_before_first_trade": 0,
+   "hyperliquid_first_bar": "2024-09-13T16:00:00Z",
+   "trend_bars_compared": 2150,
+   "trend_sign_agreement": 0.9958139534883721
+  },
+  "SUI": {
+   "binance_first_bar": "2023-05-03T16:00:00Z",
+   "binance_symbol": "SUIUSDT",
+   "break_bars_compared": 2150,
+   "break_events_only_binance": 3,
+   "break_events_only_hyperliquid": 0,
+   "break_events_same_bar": 28,
+   "common_bars": 4995,
+   "corr_4h_returns_all_common_bars": 0.9996460759025387,
+   "corr_4h_returns_window": 0.9995304194656693,
+   "funding_bps_per_day_binance": 0.7020485581395349,
+   "funding_bps_per_day_difference_hl_minus_binance": 0.5036108706976744,
+   "funding_bps_per_day_hyperliquid": 1.2056594288372093,
+   "hyperliquid_bars": 4996,
+   "hyperliquid_bars_filled_flat": 0,
+   "hyperliquid_bars_served_before_first_trade": 0,
+   "hyperliquid_first_bar": "2024-09-13T16:00:00Z",
+   "trend_bars_compared": 2150,
+   "trend_sign_agreement": 0.998139534883721
+  },
+  "UNI": {
+   "binance_first_bar": "2020-09-18T04:00:00Z",
+   "binance_symbol": "UNIUSDT",
+   "break_bars_compared": 2150,
+   "break_events_only_binance": 0,
+   "break_events_only_hyperliquid": 1,
+   "break_events_same_bar": 31,
+   "common_bars": 4995,
+   "corr_4h_returns_all_common_bars": 0.9993665726569089,
+   "corr_4h_returns_window": 0.9994636733616175,
+   "funding_bps_per_day_binance": 1.222626976744186,
+   "funding_bps_per_day_difference_hl_minus_binance": 1.0381919888372102,
+   "funding_bps_per_day_hyperliquid": 2.260818965581396,
+   "hyperliquid_bars": 4996,
+   "hyperliquid_bars_filled_flat": 0,
+   "hyperliquid_bars_served_before_first_trade": 0,
+   "hyperliquid_first_bar": "2024-09-13T16:00:00Z",
+   "trend_bars_compared": 2150,
+   "trend_sign_agreement": 0.9967441860465116
+  },
+  "XMR": {
+   "binance_first_bar": "2020-02-03T08:00:00Z",
+   "binance_symbol": "XMRUSDT",
+   "break_bars_compared": 1464,
+   "break_events_only_binance": 1,
+   "break_events_only_hyperliquid": 3,
+   "break_events_same_bar": 19,
+   "common_bars": 2063,
+   "corr_4h_returns_all_common_bars": 0.9986115384470546,
+   "corr_4h_returns_window": 0.9986115384470546,
+   "funding_bps_per_day_binance": 4.873769186046511,
+   "funding_bps_per_day_difference_hl_minus_binance": 2.517765703488372,
+   "funding_bps_per_day_hyperliquid": 7.391534889534884,
+   "hyperliquid_bars": 2064,
+   "hyperliquid_bars_filled_flat": 0,
+   "hyperliquid_bars_served_before_first_trade": 999,
+   "hyperliquid_first_bar": "2026-01-15T08:00:00Z",
+   "trend_bars_compared": 764,
+   "trend_sign_agreement": 1.0
+  },
+  "ZEC": {
+   "binance_first_bar": "2020-02-05T08:00:00Z",
+   "binance_symbol": "ZECUSDT",
+   "break_bars_compared": 2093,
+   "break_events_only_binance": 0,
+   "break_events_only_hyperliquid": 3,
+   "break_events_same_bar": 41,
+   "common_bars": 2692,
+   "corr_4h_returns_all_common_bars": 0.9998029907125888,
+   "corr_4h_returns_window": 0.9998111920331888,
+   "funding_bps_per_day_binance": -0.17067851162790698,
+   "funding_bps_per_day_difference_hl_minus_binance": 2.021492455813954,
+   "funding_bps_per_day_hyperliquid": 1.8508139441860467,
+   "hyperliquid_bars": 2693,
+   "hyperliquid_bars_filled_flat": 0,
+   "hyperliquid_bars_served_before_first_trade": 999,
+   "hyperliquid_first_bar": "2025-10-02T12:00:00Z",
+   "trend_bars_compared": 1393,
+   "trend_sign_agreement": 0.9956927494615937
+  },
+  "kBONK": {
+   "binance_first_bar": "2023-11-22T12:00:00Z",
+   "binance_symbol": "1000BONKUSDT",
+   "break_bars_compared": 2150,
+   "break_events_only_binance": 0,
+   "break_events_only_hyperliquid": 1,
+   "break_events_same_bar": 24,
+   "common_bars": 4994,
+   "corr_4h_returns_all_common_bars": 0.9991825735101643,
+   "corr_4h_returns_window": 0.9989253675939364,
+   "funding_bps_per_day_binance": -2.1681993488372093,
+   "funding_bps_per_day_difference_hl_minus_binance": 2.135754223255814,
+   "funding_bps_per_day_hyperliquid": -0.03244512558139519,
+   "hyperliquid_bars": 4995,
+   "hyperliquid_bars_filled_flat": 0,
+   "hyperliquid_bars_served_before_first_trade": 0,
+   "hyperliquid_first_bar": "2024-09-13T20:00:00Z",
+   "trend_bars_compared": 2150,
+   "trend_sign_agreement": 0.9976744186046511
+  },
+  "kPEPE": {
+   "binance_first_bar": "2023-05-05T16:00:00Z",
+   "binance_symbol": "1000PEPEUSDT",
+   "break_bars_compared": 2150,
+   "break_events_only_binance": 0,
+   "break_events_only_hyperliquid": 0,
+   "break_events_same_bar": 38,
+   "common_bars": 4995,
+   "corr_4h_returns_all_common_bars": 0.9995466825293049,
+   "corr_4h_returns_window": 0.999443939277909,
+   "funding_bps_per_day_binance": -0.9072030697674417,
+   "funding_bps_per_day_difference_hl_minus_binance": 1.8472548837209304,
+   "funding_bps_per_day_hyperliquid": 0.9400518139534885,
+   "hyperliquid_bars": 4996,
+   "hyperliquid_bars_filled_flat": 0,
+   "hyperliquid_bars_served_before_first_trade": 0,
+   "hyperliquid_first_bar": "2024-09-13T16:00:00Z",
+   "trend_bars_compared": 2150,
+   "trend_sign_agreement": 0.9986046511627907
+  }
+ },
+ "contract": "exchange/queue/2026-12-25_TC14_APOLLO.md",
+ "dropped_for_missing_bars": [],
+ "not_listed_on_the_first_board": [],
+ "panel": [
+  "BNB",
+  "BTC",
+  "DOGE",
+  "ENA",
+  "ETH",
+  "HYPE",
+  "LTC",
+  "MNT",
+  "NEAR",
+  "PUMP",
+  "SOL",
+  "SUI",
+  "UNI",
+  "XMR",
+  "ZEC",
+  "kBONK",
+  "kPEPE"
+ ],
+ "part": "C",
+ "pins": {
+  "binance": "2026-12-25T08:00:00Z",
+  "hyperliquid": "2026-12-25T20:00:00Z",
+  "used": "2026-12-25T08:00:00Z"
+ },
+ "readings": {
+  "common_coin_bars": "a coin-bar is scored on both venues or on neither: past warm-up on each venue's own tape, inside the window",
+  "funding_before_2025_12": "Hyperliquid funding was fetched from 2025-12-01 (or the 500th bar, or the market's first print); a tape begins at its first traded bar, so no scored bar lies before its funding",
+  "hyperliquid_history": "the venue serves only its most recent 5,000 4h bars; a coin's bar count there starts at the first bar served",
+  "map_check": "correlation of 4h returns on all common bars; below 0.9 the pair is dropped",
+  "mnt": "the Bybit tape stands in for Binance on MNT, as in TC13",
+  "no_trade_bars": "a bar the venue serves with zero trades is a missing bar; bars served before a market's first trade are not part of its tape"
+ },
+ "rules": {
+  "bootstrap": "stationary block bootstrap over UTC days, mean block 30 days, 1000 draws, seed 20261225; 90 % = the 5th and 95th percentiles",
+  "cost": 0.0005,
+  "warmup": 600,
+  "warmup_trend": 1300
+ },
+ "streams": {
+  "ALWAYS LONG": {
+   "before_funding": {
+    "meaning": "the same streams after cost but before funding",
+    "sharpe_binance": -0.047916635190304334,
+    "sharpe_difference_ci90": [
+     -0.0017558046256416612,
+     0.013014407236364614
+    ],
+    "sharpe_difference_hl_minus_binance": 0.006580153232984762,
+    "sharpe_hyperliquid": -0.04133648195731957
+   },
+   "binance": {
+    "ci90": [
+     -1.9533252283534757,
+     2.0159742584040163
+    ],
+    "days": 359,
+    "mean_daily_bps": -1.0663203303005482,
+    "sd_daily": 0.020840307980797983,
+    "sharpe": -0.09775297622584146
+   },
+   "coin_bars_compared": 35807,
+   "corr_daily": 0.999957359943427,
+   "corr_daily_gross": 0.9999720138718277,
+   "days": 359,
+   "funding_paid_bps_per_day_binance": 0.5428593675762007,
+   "funding_paid_bps_per_day_hyperliquid": 1.3220687614526625,
+   "gross_sharpe_binance": -0.035481987871992825,
+   "gross_sharpe_hyperliquid": -0.028956710148031046,
+   "hyperliquid": {
+    "ci90": [
+     -1.986676099404748,
+     1.9234997775828317
+    ],
+    "days": 359,
+    "mean_daily_bps": -1.7740683762470733,
+    "sd_daily": 0.020851432620848723,
+    "sharpe": -0.16254772204052736
+   },
+   "sharpe_difference_ci90": [
+    -0.0953549338414106,
+    -0.03680768168792644
+   ],
+   "sharpe_difference_hl_minus_binance": -0.0647947458146859,
+   "turnover_per_day_binance": 0.027164834272574642,
+   "turnover_per_day_hyperliquid": 0.02707083975612438
+  },
+  "BREAK": {
+   "before_funding": {
+    "meaning": "the same streams after cost but before funding",
+    "sharpe_binance": 1.6488017828979142,
+    "sharpe_difference_ci90": [
+     -0.21202737785611517,
+     0.015052829404594518
+    ],
+    "sharpe_difference_hl_minus_binance": -0.09269977667539986,
+    "sharpe_hyperliquid": 1.5561020062225144
+   },
+   "binance": {
+    "ci90": [
+     -0.6378662093665891,
+     3.261826091806195
+    ],
+    "days": 359,
+    "mean_daily_bps": 5.801257167448244,
+    "sd_daily": 0.006899045469653649,
+    "sharpe": 1.6064956094322853
+   },
+   "coin_bars_compared": 35807,
+   "corr_daily": 0.9970024785251614,
+   "corr_daily_gross": 0.9971984625896181,
+   "days": 359,
+   "funding_paid_bps_per_day_binance": 0.1688058109582168,
+   "funding_paid_bps_per_day_hyperliquid": 0.42647054712344884,
+   "gross_sharpe_binance": 1.7349812240715383,
+   "gross_sharpe_hyperliquid": 1.6442716945625606,
+   "hyperliquid": {
+    "ci90": [
+     -0.7855229523783389,
+     3.1568073724993075
+    ],
+    "days": 359,
+    "mean_daily_bps": 5.303944883268387,
+    "sd_daily": 0.006992905577604979,
+    "sharpe": 1.4490646783307701
+   },
+   "sharpe_difference_ci90": [
+    -0.2861329256770992,
+    -0.04177138610323714
+   ],
+   "sharpe_difference_hl_minus_binance": -0.15743093110151518,
+   "turnover_per_day_binance": 0.06420414169647265,
+   "turnover_per_day_hyperliquid": 0.066576492435696
+  },
+  "CARRY-FULL": {
+   "before_funding": {
+    "meaning": "the same streams after cost but before funding",
+    "sharpe_binance": -1.0767366527513929,
+    "sharpe_difference_ci90": [
+     -1.9337379376618495,
+     1.0713931154000476
+    ],
+    "sharpe_difference_hl_minus_binance": -0.52736559512497,
+    "sharpe_hyperliquid": -1.604102247876363
+   },
+   "binance": {
+    "ci90": [
+     -2.261696464945971,
+     0.36424520637971486
+    ],
+    "days": 359,
+    "mean_daily_bps": -1.0309372915961885,
+    "sd_daily": 0.002489680961339132,
+    "sharpe": -0.7911065556763958
+   },
+   "coin_bars_compared": 35807,
+   "corr_daily": 0.4739447648345034,
+   "corr_daily_gross": 0.47599831244874835,
+   "days": 359,
+   "funding_paid_bps_per_day_binance": -0.3750508786979591,
+   "funding_paid_bps_per_day_hyperliquid": -0.5093006521938307,
+   "gross_sharpe_binance": -0.4454080558220182,
+   "gross_sharpe_hyperliquid": -1.1120137433041006,
+   "hyperliquid": {
+    "ci90": [
+     -2.3810515523727416,
+     -0.11246048781794209
+    ],
+    "days": 359,
+    "mean_daily_bps": -1.7792531981065665,
+    "sd_daily": 0.002724074025138202,
+    "sharpe": -1.2478583293572896
+   },
+   "sharpe_difference_ci90": [
+    -1.8221724797714016,
+    1.1009589450300246
+   ],
+   "sharpe_difference_hl_minus_binance": -0.4567517736808938,
+   "turnover_per_day_binance": 0.16488313229800877,
+   "turnover_per_day_hyperliquid": 0.1403781645054855
+  },
+  "NULL": {
+   "before_funding": {
+    "meaning": "the same streams after cost but before funding",
+    "sharpe_binance": 0.6353617630751626,
+    "sharpe_difference_ci90": [
+     0.015165338039418856,
+     0.11297196958269214
+    ],
+    "sharpe_difference_hl_minus_binance": 0.05175992359179782,
+    "sharpe_hyperliquid": 0.6871216866669604
+   },
+   "binance": {
+    "ci90": [
+     -1.739854910977722,
+     2.4508555893350645
+    ],
+    "days": 359,
+    "mean_daily_bps": 3.3202159833844496,
+    "sd_daily": 0.01118653726524505,
+    "sharpe": 0.567044437364225
+   },
+   "coin_bars_compared": 35807,
+   "corr_daily": 0.9994963481613864,
+   "corr_daily_gross": 0.9995521528034037,
+   "days": 359,
+   "funding_paid_bps_per_day_binance": 0.40808676977093916,
+   "funding_paid_bps_per_day_hyperliquid": 0.9114080962392028,
+   "gross_sharpe_binance": 0.7530220683092572,
+   "gross_sharpe_hyperliquid": 0.8033339785523511,
+   "hyperliquid": {
+    "ci90": [
+     -1.7147077995045434,
+     2.402379957309346
+    ],
+    "days": 359,
+    "mean_daily_bps": 3.142642784235097,
+    "sd_daily": 0.011231219175002086,
+    "sharpe": 0.5345822671114498
+   },
+   "sharpe_difference_ci90": [
+    -0.07664015421010005,
+    0.041078118366818586
+   ],
+   "sharpe_difference_hl_minus_binance": -0.0324621702527752,
+   "turnover_per_day_binance": 0.13819588794114485,
+   "turnover_per_day_hyperliquid": 0.13729676195707544
+  },
+  "TREND BASE": {
+   "before_funding": {
+    "meaning": "the same streams after cost but before funding",
+    "sharpe_binance": 1.1261908673644023,
+    "sharpe_difference_ci90": [
+     -0.021821814798182092,
+     0.002498780120690271
+    ],
+    "sharpe_difference_hl_minus_binance": -0.009465825975484732,
+    "sharpe_hyperliquid": 1.1167250413889176
+   },
+   "binance": {
+    "ci90": [
+     -0.4559362264569428,
+     2.4055127927806064
+    ],
+    "days": 359,
+    "mean_daily_bps": 7.998962023863148,
+    "sd_daily": 0.013892107930082154,
+    "sharpe": 1.100048715855235
+   },
+   "coin_bars_compared": 34150,
+   "corr_daily": 0.9999282755638891,
+   "corr_daily_gross": 0.9999491765855593,
+   "days": 359,
+   "funding_paid_bps_per_day_binance": 0.2002984356838591,
+   "funding_paid_bps_per_day_hyperliquid": 0.3099355020193852,
+   "gross_sharpe_binance": 1.28408243692132,
+   "gross_sharpe_hyperliquid": 1.2744195172782002,
+   "hyperliquid": {
+    "ci90": [
+     -0.4624528959432591,
+     2.3677458555380113
+    ],
+    "days": 359,
+    "mean_daily_bps": 7.8277577335493875,
+    "sd_daily": 0.013896698523932821,
+    "sharpe": 1.0761484194157938
+   },
+   "sharpe_difference_ci90": [
+    -0.05833354960654298,
+    0.0036518864606530184
+   ],
+   "sharpe_difference_hl_minus_binance": -0.02390029643944125,
+   "turnover_per_day_binance": 0.22855598070039748,
+   "turnover_per_day_hyperliquid": 0.2284783463135201
+  }
+ },
+ "tests": {
+  "BREAK": {
+   "corr_at_least_0.95": true,
+   "paired_interval_includes_zero": false
+  },
+  "TREND BASE": {
+   "corr_at_least_0.95": true,
+   "paired_interval_includes_zero": true
+  }
+ },
+ "verdict": "DIFFERENT STORY",
+ "window": {
+  "from": "2026-01-01T00:00:00Z",
+  "to_pin": "2026-12-25T08:00:00Z"
+ },
+ "without_the_coins_listed_late_on_hyperliquid": {
+  "coins_left_out": [
+   "XMR",
+   "ZEC"
+  ],
+  "streams": {
+   "BREAK": {
+    "corr_daily": 0.9972184232165634,
+    "sharpe_difference_ci90": [
+     -0.21208556663869838,
+     0.027217840652919382
+    ],
+    "sharpe_difference_hl_minus_binance": -0.08762302037607217
+   },
+   "TREND BASE": {
+    "corr_daily": 0.9999311822230637,
+    "sharpe_difference_ci90": [
+     -0.05082886309737124,
+     0.008137991540154784
+    ],
+    "sharpe_difference_hl_minus_binance": -0.018058037447107766
+   }
+  },
+  "tests": {
+   "BREAK": {
+    "corr_at_least_0.95": true,
+    "paired_interval_includes_zero": true
+   },
+   "TREND BASE": {
+    "corr_at_least_0.95": true,
+    "paired_interval_includes_zero": true
+   }
+  },
+  "verdict": "SAME STORY",
+  "why": "the venue served candles for these coins from before their first trade there; their tapes begin at the first traded bar, so they pass warm-up late and weigh on the comparison unevenly"
+ },
+ "wrong_maps_dropped": []
+}

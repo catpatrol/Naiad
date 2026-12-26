@@ -1,0 +1,53 @@
+{
+ "tier": "TIER-C14",
+ "parts": [
+  {
+   "part": "0",
+   "status": "PASS \u2014 gate; contract filed sha 9138c9ec\u2026; HEAD 7e0bc3a",
+   "utc": "2026-12-25T23:50:25Z"
+  },
+  {
+   "part": "A",
+   "status": "DONE \u2014 CENSUS.json: 596 markets on 11 boards; eligible HOME 25, OUTSIDE 39",
+   "utc": "2026-12-25T23:57:57Z"
+  },
+  {
+   "part": "B",
+   "status": "DONE \u2014 hl_20261225 sealed; pin 2026-12-25T20:00Z; 66 markets",
+   "utc": "2026-12-26T00:44:39Z"
+  },
+  {
+   "part": "C",
+   "status": "DONE \u2014 REPLAY.json",
+   "utc": "2026-12-26T00:44:39Z"
+  },
+  {
+   "part": "D",
+   "status": "DONE \u2014 SLEEPING.json",
+   "utc": "2026-12-26T00:44:40Z"
+  },
+  {
+   "part": "E",
+   "status": "DONE \u2014 READING.json latched (one look)",
+   "utc": "2026-12-26T00:44:54Z"
+  },
+  {
+   "part": "F",
+   "status": "DONE \u2014 SPECS_BREADTH.json 29 streams; job forward_breadth registered (registry 8); first day 2026-12-26",
+   "utc": "2026-12-26T00:49:29Z"
+  },
+  {
+   "part": "G",
+   "status": "DONE \u2014 RULINGS_2026-12-25.md",
+   "utc": "2026-12-26T00:49:29Z"
+  },
+  {
+   "part": "H",
+   "status": "built: fixtures 10/10 GREEN; the build document is written at publish",
+   "utc": "2026-12-26T01:16:08Z"
+  }
+ ],
+ "part": "H",
+ "status": "built: fixtures 10/10 GREEN; the build document is written at publish",
+ "utc": "2026-12-26T01:16:08Z"
+}

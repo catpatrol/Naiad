@@ -1,0 +1,88 @@
+TIER-C14 · FIXTURES · contract exchange/queue/2026-12-25_TC14_APOLLO.md
+
+F-14-1 THE OLD RULER
+  GREEN scripts/tierc13_ruler.py: b38210637491ba47… now, b38210637491ba47… at the gate (7e0bc3a): True
+  GREEN scripts/forward_setups.py: c2a87cca76062f43… now, c2a87cca76062f43… at the gate (7e0bc3a): True
+  GREEN research_outputs/tierc13/SETUP_SPECS.json: 94bf0db5eba484e3… now, 94bf0db5eba484e3… at the gate (7e0bc3a): True
+  GREEN research_outputs/forward1/LEDGER_FORWARD1.jsonl: its 18 row(s) at the gate are the first 18 now, byte for byte: True (544d1b8d82ffdc3b…)
+  GREEN research_outputs/forward1/LEDGER_SETUPS.jsonl: its 1 row(s) at the gate are the first 1 now, byte for byte: True (466803cccc942664…)
+  GREEN sharpe TREND BASE on the sealed seventeen through TC14's code: 0.958172659 against TC13's 0.958172659 (off by 0.0e+00)
+  GREEN sharpe BREAK on the sealed seventeen through TC14's code: 1.739148539 against TC13's 1.739148539 (off by 2.2e-16)
+  GREEN sharpe CARRY-FULL on the sealed seventeen through TC14's code: 1.021275274 against TC13's 1.021275274 (off by 0.0e+00)
+  GREEN EXCESS BREAK on the sealed seventeen through TC14's code: 1.038959746 against TC13's 1.038959746 (off by 4.4e-16)
+  RED   warm-up 600 for TREND BASE gives 0.851108, not 0.958173: True
+  => GREEN
+
+F-14-2 CENSUS FIRST
+  RED   tierc14_replay with no CENSUS.json: exit 1 · "HALT: research_outputs/tierc14/CENSUS.json is absent — the census comes first (I8)": True
+  RED   tierc14_reading with no CENSUS.json: exit 1 · "HALT: research_outputs/tierc14/CENSUS.json is absent — the census comes first (I8)": True
+  RED   tierc14_sleeping with no CENSUS.json: exit 1 · "HALT: research_outputs/tierc14/CENSUS.json is absent — the census comes first (I8)": True
+  GREEN REPLAY.json carries the census sha256 367c6a7aa69ab7ee…: True
+  GREEN SLEEPING.json carries the census sha256 367c6a7aa69ab7ee…: True
+  GREEN READING.json carries the census sha256 367c6a7aa69ab7ee…: True
+  GREEN CENSUS.json was written before the first Hyperliquid tape existed on disk: True
+  => GREEN
+
+F-14-3 NO PEEKING
+  RED   a 'month' that reads the next close: 8 of 12 cuts differ from the full-history signal: True
+  GREEN every signal and the unit on xyz:NVDA, xyz:GOLD, BTC: 0 of 12 cuts differ: True
+  => GREEN
+
+F-14-4 HOURLY FUNDING
+  RED   the boundary print given to the next bar: [6.0, 22.0, 38.0] is not [10.0, 26.0, 42.0]: True
+  GREEN twelve hourly prints on three bars, summed per bar, the boundary print to the bar that ends there: [10.0, 26.0, 42.0] (x1e-5): True
+  => GREEN
+
+F-14-5 THE MAP
+  RED   Binance BTC against Hyperliquid ETH: correlation 0.821 on 4995 bars — below 0.9, a wrong map: True
+  GREEN Binance BTC against Hyperliquid BTC: correlation 0.9997: True
+  REPORT pairs dropped by the check in the replay: none
+  => GREEN
+
+F-14-6 ONE LOOK
+  RED   the same script in a scratch folder with no latch goes ahead and computes (a stub): True
+  GREEN and refuses there too once its latch exists: exit 3: True
+  GREEN with READING.latch present: exit 3 · "REFUSED: READING.latch exists — Part E is one look and is not recomputed" · READING.json unchanged (6f4d240f4888c312…): True
+  GREEN the latch names the file's sha256: True
+  => GREEN
+
+F-14-7 FLAT FILL
+  RED   the unfilled tape has a gap the ruler would halt on: True
+  RED   a tape with 5 of 400 bars missing (1.25 %) is dropped and listed: True [{'market': 'MANYHOLES', 'bars': 400, 'missing': 5, 'bars_before_first_trade': 0, 'missing_share': 0.0125}]
+  GREEN a tape with 1 of 400 missing: the hole is o=h=l=c=299.5 (the previous close), volume 0, counted 1: True
+  REPORT markets dropped from the real panels for missing bars: none
+  GREEN a bar the venue serves with zero trades is a missing bar: XMR's 999 candles from before its first trade are not in its tape (it begins 2026-01-15T08:00:00Z); xyz:USAR's 10 tradeless bars are counted (0.50 %): True
+  => GREEN
+
+F-14-8 SEALS AND THROTTLE
+  RED   one bit flipped in a copy of klines/BTC_4h.parquet: the seal check fails it: True
+  RED   a made-up log with 1,144 weight in one minute is caught: True
+  GREEN hl_20261225: 434 files, 0 fail their seal, 0 unsealed or missing
+  GREEN every result script calls the seal check before it loads a tape: {'tierc14_replay.py': True, 'tierc14_sleeping.py': True, 'tierc14_reading.py': True}
+  GREEN the fetch log: 1095 requests, the busiest rolling minute carried 1000 weight (reserved, an upper bound) — not above 1,000: True
+  => GREEN
+
+F-14-9 SAME TWICE
+  GREEN CENSUS.json: first 367c6a7aa69ab7ee6ad5401bf1f382c3580722da51104e08e08c4f8c43f5eb9a · rerun 367c6a7aa69ab7ee6ad5401bf1f382c3580722da51104e08e08c4f8c43f5eb9a · identical: True
+  GREEN REPLAY.json: first 423750bf6ea115557ac1f577323a9ed31f620f2a7e435c196ee409cd784c9585 · rerun 423750bf6ea115557ac1f577323a9ed31f620f2a7e435c196ee409cd784c9585 · identical: True
+  GREEN SLEEPING.json: first 85d61ce091abd7ef9d03a822346c73c2ed6ab50379b352f43419e5a9ece9ab91 · rerun 85d61ce091abd7ef9d03a822346c73c2ed6ab50379b352f43419e5a9ece9ab91 · identical: True
+  RED   one letter changed in a copy changes the digest: True
+  NOTE  READING.json is not rerun: it is one look behind its latch (F-14-6). The rerun copies are deleted.
+  => GREEN
+
+F-14-10 THE JOB
+  GREEN scratch books opened five days earlier: first run exit 0, 20 Binance rows and 110 Hyperliquid rows; every row's net = gross - funding - cost x turnover: True
+        "forward_breadth · Binance: appended 20 row(s) · Hyperliquid: appended 110 row(s) · days elapsed 5 · ledger lines 131 · 4.2 min"
+  GREEN a same-day rerun appends nothing (digest 41085c5c3f7cba89… twice): True
+  GREEN rows cut out of the middle of the ledger: exit 1 · "HALT: the ledger's chain is broken at line 2: prev_sha256 does not match the previous entry's digest -- a line was inserted, removed or reordered": True
+  RED   with the last day's rows removed the next run writes them again (22 rows): the rows are the guard: True
+  GREEN a doctored spec (one warm-up changed): exit 1 · "HALT: REFUSED: the spec of BINANCE-46 · BREAK does not match its sha256": True
+  GREEN with the Hyperliquid address made unreachable: exit 1, 20 Binance rows written, no Hyperliquid row: True
+        "forward_breadth · Binance: appended 20 row(s) · Hyperliquid: FAILED: RuntimeError: failed after 4 attempts: candleSnapshot: <urlopen error [Errno 61] Connection refused>; no row written · days elapsed 5 · ledger lines 21 · 0.6 min"
+  GREEN with a Hyperliquid that accepts the call and never answers, limit 25 s: ended after 27 s, exit 1: True
+        "forward_breadth · Binance: appended 0 row(s) · Hyperliquid: GAVE UP at the 25-second limit (the Hyperliquid fetch passed its time limit); no row written · days elapsed 5 · ledger lines 21 · 0.5 min"
+  GREEN the routine's registry: forward_setups, then forward_breadth (not required), then forward_commit: True — a not-required job that fails does not stop the jobs after it
+  GREEN TC13's job beside it: exit 0 · "forward_setups · pin 2026-12-26T00:00:00Z · appended 0 row(s) · days elapsed 0 · ledger lines 1" · its code and specs unchanged: True
+  => GREEN
+
+SUMMARY 10/10 GREEN · F-14-1 GREEN · F-14-2 GREEN · F-14-3 GREEN · F-14-4 GREEN · F-14-5 GREEN · F-14-6 GREEN · F-14-7 GREEN · F-14-8 GREEN · F-14-9 GREEN · F-14-10 GREEN

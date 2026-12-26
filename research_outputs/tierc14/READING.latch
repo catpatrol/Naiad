@@ -1,0 +1,6 @@
+{
+ "census_sha256": "367c6a7aa69ab7ee6ad5401bf1f382c3580722da51104e08e08c4f8c43f5eb9a",
+ "latched": "READING.json",
+ "rule": "one look; never recomputed",
+ "sha256": "6f4d240f4888c31279588c9d7802161e263ca49dd865169e3c261a49bd9df85f"
+}
