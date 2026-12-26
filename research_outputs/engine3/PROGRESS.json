@@ -1,0 +1,277 @@
+[
+ {
+  "part": "0",
+  "status": "done: gate passed; G0 52c4b8f; copy cloned; contract filed (sha256 e7a1347a…); reviewer's copy written; stage 1 not begun (day 1 is 2026-12-27)",
+  "utc": "2026-12-26T12:39:20Z"
+ },
+ {
+  "doing": "the design is written (scratch DESIGN3.md); seven builders start on Parts A2, B, C, D, E, F",
+  "utc": "2026-12-26T12:46:12Z"
+ },
+ {
+  "doing": "Parts A2, B, C, D, E, F in parallel: seven builders (pretend exchange, desk, accounts, stop line, backup, the watch's new sides and exits-pass, the door)",
+  "files_changed_in_the_copy_in_ten_minutes": 121,
+  "utc": "2026-12-26T12:48:32Z"
+ },
+ {
+  "doing": "Parts A2, B, C, D, E, F in parallel: seven builders (pretend exchange, desk, accounts, stop line, backup, the watch's new sides and exits-pass, the door)",
+  "files_changed_in_the_copy_in_ten_minutes": 59,
+  "utc": "2026-12-26T12:57:32Z"
+ },
+ {
+  "part": "F",
+  "status": "done: the second copy, first version; the way back proven in scratch; commit 87a9c0c",
+  "utc": "2026-12-26T13:02:46Z"
+ },
+ {
+  "part": "E",
+  "status": "done: the stop line, first version; self-check passes; commit ad224b5",
+  "utc": "2026-12-26T13:02:57Z"
+ },
+ {
+  "doing": "Parts A2, B, C, D, E, F in parallel: seven builders (pretend exchange, desk, accounts, stop line, backup, the watch's new sides and exits-pass, the door)",
+  "files_changed_in_the_copy_in_ten_minutes": 1356,
+  "utc": "2026-12-26T13:06:32Z"
+ },
+ {
+  "part": "B",
+  "status": "done: the pretend exchange, first version; self-check 173 of 173; commit 12d5cd2",
+  "utc": "2026-12-26T13:06:56Z"
+ },
+ {
+  "part": "D",
+  "status": "done: the accounts, first version; self-check passes; commit 195ff60",
+  "utc": "2026-12-26T13:14:45Z"
+ },
+ {
+  "doing": "Parts A2, B, C, D, E, F in parallel: seven builders (pretend exchange, desk, accounts, stop line, backup, the watch's new sides and exits-pass, the door)",
+  "files_changed_in_the_copy_in_ten_minutes": 1125,
+  "utc": "2026-12-26T13:15:32Z"
+ },
+ {
+  "part": "C",
+  "status": "done: the desk, first version; self-check passes; commit bda625b",
+  "utc": "2026-12-26T13:20:31Z"
+ },
+ {
+  "doing": "Parts A2, B, C, D, E, F in parallel: seven builders (pretend exchange, desk, accounts, stop line, backup, the watch's new sides and exits-pass, the door)",
+  "files_changed_in_the_copy_in_ten_minutes": 1501,
+  "utc": "2026-12-26T13:24:32Z"
+ },
+ {
+  "part": "A",
+  "status": "done: rulings on the record; repairs built (exits pass, the replacing order's sentence, the lists, no new switch in service); the watch's new sides and the door — first version, self-checks pass; commit 37a643c",
+  "utc": "2026-12-26T13:26:48Z"
+ },
+ {
+  "doing": "Integration, Part G the two blind audits, Part H the board and the operator's page, and six writers on the nineteen fixtures — nine builders at once in the copy",
+  "files_changed_in_the_copy_in_ten_minutes": 1525,
+  "utc": "2026-12-26T13:33:32Z"
+ },
+ {
+  "doing": "Integration, Part G the two blind audits, Part H the board and the operator's page, and six writers on the nineteen fixtures — nine builders at once in the copy",
+  "files_changed_in_the_copy_in_ten_minutes": 2424,
+  "utc": "2026-12-26T13:42:32Z"
+ },
+ {
+  "doing": "Integration, Part G the two blind audits, Part H the board and the operator's page, and six writers on the nineteen fixtures — nine builders at once in the copy",
+  "files_changed_in_the_copy_in_ten_minutes": 3711,
+  "utc": "2026-12-26T13:51:32Z"
+ },
+ {
+  "doing": "Integration, Part G the two blind audits, Part H the board and the operator's page, and six writers on the nineteen fixtures — nine builders at once in the copy",
+  "files_changed_in_the_copy_in_ten_minutes": 5174,
+  "utc": "2026-12-26T14:00:32Z"
+ },
+ {
+  "part": "G",
+  "status": "done: blind file sealed (sha256 c6759a8b… printed before the targets were opened); 51 of 55 within tolerance; the four DIFFERS rows are one reading (which coins count on the twenty most violent days). The files are regenerated if later fixes move any figure",
+  "utc": "2026-12-26T14:03:06Z"
+ },
+ {
+  "part": "H",
+  "status": "done, first version: the board's three new blocks, the alerts, the operator's page; end-to-end scratch run of 13 bells and one live scratch run (shadow's page 7.1 s, desk's closing page 14.1 s, whole run 75.4 s)",
+  "utc": "2026-12-26T14:03:06Z"
+ },
+ {
+  "doing": "Part J: three checkers blind to the builders' notes read the finished code; six writers finish the nineteen fixtures",
+  "files_changed_in_the_copy_in_ten_minutes": 1068,
+  "utc": "2026-12-26T14:09:32Z"
+ },
+ {
+  "doing": "Part J: three checkers blind to the builders' notes read the finished code; six writers finish the nineteen fixtures",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-26T14:18:32Z"
+ },
+ {
+  "doing": "Part J: three checkers blind to the builders' notes read the finished code; six writers finish the nineteen fixtures",
+  "files_changed_in_the_copy_in_ten_minutes": 1,
+  "utc": "2026-12-26T14:27:32Z"
+ },
+ {
+  "doing": "Part J: three checkers blind to the builders' notes read the finished code; six writers finish the nineteen fixtures",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-26T14:36:33Z"
+ },
+ {
+  "doing": "Fix round: three fixers repair what the blind checkers proved (desk, pretend exchange and accounts, the door), each adding a green and a red leg per fix",
+  "files_changed_in_the_copy_in_ten_minutes": 135,
+  "utc": "2026-12-26T14:45:33Z"
+ },
+ {
+  "doing": "Fix round: three fixers repair what the blind checkers proved (desk, pretend exchange and accounts, the door), each adding a green and a red leg per fix",
+  "files_changed_in_the_copy_in_ten_minutes": 2164,
+  "utc": "2026-12-26T14:54:32Z"
+ },
+ {
+  "doing": "Fix round: three fixers repair what the blind checkers proved (desk, pretend exchange and accounts, the door), each adding a green and a red leg per fix",
+  "files_changed_in_the_copy_in_ten_minutes": 132,
+  "utc": "2026-12-26T15:03:32Z"
+ },
+ {
+  "doing": "Fix round: three fixers repair what the blind checkers proved (desk, pretend exchange and accounts, the door), each adding a green and a red leg per fix",
+  "files_changed_in_the_copy_in_ten_minutes": 2306,
+  "utc": "2026-12-26T15:12:32Z"
+ },
+ {
+  "doing": "Fix round: three fixers repair what the blind checkers proved (desk, pretend exchange and accounts, the door), each adding a green and a red leg per fix",
+  "files_changed_in_the_copy_in_ten_minutes": 4,
+  "utc": "2026-12-26T15:21:33Z"
+ },
+ {
+  "doing": "Fix round: three fixers repair what the blind checkers proved (desk, pretend exchange and accounts, the door), each adding a green and a red leg per fix",
+  "files_changed_in_the_copy_in_ten_minutes": 2289,
+  "utc": "2026-12-26T15:30:33Z"
+ },
+ {
+  "doing": "Fix round: three fixers repair what the blind checkers proved (desk, pretend exchange and accounts, the door), each adding a green and a red leg per fix",
+  "files_changed_in_the_copy_in_ten_minutes": 541,
+  "utc": "2026-12-26T15:39:33Z"
+ },
+ {
+  "doing": "Fix round: three fixers repair what the blind checkers proved (desk, pretend exchange and accounts, the door), each adding a green and a red leg per fix",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-26T15:48:33Z"
+ },
+ {
+  "part": "J",
+  "status": "done: three checkers blind to the builders' notes (desk and names; pretend exchange and accounts; the door) proved 5 rank-A, 13 rank-B and smaller findings; three fixers repaired them, each fix with a green leg and a red leg; what is not fixed is named in the report",
+  "utc": "2026-12-26T15:50:03Z"
+ },
+ {
+  "doing": "After the fix round: the operator's page is brought to the fixed code, both audits rerun, then the single pass of all nineteen fixtures on committed code",
+  "files_changed_in_the_copy_in_ten_minutes": 2493,
+  "utc": "2026-12-26T15:57:33Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-E3-1 begins",
+  "utc": "2026-12-26T16:04:46Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-E3-2 begins",
+  "utc": "2026-12-26T16:05:04Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-E3-3 begins",
+  "utc": "2026-12-26T16:05:04Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-E3-4 begins",
+  "utc": "2026-12-26T16:05:06Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-E3-5 begins",
+  "utc": "2026-12-26T16:05:07Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-E3-6 begins",
+  "utc": "2026-12-26T16:05:25Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-E3-7 begins",
+  "utc": "2026-12-26T16:05:27Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-E3-8 begins",
+  "utc": "2026-12-26T16:05:35Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-E3-9 begins",
+  "utc": "2026-12-26T16:05:46Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-E3-10 begins",
+  "utc": "2026-12-26T16:05:55Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-E3-11 begins",
+  "utc": "2026-12-26T16:06:27Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-E3-12 begins",
+  "utc": "2026-12-26T16:06:30Z"
+ },
+ {
+  "doing": "The single pass: every fixture F-E3-1 to F-E3-19 on committed code",
+  "files_changed_in_the_copy_in_ten_minutes": 3006,
+  "utc": "2026-12-26T16:06:33Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-E3-13 begins",
+  "utc": "2026-12-26T16:06:33Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-E3-14 begins",
+  "utc": "2026-12-26T16:06:36Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-E3-15 begins",
+  "utc": "2026-12-26T16:06:57Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-E3-16 begins",
+  "utc": "2026-12-26T16:07:34Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-E3-17 begins",
+  "utc": "2026-12-26T16:08:33Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-E3-18 begins",
+  "utc": "2026-12-26T16:09:31Z"
+ },
+ {
+  "doing": "The single pass: every fixture F-E3-1 to F-E3-19 on committed code",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-26T16:15:33Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-E3-19 begins",
+  "utc": "2026-12-26T16:23:50Z"
+ },
+ {
+  "doing": "The single pass: every fixture F-E3-1 to F-E3-19 on committed code",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-26T16:24:33Z"
+ },
+ {
+  "part": "FIXTURES",
+  "status": "19 of 19 GREEN in one pass on committed code afdef92 (begun 16:04:46Z, 1,214 s; 452 legs: 336 green, 116 red legs that must fail and did); both audit files byte-identical on rerun",
+  "utc": "2026-12-26T16:25:17Z"
+ },
+ {
+  "doing": "Part K: the restore point, the promotion, the rehearsal and the stop line opened, three runs of the timer watched",
+  "files_changed_in_the_copy_in_ten_minutes": 60,
+  "utc": "2026-12-26T16:33:33Z"
+ },
+ {
+  "part": "K",
+  "status": "IN SERVICE 2635bf0 (fast-forward from bc3250f at 16:25:31Z; verify ALL INTACT; 39 earlier record files unchanged by sha256); restore point before-ENGINE3_bc3250f.bundle; REHEARSAL OPEN and STOP LINE OPEN at 16:25:44Z; the timer's next three runs: backup ok, nothing due, nothing due; SECOND COPY first set 2026-12-26_dff51d7; reviewer's copy 110 files; the build copy removed",
+  "utc": "2026-12-26T16:40:20Z"
+ },
+ {
+  "part": "L",
+  "status": "the build document written (under 64,000 bytes), STATUS appended, the queue copy stamped BUILT; commit and publish follow",
+  "utc": "2026-12-26T16:41:46Z"
+ }
+]
