@@ -1,0 +1,830 @@
+{
+ "contract": "exchange/queue/2026-12-25_ENGINE1_APOLLO.md",
+ "part": "C",
+ "blind_sha256": "fc59b8ee786e2000a8a18eb6164af2565e88855a40beb84320144f1dd053e9d6",
+ "compared": 91,
+ "within_tolerance": 91,
+ "differs": [],
+ "targets_without_a_builder_row": [],
+ "rows": [
+  {
+   "id": "C1.01",
+   "row": "sd of d(s_T)",
+   "target": 0.01436,
+   "builder": 0.014362078405888067,
+   "difference": 2.078405888067056e-06,
+   "tolerance": "±1 %",
+   "word": "PASS"
+  },
+  {
+   "id": "C1.02",
+   "row": "sd of d(s_B)",
+   "target": 0.00877,
+   "builder": 0.008773870148620798,
+   "difference": 3.870148620797528e-06,
+   "tolerance": "±1 %",
+   "word": "PASS"
+  },
+  {
+   "id": "C1.03",
+   "row": "TIDE ALONE: sd(d) x sqrt(365)",
+   "target": 0.2744,
+   "builder": 0.2743871226751719,
+   "difference": -1.2877324828075576e-05,
+   "tolerance": "±1 %",
+   "word": "PASS"
+  },
+  {
+   "id": "C1.04",
+   "row": "TIDE ALONE: B = 0.20 / that",
+   "target": 0.729,
+   "builder": 0.7288971801959027,
+   "difference": -0.0001028198040973205,
+   "tolerance": "±1 %",
+   "word": "PASS"
+  },
+  {
+   "id": "C1.05",
+   "row": "TIDE ALONE: Sharpe",
+   "target": 1.11,
+   "builder": 1.1094348560333882,
+   "difference": -0.0005651439666118918,
+   "tolerance": "±0.03",
+   "word": "PASS"
+  },
+  {
+   "id": "C1.06a",
+   "row": "exposure, sum over coins: mean",
+   "target": 0.31,
+   "builder": 0.3057750838109923,
+   "difference": -0.004224916189007721,
+   "tolerance": "±0.5 point (0.005)",
+   "word": "PASS"
+  },
+  {
+   "id": "C1.06b",
+   "row": "exposure, sum over coins: median",
+   "target": 0.29,
+   "builder": 0.2942856835360234,
+   "difference": 0.0042856835360234324,
+   "tolerance": "±0.5 point (0.005)",
+   "word": "PASS"
+  },
+  {
+   "id": "C1.06c",
+   "row": "exposure, sum over coins: 95th percentile",
+   "target": 0.55,
+   "builder": 0.5497944469507225,
+   "difference": -0.00020555304927749596,
+   "tolerance": "±0.5 point (0.005)",
+   "word": "PASS"
+  },
+  {
+   "id": "C1.06d",
+   "row": "exposure, sum over coins: max",
+   "target": 0.96,
+   "builder": 0.9599813888573249,
+   "difference": -1.861114267509567e-05,
+   "tolerance": "±0.5 point (0.005)",
+   "word": "PASS"
+  },
+  {
+   "id": "C1.06e",
+   "row": "exposure: share of bars above 1",
+   "target": 0.0,
+   "builder": 0.0,
+   "difference": 0.0,
+   "tolerance": "±0.5 point (0.005)",
+   "word": "PASS"
+  },
+  {
+   "id": "C1.07a",
+   "row": "signed sum: 5th percentile",
+   "target": -0.43,
+   "builder": -0.43218712863116665,
+   "difference": -0.002187128631166657,
+   "tolerance": "±0.5 point (0.005)",
+   "word": "PASS"
+  },
+  {
+   "id": "C1.07b",
+   "row": "signed sum: 95th percentile",
+   "target": 0.49,
+   "builder": 0.4872439110554294,
+   "difference": -0.0027560889445705783,
+   "tolerance": "±0.5 point (0.005)",
+   "word": "PASS"
+  },
+  {
+   "id": "C1.07c",
+   "row": "signed sum: min",
+   "target": -0.77,
+   "builder": -0.7707305553774445,
+   "difference": -0.0007305553774444862,
+   "tolerance": "±0.5 point (0.005)",
+   "word": "PASS"
+  },
+  {
+   "id": "C1.07d",
+   "row": "signed sum: max",
+   "target": 0.96,
+   "builder": 0.9599813888573249,
+   "difference": -1.861114267509567e-05,
+   "tolerance": "±0.5 point (0.005)",
+   "word": "PASS"
+  },
+  {
+   "id": "C1.08a",
+   "row": "largest coin, all bars: median",
+   "target": 0.1,
+   "builder": 0.1033775362132025,
+   "difference": 0.0033775362132024978,
+   "tolerance": "±0.5 point (0.005)",
+   "word": "PASS"
+  },
+  {
+   "id": "C1.08b",
+   "row": "largest coin, all bars: 95th percentile",
+   "target": 0.24,
+   "builder": 0.2360954596078675,
+   "difference": -0.0039045403921324773,
+   "tolerance": "±0.5 point (0.005)",
+   "word": "PASS"
+  },
+  {
+   "id": "C1.08c",
+   "row": "largest coin, all bars: max",
+   "target": 0.65,
+   "builder": 0.6498726495930968,
+   "difference": -0.00012735040690325938,
+   "tolerance": "±0.5 point (0.005)",
+   "word": "PASS"
+  },
+  {
+   "id": "C1.09a",
+   "row": "largest coin, bars with all five valid: median",
+   "target": 0.1,
+   "builder": 0.0993937062871027,
+   "difference": -0.0006062937128973045,
+   "tolerance": "±0.5 point (0.005)",
+   "word": "PASS"
+  },
+  {
+   "id": "C1.09b",
+   "row": "largest coin, bars with all five valid: 95th percentile",
+   "target": 0.19,
+   "builder": 0.18893838120808928,
+   "difference": -0.0010616187919107178,
+   "tolerance": "±0.5 point (0.005)",
+   "word": "PASS"
+  },
+  {
+   "id": "C1.09c",
+   "row": "largest coin, bars with all five valid: max",
+   "target": 0.27,
+   "builder": 0.2718220254396214,
+   "difference": 0.0018220254396213997,
+   "tolerance": "±0.5 point (0.005)",
+   "word": "PASS"
+  },
+  {
+   "id": "C1.10a",
+   "row": "change per coin per bell: share of coin-bells with a change",
+   "target": 0.905,
+   "builder": 0.9054602396514161,
+   "difference": 0.00046023965141606116,
+   "tolerance": "±0.5 point (0.005)",
+   "word": "PASS"
+  },
+  {
+   "id": "C1.10b",
+   "row": "change per coin per bell: median when non-zero, % of equity",
+   "target": 0.317,
+   "builder": 0.3172582121695381,
+   "difference": 0.0002582121695380857,
+   "tolerance": "±0.5 point",
+   "word": "PASS"
+  },
+  {
+   "id": "C1.11a",
+   "row": "turnover a year (mean per bell of the sum over coins x 2,190)",
+   "target": 57.5,
+   "builder": 57.5092897342403,
+   "difference": 0.009289734240297776,
+   "tolerance": "±1 %",
+   "word": "PASS"
+  },
+  {
+   "id": "C1.11b",
+   "row": "fees at 4.5 bps, % a year",
+   "target": 2.59,
+   "builder": 2.5879180380408133,
+   "difference": -0.002081961959186529,
+   "tolerance": "±0.5 point",
+   "word": "PASS"
+  },
+  {
+   "id": "C1.12a",
+   "row": "worst day, %",
+   "target": -6.2,
+   "builder": -6.158707380132992,
+   "difference": 0.04129261986700783,
+   "tolerance": "±0.5 point",
+   "word": "PASS"
+  },
+  {
+   "id": "C1.12b",
+   "row": "worst week, %",
+   "target": -4.8,
+   "builder": -4.837991967647646,
+   "difference": -0.03799196764764634,
+   "tolerance": "±0.5 point",
+   "word": "PASS"
+  },
+  {
+   "id": "C1.12c",
+   "row": "best week, %",
+   "target": 11.8,
+   "builder": 11.847475193117507,
+   "difference": 0.047475193117506365,
+   "tolerance": "±0.5 point",
+   "word": "PASS"
+  },
+  {
+   "id": "C1.12d",
+   "row": "deepest drawdown of the summed B x d, %",
+   "target": 17.9,
+   "builder": 17.890463076045236,
+   "difference": -0.009536923954762244,
+   "tolerance": "±0.5 point",
+   "word": "PASS"
+  },
+  {
+   "id": "C1.12e",
+   "row": "mean year, %",
+   "target": 22.2,
+   "builder": 22.18869712066777,
+   "difference": -0.01130287933223073,
+   "tolerance": "±0.5 point",
+   "word": "PASS"
+  },
+  {
+   "id": "C1.12f",
+   "row": "weeks positive, %",
+   "target": 42.2,
+   "builder": 42.40687679083094,
+   "difference": 0.20687679083093968,
+   "tolerance": "±0.5 point",
+   "word": "PASS"
+  },
+  {
+   "id": "C1.13",
+   "row": "median unit on valid coin-bars",
+   "target": 0.59,
+   "builder": 0.5879460508855603,
+   "difference": -0.0020539491144396793,
+   "tolerance": "±1 %",
+   "word": "PASS"
+  },
+  {
+   "id": "C1.14a",
+   "row": "TIDE 60 / BREAK 40: Sharpe",
+   "target": 1.54,
+   "builder": 1.5402100623908184,
+   "difference": 0.000210062390818333,
+   "tolerance": "±0.03",
+   "word": "PASS"
+  },
+  {
+   "id": "C1.14b",
+   "row": "TIDE 60 / BREAK 40: sd(d) x sqrt(365)",
+   "target": 16.71,
+   "builder": 16.712530901483273,
+   "difference": 0.0025309014832721743,
+   "tolerance": "±1 %",
+   "word": "PASS"
+  },
+  {
+   "id": "C1.14c",
+   "row": "TIDE 60 / BREAK 40: B",
+   "target": 0.012,
+   "builder": 0.011967068373961814,
+   "difference": -3.29316260381865e-05,
+   "tolerance": "±1 %",
+   "word": "PASS"
+  },
+  {
+   "id": "C1.15a",
+   "row": "exposure, sum over coins: mean",
+   "target": 0.28,
+   "builder": 0.2805688927218973,
+   "difference": 0.0005688927218972517,
+   "tolerance": "±0.5 point (0.005)",
+   "word": "PASS"
+  },
+  {
+   "id": "C1.15c",
+   "row": "exposure, sum over coins: 95th percentile",
+   "target": 0.63,
+   "builder": 0.6307577551963698,
+   "difference": 0.0007577551963697804,
+   "tolerance": "±0.5 point (0.005)",
+   "word": "PASS"
+  },
+  {
+   "id": "C1.15d",
+   "row": "exposure, sum over coins: max",
+   "target": 0.98,
+   "builder": 0.9796542382559779,
+   "difference": -0.0003457617440221217,
+   "tolerance": "±0.5 point (0.005)",
+   "word": "PASS"
+  },
+  {
+   "id": "C1.15t",
+   "row": "TIDE 60 / BREAK 40: turnover a year",
+   "target": 53.2,
+   "builder": 53.16539489300385,
+   "difference": -0.03460510699615327,
+   "tolerance": "±1 %",
+   "word": "PASS"
+  },
+  {
+   "id": "C1.16a",
+   "row": "worst day, %",
+   "target": -7.0,
+   "builder": -7.0368479202232965,
+   "difference": -0.036847920223296526,
+   "tolerance": "±0.5 point",
+   "word": "PASS"
+  },
+  {
+   "id": "C1.16b",
+   "row": "worst week, %",
+   "target": -7.6,
+   "builder": -7.562445562326248,
+   "difference": 0.03755443767375155,
+   "tolerance": "±0.5 point",
+   "word": "PASS"
+  },
+  {
+   "id": "C1.16d",
+   "row": "deepest drawdown of the summed B x d, %",
+   "target": 17.0,
+   "builder": 17.039840888079745,
+   "difference": 0.03984088807974473,
+   "tolerance": "±0.5 point",
+   "word": "PASS"
+  },
+  {
+   "id": "C1.16f",
+   "row": "weeks positive, %",
+   "target": 44.4,
+   "builder": 44.69914040114613,
+   "difference": 0.2991404011461327,
+   "tolerance": "±0.5 point",
+   "word": "PASS"
+  },
+  {
+   "id": "C1.17 band 0.00",
+   "row": "dead-band 0.00: Sharpe",
+   "target": 1.109,
+   "builder": 1.1094348560333882,
+   "difference": 0.0004348560333882201,
+   "tolerance": "±0.03",
+   "word": "PASS"
+  },
+  {
+   "id": "C1.18 band 0.00",
+   "row": "dead-band 0.00: turnover in units x 2,190",
+   "target": 78.5,
+   "builder": 78.46031032592386,
+   "difference": -0.03968967407614343,
+   "tolerance": "±1 %",
+   "word": "PASS"
+  },
+  {
+   "id": "C1.19 band 0.00",
+   "row": "dead-band 0.00: share of coin-bells on which held changes, %",
+   "target": 95.2,
+   "builder": 95.22467320261437,
+   "difference": 0.02467320261436612,
+   "tolerance": "±0.5 point",
+   "word": "PASS"
+  },
+  {
+   "id": "C1.17 band 0.02",
+   "row": "dead-band 0.02: Sharpe",
+   "target": 1.113,
+   "builder": 1.112821305029459,
+   "difference": -0.00017869497054090466,
+   "tolerance": "±0.03",
+   "word": "PASS"
+  },
+  {
+   "id": "C1.18 band 0.02",
+   "row": "dead-band 0.02: turnover in units x 2,190",
+   "target": 76.6,
+   "builder": 76.5779430861381,
+   "difference": -0.02205691386188846,
+   "tolerance": "±1 %",
+   "word": "PASS"
+  },
+  {
+   "id": "C1.19 band 0.02",
+   "row": "dead-band 0.02: share of coin-bells on which held changes, %",
+   "target": 58.2,
+   "builder": 58.20125272331155,
+   "difference": 0.0012527233115449121,
+   "tolerance": "±0.5 point",
+   "word": "PASS"
+  },
+  {
+   "id": "C1.17 band 0.05",
+   "row": "dead-band 0.05: Sharpe",
+   "target": 1.132,
+   "builder": 1.1321051910903002,
+   "difference": 0.00010519109030027174,
+   "tolerance": "±0.03",
+   "word": "PASS"
+  },
+  {
+   "id": "C1.18 band 0.05",
+   "row": "dead-band 0.05: turnover in units x 2,190",
+   "target": 65.6,
+   "builder": 65.60182290692467,
+   "difference": 0.0018229069246729068,
+   "tolerance": "±1 %",
+   "word": "PASS"
+  },
+  {
+   "id": "C1.19 band 0.05",
+   "row": "dead-band 0.05: share of coin-bells on which held changes, %",
+   "target": 36.3,
+   "builder": 36.33442265795207,
+   "difference": 0.03442265795207078,
+   "tolerance": "±0.5 point",
+   "word": "PASS"
+  },
+  {
+   "id": "C1.17 band 0.10",
+   "row": "dead-band 0.10: Sharpe",
+   "target": 1.159,
+   "builder": 1.1587966944949553,
+   "difference": -0.00020330550504477074,
+   "tolerance": "±0.03",
+   "word": "PASS"
+  },
+  {
+   "id": "C1.18 band 0.10",
+   "row": "dead-band 0.10: turnover in units x 2,190",
+   "target": 52.2,
+   "builder": 52.23938366497564,
+   "difference": 0.039383664975638055,
+   "tolerance": "±1 %",
+   "word": "PASS"
+  },
+  {
+   "id": "C1.19 band 0.10",
+   "row": "dead-band 0.10: share of coin-bells on which held changes, %",
+   "target": 19.6,
+   "builder": 19.614651416122005,
+   "difference": 0.014651416122003269,
+   "tolerance": "±0.5 point",
+   "word": "PASS"
+  },
+  {
+   "id": "C1.17 band 0.20",
+   "row": "dead-band 0.20: Sharpe",
+   "target": 1.169,
+   "builder": 1.1689410831156901,
+   "difference": -5.8916884309923034e-05,
+   "tolerance": "±0.03",
+   "word": "PASS"
+  },
+  {
+   "id": "C1.18 band 0.20",
+   "row": "dead-band 0.20: turnover in units x 2,190",
+   "target": 38.0,
+   "builder": 38.04614681739336,
+   "difference": 0.0461468173933568,
+   "tolerance": "±1 %",
+   "word": "PASS"
+  },
+  {
+   "id": "C1.19 band 0.20",
+   "row": "dead-band 0.20: share of coin-bells on which held changes, %",
+   "target": 9.1,
+   "builder": 9.125816993464051,
+   "difference": 0.025816993464051308,
+   "tolerance": "±0.5 point",
+   "word": "PASS"
+  },
+  {
+   "id": "C2 SWEEP ALL17 Sharpe",
+   "row": "SWEEP · ALL17 · Sharpe",
+   "target": -0.73,
+   "builder": -0.7323028269370274,
+   "difference": -0.0023028269370274357,
+   "tolerance": "±0.03",
+   "word": "PASS"
+  },
+  {
+   "id": "C2 SWEEP ALL17 Sharpe before costs",
+   "row": "SWEEP · ALL17 · Sharpe before costs",
+   "target": -0.54,
+   "builder": -0.5350121147361292,
+   "difference": 0.004987885263870839,
+   "tolerance": "±0.03",
+   "word": "PASS"
+  },
+  {
+   "id": "C2 BOX-WICK ALL17 Sharpe",
+   "row": "BOX-WICK · ALL17 · Sharpe",
+   "target": -0.75,
+   "builder": -0.7533500688229154,
+   "difference": -0.003350068822915442,
+   "tolerance": "±0.03",
+   "word": "PASS"
+  },
+  {
+   "id": "C2 BOX-WICK ALL17 Sharpe before costs",
+   "row": "BOX-WICK · ALL17 · Sharpe before costs",
+   "target": -0.63,
+   "builder": -0.6301052605409384,
+   "difference": -0.00010526054093840109,
+   "tolerance": "±0.03",
+   "word": "PASS"
+  },
+  {
+   "id": "C2 BOX-WICK ALL17 trades",
+   "row": "BOX-WICK · ALL17 · trades",
+   "target": 704,
+   "builder": 704,
+   "difference": 0,
+   "tolerance": "exact",
+   "word": "PASS"
+  },
+  {
+   "id": "C2 BOX-WICK ALL17 winners",
+   "row": "BOX-WICK · ALL17 · winners, %",
+   "target": 38.4,
+   "builder": 38.35227272727273,
+   "difference": -0.04772727272727195,
+   "tolerance": "±0.5 point",
+   "word": "PASS"
+  },
+  {
+   "id": "C2 BOX-DEVIATION ALL17 Sharpe",
+   "row": "BOX-DEVIATION · ALL17 · Sharpe",
+   "target": -0.58,
+   "builder": -0.5806389439641931,
+   "difference": -0.0006389439641931727,
+   "tolerance": "±0.03",
+   "word": "PASS"
+  },
+  {
+   "id": "C2 BOX-DEVIATION ALL17 Sharpe before costs",
+   "row": "BOX-DEVIATION · ALL17 · Sharpe before costs",
+   "target": -0.48,
+   "builder": -0.4843286119111601,
+   "difference": -0.0043286119111601296,
+   "tolerance": "±0.03",
+   "word": "PASS"
+  },
+  {
+   "id": "C2 BOX-DEVIATION ALL17 trades",
+   "row": "BOX-DEVIATION · ALL17 · trades",
+   "target": 307,
+   "builder": 307,
+   "difference": 0,
+   "tolerance": "exact",
+   "word": "PASS"
+  },
+  {
+   "id": "C2 BOX-DEVIATION ALL17 winners",
+   "row": "BOX-DEVIATION · ALL17 · winners, %",
+   "target": 41.7,
+   "builder": 41.69381107491857,
+   "difference": -0.006188925081431762,
+   "tolerance": "±0.5 point",
+   "word": "PASS"
+  },
+  {
+   "id": "C2 BOX-EDGE ALL17 Sharpe",
+   "row": "BOX-EDGE · ALL17 · Sharpe",
+   "target": -0.8,
+   "builder": -0.7964425033644275,
+   "difference": 0.003557496635572588,
+   "tolerance": "±0.03",
+   "word": "PASS"
+  },
+  {
+   "id": "C2 BOX-EDGE ALL17 Sharpe before costs",
+   "row": "BOX-EDGE · ALL17 · Sharpe before costs",
+   "target": -0.71,
+   "builder": -0.71414124584963,
+   "difference": -0.004141245849630049,
+   "tolerance": "±0.03",
+   "word": "PASS"
+  },
+  {
+   "id": "C2 BOX-EDGE ALL17 trades",
+   "row": "BOX-EDGE · ALL17 · trades",
+   "target": 1231,
+   "builder": 1231,
+   "difference": 0,
+   "tolerance": "exact",
+   "word": "PASS"
+  },
+  {
+   "id": "C2 BOX-EDGE ALL17 winners",
+   "row": "BOX-EDGE · ALL17 · winners, %",
+   "target": 44.4,
+   "builder": 44.35418359057677,
+   "difference": -0.04581640942323162,
+   "tolerance": "±0.5 point",
+   "word": "PASS"
+  },
+  {
+   "id": "C2 established ALL17",
+   "row": "share of coin-bars past warm-up with an ESTABLISHED box · ALL17",
+   "target": 0.646,
+   "builder": 0.6461992702153143,
+   "difference": 0.00019927021531429556,
+   "tolerance": "±0.5 point (0.005)",
+   "word": "PASS"
+  },
+  {
+   "id": "C3 rank correlation ALL17",
+   "row": "rank correlation of efficiency with efficiency 55 bars later · ALL17 (3244 pairs)",
+   "target": -0.023,
+   "builder": -0.022805721076211174,
+   "difference": 0.0001942789237888258,
+   "tolerance": "±0.03",
+   "word": "PASS"
+  },
+  {
+   "id": "C3 tercile low",
+   "row": "efficiency, lower tercile over coin-bars past warm-up · ALL17",
+   "target": 0.0791,
+   "builder": 0.07911219109068808,
+   "difference": 1.2191090688076778e-05,
+   "tolerance": "±1 %",
+   "word": "PASS"
+  },
+  {
+   "id": "C3 tercile high",
+   "row": "efficiency, upper tercile over coin-bars past warm-up · ALL17",
+   "target": 0.1767,
+   "builder": 0.17671660491234215,
+   "difference": 1.660491234214967e-05,
+   "tolerance": "±1 %",
+   "word": "PASS"
+  },
+  {
+   "id": "C2 SWEEP NEW30 Sharpe",
+   "row": "SWEEP · NEW30 · Sharpe",
+   "target": -0.86,
+   "builder": -0.8646624500475996,
+   "difference": -0.004662450047599576,
+   "tolerance": "±0.03",
+   "word": "PASS"
+  },
+  {
+   "id": "C2 SWEEP NEW30 Sharpe before costs",
+   "row": "SWEEP · NEW30 · Sharpe before costs",
+   "target": -0.68,
+   "builder": -0.678860706734154,
+   "difference": 0.001139293265846053,
+   "tolerance": "±0.03",
+   "word": "PASS"
+  },
+  {
+   "id": "C2 BOX-WICK NEW30 Sharpe",
+   "row": "BOX-WICK · NEW30 · Sharpe",
+   "target": -0.47,
+   "builder": -0.4698389830605562,
+   "difference": 0.00016101693944375883,
+   "tolerance": "±0.03",
+   "word": "PASS"
+  },
+  {
+   "id": "C2 BOX-WICK NEW30 Sharpe before costs",
+   "row": "BOX-WICK · NEW30 · Sharpe before costs",
+   "target": -0.36,
+   "builder": -0.3570652808728022,
+   "difference": 0.0029347191271977824,
+   "tolerance": "±0.03",
+   "word": "PASS"
+  },
+  {
+   "id": "C2 BOX-WICK NEW30 trades",
+   "row": "BOX-WICK · NEW30 · trades",
+   "target": 1212,
+   "builder": 1212,
+   "difference": 0,
+   "tolerance": "exact",
+   "word": "PASS"
+  },
+  {
+   "id": "C2 BOX-WICK NEW30 winners",
+   "row": "BOX-WICK · NEW30 · winners, %",
+   "target": 36.7,
+   "builder": 36.71617161716171,
+   "difference": 0.016171617161710117,
+   "tolerance": "±0.5 point",
+   "word": "PASS"
+  },
+  {
+   "id": "C2 BOX-DEVIATION NEW30 Sharpe",
+   "row": "BOX-DEVIATION · NEW30 · Sharpe",
+   "target": -0.25,
+   "builder": -0.25432493064434586,
+   "difference": -0.004324930644345859,
+   "tolerance": "±0.03",
+   "word": "PASS"
+  },
+  {
+   "id": "C2 BOX-DEVIATION NEW30 Sharpe before costs",
+   "row": "BOX-DEVIATION · NEW30 · Sharpe before costs",
+   "target": -0.16,
+   "builder": -0.15852828906126584,
+   "difference": 0.001471710938734161,
+   "tolerance": "±0.03",
+   "word": "PASS"
+  },
+  {
+   "id": "C2 BOX-DEVIATION NEW30 trades",
+   "row": "BOX-DEVIATION · NEW30 · trades",
+   "target": 540,
+   "builder": 540,
+   "difference": 0,
+   "tolerance": "exact",
+   "word": "PASS"
+  },
+  {
+   "id": "C2 BOX-DEVIATION NEW30 winners",
+   "row": "BOX-DEVIATION · NEW30 · winners, %",
+   "target": 36.9,
+   "builder": 36.851851851851855,
+   "difference": -0.04814814814814383,
+   "tolerance": "±0.5 point",
+   "word": "PASS"
+  },
+  {
+   "id": "C2 BOX-EDGE NEW30 Sharpe",
+   "row": "BOX-EDGE · NEW30 · Sharpe",
+   "target": -0.64,
+   "builder": -0.6448088171454408,
+   "difference": -0.004808817145440791,
+   "tolerance": "±0.03",
+   "word": "PASS"
+  },
+  {
+   "id": "C2 BOX-EDGE NEW30 Sharpe before costs",
+   "row": "BOX-EDGE · NEW30 · Sharpe before costs",
+   "target": -0.58,
+   "builder": -0.5831235128209907,
+   "difference": -0.0031235128209907703,
+   "tolerance": "±0.03",
+   "word": "PASS"
+  },
+  {
+   "id": "C2 BOX-EDGE NEW30 trades",
+   "row": "BOX-EDGE · NEW30 · trades",
+   "target": 2057,
+   "builder": 2057,
+   "difference": 0,
+   "tolerance": "exact",
+   "word": "PASS"
+  },
+  {
+   "id": "C2 BOX-EDGE NEW30 winners",
+   "row": "BOX-EDGE · NEW30 · winners, %",
+   "target": 43.1,
+   "builder": 43.12105007292173,
+   "difference": 0.021050072921731555,
+   "tolerance": "±0.5 point",
+   "word": "PASS"
+  },
+  {
+   "id": "C2 established NEW30",
+   "row": "share of coin-bars past warm-up with an ESTABLISHED box · NEW30",
+   "target": 0.671,
+   "builder": 0.6712862805228182,
+   "difference": 0.00028628052281820526,
+   "tolerance": "±0.5 point (0.005)",
+   "word": "PASS"
+  },
+  {
+   "id": "C3 rank correlation NEW30",
+   "row": "rank correlation of efficiency with efficiency 55 bars later · NEW30 (5826 pairs)",
+   "target": -0.061,
+   "builder": -0.06129299083500222,
+   "difference": -0.00029299083500222006,
+   "tolerance": "±0.03",
+   "word": "PASS"
+  }
+ ]
+}

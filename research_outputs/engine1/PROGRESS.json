@@ -1,0 +1,41 @@
+{
+ "contract": "exchange/queue/2026-12-25_ENGINE1_APOLLO.md",
+ "parts": [
+  {
+   "part": "0",
+   "status": "gate passed at 602fa81; contract filed sha256 08ca3331…",
+   "utc": "2026-12-26T03:01:26Z"
+  },
+  {
+   "part": "A",
+   "status": "rulings written; hl_20261225 mirrored to the LaCie, 0 mismatches; census_recheck.py written (registration with Part E)",
+   "utc": "2026-12-26T03:01:26Z"
+  },
+  {
+   "part": "B",
+   "status": "core built in ~/NaiadEngine; bridge holds on first run (fixture transcript follows)",
+   "utc": "2026-12-26T03:01:26Z"
+  },
+  {
+   "part": "C",
+   "status": "AUDIT_BLIND.json sha fc59b8ee… written before comparing; 91 of 91 rows within tolerance",
+   "utc": "2026-12-26T03:01:26Z"
+  },
+  {
+   "part": "D",
+   "status": "DONE — the twin and the call log; engine commit bf14685",
+   "utc": "2026-12-26T03:37:48Z"
+  },
+  {
+   "part": "E",
+   "status": "DONE — page 1 at bell 2026-12-26T00:00:00Z; two jobs registered; engine commit cc73fc3",
+   "utc": "2026-12-26T03:37:48Z"
+  },
+  {
+   "part": "F",
+   "status": "DONE — fixtures 14/14 GREEN on engine commit cc73fc3; build document exchange/reports/BUILD_2026-12-26_ENGINE1.md written and published in the same act as this commit",
+   "utc": "2026-12-26T03:37:48Z"
+  }
+ ],
+ "note": "Parts 0, A, B and C were stamped together at 03:01:26Z (one write after Part C), not one by one; D, E and F were stamped together after the fixtures. Disclosed in the build document."
+}

@@ -1,0 +1,38 @@
+{
+ "bytes": 18112013,
+ "copied_this_run": 435,
+ "destination": "/Volumes/LaCie/Naiad/snapshots/hl_20261225",
+ "destination_bytes": 18112013,
+ "destination_existed_before": false,
+ "destination_extra_files": [
+  "SHA256SUMS"
+ ],
+ "destination_files": 435,
+ "every_destination_file_reread_and_equal_to_its_seal": true,
+ "file_set_equal": true,
+ "files": 435,
+ "filesystem": "exFAT (case-insensitive); a plain byte copy, no clone",
+ "limit": "a read served from the OS cache cannot be told from a read off the platter",
+ "method": "scripts/tierc13_mirror.py mirror() imported unedited from a scratch driver (sha256 8b8c6918f411e7e43284bd51fc64bec4d1f07858847f95aee41f69433a22bdcb); seal lookup and attestation path re-pointed in memory; shutil.copyfile to <name>.part then rename; never overwrites; every destination file re-read (sha256) by mirror() and again by the driver, with byte counts against the seal",
+ "mismatches": [],
+ "seal_file": "research_outputs/tierc14/data/SEAL.json",
+ "seal_sha256": "0011866f1db5412282d203e3711851c0791d1e953b4d592789cc98fcda0e33ff",
+ "sealed_bytes": 18049399,
+ "sealed_files": 434,
+ "second_reread_utc": "2026-12-26T02:54:11Z",
+ "sha256sums_sha256": "4689e7b8572ff8046a80cc1f264807d14ebc411d62ee12305afffd6d74055c47",
+ "snapshot": "hl_20261225",
+ "source": "/Users/luis/.cache/naiad/snapshots/hl_20261225",
+ "source_bytes": 18112013,
+ "source_files": 435,
+ "source_unchanged_after_copy": true,
+ "source_verified_against_seal_before_copy": true,
+ "unsealed_files": {
+  "MANIFEST.json": {
+   "bytes": 62614,
+   "destination_equals_source": true,
+   "sha256": "0011866f1db5412282d203e3711851c0791d1e953b4d592789cc98fcda0e33ff"
+  }
+ },
+ "verified_utc": "2026-12-26T02:54:11Z"
+}

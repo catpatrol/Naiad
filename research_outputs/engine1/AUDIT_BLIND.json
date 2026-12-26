@@ -1,0 +1,554 @@
+{
+ "contract": "exchange/queue/2026-12-25_ENGINE1_APOLLO.md",
+ "part": "C",
+ "protocol": "written before any target was read",
+ "ruler_sha256": "b38210637491ba47b541d58e5684e5145898f4e11dba12af85e9ae59ad83609c",
+ "rows": [
+  {
+   "id": "C1.01",
+   "row": "sd of d(s_T)",
+   "builder": 0.014362078405888067,
+   "tolerance": "scale"
+  },
+  {
+   "id": "C1.02",
+   "row": "sd of d(s_B)",
+   "builder": 0.008773870148620798,
+   "tolerance": "scale"
+  },
+  {
+   "id": "C1.03",
+   "row": "TIDE ALONE: sd(d) x sqrt(365)",
+   "builder": 0.2743871226751719,
+   "tolerance": "scale"
+  },
+  {
+   "id": "C1.04",
+   "row": "TIDE ALONE: B = 0.20 / that",
+   "builder": 0.7288971801959027,
+   "tolerance": "scale"
+  },
+  {
+   "id": "C1.05",
+   "row": "TIDE ALONE: Sharpe",
+   "builder": 1.1094348560333882,
+   "tolerance": "sharpe"
+  },
+  {
+   "id": "C1.06a",
+   "row": "exposure, sum over coins: mean",
+   "builder": 0.3057750838109923,
+   "tolerance": "share"
+  },
+  {
+   "id": "C1.06b",
+   "row": "exposure, sum over coins: median",
+   "builder": 0.2942856835360234,
+   "tolerance": "share"
+  },
+  {
+   "id": "C1.06c",
+   "row": "exposure, sum over coins: 95th percentile",
+   "builder": 0.5497944469507225,
+   "tolerance": "share"
+  },
+  {
+   "id": "C1.06d",
+   "row": "exposure, sum over coins: max",
+   "builder": 0.9599813888573249,
+   "tolerance": "share"
+  },
+  {
+   "id": "C1.06e",
+   "row": "exposure: share of bars above 1",
+   "builder": 0.0,
+   "tolerance": "share"
+  },
+  {
+   "id": "C1.07a",
+   "row": "signed sum: 5th percentile",
+   "builder": -0.43218712863116665,
+   "tolerance": "share"
+  },
+  {
+   "id": "C1.07b",
+   "row": "signed sum: 95th percentile",
+   "builder": 0.4872439110554294,
+   "tolerance": "share"
+  },
+  {
+   "id": "C1.07c",
+   "row": "signed sum: min",
+   "builder": -0.7707305553774445,
+   "tolerance": "share"
+  },
+  {
+   "id": "C1.07d",
+   "row": "signed sum: max",
+   "builder": 0.9599813888573249,
+   "tolerance": "share"
+  },
+  {
+   "id": "C1.08a",
+   "row": "largest coin, all bars: median",
+   "builder": 0.1033775362132025,
+   "tolerance": "share"
+  },
+  {
+   "id": "C1.08b",
+   "row": "largest coin, all bars: 95th percentile",
+   "builder": 0.2360954596078675,
+   "tolerance": "share"
+  },
+  {
+   "id": "C1.08c",
+   "row": "largest coin, all bars: max",
+   "builder": 0.6498726495930968,
+   "tolerance": "share"
+  },
+  {
+   "id": "C1.09a",
+   "row": "largest coin, bars with all five valid: median",
+   "builder": 0.0993937062871027,
+   "tolerance": "share"
+  },
+  {
+   "id": "C1.09b",
+   "row": "largest coin, bars with all five valid: 95th percentile",
+   "builder": 0.18893838120808928,
+   "tolerance": "share"
+  },
+  {
+   "id": "C1.09c",
+   "row": "largest coin, bars with all five valid: max",
+   "builder": 0.2718220254396214,
+   "tolerance": "share"
+  },
+  {
+   "id": "C1.10a",
+   "row": "change per coin per bell: share of coin-bells with a change",
+   "builder": 0.9054602396514161,
+   "tolerance": "share"
+  },
+  {
+   "id": "C1.10b",
+   "row": "change per coin per bell: median when non-zero, % of equity",
+   "builder": 0.3172582121695381,
+   "tolerance": "pct"
+  },
+  {
+   "id": "C1.11a",
+   "row": "turnover a year (mean per bell of the sum over coins x 2,190)",
+   "builder": 57.5092897342403,
+   "tolerance": "scale"
+  },
+  {
+   "id": "C1.11b",
+   "row": "fees at 4.5 bps, % a year",
+   "builder": 2.5879180380408133,
+   "tolerance": "pct"
+  },
+  {
+   "id": "C1.12a",
+   "row": "worst day, %",
+   "builder": -6.158707380132992,
+   "tolerance": "pct"
+  },
+  {
+   "id": "C1.12b",
+   "row": "worst week, %",
+   "builder": -4.837991967647646,
+   "tolerance": "pct"
+  },
+  {
+   "id": "C1.12c",
+   "row": "best week, %",
+   "builder": 11.847475193117507,
+   "tolerance": "pct"
+  },
+  {
+   "id": "C1.12d",
+   "row": "deepest drawdown of the summed B x d, %",
+   "builder": 17.890463076045236,
+   "tolerance": "pct"
+  },
+  {
+   "id": "C1.12e",
+   "row": "mean year, %",
+   "builder": 22.18869712066777,
+   "tolerance": "pct"
+  },
+  {
+   "id": "C1.12f",
+   "row": "weeks positive, %",
+   "builder": 42.40687679083094,
+   "tolerance": "pct"
+  },
+  {
+   "id": "C1.13",
+   "row": "median unit on valid coin-bars",
+   "builder": 0.5879460508855603,
+   "tolerance": "scale"
+  },
+  {
+   "id": "C1.14a",
+   "row": "TIDE 60 / BREAK 40: Sharpe",
+   "builder": 1.5402100623908184,
+   "tolerance": "sharpe"
+  },
+  {
+   "id": "C1.14b",
+   "row": "TIDE 60 / BREAK 40: sd(d) x sqrt(365)",
+   "builder": 16.712530901483273,
+   "tolerance": "scale"
+  },
+  {
+   "id": "C1.14c",
+   "row": "TIDE 60 / BREAK 40: B",
+   "builder": 0.011967068373961814,
+   "tolerance": "scale"
+  },
+  {
+   "id": "C1.15a",
+   "row": "exposure, sum over coins: mean",
+   "builder": 0.2805688927218973,
+   "tolerance": "share"
+  },
+  {
+   "id": "C1.15c",
+   "row": "exposure, sum over coins: 95th percentile",
+   "builder": 0.6307577551963698,
+   "tolerance": "share"
+  },
+  {
+   "id": "C1.15d",
+   "row": "exposure, sum over coins: max",
+   "builder": 0.9796542382559779,
+   "tolerance": "share"
+  },
+  {
+   "id": "C1.15t",
+   "row": "TIDE 60 / BREAK 40: turnover a year",
+   "builder": 53.16539489300385,
+   "tolerance": "scale"
+  },
+  {
+   "id": "C1.16a",
+   "row": "worst day, %",
+   "builder": -7.0368479202232965,
+   "tolerance": "pct"
+  },
+  {
+   "id": "C1.16b",
+   "row": "worst week, %",
+   "builder": -7.562445562326248,
+   "tolerance": "pct"
+  },
+  {
+   "id": "C1.16d",
+   "row": "deepest drawdown of the summed B x d, %",
+   "builder": 17.039840888079745,
+   "tolerance": "pct"
+  },
+  {
+   "id": "C1.16f",
+   "row": "weeks positive, %",
+   "builder": 44.69914040114613,
+   "tolerance": "pct"
+  },
+  {
+   "id": "C1.17 band 0.00",
+   "row": "dead-band 0.00: Sharpe",
+   "builder": 1.1094348560333882,
+   "tolerance": "sharpe3"
+  },
+  {
+   "id": "C1.18 band 0.00",
+   "row": "dead-band 0.00: turnover in units x 2,190",
+   "builder": 78.46031032592386,
+   "tolerance": "scale"
+  },
+  {
+   "id": "C1.19 band 0.00",
+   "row": "dead-band 0.00: share of coin-bells on which held changes, %",
+   "builder": 95.22467320261437,
+   "tolerance": "pct"
+  },
+  {
+   "id": "C1.17 band 0.02",
+   "row": "dead-band 0.02: Sharpe",
+   "builder": 1.112821305029459,
+   "tolerance": "sharpe3"
+  },
+  {
+   "id": "C1.18 band 0.02",
+   "row": "dead-band 0.02: turnover in units x 2,190",
+   "builder": 76.5779430861381,
+   "tolerance": "scale"
+  },
+  {
+   "id": "C1.19 band 0.02",
+   "row": "dead-band 0.02: share of coin-bells on which held changes, %",
+   "builder": 58.20125272331155,
+   "tolerance": "pct"
+  },
+  {
+   "id": "C1.17 band 0.05",
+   "row": "dead-band 0.05: Sharpe",
+   "builder": 1.1321051910903002,
+   "tolerance": "sharpe3"
+  },
+  {
+   "id": "C1.18 band 0.05",
+   "row": "dead-band 0.05: turnover in units x 2,190",
+   "builder": 65.60182290692467,
+   "tolerance": "scale"
+  },
+  {
+   "id": "C1.19 band 0.05",
+   "row": "dead-band 0.05: share of coin-bells on which held changes, %",
+   "builder": 36.33442265795207,
+   "tolerance": "pct"
+  },
+  {
+   "id": "C1.17 band 0.10",
+   "row": "dead-band 0.10: Sharpe",
+   "builder": 1.1587966944949553,
+   "tolerance": "sharpe3"
+  },
+  {
+   "id": "C1.18 band 0.10",
+   "row": "dead-band 0.10: turnover in units x 2,190",
+   "builder": 52.23938366497564,
+   "tolerance": "scale"
+  },
+  {
+   "id": "C1.19 band 0.10",
+   "row": "dead-band 0.10: share of coin-bells on which held changes, %",
+   "builder": 19.614651416122005,
+   "tolerance": "pct"
+  },
+  {
+   "id": "C1.17 band 0.20",
+   "row": "dead-band 0.20: Sharpe",
+   "builder": 1.1689410831156901,
+   "tolerance": "sharpe3"
+  },
+  {
+   "id": "C1.18 band 0.20",
+   "row": "dead-band 0.20: turnover in units x 2,190",
+   "builder": 38.04614681739336,
+   "tolerance": "scale"
+  },
+  {
+   "id": "C1.19 band 0.20",
+   "row": "dead-band 0.20: share of coin-bells on which held changes, %",
+   "builder": 9.125816993464051,
+   "tolerance": "pct"
+  },
+  {
+   "id": "C2 SWEEP ALL17 Sharpe",
+   "row": "SWEEP · ALL17 · Sharpe",
+   "builder": -0.7323028269370274,
+   "tolerance": "sharpe"
+  },
+  {
+   "id": "C2 SWEEP ALL17 Sharpe before costs",
+   "row": "SWEEP · ALL17 · Sharpe before costs",
+   "builder": -0.5350121147361292,
+   "tolerance": "sharpe"
+  },
+  {
+   "id": "C2 BOX-WICK ALL17 Sharpe",
+   "row": "BOX-WICK · ALL17 · Sharpe",
+   "builder": -0.7533500688229154,
+   "tolerance": "sharpe"
+  },
+  {
+   "id": "C2 BOX-WICK ALL17 Sharpe before costs",
+   "row": "BOX-WICK · ALL17 · Sharpe before costs",
+   "builder": -0.6301052605409384,
+   "tolerance": "sharpe"
+  },
+  {
+   "id": "C2 BOX-WICK ALL17 trades",
+   "row": "BOX-WICK · ALL17 · trades",
+   "builder": 704,
+   "tolerance": "count"
+  },
+  {
+   "id": "C2 BOX-WICK ALL17 winners",
+   "row": "BOX-WICK · ALL17 · winners, %",
+   "builder": 38.35227272727273,
+   "tolerance": "pct"
+  },
+  {
+   "id": "C2 BOX-DEVIATION ALL17 Sharpe",
+   "row": "BOX-DEVIATION · ALL17 · Sharpe",
+   "builder": -0.5806389439641931,
+   "tolerance": "sharpe"
+  },
+  {
+   "id": "C2 BOX-DEVIATION ALL17 Sharpe before costs",
+   "row": "BOX-DEVIATION · ALL17 · Sharpe before costs",
+   "builder": -0.4843286119111601,
+   "tolerance": "sharpe"
+  },
+  {
+   "id": "C2 BOX-DEVIATION ALL17 trades",
+   "row": "BOX-DEVIATION · ALL17 · trades",
+   "builder": 307,
+   "tolerance": "count"
+  },
+  {
+   "id": "C2 BOX-DEVIATION ALL17 winners",
+   "row": "BOX-DEVIATION · ALL17 · winners, %",
+   "builder": 41.69381107491857,
+   "tolerance": "pct"
+  },
+  {
+   "id": "C2 BOX-EDGE ALL17 Sharpe",
+   "row": "BOX-EDGE · ALL17 · Sharpe",
+   "builder": -0.7964425033644275,
+   "tolerance": "sharpe"
+  },
+  {
+   "id": "C2 BOX-EDGE ALL17 Sharpe before costs",
+   "row": "BOX-EDGE · ALL17 · Sharpe before costs",
+   "builder": -0.71414124584963,
+   "tolerance": "sharpe"
+  },
+  {
+   "id": "C2 BOX-EDGE ALL17 trades",
+   "row": "BOX-EDGE · ALL17 · trades",
+   "builder": 1231,
+   "tolerance": "count"
+  },
+  {
+   "id": "C2 BOX-EDGE ALL17 winners",
+   "row": "BOX-EDGE · ALL17 · winners, %",
+   "builder": 44.35418359057677,
+   "tolerance": "pct"
+  },
+  {
+   "id": "C2 established ALL17",
+   "row": "share of coin-bars past warm-up with an ESTABLISHED box · ALL17",
+   "builder": 0.6461992702153143,
+   "tolerance": "share"
+  },
+  {
+   "id": "C3 rank correlation ALL17",
+   "row": "rank correlation of efficiency with efficiency 55 bars later · ALL17 (3244 pairs)",
+   "builder": -0.022805721076211174,
+   "tolerance": "sharpe"
+  },
+  {
+   "id": "C3 tercile low",
+   "row": "efficiency, lower tercile over coin-bars past warm-up · ALL17",
+   "builder": 0.07911219109068808,
+   "tolerance": "scale"
+  },
+  {
+   "id": "C3 tercile high",
+   "row": "efficiency, upper tercile over coin-bars past warm-up · ALL17",
+   "builder": 0.17671660491234215,
+   "tolerance": "scale"
+  },
+  {
+   "id": "C2 SWEEP NEW30 Sharpe",
+   "row": "SWEEP · NEW30 · Sharpe",
+   "builder": -0.8646624500475996,
+   "tolerance": "sharpe"
+  },
+  {
+   "id": "C2 SWEEP NEW30 Sharpe before costs",
+   "row": "SWEEP · NEW30 · Sharpe before costs",
+   "builder": -0.678860706734154,
+   "tolerance": "sharpe"
+  },
+  {
+   "id": "C2 BOX-WICK NEW30 Sharpe",
+   "row": "BOX-WICK · NEW30 · Sharpe",
+   "builder": -0.4698389830605562,
+   "tolerance": "sharpe"
+  },
+  {
+   "id": "C2 BOX-WICK NEW30 Sharpe before costs",
+   "row": "BOX-WICK · NEW30 · Sharpe before costs",
+   "builder": -0.3570652808728022,
+   "tolerance": "sharpe"
+  },
+  {
+   "id": "C2 BOX-WICK NEW30 trades",
+   "row": "BOX-WICK · NEW30 · trades",
+   "builder": 1212,
+   "tolerance": "count"
+  },
+  {
+   "id": "C2 BOX-WICK NEW30 winners",
+   "row": "BOX-WICK · NEW30 · winners, %",
+   "builder": 36.71617161716171,
+   "tolerance": "pct"
+  },
+  {
+   "id": "C2 BOX-DEVIATION NEW30 Sharpe",
+   "row": "BOX-DEVIATION · NEW30 · Sharpe",
+   "builder": -0.25432493064434586,
+   "tolerance": "sharpe"
+  },
+  {
+   "id": "C2 BOX-DEVIATION NEW30 Sharpe before costs",
+   "row": "BOX-DEVIATION · NEW30 · Sharpe before costs",
+   "builder": -0.15852828906126584,
+   "tolerance": "sharpe"
+  },
+  {
+   "id": "C2 BOX-DEVIATION NEW30 trades",
+   "row": "BOX-DEVIATION · NEW30 · trades",
+   "builder": 540,
+   "tolerance": "count"
+  },
+  {
+   "id": "C2 BOX-DEVIATION NEW30 winners",
+   "row": "BOX-DEVIATION · NEW30 · winners, %",
+   "builder": 36.851851851851855,
+   "tolerance": "pct"
+  },
+  {
+   "id": "C2 BOX-EDGE NEW30 Sharpe",
+   "row": "BOX-EDGE · NEW30 · Sharpe",
+   "builder": -0.6448088171454408,
+   "tolerance": "sharpe"
+  },
+  {
+   "id": "C2 BOX-EDGE NEW30 Sharpe before costs",
+   "row": "BOX-EDGE · NEW30 · Sharpe before costs",
+   "builder": -0.5831235128209907,
+   "tolerance": "sharpe"
+  },
+  {
+   "id": "C2 BOX-EDGE NEW30 trades",
+   "row": "BOX-EDGE · NEW30 · trades",
+   "builder": 2057,
+   "tolerance": "count"
+  },
+  {
+   "id": "C2 BOX-EDGE NEW30 winners",
+   "row": "BOX-EDGE · NEW30 · winners, %",
+   "builder": 43.12105007292173,
+   "tolerance": "pct"
+  },
+  {
+   "id": "C2 established NEW30",
+   "row": "share of coin-bars past warm-up with an ESTABLISHED box · NEW30",
+   "builder": 0.6712862805228182,
+   "tolerance": "share"
+  },
+  {
+   "id": "C3 rank correlation NEW30",
+   "row": "rank correlation of efficiency with efficiency 55 bars later · NEW30 (5826 pairs)",
+   "builder": -0.06129299083500222,
+   "tolerance": "sharpe"
+  }
+ ]
+}

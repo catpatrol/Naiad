@@ -1,0 +1,136 @@
+ENGINE-1 · FIXTURES · contract exchange/queue/2026-12-25_ENGINE1_APOLLO.md
+engine code sha256 e0417c5014e7415d1c01d3a34ecbba2634980644cdb7b3694d1791eb19e42e52 · frozen ruler b38210637491ba47…
+
+F-E1-1 THE BRIDGE
+  GREEN (a) TIDE v1 and BREAK v1 against the ruler's signals on every coin-bar of the sealed seventeen: largest difference 0.0: True
+  GREEN (b) RULER TIDE: 15988 bells through the tick; daily P&L against the ruler's, largest difference 1.4e-17; Sharpe 0.958172659 against 0.958172659: True
+  GREEN (b) RULER BREAK: 15988 bells through the tick; daily P&L against the ruler's, largest difference 1.4e-17; Sharpe 1.739148539 against 1.739148539: True
+  RED   the signal shifted by one bar: wish difference 1.38; Sharpes 0.974155 and 1.577684, not 0.958173 and 1.739149: True
+  => BRIDGE HOLDS
+  => GREEN
+
+F-E1-2 THE VENUE
+  GREEN RULER TIDE on hl_20261225, the seventeen, 2026, a coin-bar counted only past warm-up on both venues: Sharpe 1.0761484194 against REPLAY.json's 1.0761484194: True
+  GREEN RULER BREAK on hl_20261225, the seventeen, 2026, a coin-bar counted only past warm-up on both venues: Sharpe 1.4490646783 against REPLAY.json's 1.4490646783: True
+  RED   without the 2026 window (the whole Hyperliquid record) BREAK reads 1.477428, not REPLAY.json's number: True
+  => GREEN
+
+F-E1-3 NO PEEKING
+  GREEN twelve random bells on BTC, SOL, XMR: every attachment's wish from the tape cut at the bell equals its wish from the full tape — 0 of 72 differ: True
+  GREEN a tape whose last candle has not closed is served without it (asked at 2025-08-13T02:00:00Z: last bar opens 2025-08-12T20:00:00Z): True
+  GREEN the replay's cache against recomputing from the cut tape at every bell: 400 consecutive bells, six attachments, pages byte-identical (478da344e4d00d75… twice): True
+  GREEN the same for the armed forms under five scratch calls (seven armed streams, positions taken: True): pages byte-identical: True
+  GREEN 61 missing bars placed only after a bell leave that bell's page unchanged; a bell after them carries the 1 % block: True
+  RED   an attachment that reads the next close, registered and pushed through the same cache-against-cut-tape check: the pages differ — caught: True
+  => GREEN
+
+F-E1-4 PURE
+  GREEN every attachment run twice on one tape returns identical bytes: True
+  GREEN with the clock, the network, file access and the random generator patched to raise, all six attachments still answer, and the same: True
+  RED   an attachment that asks the clock: "an attachment touched time.time": True
+  => GREEN
+
+F-E1-5 STATELESS
+  GREEN 300 bells in one process, and again with the process restarted before every bell (81 s of restarts): pages byte-identical — 6b47fedde111ba50… and 6b47fedde111ba50…: True
+  RED   a tick that is not handed the broker's record (the page before) writes a different page: True
+  => GREEN
+
+F-E1-6 THE CHAINS
+  GREEN a scratch engine with 13 pages, a twin ledger and three calls runs clean: "engine twin · pages written 12 · last bell 2026-12-26T00:00:00Z · ledger rows 26 · tape whole · 0.0 min": True
+  RED   logbook, a line removed: exit 1 · "HALT: the logbook LOGBOOK.jsonl is broken at line 2: a line was removed, inserted or reordered before it": True
+  RED   logbook, two lines reordered: exit 1 · "HALT: the logbook LOGBOOK.jsonl is broken at line 2: a line was removed, inserted or reordered before it": True
+  RED   logbook, a line edited: exit 1 · "HALT: the logbook LOGBOOK.jsonl is broken at line 2: the line was edited": True
+  RED   logbook, the last line removed: exit 1 · "HALT: the logbook LOGBOOK.jsonl is broken at line 13: it holds 12 line(s), its head says 13": True
+  RED   twin ledger, a line removed: exit 1 · "HALT: the twin ledger TWIN.jsonl is broken at line 2: a line was removed, inserted or reordered before it": True
+  RED   twin ledger, two lines reordered: exit 1 · "HALT: the twin ledger TWIN.jsonl is broken at line 2: a line was removed, inserted or reordered before it": True
+  RED   twin ledger, a line edited: exit 1 · "HALT: the twin ledger TWIN.jsonl is broken at line 2: the line was edited": True
+  RED   twin ledger, the last line removed: exit 1 · "HALT: the twin ledger TWIN.jsonl is broken at line 27: it holds 26 line(s), its head says 27": True
+  RED   call log, a line removed: exit 1 · "HALT: the call log CALLS.jsonl is broken at line 2: a line was removed, inserted or reordered before it": True
+  RED   call log, two lines reordered: exit 1 · "HALT: the call log CALLS.jsonl is broken at line 2: a line was removed, inserted or reordered before it": True
+  RED   call log, a line edited: exit 1 · "HALT: the call log CALLS.jsonl is broken at line 2: the line was edited": True
+  RED   call log, the last line removed: exit 1 · "HALT: the call log CALLS.jsonl is broken at line 3: it holds 2 line(s), its head says 3": True
+  GREEN with the files restored the run is clean again: exit 0: True
+  GREEN a kill between a page's append and its head file: the next run adopts the sealed line and goes on (exit 0): True
+  RED   a last line cut short: exit 1 · "HALT: the logbook LOGBOOK.jsonl is broken at line 13: its last line is cut short (a write was interrupted); nothing after line 12 can be trusted until"; the status page now begins THE TWIN HAS STOPPED: True
+  GREEN a ledger day left half written (5 of 13 streams): the next run writes the missing 8 and no row twice — 26 rows: True
+  RED   one close edited in the tape store: exit 1, named: True; the store's record deleted: exit 1, refused: True
+  RED   a setup whose text no longer matches its fingerprint: "HALT: setup SWEEP is no longer the rule on record (v1) — a changed rule is a new version with an empty record": True
+  => GREEN
+
+F-E1-7 THE MIXER BY HAND
+  By hand.  Two coins A, B; two attachments X, Y with shares 0.5 / 0.5, kappa 2 and 4, B = 0.1, band 0.10, units A 1 and B 2, n = 2.
+    bell 1: wishes X(A +1, B -1), Y(A +0.5, B 0).  g_A = 0.5*2*1 + 0.5*4*0.5 = 2 -> f_A = 0.1*2*1/2 = +0.1;  g_B = -1 -> f_B = 0.1*-1*2/2 = -0.1.
+            both leave zero by more than the band -> changes +0.1 and -0.1; cost 0.0005*0.2 = 0.0001, booked to the next bar.
+    bell 2: A 100->110 (+10 %), B 50->50; funding A 0.001, B 0.  gross 0.1*0.10 = 0.01; funding 0.1*0.001 = 0.0001; result 0.01-0.0001-0.0001 = 0.0098.
+            wishes X(A +1, B -0.5), Y(A +0.45, B 0): f_A = 0.095, band 0.10*0.15 = 0.015 > |0.095-0.1| -> A keeps 0.1;
+            f_B = -0.05, band 0.10*0.3 = 0.03 <= 0.05 -> B trades to -0.05, change +0.05, cost 0.000025.
+    bell 3: A 110->99 (-10 %), B 50->55 (+10 %); funding A 0, B -0.002.  gross 0.1*-0.1 + -0.05*0.1 = -0.015; funding -0.05*-0.002 = 0.0001;
+            result -0.015 - 0.0001 - 0.000025 = -0.015125.
+  GREEN the tick on that tape: bell 1 holds A +0.100, B -0.100: True; bell 2 result 0.009800, A kept inside the band, B changed +0.050: True; bell 3 result -0.015125: True
+  RED   shares 0.5 and 0.6: "HALT: a book's risk shares must be non-negative and sum to 1, not 1.1": True
+  GREEN helpers, off on paper: lot rounding 0.123456@3 -> 0.123, -7.89@0 -> -7, 2.5@1 -> 2.5; minimum order 5 USD refused, 10 USD taken, 12 USD short taken: True
+  => GREEN
+
+F-E1-8 TWO WAYS
+  GREEN T-1: 15988 bells through the tick against a vectorised reference of the mixer and the toy broker, largest difference 6.9e-18: True
+        against B x the ruler-convention series (no band, n counted on the earning bar): largest daily difference 0.00344; Sharpe 1.156 here, 1.109 there; swing a year 0.199 here, 0.200 there
+  GREEN T-2: 15988 bells through the tick against a vectorised reference of the mixer and the toy broker, largest difference 6.9e-18: True
+        against B x the ruler-convention series (no band, n counted on the earning bar): largest daily difference 0.00564; Sharpe 1.601 here, 1.540 there; swing a year 0.198 here, 0.200 there
+  REPORT bars where the count of valid coins changes: 2020-04-12T08:00:00Z (0->1), 2020-06-30T20:00:00Z (1->2), 2020-09-09T00:00:00Z (2->3), 2021-04-18T20:00:00Z (3->4), 2021-05-20T00:00:00Z (4->5)
+  RED   the dead-band taken out of the engine's mixer: T-2 departs from the reference by 4.3e-03 — the check fails: True
+  => GREEN
+
+F-E1-9 FUNDING AT THE INSTANT
+  RED   the boundary print given to the next bar: [6.0, 22.0, 38.0] is not [10.0, 26.0, 42.0]: True
+  GREEN twelve hourly prints on three bars, each bar the sum of its prints, the print at the boundary going to the bar that ends there: [10.0, 26.0, 42.0] (x1e-5): True
+  => GREEN
+
+F-E1-10 THE WITNESS
+  GREEN Binance's SOL close doctored 2 % away: SOL takes no new position, the page says "SOL: no new position on this tick — its close is -1.96 % from Binance's (the witness allows 1 %)"; the other four trade (BTC, ETH, NEAR, ZEC): True
+  RED   with the true close (gap 0%) SOL trades like the rest — the block is the witness's doing: True
+  => GREEN
+
+F-E1-11 CALLS MOVE NOTHING, AND ONLY A HAND MAKES ONE
+  GREEN 240 bells with and without 29 scratch calls: T-1's and T-2's pages byte-identical: True; R-ALWAYS (the control) too: True
+  GREEN R-OPERATOR's streams are zero without calls: True; non-zero under the scratch calls: True; calls in force on the last page: 0
+  GREEN five malformed calls are each refused with a plain sentence, e.g. "REFUSED: the state must be RANGE, TREND or CLEAR, not 'SIDEWAYS'": True
+  GREEN `call` without a terminal — even with the word yes piped in — refuses: "REFUSED: a call is made by hand at a terminal; this is not an interactive terminal, so nothing was recorded"; nothing recorded: True
+  GREEN the library refuses to write the real call log without the operator's hand: True; the real log holds 0 line(s)
+  GREEN text shaped like a call planted in the configuration, in the tape's notes and in a file beside the logbook creates no call: True
+  GREEN a position opened under one call (BOX-EDGE +1) does not survive that call's replacement by a new RANGE call (then +0): True
+  RED   a book that does read the calls writes different pages with and without them — the comparison can fail: True
+  => GREEN
+
+F-E1-12 SAME TWICE
+  GREEN 600 bells replayed twice: first 3a08bc425f3f8f20878d30aa98147e9f7d787d367b8d26aab6ea194a25cf863f · rerun 3a08bc425f3f8f20878d30aa98147e9f7d787d367b8d26aab6ea194a25cf863f · identical: True
+  GREEN AUDIT_BLIND.json: first fc59b8ee786e2000a8a18eb6164af2565e88855a40beb84320144f1dd053e9d6 · rerun fc59b8ee786e2000a8a18eb6164af2565e88855a40beb84320144f1dd053e9d6 · identical: True
+  GREEN AUDIT.json: first ceb633e99df0d03016a0d1368429c77c63741d971e1c461a84bb6a5bb1b870cd · rerun ceb633e99df0d03016a0d1368429c77c63741d971e1c461a84bb6a5bb1b870cd · identical: True
+  RED   one character changed in a copy changes the digest: True
+  NOTE  the rerun copies are deleted.
+  => GREEN
+
+F-E1-13 NO HAND ON THE EXCHANGE
+  GREEN 54 files of ~/NaiadEngine searched for the venue's exchange endpoint, a signing call or a path to a key: 0 found : True
+  RED   a planted file naming the exchange endpoint is found: True
+  GREEN `naiad tick --mode live` prints "NOT BUILT" and exits 2: True
+  GREEN `naiad tick --mode=live` prints "NOT BUILT" and exits 2: True
+  GREEN `naiad live` prints "NOT BUILT" and exits 2: True
+  REPORT every address in the engine's code: ['https://api.hyperliquid.xyz/info', 'https://fapi.binance.com']
+  => GREEN
+
+F-E1-14 THE JOBS
+  GREEN a scratch engine opened five days earlier (2026-12-21T00:00:00Z): the twin writes 30 pages after the opening one and the ledger rows of 5 days (65 rows, 13 streams; net = gross - funding - cost on every row) in 0.0 min: True
+        "engine twin · pages written 30 · last bell 2026-12-26T00:00:00Z · ledger rows 65 · tape whole · 0.0 min"
+  GREEN a same-day rerun appends nothing (digest 0654765d0c8fd9b1… twice): True
+  GREEN with the venue unreachable: no page, exit 1: True
+        "engine twin · pages written 0 · last bell 2026-12-26T00:00:00Z · ledger rows 0 · TROUBLE: the venue did not answer (RuntimeError: failed after 4 attempts: candleSnapshot: <urlopen error [Errno 61] Connection refused>) · 0.2 min"
+  RED   (the same run with the tape at hand exits 0 and reports no trouble: the failure above is the venue's absence): True
+  GREEN forward_setups beside it: exit 0 · "forward_setups · pin 2026-12-26T00:00:00Z · appended 0 row(s) · days elapsed 0 · ledger lines 1"
+  GREEN forward_breadth beside it: exit 0 · "forward_breadth · Binance: appended 0 row(s) · Hyperliquid: appended 0 row(s) · days elapsed 0 · ledger lines 1 · 0.4 min"
+        their code and specs keep their sha256, and every earlier ledger line is unchanged: True
+  GREEN the registry: forward_breadth, then census_recheck, then engine_twin, then forward_commit; the two new jobs are not required: True
+  GREEN census_recheck before its day (the day after Christmas; a Monday): does nothing — "census_recheck · waiting — the day before, 2026-12-25, was a US market holiday; the second census is taken on ": True
+  GREEN on a pretended trading day in scratch (stored venue answers): writes CENSUS_2.json and CENSUS_DIFF.md: True; the next run exits at once — "census_recheck · CENSUS_2.json exists — the second census was taken; nothing to do": True; nothing written into research_outputs/tierc14: True
+  => GREEN
+
+SUMMARY 14/14 GREEN · F-E1-1 GREEN · F-E1-2 GREEN · F-E1-3 GREEN · F-E1-4 GREEN · F-E1-5 GREEN · F-E1-6 GREEN · F-E1-7 GREEN · F-E1-8 GREEN · F-E1-9 GREEN · F-E1-10 GREEN · F-E1-11 GREEN · F-E1-12 GREEN · F-E1-13 GREEN · F-E1-14 GREEN
