@@ -1,0 +1,586 @@
+{
+ "contract": "exchange/queue/2026-12-26_ENGINE2_APOLLO.md",
+ "part": "C8, C9",
+ "blind_sha256": "4464a390306cd2164c116496566e373f946d7293e768b7806b0e1e8b233e2d36",
+ "compared": 53,
+ "within_tolerance": 53,
+ "count": "53 of 53 within tolerance",
+ "differs": [],
+ "targets_without_a_builder_row": [],
+ "interval": "paired stationary bootstrap over days (the frozen ruler's sharpe_diff_ci): geometric blocks, mean 30 days, 1,000 draws, seed 20261225; 5th and 95th percentile",
+ "readings": [
+  "- a bar is in the series when the twin's is: results are summed per UTC day of the bar's open over the",
+  "    twin's own days; a booking to the bar that opens at the record's last bell (the cost of a change made",
+  "    there) is left out, as the twin's own record leaves it out;",
+  "  - when the record's last bell is a missed one, the shadow book is marked there without a change, so that",
+  "    it earns through every bar of the record as the twin does;",
+  "  - turnover: the sum of |change| booked to the bars of the record (the last bell's change left out on both",
+  "    sides);",
+  "  - a bell's year is that of the UTC day on which the candle that closes at the bell opened;",
+  "  - a coin-bell counts for the coin cap by C9's own words (|the twin's holding x the brake's factor| > 0.30),",
+  "    read from the twin's page and the shadow page's brake; the keel's own bites on the page are counted",
+  "    beside it and must agree;",
+  "  - the interval beside a Sharpe difference: the frozen ruler's paired stationary bootstrap (Politis-Romano)",
+  "    over days — geometric blocks of 30 days on average, 1,000 draws, seed 20261225, 5th and 95th percentile."
+ ],
+ "also": {
+  "bells": 15988,
+  "first_bell": "2019-09-08T20:00:00Z",
+  "last_bell": "2026-12-25T08:00:00Z",
+  "T-1": {
+   "days": 2449,
+   "first_day": "2020-04-12",
+   "last_day": "2026-12-25",
+   "twin_pages_sharpe": 1.1564945481046958,
+   "twin_pages_mean_year_pct": 23.010951127166187,
+   "twin_turnover": 257.3719681912271,
+   "attended_largest_bar_difference_from_the_twin": 6.938893903907228e-18,
+   "attended_largest_daily_difference_from_the_twin": 1.3877787807814457e-17,
+   "attended_turnover_ratio": 1.0,
+   "attended_bells": 15988,
+   "NIGHT bells attended": 10658,
+   "LONG NIGHT bells attended": 7993,
+   "ONCE A DAY bells attended": 2665,
+   "coin_cap_bites_written_by_the_keel": 472,
+   "bells_with_any_bite": 430,
+   "S-1b_turnover_ratio": 0.9811054707447469,
+   "S-1b_sharpe_minus_twin_interval_90": [
+    -0.03547632251553766,
+    0.04274966479858267
+   ]
+  },
+  "T-2": {
+   "days": 2449,
+   "first_day": "2020-04-12",
+   "last_day": "2026-12-25",
+   "twin_pages_sharpe": 1.6006074263760734,
+   "twin_pages_mean_year_pct": 31.74864605086494,
+   "twin_turnover": 216.6213093684435,
+   "attended_largest_bar_difference_from_the_twin": 6.938893903907228e-18,
+   "attended_largest_daily_difference_from_the_twin": 6.938893903907228e-18,
+   "attended_turnover_ratio": 0.9999999999999999,
+   "attended_bells": 15988,
+   "NIGHT bells attended": 10658,
+   "LONG NIGHT bells attended": 7993,
+   "ONCE A DAY bells attended": 2665,
+   "coin_cap_bites_written_by_the_keel": 676,
+   "bells_with_any_bite": 603,
+   "S-1b_turnover_ratio": 0.9621837286551387,
+   "S-1b_sharpe_minus_twin_interval_90": [
+    -0.02671837742703522,
+    0.1130901553507084
+   ]
+  }
+ },
+ "rows": [
+  {
+   "id": "C8 T-1 TWIN sharpe",
+   "row": "T-1 · the twin, every bell attended (through the shadow book) · Sharpe",
+   "target": 1.156,
+   "yours": 1.156494548104696,
+   "difference": 0.0004945481046960687,
+   "tolerance": "±0.002",
+   "word": "PASS"
+  },
+  {
+   "id": "C8 T-1 TWIN mean_year",
+   "row": "T-1 · the twin, every bell attended · mean year, %",
+   "target": 23.01,
+   "yours": 23.010951127166194,
+   "difference": 0.0009511271661928333,
+   "tolerance": "±0.02 point",
+   "word": "PASS"
+  },
+  {
+   "id": "C8 T-1 NIGHT sharpe",
+   "row": "T-1 · NIGHT · Sharpe",
+   "target": 1.12,
+   "yours": 1.12023650490506,
+   "difference": 0.00023650490505988664,
+   "tolerance": "±0.002",
+   "word": "PASS"
+  },
+  {
+   "id": "C8 T-1 NIGHT sharpe_minus_twin",
+   "row": "T-1 · NIGHT · Sharpe minus the twin's",
+   "target": -0.036,
+   "yours": -0.03625804319963577,
+   "difference": -0.00025804319963577266,
+   "tolerance": "±0.002",
+   "word": "PASS",
+   "interval_90": [
+    -0.06918038716032884,
+    -0.003475512089555975
+   ]
+  },
+  {
+   "id": "C8 T-1 NIGHT mean_year_minus_twin",
+   "row": "T-1 · NIGHT · mean year minus the twin's, points of %",
+   "target": -0.66,
+   "yours": -0.6642703181703808,
+   "difference": -0.004270318170380816,
+   "tolerance": "±0.02 point",
+   "word": "PASS"
+  },
+  {
+   "id": "C8 T-1 NIGHT turnover_ratio",
+   "row": "T-1 · NIGHT · turnover, shadow / twin",
+   "target": 0.946,
+   "yours": 0.9462669587678102,
+   "difference": 0.00026695876781024364,
+   "tolerance": "±0.002",
+   "word": "PASS"
+  },
+  {
+   "id": "C8 T-1 LONG NIGHT sharpe",
+   "row": "T-1 · LONG NIGHT · Sharpe",
+   "target": 1.114,
+   "yours": 1.1139588163924745,
+   "difference": -4.1183607525585586e-05,
+   "tolerance": "±0.002",
+   "word": "PASS"
+  },
+  {
+   "id": "C8 T-1 LONG NIGHT sharpe_minus_twin",
+   "row": "T-1 · LONG NIGHT · Sharpe minus the twin's",
+   "target": -0.043,
+   "yours": -0.04253573171222125,
+   "difference": 0.00046426828777874907,
+   "tolerance": "±0.002",
+   "word": "PASS",
+   "interval_90": [
+    -0.09431113163894246,
+    0.005937528304199758
+   ]
+  },
+  {
+   "id": "C8 T-1 LONG NIGHT mean_year_minus_twin",
+   "row": "T-1 · LONG NIGHT · mean year minus the twin's, points of %",
+   "target": -0.78,
+   "yours": -0.7787950821003484,
+   "difference": 0.001204917899651603,
+   "tolerance": "±0.02 point",
+   "word": "PASS"
+  },
+  {
+   "id": "C8 T-1 LONG NIGHT turnover_ratio",
+   "row": "T-1 · LONG NIGHT · turnover, shadow / twin",
+   "target": 0.892,
+   "yours": 0.8915576449966071,
+   "difference": -0.00044235500339295797,
+   "tolerance": "±0.002",
+   "word": "PASS"
+  },
+  {
+   "id": "C8 T-1 ONCE A DAY sharpe",
+   "row": "T-1 · ONCE A DAY · Sharpe",
+   "target": 1.152,
+   "yours": 1.1519594322354951,
+   "difference": -4.0567764504784165e-05,
+   "tolerance": "±0.002",
+   "word": "PASS"
+  },
+  {
+   "id": "C8 T-1 ONCE A DAY sharpe_minus_twin",
+   "row": "T-1 · ONCE A DAY · Sharpe minus the twin's",
+   "target": -0.005,
+   "yours": -0.004535115869200634,
+   "difference": 0.00046488413079936574,
+   "tolerance": "±0.002",
+   "word": "PASS",
+   "interval_90": [
+    -0.11214377310519262,
+    0.0942487875859677
+   ]
+  },
+  {
+   "id": "C8 T-1 ONCE A DAY mean_year_minus_twin",
+   "row": "T-1 · ONCE A DAY · mean year minus the twin's, points of %",
+   "target": -0.09,
+   "yours": -0.0897338531791867,
+   "difference": 0.0002661468208133011,
+   "tolerance": "±0.02 point",
+   "word": "PASS"
+  },
+  {
+   "id": "C8 T-1 ONCE A DAY turnover_ratio",
+   "row": "T-1 · ONCE A DAY · turnover, shadow / twin",
+   "target": 0.739,
+   "yours": 0.7387676170828842,
+   "difference": -0.00023238291711580317,
+   "tolerance": "±0.002",
+   "word": "PASS"
+  },
+  {
+   "id": "C9 T-1 coin_cap",
+   "row": "T-1 · coin cap, coin-bells",
+   "target": 472,
+   "yours": 472,
+   "difference": 0,
+   "tolerance": "exact",
+   "word": "PASS"
+  },
+  {
+   "id": "C9 T-1 largest_addition",
+   "row": "T-1 · largest addition, coin-bells",
+   "target": 2,
+   "yours": 2,
+   "difference": 0,
+   "tolerance": "exact",
+   "word": "PASS"
+  },
+  {
+   "id": "C9 T-1 no_borrowing",
+   "row": "T-1 · no borrowing, bells",
+   "target": 0,
+   "yours": 0,
+   "difference": 0,
+   "tolerance": "exact",
+   "word": "PASS"
+  },
+  {
+   "id": "C9 T-1 brake_changes",
+   "row": "T-1 · brake changes",
+   "target": 0,
+   "yours": 0,
+   "difference": 0,
+   "tolerance": "exact",
+   "word": "PASS"
+  },
+  {
+   "id": "C9 T-1 bites_by_year 2020",
+   "row": "T-1 · bells with any bite, by year · 2020",
+   "target": 430,
+   "yours": 430,
+   "difference": 0,
+   "tolerance": "exact",
+   "word": "PASS"
+  },
+  {
+   "id": "C9 T-1 twin_max_coin",
+   "row": "T-1 · the twin with all five valid: largest holding of one coin",
+   "target": 0.264,
+   "yours": 0.2635745491044581,
+   "difference": -0.0004254508955419123,
+   "tolerance": "±0.002",
+   "word": "PASS"
+  },
+  {
+   "id": "C9 T-1 twin_max_gross",
+   "row": "T-1 · the twin with all five valid: largest sum over coins",
+   "target": 0.849,
+   "yours": 0.8491517364617014,
+   "difference": 0.00015173646170141275,
+   "tolerance": "±0.002",
+   "word": "PASS"
+  },
+  {
+   "id": "C9 T-1 twin_deepest_loss",
+   "row": "T-1 · the twin's deepest loss from a high, daily, whole record",
+   "target": 0.16,
+   "yours": 0.16032566380847502,
+   "difference": 0.00032566380847501297,
+   "tolerance": "±0.002",
+   "word": "PASS"
+  },
+  {
+   "id": "C9 T-1 S-1b sharpe",
+   "row": "T-1 · S-1b · Sharpe",
+   "target": 1.163,
+   "yours": 1.162784269262425,
+   "difference": -0.00021573073757497063,
+   "tolerance": "±0.002",
+   "word": "PASS"
+  },
+  {
+   "id": "C9 T-1 S-1b sharpe_minus_twin",
+   "row": "T-1 · S-1b · Sharpe minus the twin's",
+   "target": 0.006,
+   "yours": 0.0062897211577293,
+   "difference": 0.00028972115772929984,
+   "tolerance": "±0.002",
+   "word": "PASS",
+   "interval_90": [
+    -0.03547632251553766,
+    0.04274966479858267
+   ]
+  },
+  {
+   "id": "C9 T-1 S-1b mean_year_minus_twin",
+   "row": "T-1 · S-1b · mean year minus the twin's, points of %",
+   "target": -0.3,
+   "yours": -0.30333030012470275,
+   "difference": -0.0033303001247027564,
+   "tolerance": "±0.02 point",
+   "word": "PASS"
+  },
+  {
+   "id": "C8 T-2 TWIN sharpe",
+   "row": "T-2 · the twin, every bell attended (through the shadow book) · Sharpe",
+   "target": 1.601,
+   "yours": 1.6006074263760734,
+   "difference": -0.0003925736239265287,
+   "tolerance": "±0.002",
+   "word": "PASS"
+  },
+  {
+   "id": "C8 T-2 TWIN mean_year",
+   "row": "T-2 · the twin, every bell attended · mean year, %",
+   "target": 31.75,
+   "yours": 31.74864605086494,
+   "difference": -0.0013539491350584854,
+   "tolerance": "±0.02 point",
+   "word": "PASS"
+  },
+  {
+   "id": "C8 T-2 NIGHT sharpe",
+   "row": "T-2 · NIGHT · Sharpe",
+   "target": 1.565,
+   "yours": 1.5649838367693938,
+   "difference": -1.6163230606158763e-05,
+   "tolerance": "±0.002",
+   "word": "PASS"
+  },
+  {
+   "id": "C8 T-2 NIGHT sharpe_minus_twin",
+   "row": "T-2 · NIGHT · Sharpe minus the twin's",
+   "target": -0.036,
+   "yours": -0.03562358960667966,
+   "difference": 0.00037641039332033527,
+   "tolerance": "±0.002",
+   "word": "PASS",
+   "interval_90": [
+    -0.08533793598032396,
+    0.009986683852684745
+   ]
+  },
+  {
+   "id": "C8 T-2 NIGHT mean_year_minus_twin",
+   "row": "T-2 · NIGHT · mean year minus the twin's, points of %",
+   "target": -0.7,
+   "yours": -0.698207488866931,
+   "difference": 0.001792511133068997,
+   "tolerance": "±0.02 point",
+   "word": "PASS"
+  },
+  {
+   "id": "C8 T-2 NIGHT turnover_ratio",
+   "row": "T-2 · NIGHT · turnover, shadow / twin",
+   "target": 0.988,
+   "yours": 0.9877129026117937,
+   "difference": -0.00028709738820631436,
+   "tolerance": "±0.002",
+   "word": "PASS"
+  },
+  {
+   "id": "C8 T-2 LONG NIGHT sharpe",
+   "row": "T-2 · LONG NIGHT · Sharpe",
+   "target": 1.526,
+   "yours": 1.5257773871051497,
+   "difference": -0.0002226128948503714,
+   "tolerance": "±0.002",
+   "word": "PASS"
+  },
+  {
+   "id": "C8 T-2 LONG NIGHT sharpe_minus_twin",
+   "row": "T-2 · LONG NIGHT · Sharpe minus the twin's",
+   "target": -0.075,
+   "yours": -0.0748300392709238,
+   "difference": 0.00016996072907619897,
+   "tolerance": "±0.002",
+   "word": "PASS",
+   "interval_90": [
+    -0.14941398816397441,
+    -0.007849626099677166
+   ]
+  },
+  {
+   "id": "C8 T-2 LONG NIGHT mean_year_minus_twin",
+   "row": "T-2 · LONG NIGHT · mean year minus the twin's, points of %",
+   "target": -1.35,
+   "yours": -1.3517013490104404,
+   "difference": -0.0017013490104402784,
+   "tolerance": "±0.02 point",
+   "word": "PASS"
+  },
+  {
+   "id": "C8 T-2 LONG NIGHT turnover_ratio",
+   "row": "T-2 · LONG NIGHT · turnover, shadow / twin",
+   "target": 0.971,
+   "yours": 0.971431778659746,
+   "difference": 0.00043177865974597385,
+   "tolerance": "±0.002",
+   "word": "PASS"
+  },
+  {
+   "id": "C8 T-2 ONCE A DAY sharpe",
+   "row": "T-2 · ONCE A DAY · Sharpe",
+   "target": 1.53,
+   "yours": 1.530119246532292,
+   "difference": 0.00011924653229189452,
+   "tolerance": "±0.002",
+   "word": "PASS"
+  },
+  {
+   "id": "C8 T-2 ONCE A DAY sharpe_minus_twin",
+   "row": "T-2 · ONCE A DAY · Sharpe minus the twin's",
+   "target": -0.07,
+   "yours": -0.07048817984378153,
+   "difference": -0.0004881798437815221,
+   "tolerance": "±0.002",
+   "word": "PASS",
+   "interval_90": [
+    -0.20392368814780445,
+    0.0661189251649245
+   ]
+  },
+  {
+   "id": "C8 T-2 ONCE A DAY mean_year_minus_twin",
+   "row": "T-2 · ONCE A DAY · mean year minus the twin's, points of %",
+   "target": -1.67,
+   "yours": -1.6708107966398416,
+   "difference": -0.0008107966398416266,
+   "tolerance": "±0.02 point",
+   "word": "PASS"
+  },
+  {
+   "id": "C8 T-2 ONCE A DAY turnover_ratio",
+   "row": "T-2 · ONCE A DAY · turnover, shadow / twin",
+   "target": 0.895,
+   "yours": 0.8951625910808146,
+   "difference": 0.00016259108081462248,
+   "tolerance": "±0.002",
+   "word": "PASS"
+  },
+  {
+   "id": "C9 T-2 coin_cap",
+   "row": "T-2 · coin cap, coin-bells",
+   "target": 676,
+   "yours": 676,
+   "difference": 0,
+   "tolerance": "exact",
+   "word": "PASS"
+  },
+  {
+   "id": "C9 T-2 largest_addition",
+   "row": "T-2 · largest addition, coin-bells",
+   "target": 9,
+   "yours": 9,
+   "difference": 0,
+   "tolerance": "exact",
+   "word": "PASS"
+  },
+  {
+   "id": "C9 T-2 no_borrowing",
+   "row": "T-2 · no borrowing, bells",
+   "target": 0,
+   "yours": 0,
+   "difference": 0,
+   "tolerance": "exact",
+   "word": "PASS"
+  },
+  {
+   "id": "C9 T-2 brake_changes",
+   "row": "T-2 · brake changes",
+   "target": 0,
+   "yours": 0,
+   "difference": 0,
+   "tolerance": "exact",
+   "word": "PASS"
+  },
+  {
+   "id": "C9 T-2 bites_by_year 2020",
+   "row": "T-2 · bells with any bite, by year · 2020",
+   "target": 464,
+   "yours": 464,
+   "difference": 0,
+   "tolerance": "exact",
+   "word": "PASS"
+  },
+  {
+   "id": "C9 T-2 bites_by_year 2023",
+   "row": "T-2 · bells with any bite, by year · 2023",
+   "target": 40,
+   "yours": 40,
+   "difference": 0,
+   "tolerance": "exact",
+   "word": "PASS"
+  },
+  {
+   "id": "C9 T-2 bites_by_year 2025",
+   "row": "T-2 · bells with any bite, by year · 2025",
+   "target": 98,
+   "yours": 98,
+   "difference": 0,
+   "tolerance": "exact",
+   "word": "PASS"
+  },
+  {
+   "id": "C9 T-2 bites_by_year 2026",
+   "row": "T-2 · bells with any bite, by year · 2026",
+   "target": 1,
+   "yours": 1,
+   "difference": 0,
+   "tolerance": "exact",
+   "word": "PASS"
+  },
+  {
+   "id": "C9 T-2 twin_max_coin",
+   "row": "T-2 · the twin with all five valid: largest holding of one coin",
+   "target": 0.337,
+   "yours": 0.3365677868858544,
+   "difference": -0.0004322131141455965,
+   "tolerance": "±0.002",
+   "word": "PASS"
+  },
+  {
+   "id": "C9 T-2 twin_max_gross",
+   "row": "T-2 · the twin with all five valid: largest sum over coins",
+   "target": 0.943,
+   "yours": 0.9431137839051209,
+   "difference": 0.0001137839051209566,
+   "tolerance": "±0.002",
+   "word": "PASS"
+  },
+  {
+   "id": "C9 T-2 twin_deepest_loss",
+   "row": "T-2 · the twin's deepest loss from a high, daily, whole record",
+   "target": 0.174,
+   "yours": 0.17409804484984912,
+   "difference": 9.804484984912709e-05,
+   "tolerance": "±0.002",
+   "word": "PASS"
+  },
+  {
+   "id": "C9 T-2 S-1b sharpe",
+   "row": "T-2 · S-1b · Sharpe",
+   "target": 1.645,
+   "yours": 1.6446572969671633,
+   "difference": -0.0003427030328366776,
+   "tolerance": "±0.002",
+   "word": "PASS"
+  },
+  {
+   "id": "C9 T-2 S-1b sharpe_minus_twin",
+   "row": "T-2 · S-1b · Sharpe minus the twin's",
+   "target": 0.044,
+   "yours": 0.04404987059108989,
+   "difference": 4.987059108989278e-05,
+   "tolerance": "±0.002",
+   "word": "PASS",
+   "interval_90": [
+    -0.02671837742703522,
+    0.1130901553507084
+   ]
+  },
+  {
+   "id": "C9 T-2 S-1b mean_year_minus_twin",
+   "row": "T-2 · S-1b · mean year minus the twin's, points of %",
+   "target": -0.84,
+   "yours": -0.8405083364465469,
+   "difference": -0.0005083364465469087,
+   "tolerance": "±0.02 point",
+   "word": "PASS"
+  }
+ ]
+}

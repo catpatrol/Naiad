@@ -1,0 +1,503 @@
+ENGINE-2 fixtures · code b1712f2 · 2026-12-26T10:15:59Z
+
+RAW ANSWER OF THE MIDS (ENVIRONMENT: a request type ENGINE-1 did not use) — placed here by the builder, not printed by the run below.
+  request: POST https://api.hyperliquid.xyz/info  {"type": "allMids"}  (public, no key), through the engine's frozen client; captured live once on 2026-12-26 during Part D, in scratch.
+  the answer is one JSON object, coin name -> mid price as a string (1,548 entries when captured). Its first 300 characters, verbatim:
+  {"#114910": "0.5", "#114911": "0.5", "#114920": "0.066545", "#114921": "0.933455", "#114930": "0.26327", "#114931": "0.73673", "#114940": "0.048305", "#114941": "0.951695", "#114950": "0.07813", "#114951": "0.92187", "#114960": "0.079035", "#114961": "0.920965", "#114970": "0.129445", "#114971": "0.
+  (the fixtures below ask the venue nothing: they run on scripted worlds seeded from the sealed snapshot.)
+
+F-E2-1
+  GREEN the frozen ruler: sha256 b38210637491ba47… — the audited number, the file in ~/Naiad/scripts, and the one ENGINE-1's transcript names ("frozen ruler b38210637491ba47…"): True
+      | GREEN (a) TIDE v1 and BREAK v1 against the ruler's signals on every coin-bar of the sealed seventeen: largest difference 0.0: True
+      | GREEN (b) RULER TIDE: 15988 bells through the tick; daily P&L against the ruler's, largest difference 1.4e-17; Sharpe 0.958172659 against 0.958172659: True
+      | GREEN (b) RULER BREAK: 15988 bells through the tick; daily P&L against the ruler's, largest difference 1.4e-17; Sharpe 1.739148539 against 1.739148539: True
+      | RED   the signal shifted by one bar: wish difference 1.38; Sharpes 0.974155 and 1.577684, not 0.958173 and 1.739149: True
+      | => BRIDGE HOLDS
+  GREEN ENGINE-1's F-E1-1 rerun in this copy: its own verdict True; 5 lines, every character equal to the transcript of 2026-12-25 (5 of 5): True
+      | GREEN T-1: 15988 bells through the tick against a vectorised reference of the mixer and the toy broker, largest difference 6.9e-18: True
+      | against B x the ruler-convention series (no band, n counted on the earning bar): largest daily difference 0.00344; Sharpe 1.156 here, 1.109 there; swing a year 0.199 here, 0.200 there
+      | GREEN T-2: 15988 bells through the tick against a vectorised reference of the mixer and the toy broker, largest difference 6.9e-18: True
+      | against B x the ruler-convention series (no band, n counted on the earning bar): largest daily difference 0.00564; Sharpe 1.601 here, 1.540 there; swing a year 0.198 here, 0.200 there
+      | REPORT bars where the count of valid coins changes: 2020-04-12T08:00:00Z (0->1), 2020-06-30T20:00:00Z (1->2), 2020-09-09T00:00:00Z (2->3), 2021-04-18T20:00:00Z (3->4), 2021-05-20T00:00:00Z (4->5)
+      | RED   the dead-band taken out of the engine's mixer: T-2 departs from the reference by 4.3e-03 — the check fails: True
+  GREEN ENGINE-1's F-E1-8 rerun in this copy: its own verdict True; 6 lines, every character equal to the transcript of 2026-12-25 (6 of 6): True
+  RED   the dead-band taken out of the mixer for the whole rerun: ENGINE-1's two-ways check says False, and 4 of its 6 lines no longer equal the transcript, e.g. "GREEN T-1: 15988 bells through the tick against a vectorised reference of the mixer and the toy broker, largest difference 2.9e-03: False" — the comparison fails: True
+  GREEN every twin page and ledger row present at the gate (3df859a: 2 line(s) of LOGBOOK.jsonl and TWIN.jsonl) is the same line in the copy now; core/tick.py, core/mixer.py, core/broker.py and every file under setups/ and config/ (22 files) equal the gate's bytes, none added, none gone — differences: none: True
+  GREEN config/SIZING.json is unchanged (sha256 3190a2f1ac3a9866…): True
+  GREEN a scratch copy of those files passes the same check: True
+  RED   one digit of a page changed: the check names ['logbook/LOGBOOK.jsonl line 1']: True
+  RED   the ledger's first line removed: the check names ['ledger/TWIN.jsonl line 1']: True
+  RED   one number of config/SIZING.json changed: the check names ['config/SIZING.json differs']: True
+  RED   a space added to core/tick.py: the check names ['core/tick.py differs']: True
+  RED   the mixer's band widened in core/mixer.py: the check names ['core/mixer.py differs']: True
+  RED   one byte of the frozen ruler changed: the check names ['setups/_frozen/tierc13_ruler.py differs']: True
+  RED   a file added under setups/: the check names ['setups/extra.py is new']: True
+  GREEN restored, the scratch copy passes again: True
+F-E2-1: GREEN   (17 s)
+
+F-E2-2
+  By hand — B2.  Five coins A … E; every close and every mid is 100, so only the cost of a change moves the account.
+  The keel is B1's: all positions 1.00 · one coin 0.30 · largest addition 0.20 · witness required · brake 0.20 / 0.15 / 0.40.
+    bell 1  twin A .10 B .20 C .20 D .10 (sum .60)            no rule bites; the three books take it.
+    bell 2  twin A .25 B 0; A and B have NO PRICE             A stays .10 and B stays .20 in S-1a, S-1b and S-1 alike.
+    bell 3  twin A .25 B 0 C -.10 D .05; NO WITNESS for A-D   A: keeps .10, new .15 refused -> .10.  B: a close -> 0.  C: the sign turns,
+                                                             nothing is kept, the new -.10 refused -> 0.  D: a reduction -> .05.
+    bell 4  twin A .35                                        A keeps .10, new .25; COIN CAP .30 leaves new .20 (not above .20) -> .30.  C takes -.10.
+    bell 5  twin A .25 B .28                                  A: a reduction -> .25.  B: new .28 > .20, LARGEST ADDITION -> .20.
+    bell 6  twin A 0 B .28                                    A: an exit of .25, whole.  B: keeps .20, new .08 -> .28, no bite.
+    bell 7  twin A .20 B .28 C -.25 D .05 E .12               all pass: sum .20 + .28 + .25 + .05 + .12 = .90.
+    bell 8  twin A .30 B .23 C -.30 D .05 E .27 (sum 1.15)    kept .20 + .23 + .25 + .05 + .12 = .85; new .10 + .05 + .15 = .30; .85 + .30 > 1.00,
+                                                             lambda = (1.00 - .85) / .30 = .5 -> A .25, C -.275, E .195; B's reduction whole; sum 1.00.
+    changed in S-1b: .60 + 0 + .45 + .30 + .25 + .33 + .47 + .20 = 2.60 -> account 1 - .0005 x 2.60 = .9987.
+    bell 9  twin flat; S-1 under the operator's halt          S-1b exits 1.00 whole; S-1 moves nothing.
+  By hand — B3.  Three coins at one price, the twin wants .20 each at bell 1 and .30 each from bell 2.  Prices: 100, 100, 77, 84.7, 88.935, 62.2545, …
+    bell 1  takes .60, cost .0003.   bell 2  account 1 - .0003 = .9997 (loss .0003); takes .30 more, cost .00015 -> .99955.
+    bell 3  77/100 - 1 = -23 %: .90 x -.23 = -.207 -> .79255; loss 1 - .79255 = .20745 >= .20 -> HALF: .15 each; cost .0005 x .45 -> .792325.
+    bell 4  84.7/77 - 1 = +10 %: .45 x .10 = +.045 -> .837325; loss .162675, not yet <= .15 -> HALF.
+    bell 5  88.935/84.7 - 1 = +5 %: .45 x .05 = +.0225 -> .859825; loss .140175 <= .15 -> FULL: .30 each; cost .000225 -> .8596.
+    bell 6  62.2545/88.935 - 1 = -30 %: .90 x -.30 = -.27 -> .5896; loss .4104 >= .40 -> BRAKE-HALT: flat; cost .00045 -> .58915.
+    bell 7  flat.   bell 8  `resume` at its bell: the high is set to .58915, FULL; .30 wanted from flat -> .20 each (LARGEST ADDITION).   bell 9  .30 each.
+    under the operator's `halt` from bell 3, S-1 keeps .30 each: bell 3 loss .20745 -> HALF; bell 4 .79255 + .90 x .10 = .88255, loss .11745 -> FULL;
+    bell 5 + .045 = .92755; bell 6 - .27 = .65755, loss .34245 -> HALF.  Three changes of S-1's brake, and no position moved.
+  GREEN bell 1 — no rule bites: the three books take A 0.10, B 0.20, C 0.20, D 0.10: True
+  GREEN bell 2 — NO PRICE: A (wanted 0.25) stays 0.10 and B (wanted 0, a reduction) stays 0.20 in all three books, S-1a included: True
+  GREEN bell 3 — NO WITNESS: A takes nothing new (0.10); B's close to zero ends flat; C's turn of sign +0.20 to -0.10 ends flat; D's reduction to 0.05 passes: True
+  GREEN bell 4 — COIN CAP: A wanted 0.35 over 0.10 held: the new part 0.25 gives way to 0.20, A = 0.30; C's new -0.10 passes: True
+  GREEN bell 5 — LARGEST ADDITION: B wanted 0.28 from flat takes 0.20; A's reduction 0.30 to 0.25 passes: True
+  GREEN bell 6 — the remainder 0.08 is taken at the next bell (B = 0.28, no bite), while A's exit of 0.25 goes through whole: True
+  GREEN bell 7 — a build-up to 0.90 with no bite (A +0.20, C -0.10 to -0.25, E +0.12): True
+  GREEN bell 8 — NO BORROWING: one lambda 0.5 scales the new parts (A 0.25, C -0.275, E 0.195); B's reduction 0.28 to 0.23 is untouched; the sum is 1.00: True
+  GREEN bells 1-8 — the keel never enlarged a position: |S-1b| <= |the twin's| in every coin unless a blocked reduction left it (bell 2's B): True
+  GREEN S-1b's account after bell 8: 1 - 0.0005 x 2.60 changed = 0.9987 (prices never moved): True
+  GREEN bell 9 — a reduction passes every rule but HALT and NO PRICE: the twin goes flat; S-1b exits its whole 1.00; S-1, under the operator's halt, moves nothing: True
+  GREEN brake, bell 3 — HALF at 0.20: a fall of 23 % on 0.90 held: loss 0.20745 -> HALF, each coin sized 0.15: True
+  GREEN brake, bell 4 — loss 0.162675, above 0.15: still HALF: True
+  GREEN brake, bell 5 — FULL again at 0.15: loss 0.140175 -> FULL, each coin back to 0.30: True
+  GREEN brake, bell 6 — BRAKE-HALT at 0.40: a fall of 30 % on 0.90: loss 0.4104 -> flat at that tick: True
+  GREEN brake, bell 7 — flat until `resume`: the twin wants 0.30 a coin, both braked books stay flat: True
+  GREEN brake, bell 8 — `resume` reaches its bell: S-1's high-water mark is set to its account (loss 0), FULL, and it takes 0.20 a coin (LARGEST ADDITION); S-1b, with no operator, stays flat for good: True
+  GREEN brake under `halt` — the brake still counts (HALF at bell 3, FULL at bell 4, HALF at bell 6) and moves nothing: S-1 holds 0.30 a coin throughout: True
+  GREEN S-1a, which has no keel, held the twin's own position at every bell but the one with no price (sum at bell 8: 1.15): True
+      | 2025-01-13T00:00:20Z · The brake of the shadow book S-1 went from FULL to HALF at the bell of Sunday 12 January 2025, 09:00 Buenos Aires time (loss from its high 20.7 % of the account): positions ar
+  GREEN under `halt` the brake alerts: the watch's alert rules over those pages raise 3 line(s) for S-1's brake (FULL to HALF, HALF to FULL, FULL to HALF), 6 lines and 6 notification calls in all (S-1b's three changes too): True
+      | keel removed · still holds · bell 1 — no rule bites: the three books take A 0.10, B 0.20, C 0.20, D 0.10
+      | keel removed · still holds · bell 2 — NO PRICE: A (wanted 0.25) stays 0.10 and B (wanted 0, a reduction) stays 0.20 in all three books, S-1
+      | keel removed · FAILS      · bell 3 — NO WITNESS: A takes nothing new (0.10); B's close to zero ends flat; C's turn of sign +0.20 to -0.10 
+      | keel removed · FAILS      · bell 4 — COIN CAP: A wanted 0.35 over 0.10 held: the new part 0.25 gives way to 0.20, A = 0.30; C's new -0.10 
+      | keel removed · FAILS      · bell 5 — LARGEST ADDITION: B wanted 0.28 from flat takes 0.20; A's reduction 0.30 to 0.25 passes
+      | keel removed · FAILS      · bell 6 — the remainder 0.08 is taken at the next bell (B = 0.28, no bite), while A's exit of 0.25 goes through
+      | keel removed · still holds · bell 7 — a build-up to 0.90 with no bite (A +0.20, C -0.10 to -0.25, E +0.12)
+      | keel removed · FAILS      · bell 8 — NO BORROWING: one lambda 0.5 scales the new parts (A 0.25, C -0.275, E 0.195); B's reduction 0.28 to 
+      | keel removed · still holds · bells 1-8 — the keel never enlarged a position: |S-1b| <= |the twin's| in every coin unless a blocked reductio
+      | keel removed · FAILS      · S-1b's account after bell 8: 1 - 0.0005 x 2.60 changed = 0.9987 (prices never moved)
+      | keel removed · still holds · bell 9 — a reduction passes every rule but HALT and NO PRICE: the twin goes flat; S-1b exits its whole 1.00; S
+      | keel removed · FAILS      · brake, bell 3 — HALF at 0.20: a fall of 23 % on 0.90 held: loss 0.20745 -> HALF, each coin sized 0.15
+      | keel removed · FAILS      · brake, bell 4 — loss 0.162675, above 0.15: still HALF
+      | keel removed · FAILS      · brake, bell 5 — FULL again at 0.15: loss 0.140175 -> FULL, each coin back to 0.30
+      | keel removed · FAILS      · brake, bell 6 — BRAKE-HALT at 0.40: a fall of 30 % on 0.90: loss 0.4104 -> flat at that tick
+      | keel removed · FAILS      · brake, bell 7 — flat until `resume`: the twin wants 0.30 a coin, both braked books stay flat
+      | keel removed · FAILS      · brake, bell 8 — `resume` reaches its bell: S-1's high-water mark is set to its account (loss 0), FULL, and it 
+      | keel removed · FAILS      · brake under `halt` — the brake still counts (HALF at bell 3, FULL at bell 4, HALF at bell 6) and moves nothing
+  RED   with the keel removed the same tapes trade through: S-1b holds what S-1a holds at every bell (1.15 of the account at bell 8), and 0.30 a coin through a loss of 0.3424; 13 of the 18 legs above fail — every one that names a rule of the keel or the brake: True
+  RED   what still holds without a keel is only what is not the keel's: 5 legs (bell 1 and bell 7, where nothing bites; bell 2's NO PRICE; bell 9's HALT; and that S-1b never exceeds the twin); and the brake raises 0 alert(s), not 6: True
+  GREEN with the keel back every leg passes again: True
+      | BRAKE-HALT at bell 6 with C stuck on NO PRICE: before bell 8 S-1 is ('BRAKE-HALT', {'A': 0.0, 'B': 0.0, 'C': 0.3}); `resume` is typed for bell 8
+      | the WATCH page 130 s after bell 8's close (kind, stamped bell 8, carries bell 7 as the last bell acted on, brake, C): ('WATCH', True, True, 'BRAKE-HALT', 0.0)
+      | the BELL page of bell 8 after it: S-1 ('FULL', {'A': 0.2, 'B': 0.2, 'C': 0.2}), mode RUN · with no WATCH page before it: S-1 ('FULL', {'A': 0.2, 'B': 0.2, 'C': 0.3})
+  GREEN a resume out of BRAKE-HALT is not lost when a WATCH page stamped with the resume's own bell comes before that bell's BELL page (the candle unserved, a reduction between bells 130 s after the close): the WATCH page closes C and carries the last bell acted on (bell 7); the BELL page of bell 8 sets the high to the account, FULL, and S-1 re-enters with 0.20 a coin — FULL as with no WATCH page before it (where C, never closed, keeps its 0.30): True
+      | the same WATCH page without what it carries (as it was written before): the BELL page of bell 8 leaves S-1 ('BRAKE-HALT', {'A': 0.0, 'B': 0.0, 'C': 0.0}), mode RUN
+  RED   with the WATCH page as it was before (no last-bell-acted-on carried, so `since the last bell` is asked of the WATCH page's own stamp, bell 8) the resume is lost: the order is consumed, the page says RUN, and S-1 stays flat in BRAKE-HALT: True
+F-E2-2: GREEN   (0 s)
+
+F-E2-3
+      | the run after the edit said: engine watch · 1 bell lines · 1 alerts · no request to the outside · 0.0 s
+  GREEN keel.json edited at 01:00 (one coin 0.30 -> 0.35) without `keel seal`: at the bells of 04:00 and 08:00 S-1b and S-1 are in HALT, cause "the keel is off its seal", and hold exactly what they held: True
+  GREEN halted, they are still marked at the mids and earn their carry; S-1a, which has no keel, goes on with the twin (it traded 0.0128 of the account at those two bells and stands 0.0128 apart from S-1b in one coin): True
+      | 2026-12-25T01:00:10Z · The keel is off its seal: keel.json is not the file that was sealed (the keel changes only by `naiad keel seal`, typed at a terminal). The shadow books S-1b and S-1 change no position until `naiad keel sea
+  GREEN the alert: 1 line and 1 notification call for that UTC day, over four runs with the keel off its seal: True
+  GREEN `verify` says so and exits 1: "BROKEN  the keel is off its seal: keel.json is not the file that was sealed (the keel changes only by `naiad keel seal`, typed at a terminal)": True
+  GREEN the twin is unaffected: it wrote its pages through the halt (8 pages, to 2026-12-25T08:00:00Z), and LOGBOOK.jsonl (a44442ed3fd5…) and TWIN.jsonl are byte-identical to a home whose keel was never touched: True
+  GREEN in that untouched home no book halts and no such alert is raised: True
+  GREEN `keel seal` without a terminal refuses, exit 2: "REFUSED: the keel is sealed by hand at a terminal; this is not an interactive terminal, so nothing was sealed"; with the word yes piped in too, exit 2; the seal, the keel log and every record are untouched: True
+  GREEN at a terminal it shows old and new side by side ("coin_max                 0.3       0.35   CHANGES  one coin, at most"); answered no, exit 1, nothing sealed: True
+  GREEN answered yes, exit 0: "Sealed: keel.json fb4a79ae5cc7…, line 2 of KEEL.jsonl."; line 2 of KEEL.jsonl holds old 0.3 and new 0.35, and the keel equals its seal: True
+  GREEN at the next bell (12:00) no book is halted and S-1b and S-1 hold the twin's position again: True
+  GREEN the eight helm verbs typed at a terminal (exits [0, 0, 0, 0, 0, 0, 0, 0]; 8 orders recorded): keel.json, keel.seal and KEEL.jsonl keep their bytes: True
+  GREEN eight lines that try to name a keel value through the helm (`risk 0.5 --coin_max 0.9`, `keel coin_max 0.9`, `keel seal --yes`, …) are each refused, exits [2, 2, 2, 2, 2, 2, 2, 2]; no keel byte and no record changes: True
+  RED   a watch that does not look at the seal: the edited keel is simply used — no HALT (False), S-1b trades on, 0 alerts: the checks above fail: True
+F-E2-3: GREEN   (25 s)
+
+F-E2-4
+  By hand.  Two coins A, B.  The keel is B1's.  The twin's T-1 holding is given at each tick; S-1 is under a dial of 0.5 from tick 2.
+    tick 1  20:00 bell, 20 s late.  Mids A 100.5, B 49.8.  Twin A +.20, B -.10: all three books take it. cost .0005 x .30 = .00015 -> .99985.
+    tick 2  00:00 bell, 20 s late.  Closes A 102, B 51; mids A 102.51, B 50.49; one funding print on A, .0002, in the bar before midnight.
+            carry  .20 x (102/100.5 - 1) + -.10 x (51/49.8 - 1) = .002985075 - .002409639 = .000575436   -> the 20:00 bar (the day before)
+            slip   .20 x (102.51/102 - 1) + -.10 x (50.49/51 - 1) = .001 + .001 = .002                   -> the 00:00 bar (the new day)
+            funding .20 x .0002 = .00004 -> the 20:00 bar.   account before the change .99985 + .000575436 + .002 - .00004 = 1.002385436
+            twin A +.20, B -.35.  S-1a: B -.10 -> -.35, .25 changed, cost .000125 -> 1.002260436
+                                  S-1b: B keeps -.10, new -.25; COIN CAP .30 leaves -.20 -> -.30; .20 changed, cost .0001 -> 1.002285436
+                                  S-1 (dial .5): A .20 -> .10, B -.10 -> -.175; .175 changed, cost .0000875 -> 1.002297936
+    the 04:00 bell is slept through: nothing is traded for it.
+    tick 4  08:00 bell, 30 minutes late.  Closes A 105 then 103.95, B 49.5 then 50.49; mids A 104.9895, B 50.23755; one print on B, -.0004, in the 04:00 bar.
+            per unit: A +2.42903 % then -1 %, slip +1 %;  B -1.96078 % then +2 %, slip -.5 %.
+            S-1a (A .20, B -.35):   00:00 bar .004858063 + .006862745 = .011720808; 04:00 bar -.002 - .007 = -.009; slip .002 + .00175 = .00375;
+                                    funding -.35 x -.0004 = .00014.  twin A 0, B -.05: .20 + .30 = .50 changed, cost .00025
+                                    1.002260436 + .011720808 - .009 + .00375 - .00014 = 1.008591244; less the cost 1.008341244
+            S-1b (A .20, B -.30):   .010740416; -.008; .0035; funding .00012 -> 1.008405852; A -.20 and B -.30 -> -.05: .45 changed, cost .000225 -> 1.008180852
+            S-1  (A .10, B -.175):  .005860404; -.0045; .001875; funding .00007 -> 1.005463340; A -.10 and B -.175 -> -.025: .25 changed, cost .000125 -> 1.005338340
+    tick 5  the next midnight, 20 s late: B's closes 50, 50, 50, 50.5 close the day's last four bars; nothing changes.
+    the day before:  net .000575436 - .00004 - .00015 = .000385436 in each book; with T-1 given as .0004: TIMING -.000014564, KEEL 0, HAND 0.
+    the day itself:  S-1a  tick 2's slip .002 and cost -.000125; + .011720808 - .009 + .00375 - .00014 - .00025 (tick 4);
+                           the 08:00 bar on the mark -.05 x (50/50.23755 - 1) = +.000236427; two flat bars; the last bar -.05 x (50.5/50 - 1) = -.0005
+                           = .007692234.   S-1b the same way .007531842.   S-1 (B -.025 after tick 4: +.000118213 and -.00025) .004821117.
+                     with T-1 given as .0100: TIMING -.002307766, KEEL -.000160392, HAND -.002710725; sum -.005178883 = .004821117 - .0100.
+  GREEN tick 1 (20 s after the 20:00 close, ON TIME): the three books take A +0.20 at 100.5 and B -0.10 at 49.8; cost 0.00015 to the bar that opens at the bell; account 0.99985: True
+  GREEN tick 2 carry: on the marks of tick 1 to the closes (A 100.5 -> 102, B 49.8 -> 51) = 0.000575436, booked to the bar before midnight: True
+  GREEN tick 2 slip: from the closes to the mids (A 102 -> 102.51, B 51 -> 50.49) = 0.002, booked to the bar that opens at the bell — the next UTC day: True
+  GREEN tick 2 funding: the print on A (0.0002) is charged on the 0.20 carried through it = 0.00004, booked to the print's own bar: True
+  GREEN tick 2 the three books part: S-1a takes B -0.35 (0.25 changed); S-1b is cut by the COIN CAP to -0.30 (0.20); S-1 under a dial of 0.5 holds A 0.10, B -0.175 (0.175): True
+  GREEN tick 2 accounts 1.002260436 · 1.002285436 · 1.002297936; the high-water mark is the account before the change, 1.002385436; marks A 102.51, B 50.49: True
+  GREEN tick 4 (the 04:00 bell slept through; the 08:00 bell acted on 1,800 s late, LATE): the holding earns through both bars, each booked to its own bar; slip and cost to the bar that opens at 08:00; the print on B to the 04:00 bar; nothing was traded for the missed bell: True
+  GREEN tick 4 holdings and marks: A closed in all three; B -0.05 · -0.05 · -0.025 (the dial), marked at 50.23755; A has no mark: True
+  GREEN tick 4 accounts 1.008341244 · 1.008180852 · 1.005338340: True
+  GREEN day booking, the day before: one row once the midnight bell is ticked — gross 0.000575436, funding 0.00004, cost 0.00015, changed 0.30, net 0.000385436 in each book; TIMING = 0.000385436 - 0.0004 = -0.000014564; KEEL = HAND = 0: True
+  GREEN day booking, the day itself (closed by the next midnight's tick): the nets are the day's six bars, tick 2's slip and cost, tick 4's slip and cost — 0.007692234 · 0.007531842 · 0.004821117; the earlier row did not change: True
+  GREEN the gap of that day: TIMING 0.007692234 - 0.0100 = -0.002307766; KEEL = 0.007531842 - 0.007692234 = -0.000160392; HAND = 0.004821117 - 0.007531842 = -0.002710725; together -0.005178883 = S-1 - T-1: True
+  RED   the cost of a change taken as 4 bps: 8 of 12 legs fail (tick 1 (20 s after the 20; tick 2 the three books part; tick 2 accounts 1.002260436 · 1.002285436 ·  …): True
+  RED   the slip booked to the bar before the bell (so tick 2's falls into the day before): 6 of 12 legs fail (tick 2 carry; tick 2 slip; tick 4 (the 04 …): True
+  RED   the funding prints not charged: 8 of 12 legs fail (tick 2 funding; tick 2 the three books part; tick 2 accounts 1.002260436 · 1.002285436 ·  …): True
+  GREEN with the book restored every leg passes again: True
+  GREEN 300 bells of the sealed Hyperliquid tape of the home five (2026-11-06T00:00:00Z to 2026-12-25T20:00:00Z), the twin's pages written by the engine's own tick, the shadow book ticked at every bell with m(tau) = C: 300 ticks, all ON TIME, 0 bites, no order: True
+  GREEN S-1 equals T-1 to 1e-12 over those 300 bells: largest difference in a holding 0.0e+00; in the result of a bar (carry, funding, and the cost of the change at the bell that opens it), over 299 bars, 3.5e-18; S-1's account less 1, against the sum of T-1's results, 3.2e-15; S-1a and S-1b the same as S-1 on every page: True: True
+  RED   a shadow book that pays 6 bps where the twin pays 5, the same 300 bells: holdings still agree (0.0e+00); the result of a bar departs by 3.8e-05 and the account by 3.3e-04 — not 1e-12: True
+  GREEN through the watch, 60 bells of a scratch home (2026-12-16T00:00:00Z to 2026-12-25T20:00:00Z; the twin on its 25 tapes): 60 shadow ticks, 60 ON TIME, every mid equal to the close acted on (True), 0 bites, 0 orders; verify: ALL INTACT: True
+  GREEN there too S-1 equals T-1 to 1e-12: the largest difference in a holding, against the twin's own pages, 0.0e+00; in the result of a bar, over the 58 whole bars after the bar of entry, 3.5e-18: True
+  GREEN the bar of entry differs by what the contract says it must: the shadow begins flat and pays for T-1's whole position, the twin only for its change at that bell — -1.765e-04 against -0.0005 x (held - changed) = -1.765e-04: True
+  GREEN in the shadow ledger (9 days): TIMING is -1.7649 bps on the first day (the entry) and at most 3.5e-18 on every later day; KEEL and HAND at most 0.0e+00: True
+  RED   the watch with a shadow book that pays 6 bps (30 bells, same check): holdings still agree (0.0e+00), the result of a bar departs by 1.5e-05 and a day's TIMING by 1.7e-05 — not 1e-12: True
+F-E2-4: GREEN   (69 s)
+
+F-E2-5
+  The script: 300 bells of the sealed tape (2026-11-06T00:00:00Z to 2026-12-25T20:00:00Z); mids up to 12 bps from the closes; LATE at bells [17, 58, 101, 150, 222, 271] (by [15, 25, 40, 12, 90, 11] minutes); slept through: [30, 31, 77, 120, 121, 122, 200, 240, 241]; Binance silent at bells [42, 179]; orders: risk 0.5 --days 3 (two hours after bell 60); bias ALL long-only --days 4 (two hours after bell 130); book T-2 --days 5 (two hours after bell 210).
+  By hand: 300 bells - 9 slept = 291 ticked; 6 of them LATE, 285 ON TIME; 9 MISSED.  The shadow opens on 5 November at 21:00; the ledger's days run from 6 November to 24 December: 49.
+  GREEN the script happened: attendance {'ON TIME': 285, 'LATE': 6, 'MISSED': 9}; pages {'OPEN': 1, 'BELL': 291, 'WATCH': 2}; 3 orders (risk, bias, book); the keel bit S-1b at 2 bells ([42, 179]: NO WITNESS); verify: ALL INTACT: True
+  GREEN TIMING + KEEL + HAND = S-1 - T-1 on every one of the 49 days, S-1 kept a second time by the fixture's own accountant from the pages' raw facts and the store's funding prints, T-1 summed from the twin's own pages: largest difference 2.1e-17: True
+  GREEN each column against the accountant: TIMING 2.1e-17 · KEEL 6.9e-18 · HAND 7.8e-18; the ledger's T-1 against the twin's pages 0.0e+00; days on which a column is not zero: TIMING 49, KEEL 3, HAND 16: True
+  GREEN nothing was booked to a day after its row was written (largest 0.0e+00), and each book's account on the last page is 1 + all the accountant booked (largest difference 6.7e-16): True
+      | over the 49 days, in bps of the paper account: TIMING -1.67 · KEEL +9.74 · HAND +35.04 · S-1 minus T-1 +43.11 (scratch figures: a scripted world, not a result)
+  RED   a book that books the cost of a change one day late (42 bells with one LATE, one slept, one order; the same check): TIMING + KEEL + HAND departs from S-1 - T-1 by up to 1.3e-04, on 6 of 6 days — the identity breaks: True
+  GREEN the same 42 bells with the book as it is: largest difference 1.6e-17 over 6 days — the break above is the wrong day's doing: True
+  GREEN in those 42 bells every funding print arrives 90 s after its stamp, so the day's last print is not in at the midnight tick: each row waits for the next tick — 04:00, and 08:00 for the day whose 04:00 bell was slept through (hours after midnight at which the 6 rows were closed: [4, 8, 4, 4, 4, 4]); nothing is booked to a day after its row (largest 0.0e+00); accounts against the accountant 2.5e-16: True
+F-E2-5: GREEN   (376 s)
+
+F-E2-6
+  a scratch engine under a pretended clock: the twin's page 1 at 2026-12-22T12:00Z, the shadow book opened one hour later; bell k closes at 2026-12-22T12:00Z + k x 4 h (c);
+  the rules worked here: wait until c + 20 s; ask every 10 s (at 20, 30, … 120 s); ON TIME up to 600 s; a lock of a dead run is taken over at 15 minutes; 240 s a run
+  GREEN a bell that closed before the shadow opened (2026-12-22T12:00Z; opened 2026-12-22T13:00Z) is not ticked — the twin has its page for it, the shadow only its OPEN page, no attendance line; "engine watch · nothing due · no request to the outside · 0.0 s": True
+  GREEN a run at c + 5 s waits inside the run (one sleep of 15.0 s = 20 - 5) and acts at c + 20 s, ON TIME: True
+  GREEN a run with nothing due makes no network call (requests logged by the pretended world: 60 before, 60 after three runs), changes no file but its heartbeat, and ends within two seconds (wall time of the whole command: 0.17, 0.17, 0.17 s); "engine watch · nothing due · no request to the outside · 0.0 s": True
+  GREEN a candle served only at c + 70 s (BTC's) is acted on at the next ask: asks at 20, 30, 40, 50, 60 find none, the ask at 70 does (sleeps [15.0, 10.0, 10.0, 10.0, 10.0, 10.0]); the tick ran at c + 70 s, ON TIME: True
+  GREEN a candle unserved at c + 120 s (ETH's, served at c + 130 s) is left to the next run: eleven asks from 20 to 120 s, then the run ends (exit 1) with no shadow page and no twin page for the bell; "2026-12-23T00:00:00Z · shadow: the venue has not served the candle that closed at 2026-12-23T00:00:00Z · 0.3 s": True
+  GREEN … and the next run, at c + 300 s, acts on it, ON TIME (300 <= 600), and writes the twin's page: True
+  GREEN asleep across three closes, waking 40 minutes after the third: the twin's three pages in order (['04:00Z', '08:00Z', '12:00Z']), ONE shadow tick, on the third bell, LATE by 2400 s (40 x 60 = 2400 > 600), carrying its holding through the three closed bars; attendance ['MISSED', 'MISSED', 'LATE']; one ASLEEP line from the last heartbeat to the waking run, 12.58 h (3 x 4 h + 40 min - 5 min = 12.58 h): True
+  GREEN asleep across three more, waking 5 minutes after the third: that tick is ON TIME (300 s <= 600), with two MISSED before it (['MISSED', 'MISSED', 'ON TIME']), and the twin's three pages: True
+  GREEN a second copy started during a run (the first is held in the middle: its shadow page written, its twin page not yet; its lock reads {"pid": 20201, "started_ms": 1798084825000}) leaves at once and writes nothing — exit 0, no file of the home changed: True; "engine watch · left at once: another run of the engine is at work; nothing was written"; the first then ends cleanly with one twin page for the bell; verify: ALL INTACT: True
+  GREEN a run killed after its shadow page (exit 9) leaves its lock behind (started c + 5 s): 14 min 59 s later a run leaves it alone ("engine watch · left at once: a run that began 14 minute(s) ago died without finishing; its lock is taken over once it …": True); at 15 minutes it is taken over, the twin's page is written, and it is reported once: "A run of the machine that began at Thursday 24 December 2026, 05:00 Buenos Aires time died without finishing. Its lock was ta…": True
+  GREEN a run that overstays four minutes (every candle request made to take 30 pretended seconds: the 25 tapes need more than 240 s) gives up after 255 s, releases the lock and alerts once: "The run of the machine that began at Thursday 24 December 2026, 09:00 Buenos Aires time gave up after 4 minutes (it was bringing up the other twe…"; it had written 1 shadow page and 0 twin page; the next run takes up where the record stands (one shadow page and one twin page for the bell in all); verify: ALL INTACT: True
+  GREEN a lock left 16 minutes ago that names a process which is alive (process 1, which is not the engine) is taken over all the same — the flock was won, so no run holds it: the bell is ticked, the lock is emptied, and it is reported once: "A run of the machine that began at Tuesday 22 December 2026, 12:44 Buenos Aires time died without finishing. Its lo…": True
+  RED   with the old question put back (is the recorded process number alive?) the same lock stops every run, for ever and without a word: at c + 5 s, c + 30 min and c + 26 h "engine watch · left at once: another run of the engine (process 1) is at work; nothing was writt…" (exit [0, 0, 0]), no file of the home changed, no alert: True
+  GREEN the twin goes on past a fault of the shadow's side (the shadow's BELL page made to raise ZeroDivisionError): the run writes the twin's page for the bell, no shadow page, exit 1, and one line with its one call — "The shadow book's side of a run of the machine failed (ZeroDivisionError: a fault put into the shadow's page by the fixture). The shadow book did not …": True; the next run, without the fault, ticks the shadow on the twin's page (ON TIME, 300 s) and says nothing more: True
+  RED   with the guard taken away the same fault ends the run before the twin's page: the process dies ("…ZeroDivisionError: a fault put into the shadow's page by the fixture"), the twin has no page for the bell until a run without the fault: True (and that run writes both pages; verify ALL INTACT: True)
+  GREEN a sleep that begins inside a run (the run starts at c + 1 s; one request then takes five pretended hours): the beat at the end of the run finds more than 12 minutes since the beat at its start and writes one ASLEEP line, from the start of the run to its end, 5.005 h; later runs do not write it again, verify ALL INTACT: True
+  RED   with the end of a run beating as it did before (no line) the same five hours leave no ASLEEP line from the run's start — the heartbeat simply moves 5.01 h on: True
+  GREEN a run told to end in its middle (SIGTERM, as at logout or `launchctl bootout`; held with its shadow page written and its twin page not yet) leaves by its own door: exit 143, "engine watch · told to end (SIGTERM) while writing the twin's pages; the lock is emptied, and the ne…", the lock file empty; a run five seconds later is not turned away and writes the twin's page; no take-over, verify ALL INTACT: True
+  RED   with SIGTERM left to the system's default the run dies on the spot and its lock stays: a run 35 s later leaves ("engine watch · left at once: a run that began 0 minute(s) ago died without finishing; its lock is taken o…"), and the bell's twin page waits 15 minutes for the take-over: True
+  GREEN an order that moves nothing (`halt`, order O00001) is a write for the status pages: the next run, with nothing else due, rewrites status/BOARD.md, which now names the order and no longer says "orders: none" (nothing else in the home changed but the heartbeat): True; the run after that changes no file but its heartbeat: True
+  RED   with an order not counted as a write, the run that follows the order leaves BOARD.md on disk saying "orders: none" beside an order log that holds O00001: True
+  GREEN the twin asks the second witness for itself (I14): two homes under one world in which Binance is silent for the first 45 s after the close and a candle request takes 2 s, one with a shadow book open and one with none; a run at c + 1 s in each. With the shadow: its own ask at c + 30 s is met with silence (its page: no coin takes anything new), and the twin asks again at c + 70 s; without: one ask at c + 70 s. The twin's page for the bell is byte-identical in the two homes (sha256 99f58144cb1a8e5c = 99f58144cb1a8e5c), Binance's closes on it: True
+  RED   with the twin told what the shadow's ask was told (as before) the twin's page in the home with a shadow says "absent: Binance did not answer; no coin was held back" and differs from the page of the home without one (sha256 7a6d1759346c94a2): True
+  GREEN what a killed run left is committed (a throwaway copy of the engine that is its own home, with its own repository): a run killed after its writes and before its commit (exit 9) leaves `?? ledger/BELLS.jsonl` and 3 more uncommitted, and its lock; once the lock is 16 minutes old the next run takes it over, says so, and commits the lot — the record equals its commit again: True
+  GREEN a commit that fails is said (the repository's index held by another: .git/index.lock): exit 1, one line and one call — "The machine could not commit its record (the local commit failed: fatal: Unable to create '/private/var/folders/nv/q4ptq4554g…": True; with the index free the next run, with nothing due, commits what waited (5 files, the alert's page among them) — "watch: what an earlier run left uncommitted; twin at bell 2026-12-26T0": True
+  RED   with the commit as it was (only when the run itself wrote, or an order or a call waits) the run with nothing due leaves those 5 files uncommitted — until some later run happens to write: True
+  GREEN a git that cannot answer is never read as clean code (the same copy, git pointed at a repository that is not there): the run stops before any page, exit 1, and says so — "Git could not answer (exit 128: fatal: not a git repository: '/var/folders/nv/q4ptq4554gjdmplmjzgyx8vr0000gn/T/e2fx_2588srfc/…": True
+  RED   with the check as it was (whatever git prints, and a git that fails prints nothing) the same run finds the code clean and goes on: "engine watch · nothing due · the local commit failed: fatal: not a git repository: '/var/f…": True
+  RED   with the lock ignored (the same two copies, both held at the same point of the run, then let go) two copies write: the twin's logbook holds the bell of 2026-12-24T16:00Z 2 times — and the chain check catches it: verify exits 1, "BROKEN  HALT: the logbook LOGBOOK.jsonl is broken at line 15: a line was removed, inserted or reordered before it"; the next run stops and alerts: True
+F-E2-6: GREEN   (35 s)
+
+F-E2-7
+  THE SCRIPT.  A pretended fortnight on the sealed tapes: day 1 = 2026-12-11, day 14 = 2026-12-24 (UTC).  The scratch twin
+  opens at the bell of 2026-12-10T00:00Z, the shadow's OPEN page is written at 2026-12-10T13:00Z, so its first bell is 16:00Z
+  and day 1 — the first UTC midnight strictly after the OPEN page — is 2026-12-11.  The window's 84 bells are W(0) … W(83):
+  W(k) = 2026-12-11T00:00Z + 4 h × k.  The watch runs at every bell + 5 s and every 10 minutes after it, until 2026-12-25T08:30Z
+  (day 15), except through five sleeps.  Mids are the last close ± up to 12 bps, so no fill is at a close.
+  2052 pretended runs of the watch; the record: 93 twin pages, 88 shadow pages, 94 attendance lines
+  THE FIVE SLEEPS, by hand (a sleep = no run between the two moments; the heart beats at the start and end of every run):
+    1  day 2: last run W(7)+60 min = 12-12T05:00Z, awake W(7)+110 min = 05:50Z.  50 min = 0.8333 h.  No close inside: no bell touched.
+    2  day 4: last run W(20)+200 min = 12-14T11:20Z, awake W(21)+25 min = 12:25Z.  65 min = 1.0833 h.  W(21) = 12:00Z ticked 1,500 s late: LATE.
+    3  day 6: last run W(31)+230 min = 12-16T07:50Z, awake W(33)+5 min = 12:05Z.  255 min = 4.25 h.  W(32) = 08:00Z MISSED;
+       W(33) = 12:00Z ticked 300 s after its close: ON TIME (within 600 s).
+    4  day 9: last run W(50)+230 min = 12-19T11:50Z, awake W(51)+180 min = 15:00Z.  190 min = 3.1667 h.  W(51) = 12:00Z ticked 10,800 s late: LATE.
+    5  days 12-13: last run W(71)+120 min = 12-22T22:00Z, awake W(73)+2 min = 12-23T04:02Z.  362 min = 6.0333 h.  W(72) = 00:00Z MISSED;
+       W(73) = 04:00Z ticked 120 s after its close: ON TIME.
+    Every other bell: the run at close + 5 s waits inside the run and ticks at close + 20 s: ON TIME, 20 s.
+    So of 84: LATE 2 (W21, W51), MISSED 2 (W32, W72), ON TIME 84 − 4 = 80.  80 ÷ 84 = 95.238 %: four may fail, four did.
+  GREEN (a) the attendance ledger holds one line for each of the 89 bells from 2026-12-10T16:00Z to 2026-12-25T08:00Z (2 before the window, 84 inside, 3 after), each with the word and the seconds worked above; inside the window 80 ON TIME, 2 LATE, 2 MISSED: True
+  GREEN (b) exactly five ASLEEP lines, from and to as scripted, hours 0.8333, 1.0833, 4.2500, 3.1667, 6.0333 (by hand 0.8333, 1.0833, 4.2500, 3.1667, 6.0333): True
+  THE SHARES, by hand, as the page stands on day 15 (the ledger's last bell is W(86) = 12-25T08:00Z):
+    last day   = the last 6 bells  W(81) … W(86): none failed                          -> 6 of 6   = 100.0 %
+    last 7 days = the last 42 bells W(45) … W(86): W(51) LATE, W(72) MISSED              -> 40 of 42 = 95.2 %
+    last 14 days = the last 84 bells W(3) … W(86): W(21), W(32), W(51), W(72)            -> 80 of 84 = 95.2 %
+    hours asleep per UTC day: 12-12 0.8 · 12-14 1.1 · 12-16 4.2 (4.25) · 12-19 3.2 · the fifth sleep is split at midnight:
+    12-22 22:00 -> 24:00 = 2.0 h, 12-23 00:00 -> 04:02 = 4.0 h (4.0333)
+  GREEN (c) status/ATTENDANCE.md: the strip of the last 84 bells, the three shares and the hours asleep per day as worked (17 of 17 lines found): True
+  THE FIVE LINES, by hand, on day 15 without --fresh:
+    (1) MET — 80 of 84 ON TIME (95.2 %), 2 LATE, 2 MISSED (above).
+    (2) HOLDS SO FAR — every one of the 80 ON TIME ticks had all five mids, so S-1a took T-1's holding whole: 80 of 80; the replay
+        needs --fresh, so the line cannot say MET.
+    (3) HOLDS SO FAR — the pretended venue never revised a candle while the watch ran: 0 drift lines; one daily check on each
+        of the 16 UTC days with a tick (12-10 … 12-25).
+    (4) MET — 14 of 14 days; and TIMING per unit traded worked here from the pages themselves (below).
+    (5) MET — nine chains, no order, no keel bite at these sizes, no HALT: 0 HALTs.
+        (4) by this fixture's own sums over the pages' bookings: Σ over the 14 days of (S-1a net − the twin ledger's T-1 net) = +51.7264 bps of the account;
+        Σ of S-1a's turnover = 0.804445 of the account; +51.7264 ÷ 0.804445 = +64.30 bps per unit traded.  Largest |TIMING + KEEL + HAND − (S-1 − T-1)| with S-1 summed here: 1.7e-18
+    printed: (1) ATTENDANCE — MET: 80 of 84 bells ON TIME (95.2 %), 2 LATE, 2 MISSED — at most 4 of the 84 may be LATE or MISSED.
+    printed: (2) THE SAME MACHINE — HOLDS SO FAR: after 80 of 80 ON TIME ticks S-1a held T-1's positions to within 1e-12 of the paper account; the replay from a freshly fetched tape has not been run here (type: na
+    printed: (3) THE CANDLES HOLD — HOLDS SO FAR: 0 drift lines in the window after 16 daily checks; the comparison against a freshly fetched tape has not been run here (naiad stage1 --fresh).
+    printed: (4) THE GAP ADDS UP — MET: on 14 of 14 days recorded TIMING + KEEL + HAND equals S-1 minus T-1 to within 1e-9 of the paper account (largest difference 0.0e+00); 0 of the 14 days to come.
+    printed: (5) THE RECORD IS WHOLE — MET: 9 of 9 chains intact; 0 HALTs on the shadow's pages.
+    printed: · TIMING per unit traded, paper: +64.30 bps over 14 days (90 % interval -0.09 to +160.43 bps, the days resampled) — what acting at the price of the mo
+  GREEN (d) `stage1` prints the five lines worked by hand — (1) MET 80 of 84, (2) 80 of 80 and HOLDS SO FAR, (3) 0 drift lines, (4) MET 14 of 14 with +64.30 bps per unit traded, (5) MET — exit 0: True
+  GREEN (d) `stage1` is read-only: every file of the home has the same sha256 afterwards, and the pretended venue was asked nothing: True
+    the entry: the shadow began flat on 12-10 (before day 1), so its first tick's cost is in the row of 12-10 and outside the fourteen days
+    the board, by hand: the first tick took T-1's whole position, Σ|holding| = 25.97 % of the account; × 5 bps = 1.30 bps; 15 rows in the shadow ledger (12-10 … 12-24)
+  GREEN (e) status/BOARD.md: the eight blocks in order; all 10 lines that carry a result in bps or daily sd say 'paper'; the first day's entry cost in TIMING is named with the figure worked here; it says a few days prove nothing and that S-1b's BRAKE-HALT is final: True
+  GREEN (e) `status` makes the board afresh, read-only: AWAKE in the minute of the last run (08:30Z), NOT RUNNING thirty minutes later with no run in between; the same eight blocks and line (1); no file of the home changed: True
+  --fresh, nothing doctored.  By hand: the 84 bells × the home five = 420 closes acted on (a missed bell's close is carried through
+  and counts); the pretended venue serves the sealed candles again, so none differs and the twin's tick restates every bell.
+    printed: (2) THE SAME MACHINE — MET: after 80 of 80 ON TIME ticks S-1a held T-1's positions to within 1e-12 of the paper account; a replay from a tape fetched fresh states the live T-1 positions to within 1e-12 at 84 of the 84 bells replayed.
+    printed: (3) THE CANDLES HOLD — MET: 0 drift lines in the window after 16 daily checks; fetched fresh, 420 closes the shadow acted on were compared: 0 differ.
+  GREEN (f) `stage1 --fresh` on the untouched tape: (2) MET, 84 of 84 bells replayed equal; (3) MET, 420 closes compared, 0 differ; the home and its tape store unchanged; the venue was asked; the temporary folder is gone: True
+  ONE DOCTORED CLOSE.  BTC's candle that closes at W(82) = 2026-12-24T16:00Z (13:00 Buenos Aires) was acted on at 49364; from
+  day 15 the pretended venue serves it as 49364 × 1.0008 = 49403.5: (1.0008 − 1) × 10,000 = +8.0 bps, more than 5.  No daily check
+  saw it (the revision comes after the last one), so only the fresh fetch can.  At that bell the live T-1 changed BTC by +1.3192 %
+  of the account — it traded there, so another close gives another size: the exception under (2) is not an empty one.  W(83), the
+  one bell after it, traded nothing.
+    printed: (2) THE SAME MACHINE — MET: after 80 of 80 ON TIME ticks S-1a held T-1's positions to within 1e-12 of the paper account; a replay from a tape fetched fresh states the live T-1 positions to within 1e-12 at 83 of the 84 bells replayed, 1 excepted (a drift line names it).
+    printed: · excepted: the bell of Thursday 24 December 2026, 13:00 Buenos Aires time — the fresh fetch finds BTC's close changed (+8.0 bps); there the replay differs from the live page by BTC +0.001773 % of the paper account
+    printed: (3) THE CANDLES HOLD — NOT MET: 0 drift lines in the window after 16 daily checks; fetched fresh, 420 closes the shadow acted on were compared: 1 differs, 1 by more than 5 bps.
+    printed: · found by the fresh fetch: BTC, the candle that closed at Thursday 24 December 2026, 13:00 Buenos Aires time: its close was 49364 when acted on and is 49403.5 now (+8.0 bps)
+  GREEN (f) the doctored close is named under (3), which turns NOT MET (1 of 420 closes differs, by more than 5 bps), and its bell is excepted under (2): 83 of 84 bells equal, 1 excepted, none DIFFER, and the excepted bell shows the BTC position the fresh tape would give: True
+  RED   a different machine — the replay's T-1 mixed and sized by T-2's recipe (patched in memory): the replay DIFFERS at 83 of 84 bells and line (2) turns NOT MET: True
+  RED   one day's TIMING off by 1e-8 of the account (in memory): line (4) turns NOT MET and names 2026-12-17: True
+  RED   a HALT on page 40 that names the operator's halt while the order log holds no halt (in memory): line (5) turns NOT MET: True
+    printed: (5) THE RECORD IS WHOLE — MET: 9 of 9 chains intact; 0 HALTs on the shadow's pages.
+    printed: · a run is writing just now: the last line of the attendance ledger is finished and not yet in its head file — that is not a broken record
+  GREEN a copy of the record with the attendance ledger's head file one line behind its 94 lines (a run between its line and its head): `stage1` and `status` both say a run is writing just now; line (5) is still MET with 9 of 9 chains intact, line (1) still counts the whole ledger, the board says INTACT; neither wrote a byte — the head file is still one behind: True
+  RED   the same copy read as before the fix (the plain chain check, patched in memory): the attendance ledger is called broken — "the attendance ledger BELLS.jsonl is broken at line 94: it holds 94 line(s), its head says 93" — and line (5) turns NOT MET; this fixture's check 'nothing is called broken' says False — caught: True
+  GREEN and a head file two lines behind is still a broken record: "(5) THE RECORD IS WHOLE — NOT MET: 8 of 9 chains intact; 0 HALTs on the shadow's pages."; with the head put back, `verify`-clean again: True
+  THE RED LEG — A FIFTH LATE BELL.  The copy taken at 2026-12-24T07:40Z (day 14) holds the same record: W(0) … W(79) counted, four
+  of them LATE or MISSED, so 80 − 4 = 76 ON TIME and 4 bells to come: line (1) still HOLDS SO FAR.  There the body sleeps once more:
+  last run W(79)+230 min = 07:50Z, awake W(80)+15 min = 08:15Z; W(80) = 08:00Z (05:00 Buenos Aires) is ticked 900 s late: LATE.
+  By hand at the end: LATE 3, MISSED 2, ON TIME 84 − 5 = 79; 79 ÷ 84 = 94.048 % < 95 %: five failed where four may.
+    printed, day 14, before the sleep: (1) ATTENDANCE — HOLDS SO FAR: 76 of the 80 bells counted so far ON TIME, 2 LATE, 2 MISSED; 4 to come — at most 4 of the 84 may be LATE or MISSED.
+    printed, day 15, after it:         (1) ATTENDANCE — NOT MET: 79 of 84 bells ON TIME (94.0 %), 3 LATE, 2 MISSED — at most 4 of the 84 may be LATE or MISSED.
+  GREEN the copy on day 14, before the extra sleep: `stage1` says day 14 of 14 and (1) HOLDS SO FAR, 76 of the 80 counted, 4 to come: True
+  RED   a fifth late bell turns line (1): NOT MET, 79 of 84 ON TIME (94.0 %), 3 LATE, 2 MISSED; the bell is named LATE by 15 minutes; a sixth ASLEEP line of 0.4167 h (25 min): True
+  GREEN `verify` on the fortnight's record: ALL INTACT: True
+F-E2-7: GREEN   (180 s)
+
+F-E2-8
+  a scratch engine: twin opened and run to the bell of its tape's end, keel sealed, shadow open — 71 files in its home and tape store, digest 38a8662c3ff5233b…
+  GREEN `naiad frobnicate` (an unknown verb): exit 2 without a terminal, exit 2 at one; one sentence — "REFUSED: I do not know the verb 'frobnicate'; nothing was done (the commands are listed by: naiad help)"; no file changed: True
+  GREEN `naiad tick` (the verb ENGINE-1 had and this engine has not): exit 2 without a terminal, exit 2 at one; one sentence — "REFUSED: I do not know the verb 'tick'; nothing was done (the commands are listed by: naiad help)"; no file changed: True
+  GREEN `naiad tick --mode live` (the removed verb with the option that slipped once): exit 2 without a terminal, exit 2 at one; one sentence — "REFUSED: I do not know the verb 'tick'; nothing was done (the commands are listed by: naiad help)"; no file changed: True
+  GREEN `naiad --mode=live` (an option where the verb should be): exit 2 without a terminal, exit 2 at one; one sentence — "REFUSED: I do not know the verb '--mode=live'; nothing was done (the commands are listed by: naiad help)"; no file changed: True
+  GREEN `naiad twin --mode=live` (an unknown option on a verb that takes none): exit 2 without a terminal, exit 2 at one; one sentence — "REFUSED: 'twin' takes no option '--mode'; nothing was done (the commands are listed by: naiad help)"; no file changed: True
+  GREEN `naiad watch --bell 2026-12-25T00:00:00Z` (an unknown option with a value): exit 2 without a terminal, exit 2 at one; one sentence — "REFUSED: 'watch' takes no option '--bell'; nothing was done (the commands are listed by: naiad help)"; no file changed: True
+  GREEN `naiad status --verbose` (an unknown option): exit 2 without a terminal, exit 2 at one; one sentence — "REFUSED: 'status' takes no option '--verbose'; nothing was done (the commands are listed by: naiad help)"; no file changed: True
+  GREEN `naiad risk` (a missing argument): exit 2 without a terminal, exit 2 at one; one sentence — "REFUSED: 'risk' needs one more word after it; nothing was done (the commands are listed by: naiad help)"; no file changed: True
+  GREEN `naiad risk 1.5` (a dial above 1): exit 2 without a terminal, exit 2 at one; one sentence — "REFUSED: the dial is a number from 0 to 1 (0.5 is half); I cannot take '1.5'; nothing was recorded"; no file changed: True
+  GREEN `naiad risk 0.5 --days 0` (--days 0): exit 2 without a terminal, exit 2 at one; one sentence — "REFUSED: --days must be a whole number of days from 1 to 60, not '0'; nothing was done (the commands are listed by: naiad help)"; no file changed: True
+  GREEN `naiad bias DOGE flat` (a coin the shadow book does not hold): exit 2 without a terminal, exit 2 at one; one sentence — "REFUSED: I do not know the coin 'DOGE'. The shadow book holds BTC, ETH, SOL, NEAR, ZEC — or ALL; nothing was recorded"; no file changed: True
+  GREEN `naiad halt now` (a surplus word): exit 2 without a terminal, exit 2 at one; one sentence — "REFUSED: 'halt' takes no word(s) after it, and I do not understand 'now'; nothing was done (the commands are listed by: naiad help)"; no file changed: True
+  GREEN `naiad risk \u0660.\u0665` (a dial written in digits that are not ASCII (Arabic-Indic 0.5)): exit 2 without a terminal, exit 2 at one; one sentence — "REFUSED: I take plain ASCII letters and digits only, and '\u0660.\u0665' holds a character that is not; nothing was done (the commands are listed by: "; no file changed: True
+  GREEN `naiad call BTC RANGE 60_000 7e4` (a box written with an underscore and an exponent): exit 2 without a terminal, exit 2 at one; one sentence — "REFUSED: a box is two plain numbers, such as 60000 or 0.25; I cannot read '60_000 7e4'"; no file changed: True
+  GREEN fourteen malformed command lines (the contract's twelve, and two whose numbers are not plain ASCII decimals), each refused in one sentence, exit 2, no file changed, with and without a terminal: True
+  RED   the two patterns as they were (patched in memory: any Unicode digit counts, a price is whatever float() takes): the dial '\u0660.\u0665' is understood as 0.5 and the box '60_000 7e4' as [60000.0, 70000.0]; this fixture's check 'refused' says False — caught; with the engine's own patterns both are refused: True
+  GREEN `naiad live` prints "NOT BUILT" and exits 2; no file changed: True
+  GREEN in a scratch home `resume`, `call BTC RANGE 60000 70000` (answered no) and `keel seal`, each at a pseudo-terminal, print as their first line "PRACTICE COPY: this command writes to <the scratch home>, not to the engine in service." (then: "Nothing is stopped; nothing was recorded." · "Dropped. Nothing was recorded." · "The keel already equals its seal. Nothing was sealed."; exits [1, 1, 1]); no file changed: True
+  RED   the banner silenced (patched in memory): the same `resume` begins "Nothing is stopped; nothing was recorded." — nothing names the home it would have written to; this fixture's check 'the first line is the banner' says False — caught: True
+  GREEN with an uncommitted change in the code (one comment line added to twin/score.py) `watch` refuses to write: exit 1, pages 1 → 1, no commit, every chained record byte-identical; one alert line and one notification call: True
+        "HALT: the engine's code or configuration differs from its last commit — the real record is written only by committed code"
+        "- 2026-12-26T10:27:47Z · The engine's code or configuration differs from its last commit — the real record is written only by committed code. The machine writes no page until this is understood: run `naiad verify` and tell the bui"
+  GREEN run again at once (the timer would, five minutes later): still no page, and no second alert that day (1 line, 1 notification call): True
+  GREEN the change taken back, the same command writes the two pages that were due and commits them (pages 1 → 3; the commit holds 7 files, all records): True
+        "engine watch · 2 twin pages · no request to the outside · 0.8 s"
+  GREEN a pretended engine in service whose root check is keyed to its own folder: with no test switch in the shell `naiad help` answers (exit 0); with any one of 11 switches set (NAIAD_ENGINE_HOME, NAIAD_ENGINE_TAPE, NAIAD_ENGINE_WORLD, NAIAD_ENGINE_OFFLINE, NAIAD_ENGINE_NOTIFY_LOG, NAIAD_ENGINE_TIME_LIMIT, NAIAD_ENGINE_CRASH_AT, NAIAD_ENGINE_IGNORE_LOCK, NAIAD_BINANCE_URL, NAIAD_HL_URL, NAIAD_HL_THROTTLE) even `help` is refused in one sentence that names the variable, exit 2, no file of the engine changed: True
+        "REFUSED: this is the engine in service, and it takes no test switch — the variable NAIAD_ENGINE_HOME is set in this shell; unset it (unset NAIAD_ENGINE_HOME) and type the command again; nothing was done"
+  GREEN the same service, its shell carrying a scratch home's three variables (as a builder's shell might): `halt`, `flatten`, `keel seal` and `call BTC RANGE` at a pseudo-terminal, `watch` and `status` without one — each refused before anything is read, exit 2; no order anywhere, no file of the service or of the scratch home changed: True
+  RED   the same engine without that check (a copy that does not know it is the engine in service — the state before the fix): `halt` typed with NAIAD_ENGINE_HOME in the shell exits 0 and says "Recorded: order O00001 in ORDERS.jsonl." — the order is in the other home (1 line there, none in the engine); this fixture's check 'refused, exit 2, nothing written' says False — caught. Only the first line told him: "PRACTICE COPY: this command writes to /v…": True
+  GREEN the defect's first half reintroduced (bin/naiad edited in a scratch copy, uncommitted, so that an unknown option is passed over): `naiad twin --mode=live` gets through the door — and the committed-code rule behind it catches it: exit 1, no page, an alert: True
+  RED   the ENGINE-1 defect whole, in scratch (the door passes an unknown option over AND the committed-code check is silenced — both edits uncommitted): `naiad twin --mode=live` exits 0 and writes 2 pages from uncommitted code; this fixture's check 'refused in one sentence, exit 2, no file changed' says False — the defect is caught: True
+        "engine watch · 2 twin pages · no request to the outside · 0.8 s"
+F-E2-8: GREEN   (11 s)
+
+F-E2-9
+  GREEN `halt` typed one hour after bell 2: no question, exit 0, order O00001 recorded at once. At bell 3 the twin moves ETH -6.869 → -5.696 % of the account and S-1b follows; S-1 changes nothing (BTC -7.546 ETH -6.869 SOL -7.243 NEAR -5.657 ZEC -3.587), its page names the cause "the operator's halt": True
+  GREEN `resume` one hour after bell 3: it asks; `no` and end-of-input each drop it (exit 1, no line); `yes` records O00002 for the next bell; nothing moves before it (no page). At bell 4 S-1 holds the twin's T-1 again, largest difference 0.0e+00: True
+  GREEN `risk 0.5` one hour after bell 4: no question; the same command's run writes a WATCH page at that moment and trades the reduction in all five coins. Twin T-1: BTC -7.546 ETH -4.564 SOL -7.243 NEAR -5.657 ZEC -3.587; half of it by hand, e.g. BTC -7.5465 ÷ 2 = -3.7732; S-1 now: BTC -3.773 ETH -2.282 SOL -3.621 NEAR -2.828 ZEC -1.794; largest difference from half 0.0e+00: True
+  GREEN at bells 5 and 6, with no keel bite, every S-1 holding is half the twin's to 1e-12 (I16). At bell 6 the twin moves BTC, ETH, ZEC and leaves SOL, NEAR inside the band: SOL — the twin wanted -7.6776 %, kept -7.2430 %; S-1 holds -3.6215 % = -7.2430 ÷ 2 (difference 0.0e+00): True
+  GREEN `risk 0.8 --days 2` one hour after bell 6 (a raise): it asks; dropped on `no` and on end-of-input; on `yes` O00004 is recorded for the next bell; until then S-1 stays at half. At bell 7 S-1 = 0.8 × T-1 (BTC -8.9036 × 0.8 = -7.1229; S-1 -7.1229), largest difference 0.0e+00: True
+  GREEN `bias BTC long-only --days 1` one hour after bell 7, S-1 short BTC -7.1229 %: no question; the same run closes BTC (now 0.0) and touches no other coin: True
+  GREEN `bias ETH flat` one hour after bell 8 (ETH -4.5266 %): no question; the same run closes ETH and nothing else: True
+  GREEN `bias ETH none --days 1` one hour after bell 9 (it allows more — `none` included): it asks; `yes` records O00007 for the next bell; until then ETH stays at 0. At bell 10 ETH is -3.2840 % = 0.8 × the twin's -4.1050: True
+  GREEN `book T-2 --days 1` one hour after bell 10: it asks; `yes` records O00008; the page of bell 10 follows T-1, the page of bell 11 follows T-2: SOL -3.3340 % = 0.8 × T-2's -4.1675 (T-1 holds -4.8873); largest difference over the four unwalled coins 0.0e+00: True
+  GREEN `flatten` one hour after bell 12: no question; the same run closes every position (WATCH page: BTC +0.000 ETH +0.000 SOL +0.000 NEAR +0.000 ZEC +0.000); at bell 13 S-1 is still flat while the twin holds BTC -4.431 ETH -1.282 SOL -2.462 NEAR -3.039 ZEC -2.245: True
+  GREEN under `bias BTC long-only` (bells 8 to 13): on all 9 pages written while it stood — 6 bells, 3 between bells — S-1 holds BTC 0, never short, while the twin book it followed was short BTC at every one of those bells (-8.90, -8.90, -7.71, -4.43, -4.43, -4.43 %): a wall, not a wish: True
+  GREEN `resume` one hour after bell 13: asked, recorded for bell 14, nothing before. At bell 14 the positions return — and the BTC wall, typed for one day, has ended there (O00005 on the page's list of ended orders): autopilot for BTC again, -3.5446 % = 0.8 × T-2's -4.4307; largest difference over the five 0.0e+00: True
+  GREEN orders that end return the book to autopilot at that bell. `book T-2 --days 1`, typed at bell 10 + 1 h 01 min: one day later is bell 16 + 1 h 01 min, the first bell at or after it is bell 17 — bell 16 follows T-2, bell 17 follows T-1 again. `risk 0.8 --days 2`, typed at bell 6 + 1 h 01 min: two days = twelve bells later is bell 18 + 1 h 01 min, so it ends at bell 19 — bell 18 holds 0.8 × T-1 (difference 0.0e+00), bell 19 holds T-1 whole (difference 0.0e+00), equals S-1b, and no order is in force: True
+        O00005 `bias BTC long-only --days 1` ends at bell 14: one alert the day before (at bell 8 + 5 s, 24.00 h before the end), one at the end (bell 14 + 5 s), two notification calls: True
+        O00007 `bias ETH none --days 1` ends at bell 16: one alert the day before (at bell 10 + 5 s, 24.00 h before the end), one at the end (bell 16 + 5 s), two notification calls: True
+        O00008 `book T-2 --days 1` ends at bell 17: one alert the day before (at bell 11 + 5 s, 24.00 h before the end), one at the end (bell 17 + 5 s), two notification calls: True
+        O00004 `risk 0.8 --days 2` ends at bell 19: one alert the day before (at bell 13 + 5 s, 24.00 h before the end), one at the end (bell 19 + 5 s), two notification calls: True
+  GREEN each of the four ended orders raised exactly one alert the day before its end (with the first run inside its last 24 hours, six bells before the end — the two-day order not on its first day) and exactly one at its end: True
+  GREEN the twin is deaf (I14): home A holds forty orders (ten typed at the pretended terminal above, thirty more recorded in three bursts after bell 19: bias, book, flatten, halt, resume, risk); home B ran the same 22 bells with no order. The twin's logbook (25 pages, sha256 2332ef3fceabe0d6… and 2332ef3fceabe0d6…) and its ledger are byte-identical; the shadow's logbook is not (33 pages against 23); verify on A: ALL INTACT: True
+  RED   a twin that reads the helm (monkey-patched in scratch: its tick looks into ORDERS.jsonl and notes what it finds) with one order on record: its 5 pages against B's first 5 — byte-identical: False. The same broken twin with no order to read: True. The comparison catches the twin that listens: True
+  GREEN without a terminal each of the six verbs is refused in one sentence, exit 2 — with nothing on its input, and with `yes` piped in; no file of the home or its tape store changed, still forty orders: True
+        "REFUSED: an order is given by hand at a terminal; this is not an interactive terminal, so nothing was recorded"
+  GREEN a sealed line shaped exactly like a `flatten` order, planted in the tapes' notes (in memory, 60 times, and as files in the tape store), in the configuration folder, in the status pages (ATTENDANCE.md, BOARD.md, CALLS.md, TWIN.md) and as a chained ORDERS.jsonl beside the logbook: after two bells there is no order log, the pages count 0 orders, and S-1 holds what it holds in home B (BTC -7.546 ETH -6.869 SOL -7.243 NEAR -5.657 ZEC -3.587): True
+  GREEN … and the planted line was a working order: the same line laid in helm/ORDERS.jsonl itself (which in service only a hand at a terminal writes) flattens S-1 at both bells: True
+  GREEN the keel off its seal (coin_max edited 0.30 → 0.31, not sealed), S-1 holding 30.90 % of the account in size, no order on the log. `resume` at a pseudo-terminal: it asks nothing, records nothing, exit 1, and says what ends the stop: True
+        "Resume cannot end what stops S-1 now: S-1 is stopped now because the keel is off its seal, and nothing will move until that stop ends: typing keel seal ends the keel's stop. Nothing was recorded."
+  GREEN `flatten`, `risk 0.5` and `bias BTC flat` under that stop: each is recorded at once (exit 0) and its read-back says, in one sentence before `Recorded`, that S-1 is stopped by the keel off its seal, that nothing will move until that stop ends, and that `keel seal` ends it — and none says a position is closed or traded now; no shadow page is written, S-1 still holds 30.90 %: True
+        | FLATTEN — the shadow book S-1 is to close every position and stay flat; it closes nothing now, because S-1 is stopped.
+        |   When:  recorded at once (Thursday 17 December 2026, 10:01 Buenos Aires time); the positions are closed at the machine's first run after the stop named below ends, at the price of that moment.
+        |   Ends:  never by itself — only when you type resume.
+        |   Stop:  S-1 is stopped now because the keel is off its seal, and nothing will move until that stop ends: typing keel seal ends the keel's stop.
+  RED   the helm blind to the machine's stops (patched in memory), same keel, a copy of the home: `flatten` reads back "… closes every position at the price of this moment … When: at once", exit 0 — and no page is written, S-1 still holds 30.90 %; this fixture's check 'the stop is named and nothing is promised for now' says False — caught: True
+  GREEN with the flatten on the log `resume` has something to end: it asks, and its read-back says it ends FLATTEN, does not start S-1 again, and that the keel's stop ends only by `keel seal` (answered no: exit 1, nothing recorded): True
+  GREEN the board made at that moment (`status`): no line says "no halt is in force"; its HALT line names the keel's stop, the flatten that waits and what S-1 still holds; the dial and bias line is the helm's of now (0.5, BTC flat) and says they were typed since the last page and nothing has moved yet: True
+        "- HALT: S-1 changes no position. S-1 is stopped now because the keel is off its seal, and nothing will move until that stop ends: typing keel seal ends the keel's stop. The last page of the shadow's logbook (Thursday 17 December 2026, 09:00 Buenos Aires time) does not show this stop yet. A flatten is recorded (order O00001), and"
+  GREEN `keel seal` (yes), and before any run of the machine: `resume` offers to end FLATTEN and no longer names the keel; the board says the keel equals its seal and FLATTEN is ordered while S-1 still holds its last page's positions — no HALT line, and still no "no halt is in force": True
+  GREEN the machine's first run after the stop ended does what the read-back said: one WATCH page, S-1 flat (0.00 %), mode FLATTEN: True
+  RED   the helm that reads the last page, not the present (patched in memory). In a copy a bell is rung under the unsealed keel (its page: HALT, "the keel is off its seal"), then the keel is sealed. `risk 0.9` through the stale helm still reads back "S-1 is stopped now because the keel is off its seal, and nothing will move …" — and that very command's run trades the reduction (1 WATCH page); this fixture's check 'no stop is named once the keel is sealed' says False — caught. The engine's own helm, a minute later (`risk 0.8`): no stop named, "traded in this run", 1 WATCH page: True
+  GREEN under a twin page that disagrees (a page carrying that stop, read-backs built by hand): `flatten` says nothing moves until `resume` ends the stop at the next bell, and that a resume typed after it would end the flatten too — resume first, then flatten; `resume` asks and names that stop; a `flatten` typed after the resume names the resume and its bell: True
+  GREEN `halt` at a pseudo-terminal (it moves nothing, so it writes no shadow page). Before it the board said "S-1 is running: no halt is in force" and "orders: none". At once after it `status` says HALT and lists order O00001 (True); and status/BOARD.md on disk, rewritten by the command's own run of the watch, says the same (True): True
+        "- HALT: S-1 changes no position — your halt (order O00001), until you type `~/NaiadEngine/bin/naiad resume`. It was typed since the last page; nothing has moved, and nothing will."
+  RED   the board's line as it was — the mode of the last shadow page (patched in memory), the same home, the same moment: "- S-1 is running: no halt is in force." two blocks above "order O00001: `halt` … in force since it was typed"; this fixture's check 'no line says no halt is in force while a halt is' says False — caught: True
+F-E2-9: GREEN   (51 s)
+
+F-E2-10
+  a scratch engine under a pretended clock and venue, B1's keel; bell k closes at 2026-12-18T12:00Z + k x 4 h.  After every step the new lines of status/ALERTS.md and the
+  intercepted notification calls are counted against the events of that step (scripted here; LATE, MISSED, witness, keel and brake read from the new shadow pages).
+  GREEN a bell acted on in time, nothing wrong: no alert: 0 line(s) [], 0 notification call(s) — expected []; no line: True
+  GREEN a bell LATE (acted on 15 minutes after its close): 1 line(s) ['late:2026-12-18T20:00:00Z'], 1 notification call(s) — expected ['late:2026-12-18T20:00:00Z']; "The bell of Friday 18 December 2026, 17:00 Buenos Aires time was acted on 15 minutes after its close — LATE. <!-- late:2026-12-18T20:00:00Z -->": True
+  GREEN bells MISSED (asleep over two closes; on waking: slept through 2 bells): 1 line(s) ['missed:2026-12-19T00:00:00Z-2'], 1 notification call(s) — expected ['missed:2026-12-19T00:00:00Z-2']; "On waking: slept through 2 bells — from the bell of Friday 18 December 2026, 21:00 Buenos Aires time to the bell of Saturday 19 December 2026, 01:00 B…": True
+  GREEN the closed candle not served, 5 seconds and 5 minutes after its close: no alert yet: 0 line(s) [], 0 notification call(s) — expected []; no line: True
+  GREEN the closed candle not served ten minutes after its close: 1 line(s) ['unserved:2026-12-19T12:00:00Z'], 1 notification call(s) — expected ['unserved:2026-12-19T12:00:00Z']; "The venue has not served the candle that closed at Saturday 19 December 2026, 09:00 Buenos Aires time, 10 minutes after its close; the shadow book has…": True
+  GREEN … served at 20 minutes: the bell is acted on LATE, which is its own event: 1 line(s) ['late:2026-12-19T12:00:00Z'], 1 notification call(s) — expected ['late:2026-12-19T12:00:00Z']; "The bell of Saturday 19 December 2026, 09:00 Buenos Aires time was acted on 20 minutes after its close — LATE. <!-- late:2026-12-19T12:00:00Z -->": True
+  GREEN the witness did not answer (Binance silent at the bell): 1 line(s) ['witness:2026-12-19T16:00:00Z'], 1 notification call(s) — expected ['witness:2026-12-19T16:00:00Z']; "At the bell of Saturday 19 December 2026, 13:00 Buenos Aires time: Binance did not answer. Those coins took nothing new at this bell. <!-- witness:202…": True
+  GREEN the witness blocked a coin (Binance's BTC close made 3 % away from the venue's 46914; 1 % is allowed): 1 line(s) ['witness:2026-12-19T20:00:00Z'], 1 notification call(s) — expected ['witness:2026-12-19T20:00:00Z']; "At the bell of Saturday 19 December 2026, 17:00 Buenos Aires time: the witness blocked BTC (close more than 1 % from Binance's). Those coins took noth…": True
+  GREEN a run gave up (every candle request made to take 30 pretended seconds): 1 line(s) ['gave-up:2026-12-20T00:00:05Z'], 1 notification call(s) — expected ['gave-up:2026-12-20T00:00:05Z']; "The run of the machine that began at Saturday 19 December 2026, 21:00 Buenos Aires time gave up after 4 minutes (it was bringing up the other twenty t…": True
+  GREEN an order typed (risk 0.5 --days 1, O00001; typed 2026-12-20T02:00Z, so it ends at the first bell at or after 24 h later: 2026-12-21T04:00Z = bell 16): no alert yet: 0 line(s) [], 0 notification call(s) — expected []; no line: True
+  GREEN the keel is off its seal (keel.json edited without `keel seal`) — and, the day before it ends, the order ends tomorrow: 2 line(s) ['keel-seal:2026-12-20', 'order-ends-tomorrow:O00001'], 2 notification call(s) — expected ['keel-seal:2026-12-20', 'order-ends-tomorrow:O00001']; "The keel is off its seal: keel.json is not the file that was sealed (the keel changes only by `naiad keel seal`, typed at a terminal). The shadow book…": True
+  GREEN bell 15, the keel still off its seal — a new UTC day: it speaks again: 1 line(s) ['keel-seal:2026-12-21'], 1 notification call(s) — expected ['keel-seal:2026-12-21']; "The keel is off its seal: keel.json is not the file that was sealed (the keel changes only by `naiad keel seal`, typed at a terminal). The shadow book…": True
+  GREEN the order has ended (bell 16): 1 line(s) ['order-ended:O00001'], 1 notification call(s) — expected ['order-ended:O00001']; "Order O00001 (risk 0.5) has ended at the bell of Monday 21 December 2026, 01:00 Buenos Aires time; autopilot is back for it. <!-- order-ended:O00001 -…": True
+  GREEN bell 21, the keel still off its seal — a new UTC day: it speaks again: 1 line(s) ['keel-seal:2026-12-22'], 1 notification call(s) — expected ['keel-seal:2026-12-22']; "The keel is off its seal: keel.json is not the file that was sealed (the keel changes only by `naiad keel seal`, typed at a terminal). The shadow book…": True
+  GREEN a condition lasting three days raises three: the keel was off its seal over 13 bells and 4 more runs on 2026-12-20, 2026-12-21, 2026-12-22 — 3 lines: True
+  GREEN the sealed keel is back: nothing: 0 line(s) [], 0 notification call(s) — expected []; no line: True
+  GREEN a chain is broken (one word of ledger/BELLS.jsonl edited): 1 line(s) ['chain:ledger/BELLS.jsonl:2026-12-22'], 1 notification call(s) — expected ['chain:ledger/BELLS.jsonl:2026-12-22']; "The attendance ledger BELLS.jsonl is broken at line 1: the line was edited. The shadow book changes no position until this is understood; the paper tw…": True
+  GREEN the file is back: nothing: 0 line(s) [], 0 notification call(s) — expected []; no line: True
+  GREEN bell 26: the shadow ticks while Binance 'says' every close is 3 % away (the twin, as stated, holds all five back), the run is killed, and the run that takes over 15 minutes later is told the true closes — the twin's page differs from what the shadow acted on: 3 line(s) ['lock-taken-over:2026-12-22T20:00:05Z', 'twin-disagrees:2026-12-22T20:00:00Z', 'witness:2026-12-22T20:00:00Z'], 3 notification call(s) — expected ['lock-taken-over:2026-12-22T20:00:05Z', 'twin-disagrees:2026-12-22T20:00:00Z', 'witness:2026-12-22T20:00:00Z']; "A run of the machine that began at Tuesday 22 December 2026, 17:00 Buenos Aires time died without finishing. Its lock was taken over, and the record i…": True
+  GREEN the twin disagrees with what the shadow acted on (bell 26, after trying bells [26]): a HALT page for the three books and one line: True
+  RED   the engine made to forget which alerts it has raised (two runs, five minutes apart): the lasting condition speaks again at each — 2 more keel-seal lines, 8 lines in all where the count allows none: the fixture's count catches the repeat: True
+  GREEN the keel bit: a scratch keel sealed tight ({"gross_max": 0.2, "coin_max": 0.05, "change_max": 0.02, "witness_required": true, "brake_half": 0.004, "brake_release": 0.002, "brake_halt": 0.4}), 4 bells — the keel bit at 3 bells and each has its one line and call (3; a bite is an event of its bell): True
+  GREEN the brake changed state: at bell 4 the book S-1b decides at E = 0.997366 (the page before) -0.005545 (carry) +0.000000 (slip) - -0.000010 (funding) = 0.991831, under its high H = 1.000000: loss 0.008169 >= brake_half 0.004, so FULL -> HALF (the page's own loss: 0.008169); over the 4 bells the brake changed 2 time(s) and each has its one line and call (2): True
+  GREEN a notification that cannot be shown (a LATE bell while the pretended Mac refuses notifications): the call is made, the line is still written, and it says so — "…d on 15 minutes after its close — LATE. (the notification could not be shown) <!-- late:2026-12-19T08:00:00Z -->": True
+  GREEN the code differs from its commit (a throwaway copy of the engine that is its own home; one comment line added to clock/drift.py): with committed code no such line (True); with the change `watch` exits 1, writes no page, and raises one line and one call — "The engine's code or configuration differs from its last commit — the real record is written only by committed code. The machine writes…"; run again at once: 1 line(s) in all: True
+  GREEN every event of F1 was raised, each line with its one call: late 2, missed 1, unserved 1, witness 3, keel-bite 3, brake 2, keel-seal 4, chain 1, twin-disagrees 1, gave-up 1, order-ends-tomorrow 1, order-ended 1, code-differs 1 (and lock-taken-over 1); steps counted 47, all exact: True; every kind seen: True
+F-E2-10: GREEN   (46 s)
+
+F-E2-11
+  the stretch: the last 300 bells of the sealed Hyperliquid tapes (2026-11-05T20:00Z to 2026-12-25T20:00Z), 25 coins, a pretended clock and venue;
+  mids = the last close moved by up to 12 bps (repeatable); a scratch keel sealed tight so that it bites: {"gross_max": 0.2, "coin_max": 0.05, "change_max": 0.02, "witness_required": true, "brake_half": 0.02, "brake_release": 0.012, "brake_halt": 0.4}
+  the script, by hand: 300 bells · 13 slept through, in six sleeps of one to four bells (MISSED: bells [34, 61, 62, 100, 101, 102, 150, 200, 201, 255, 256, 257, 258]) · 13 acted on 15 to 35 minutes late (LATE: bell k = 7, 30, 53 … every 23rd, 900 + 300 x (k mod 5) seconds after its close) · so 300 - 13 - 13 = 274 ON TIME, of which bells [20, 219] only at the second run, 300 s after the close (their candle is served 290 s and 130 s late) · 19 orders · 6 calls typed (6 lines: RANGE with and without a box, TREND, CLEAR) · 338 runs start more than 12 minutes after the run before: 338 ASLEEP lines
+  GREEN one process, 438 events (429 s): attendance {'ASLEEP': 338, 'ON TIME': 274, 'LATE': 13, 'MISSED': 13}; LATE by [900, 900, 900, 1200, 1200, 1500, 1500, 1500, 1800, 1800, 1800, 2100, 2100] s; shadow pages {'OPEN': 1, 'BELL': 287, 'WATCH': 9} — as scripted: True
+  GREEN everything was on: keel bites on S-1b and S-1 {'COIN CAP': 806, 'LARGEST ADDITION': 160, 'NO BORROWING': 548, 'NO WITNESS': 10, 'NO PRICE': 4}; brake changes 14; reductions between bells 9 (WATCH pages); orders 19; call lines 6; alerts 237 lines, 237 notification calls: True
+  GREEN one process: no run failed (none); verify: ALL INTACT; nothing written twice, nothing lost — twin pages: one per bell from the opening one, 303 in bell order; shadow pages numbered 1 to 297 without a gap; one BELL page for each of the 287 bells not slept through, none twice; attendance: one line for each of the 300 bells, in order; no sleep written twice; shadow ledger: 49 days, each once, none skipped; twin ledger: 637 rows, each (day, book) once; orders O00001 to O00019, each once; calls C00001 to C00006, each once; drift: one check a day, 50 days, none twice: True
+  GREEN on the 49 ledger days TIMING + KEEL + HAND = S-1 - T-1 to 1.7e-18; what the shadow acted on is the twin's own page at 287 of 287 BELL pages: True
+  GREEN a new process before each of the 438 events (510 s): the chained records are the same bytes (sha256 over every .jsonl of the home: a3e8d49f09efa05c… and a3e8d49f09efa05c…; differing files: none), ALERTS.md too: True
+  GREEN killed 9 times in the middle of a tick (exit codes [9, 9, 9, 9, 9, 9, 9, 9, 9]: after the shadow's page at bells [14, 43, 175], after the twin's page at [44, 130, 285], before the ledger rows at [25, 45, 230]), the dead run's lock taken over 20 minutes later: the same bytes again (a3e8d49f09efa05c…; differing files: none); ALERTS.md holds the same 237 alerts in the same order, each once, plus the 9 take-over lines — 8 of them raised by the run that took over, so stamped 20 minutes later; nothing twice, nothing lost: True
+  RED   the engine given a memory (the orders, once read, are remembered by the process), 45 bells: one process and restarted processes no longer write the same record (2b321e20df142d17… against 4300234b40cd271e…; differing: ['ledger/BELLS.jsonl', 'ledger/DRIFT.jsonl', 'ledger/SHADOW.jsonl', 'logbook/SHADOW.jsonl']; shadow pages with an order in force: 0 against 33) — the comparison catches it, and the deaf twin's logbook is still the same: True
+F-E2-11: GREEN   (512 s)
+
+F-E2-12
+  GREEN the scratch replay of F-E2-11 (300 bells, 438 events, one process; lateness, orders, calls, keel bites) run twice — its first run is F-E2-11 of this session: sha256 over every chained record of the home
+        first a3e8d49f09efa05cc9bd70abf55196438226f46d5bfcd89cc0d5dc6a02f981ff
+        rerun a3e8d49f09efa05cc9bd70abf55196438226f46d5bfcd89cc0d5dc6a02f981ff   identical: True
+  GREEN AUDIT_BLIND.json written again by tests/audit2.py into scratch: on record 4464a390306cd2164c116496566e373f946d7293e768b7806b0e1e8b233e2d36 · rerun 4464a390306cd2164c116496566e373f946d7293e768b7806b0e1e8b233e2d36 · identical: True
+  GREEN AUDIT.json written again by tests/audit2.py into scratch: on record 2c73c6af4df3e31072dae8d74305f299211839fa399cd138b5174d653f85c9c0 · rerun 2c73c6af4df3e31072dae8d74305f299211839fa399cd138b5174d653f85c9c0 · identical: True
+  RED   the engine made to write the Mac's own clock into a shadow page (a note with the wall time), 12 bells run twice: the two records differ (0de9b3cc54e34f18… against bf6ab62067855fa9…) and the comparison catches it, while the same 12 bells without the break are the same twice (c75df99e9369969f… = c75df99e9369969f…: True); and one digit changed in a copy of AUDIT_BLIND.json changes its digest (True): True
+  NOTE  the rerun copies (the replay's homes and tape stores, both audit files) are deleted: True
+  GREEN 78 files of the engine's copy (all of the tree but scratch/, .git and __pycache__; tapes excepted) searched for the venue's exchange endpoint, its test network or a socket to it, a signing library or call, a key, a path to a key or a wallet — 8 families of patterns: 0 found: True
+  GREEN every address in the engine's code (2 places), each one of ENVIRONMENT's:
+          https://api.hyperliquid.xyz/info   in setups/_frozen/tierc14_hl.py   — ENVIRONMENT: Hyperliquid's public info endpoint (no key)
+          https://fapi.binance.com   in twin/store.py   — ENVIRONMENT: Binance USDT-M public REST
+        and in the fixtures' own files (7 places):
+          http://127.0.0.1:9/info   in tests/fixtures.py   — a fixture's dead local port on this Mac (no outside address)
+          https://api.hyperliquid.xyz   in tests/fixtures.py   — ENVIRONMENT's host, named without a path in a fixture
+          127.0.0.1   in tests/fx2_b.py   — a fixture's dead local port on this Mac (no outside address)
+          api.hyperliquid.xyz   in tests/fx2_b.py   — ENVIRONMENT's host, named without a path in a fixture
+          fapi.binance.com   in tests/fx2_b.py   — ENVIRONMENT: Binance USDT-M public REST
+          http://127.0.0.1:9   in tests/fx2_c.py   — a fixture's dead local port on this Mac (no outside address)
+          http://127.0.0.1:9/info   in tests/fx2_c.py   — a fixture's dead local port on this Mac (no outside address)
+        none outside ENVIRONMENT (none): True
+  RED   five planted files — the exchange endpoint, a signing library and call, a path to a key, a key in a note, an address that is not ENVIRONMENT's — are each caught (4 of 4 by the search: ['a key', 'a path to a key or a wallet', 'a signing call', 'a signing library', "the venue's exchange endpoint"]; 2 addresses refused, in ['feed.py', 'order.py']): True
+F-E2-12: GREEN   (409 s)
+
+F-E2-13
+  GREEN a pretended engine in service: ENGINE-1's code as committed at the gate (3df859a), its own git repository, page 1 at 2026-12-24T12:00:00Z written and committed by its own `tick` (e092d5e): True
+  GREEN the build: a clone of the service with this build's code committed in it (59 files laid over, 25 changed or new, none of them a record; head e2b79b7): True
+  GREEN during the build the service's daily job runs (bin/twin_job, the old code): 6 pages for the bells to 2026-12-25T12:00:00Z, each naming commit e092d5e and page 1's code fingerprint; the job commits them itself (9126bff: 3 files, all records); the service's code is still the gate's: True
+        "engine twin · pages written 6 · last bell 2026-12-25T12:00:00Z · ledger rows 0 · tape whole · 0.0 min"
+  GREEN a transcript with F-E2-7 RED in its summary: exit 1, "NOT IN SERVICE: F-E2-7 RED; nothing was promoted"; the service byte-identical (every file, its .git included), the build untouched: True
+  GREEN a transcript with no summary line (the run was cut short): exit 1, "NOT IN SERVICE: the fixtures transcript has no summary line; nothing was promoted"; the service byte-identical (every file, its .git included), the build untouched: True
+  GREEN a transcript with thirteen fixtures, all GREEN: exit 1, "NOT IN SERVICE: the summary does not name F-E2-14; nothing was promoted"; the service byte-identical (every file, its .git included), the build untouched: True
+  RED   with promote's first step broken (monkey-patched: it reads every transcript as GREEN) the RED build is promoted — "IN SERVICE 750b206fc" — and the check 'the service is byte-identical' says False: True
+  GREEN a GREEN build while a run holds the service's lock (a process holding logbook/.lock for 6 s; promote told to wait 2 s, 3 minutes in service): exit 1, "HALT: a run of the engine is in flight in the service and did not end within 2 seconds (its lock logbook/.lock is held); nothing was promoted"; service byte-identical: True
+  GREEN … and while a process is running <service>/bin/twin_job (a 6 s stand-in carrying that path on its command line): exit 1, HALT, service byte-identical: True
+  GREEN the service has an uncommitted change in its code (core/engine.py): exit 1, "HALT: the engine in service has uncommitted changes in its code (core/engine.py); nothing was promoted"; the service byte-identical, the build's head and files as they were: True
+  GREEN the service committed a change to its CODE during the build (twin/score.py): exit 1, "HALT: the engine in service changed something other than its records during the build (twin/score.py) — the fixtures did not run on that code; nothing was promoted"; the service byte-identical, the build's head and files as they were: True
+  GREEN a conflict (the build rewrote status/TWIN.md, which the job's commit rewrote too): exit 1, "HALT: the build's commits do not go onto the service's head without a conflict (Auto-merging status/TWIN.md); the rebase was aborted; nothing was promoted"; the service byte-identical, the build's head and files as they were: True
+  GREEN a commit of the build touches a record (logbook/LOGBOOK.jsonl): exit 1, "HALT: a commit of the build touches a record (logbook/LOGBOOK.jsonl) — a build edits no record; nothing was promoted"; the service byte-identical, the build's head and files as they were: True
+  GREEN the build holds a file that is not in its commit: exit 1, "HALT: the build holds files that are not in its commit (forgotten.py) — the fixtures ran on a tree that is not the commit; nothing was promoted"; the service byte-identical: True
+  GREEN a tree that cannot be fast-forwarded (a commit lands in the service after the build was brought level — slipped in by a monkey-patch between promote's steps 3 and 4): exit 1, "HALT: the engine in service cannot be fast-forwarded to the build's head (fatal: Not possible to fast-forward, aborting.); nothing was promoted"; the service's head is that commit (9fcc0d7), its code and its pages as they were: True
+        | 1 · the fixtures: 14 of 14 GREEN in green.txt (it names code e2b79b7)
+        | 2 · no run of the engine is in flight in the service (waited 4 s for one to end); holding logbook/.lock
+        | 3 · the build is level with the service: 1 commit(s) of the service's own records taken in; the build's head is 06eb217a7 (it was e2b79b7f4; the same code); it names code e2b79b7
+        | 4 · the service is fast-forwarded: 9126bff53 → 06eb217a7
+        | 5 · verify: ALL INTACT (against the tape store NAIAD_ENGINE_TAPE names: /var/folders/nv/q4ptq4554gjdmplmjzgyx8vr0000gn/T/e2fx_kkkkfg24/s13_tape)
+        | IN SERVICE 06eb217a7
+  GREEN the GREEN build, with a run in flight for its first 3 seconds: promote waits (4.9 s in all), rebases the build's one commit onto the job's commit (e2b79b7 → 06eb217: the same code, the job's records under it), fast-forwards the service 9126bff → 06eb217 (its head's parent is the job's commit), verify ALL INTACT; the job's 7 pages are byte-identical; the service now holds this build's code; no reset in its reflog: True
+  GREEN promoting the same build a second time: exit 1, "HALT: the build has no commit of its own to promote; nothing was promoted"; head unchanged: True
+  GREEN afterwards the daily job (bin/twin_job, now the promoted code) writes page 8 onto the same chain (its prev is the old job's last page), names commit 06eb217, commits it; verify ALL INTACT: True
+        "engine watch · 1 twin pages · no request to the outside · 0.8 s"
+F-E2-13: GREEN   (25 s)
+
+F-E2-14
+  GREEN the real timer's file, read back (as text only — never written, never loaded here): label com.naiad.engine.watch; it runs /Users/luis/NaiadEngine/bin/naiad watch by absolute path; at load, and at minutes [0, 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55] of every hour — twelve marks, 60 ÷ 5; output to /Users/luis/NaiadEngine/status/watch.log: True
+        the real label on a scratch engine: "the label com.naiad.engine.watch belongs to /Users/luis/NaiadEngine and to nothing else"
+        a scratch label on the engine in service: "only the label com.naiad.engine.watch may run the engine in service"
+  GREEN install() refuses the real label for any folder but ~/NaiadEngine, and any other label for ~/NaiadEngine — before a file is written: True
+  GREEN loaded under the label com.naiad.engine.watch.test with `launchctl bootstrap gui/501 <plist>` (the file in scratch; it runs <scratch engine>/bin/naiad watch at load and every 30 s): two runs in the log after 31 s; launchd counts 2 runs, last exit code 0: True
+        | engine watch · nothing due · no request to the outside · 0.0 s
+        | engine watch · nothing due · no request to the outside · 0.0 s
+  GREEN the log is kept under 1 MB by the watch itself: 1,200,000 bytes of old output before the load, 500,100 after two runs; the oldest lines went, the cut is at a line's start, the new lines are at its end, no gap: True
+  GREEN the timer's runs found nothing due and wrote no record (digest of the scratch home's chained records unchanged): True
+  RED   with only the file deleted (no `launchctl bootout` — not the documented command) the timer goes on: 1 more run(s) in 42 s; the check 'nothing runs after' says False: True
+  GREEN removed with the documented command — `launchctl bootout gui/$(id -u)/com.naiad.engine.watch.test; rm <scratch>/com.naiad.engine.watch.test.plist` — exit 0: launchd no longer knows the label, the file is gone, and in the 72 s after it nothing ran (3 runs in the log before, 3 after): True
+  GREEN at the end the scratch label is not loaded and has no file; the real label com.naiad.engine.watch was not touched (loaded before: False, after: False; its file unchanged): True
+F-E2-14: GREEN   (150 s)
+
+F-E2-1 GREEN · F-E2-2 GREEN · F-E2-3 GREEN · F-E2-4 GREEN · F-E2-5 GREEN · F-E2-6 GREEN · F-E2-7 GREEN · F-E2-8 GREEN · F-E2-9 GREEN · F-E2-10 GREEN · F-E2-11 GREEN · F-E2-12 GREEN · F-E2-13 GREEN · F-E2-14 GREEN
+14 of 14 GREEN

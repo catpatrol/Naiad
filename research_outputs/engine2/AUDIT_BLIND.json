@@ -1,0 +1,422 @@
+{
+ "contract": "exchange/queue/2026-12-26_ENGINE2_APOLLO.md",
+ "part": "C8, C9",
+ "protocol": "written before any target was read",
+ "setting": "sealed home five, fwd_20261225, whole record, canonical funding, 5 bps; twin pages by the engine's replay (T-1, T-2); shadow figures by shadow/book.py, fills at the close",
+ "keel": {
+  "gross_max": 1.0,
+  "coin_max": 0.3,
+  "change_max": 0.2,
+  "witness_required": true,
+  "brake_half": 0.2,
+  "brake_release": 0.15,
+  "brake_halt": 0.4
+ },
+ "interval": "paired stationary bootstrap over days (the frozen ruler's sharpe_diff_ci): geometric blocks, mean 30 days, 1,000 draws, seed 20261225; 5th and 95th percentile",
+ "ruler_sha256": "b38210637491ba47b541d58e5684e5145898f4e11dba12af85e9ae59ad83609c",
+ "readings": [
+  "- a bar is in the series when the twin's is: results are summed per UTC day of the bar's open over the",
+  "    twin's own days; a booking to the bar that opens at the record's last bell (the cost of a change made",
+  "    there) is left out, as the twin's own record leaves it out;",
+  "  - when the record's last bell is a missed one, the shadow book is marked there without a change, so that",
+  "    it earns through every bar of the record as the twin does;",
+  "  - turnover: the sum of |change| booked to the bars of the record (the last bell's change left out on both",
+  "    sides);",
+  "  - a bell's year is that of the UTC day on which the candle that closes at the bell opened;",
+  "  - a coin-bell counts for the coin cap by C9's own words (|the twin's holding x the brake's factor| > 0.30),",
+  "    read from the twin's page and the shadow page's brake; the keel's own bites on the page are counted",
+  "    beside it and must agree;",
+  "  - the interval beside a Sharpe difference: the frozen ruler's paired stationary bootstrap (Politis-Romano)",
+  "    over days — geometric blocks of 30 days on average, 1,000 draws, seed 20261225, 5th and 95th percentile."
+ ],
+ "also": {
+  "bells": 15988,
+  "first_bell": "2019-09-08T20:00:00Z",
+  "last_bell": "2026-12-25T08:00:00Z",
+  "T-1": {
+   "days": 2449,
+   "first_day": "2020-04-12",
+   "last_day": "2026-12-25",
+   "twin_pages_sharpe": 1.1564945481046958,
+   "twin_pages_mean_year_pct": 23.010951127166187,
+   "twin_turnover": 257.3719681912271,
+   "attended_largest_bar_difference_from_the_twin": 6.938893903907228e-18,
+   "attended_largest_daily_difference_from_the_twin": 1.3877787807814457e-17,
+   "attended_turnover_ratio": 1.0,
+   "attended_bells": 15988,
+   "NIGHT bells attended": 10658,
+   "LONG NIGHT bells attended": 7993,
+   "ONCE A DAY bells attended": 2665,
+   "coin_cap_bites_written_by_the_keel": 472,
+   "bells_with_any_bite": 430,
+   "S-1b_turnover_ratio": 0.9811054707447469,
+   "S-1b_sharpe_minus_twin_interval_90": [
+    -0.03547632251553766,
+    0.04274966479858267
+   ]
+  },
+  "T-2": {
+   "days": 2449,
+   "first_day": "2020-04-12",
+   "last_day": "2026-12-25",
+   "twin_pages_sharpe": 1.6006074263760734,
+   "twin_pages_mean_year_pct": 31.74864605086494,
+   "twin_turnover": 216.6213093684435,
+   "attended_largest_bar_difference_from_the_twin": 6.938893903907228e-18,
+   "attended_largest_daily_difference_from_the_twin": 6.938893903907228e-18,
+   "attended_turnover_ratio": 0.9999999999999999,
+   "attended_bells": 15988,
+   "NIGHT bells attended": 10658,
+   "LONG NIGHT bells attended": 7993,
+   "ONCE A DAY bells attended": 2665,
+   "coin_cap_bites_written_by_the_keel": 676,
+   "bells_with_any_bite": 603,
+   "S-1b_turnover_ratio": 0.9621837286551387,
+   "S-1b_sharpe_minus_twin_interval_90": [
+    -0.02671837742703522,
+    0.1130901553507084
+   ]
+  }
+ },
+ "rows": [
+  {
+   "id": "C8 T-1 TWIN sharpe",
+   "row": "T-1 · the twin, every bell attended (through the shadow book) · Sharpe",
+   "builder": 1.156494548104696,
+   "tolerance": "sharpe"
+  },
+  {
+   "id": "C8 T-1 TWIN mean_year",
+   "row": "T-1 · the twin, every bell attended · mean year, %",
+   "builder": 23.010951127166194,
+   "tolerance": "mean_year"
+  },
+  {
+   "id": "C8 T-1 NIGHT sharpe",
+   "row": "T-1 · NIGHT · Sharpe",
+   "builder": 1.12023650490506,
+   "tolerance": "sharpe"
+  },
+  {
+   "id": "C8 T-1 NIGHT sharpe_minus_twin",
+   "row": "T-1 · NIGHT · Sharpe minus the twin's",
+   "builder": -0.03625804319963577,
+   "tolerance": "sharpe",
+   "interval_90": [
+    -0.06918038716032884,
+    -0.003475512089555975
+   ]
+  },
+  {
+   "id": "C8 T-1 NIGHT mean_year_minus_twin",
+   "row": "T-1 · NIGHT · mean year minus the twin's, points of %",
+   "builder": -0.6642703181703808,
+   "tolerance": "mean_year"
+  },
+  {
+   "id": "C8 T-1 NIGHT turnover_ratio",
+   "row": "T-1 · NIGHT · turnover, shadow / twin",
+   "builder": 0.9462669587678102,
+   "tolerance": "ratio"
+  },
+  {
+   "id": "C8 T-1 LONG NIGHT sharpe",
+   "row": "T-1 · LONG NIGHT · Sharpe",
+   "builder": 1.1139588163924745,
+   "tolerance": "sharpe"
+  },
+  {
+   "id": "C8 T-1 LONG NIGHT sharpe_minus_twin",
+   "row": "T-1 · LONG NIGHT · Sharpe minus the twin's",
+   "builder": -0.04253573171222125,
+   "tolerance": "sharpe",
+   "interval_90": [
+    -0.09431113163894246,
+    0.005937528304199758
+   ]
+  },
+  {
+   "id": "C8 T-1 LONG NIGHT mean_year_minus_twin",
+   "row": "T-1 · LONG NIGHT · mean year minus the twin's, points of %",
+   "builder": -0.7787950821003484,
+   "tolerance": "mean_year"
+  },
+  {
+   "id": "C8 T-1 LONG NIGHT turnover_ratio",
+   "row": "T-1 · LONG NIGHT · turnover, shadow / twin",
+   "builder": 0.8915576449966071,
+   "tolerance": "ratio"
+  },
+  {
+   "id": "C8 T-1 ONCE A DAY sharpe",
+   "row": "T-1 · ONCE A DAY · Sharpe",
+   "builder": 1.1519594322354951,
+   "tolerance": "sharpe"
+  },
+  {
+   "id": "C8 T-1 ONCE A DAY sharpe_minus_twin",
+   "row": "T-1 · ONCE A DAY · Sharpe minus the twin's",
+   "builder": -0.004535115869200634,
+   "tolerance": "sharpe",
+   "interval_90": [
+    -0.11214377310519262,
+    0.0942487875859677
+   ]
+  },
+  {
+   "id": "C8 T-1 ONCE A DAY mean_year_minus_twin",
+   "row": "T-1 · ONCE A DAY · mean year minus the twin's, points of %",
+   "builder": -0.0897338531791867,
+   "tolerance": "mean_year"
+  },
+  {
+   "id": "C8 T-1 ONCE A DAY turnover_ratio",
+   "row": "T-1 · ONCE A DAY · turnover, shadow / twin",
+   "builder": 0.7387676170828842,
+   "tolerance": "ratio"
+  },
+  {
+   "id": "C9 T-1 coin_cap",
+   "row": "T-1 · coin cap, coin-bells",
+   "builder": 472,
+   "tolerance": "count"
+  },
+  {
+   "id": "C9 T-1 largest_addition",
+   "row": "T-1 · largest addition, coin-bells",
+   "builder": 2,
+   "tolerance": "count"
+  },
+  {
+   "id": "C9 T-1 no_borrowing",
+   "row": "T-1 · no borrowing, bells",
+   "builder": 0,
+   "tolerance": "count"
+  },
+  {
+   "id": "C9 T-1 brake_changes",
+   "row": "T-1 · brake changes",
+   "builder": 0,
+   "tolerance": "count"
+  },
+  {
+   "id": "C9 T-1 bites_by_year",
+   "row": "T-1 · bells with any bite, by year",
+   "builder": {
+    "2020": 430
+   },
+   "tolerance": "count_by_year"
+  },
+  {
+   "id": "C9 T-1 twin_max_coin",
+   "row": "T-1 · the twin with all five valid: largest holding of one coin",
+   "builder": 0.2635745491044581,
+   "tolerance": "share"
+  },
+  {
+   "id": "C9 T-1 twin_max_gross",
+   "row": "T-1 · the twin with all five valid: largest sum over coins",
+   "builder": 0.8491517364617014,
+   "tolerance": "share"
+  },
+  {
+   "id": "C9 T-1 twin_deepest_loss",
+   "row": "T-1 · the twin's deepest loss from a high, daily, whole record",
+   "builder": 0.16032566380847502,
+   "tolerance": "share"
+  },
+  {
+   "id": "C9 T-1 S-1b sharpe",
+   "row": "T-1 · S-1b · Sharpe",
+   "builder": 1.162784269262425,
+   "tolerance": "sharpe"
+  },
+  {
+   "id": "C9 T-1 S-1b sharpe_minus_twin",
+   "row": "T-1 · S-1b · Sharpe minus the twin's",
+   "builder": 0.0062897211577293,
+   "tolerance": "sharpe",
+   "interval_90": [
+    -0.03547632251553766,
+    0.04274966479858267
+   ]
+  },
+  {
+   "id": "C9 T-1 S-1b mean_year_minus_twin",
+   "row": "T-1 · S-1b · mean year minus the twin's, points of %",
+   "builder": -0.30333030012470275,
+   "tolerance": "mean_year"
+  },
+  {
+   "id": "C8 T-2 TWIN sharpe",
+   "row": "T-2 · the twin, every bell attended (through the shadow book) · Sharpe",
+   "builder": 1.6006074263760734,
+   "tolerance": "sharpe"
+  },
+  {
+   "id": "C8 T-2 TWIN mean_year",
+   "row": "T-2 · the twin, every bell attended · mean year, %",
+   "builder": 31.74864605086494,
+   "tolerance": "mean_year"
+  },
+  {
+   "id": "C8 T-2 NIGHT sharpe",
+   "row": "T-2 · NIGHT · Sharpe",
+   "builder": 1.5649838367693938,
+   "tolerance": "sharpe"
+  },
+  {
+   "id": "C8 T-2 NIGHT sharpe_minus_twin",
+   "row": "T-2 · NIGHT · Sharpe minus the twin's",
+   "builder": -0.03562358960667966,
+   "tolerance": "sharpe",
+   "interval_90": [
+    -0.08533793598032396,
+    0.009986683852684745
+   ]
+  },
+  {
+   "id": "C8 T-2 NIGHT mean_year_minus_twin",
+   "row": "T-2 · NIGHT · mean year minus the twin's, points of %",
+   "builder": -0.698207488866931,
+   "tolerance": "mean_year"
+  },
+  {
+   "id": "C8 T-2 NIGHT turnover_ratio",
+   "row": "T-2 · NIGHT · turnover, shadow / twin",
+   "builder": 0.9877129026117937,
+   "tolerance": "ratio"
+  },
+  {
+   "id": "C8 T-2 LONG NIGHT sharpe",
+   "row": "T-2 · LONG NIGHT · Sharpe",
+   "builder": 1.5257773871051497,
+   "tolerance": "sharpe"
+  },
+  {
+   "id": "C8 T-2 LONG NIGHT sharpe_minus_twin",
+   "row": "T-2 · LONG NIGHT · Sharpe minus the twin's",
+   "builder": -0.0748300392709238,
+   "tolerance": "sharpe",
+   "interval_90": [
+    -0.14941398816397441,
+    -0.007849626099677166
+   ]
+  },
+  {
+   "id": "C8 T-2 LONG NIGHT mean_year_minus_twin",
+   "row": "T-2 · LONG NIGHT · mean year minus the twin's, points of %",
+   "builder": -1.3517013490104404,
+   "tolerance": "mean_year"
+  },
+  {
+   "id": "C8 T-2 LONG NIGHT turnover_ratio",
+   "row": "T-2 · LONG NIGHT · turnover, shadow / twin",
+   "builder": 0.971431778659746,
+   "tolerance": "ratio"
+  },
+  {
+   "id": "C8 T-2 ONCE A DAY sharpe",
+   "row": "T-2 · ONCE A DAY · Sharpe",
+   "builder": 1.530119246532292,
+   "tolerance": "sharpe"
+  },
+  {
+   "id": "C8 T-2 ONCE A DAY sharpe_minus_twin",
+   "row": "T-2 · ONCE A DAY · Sharpe minus the twin's",
+   "builder": -0.07048817984378153,
+   "tolerance": "sharpe",
+   "interval_90": [
+    -0.20392368814780445,
+    0.0661189251649245
+   ]
+  },
+  {
+   "id": "C8 T-2 ONCE A DAY mean_year_minus_twin",
+   "row": "T-2 · ONCE A DAY · mean year minus the twin's, points of %",
+   "builder": -1.6708107966398416,
+   "tolerance": "mean_year"
+  },
+  {
+   "id": "C8 T-2 ONCE A DAY turnover_ratio",
+   "row": "T-2 · ONCE A DAY · turnover, shadow / twin",
+   "builder": 0.8951625910808146,
+   "tolerance": "ratio"
+  },
+  {
+   "id": "C9 T-2 coin_cap",
+   "row": "T-2 · coin cap, coin-bells",
+   "builder": 676,
+   "tolerance": "count"
+  },
+  {
+   "id": "C9 T-2 largest_addition",
+   "row": "T-2 · largest addition, coin-bells",
+   "builder": 9,
+   "tolerance": "count"
+  },
+  {
+   "id": "C9 T-2 no_borrowing",
+   "row": "T-2 · no borrowing, bells",
+   "builder": 0,
+   "tolerance": "count"
+  },
+  {
+   "id": "C9 T-2 brake_changes",
+   "row": "T-2 · brake changes",
+   "builder": 0,
+   "tolerance": "count"
+  },
+  {
+   "id": "C9 T-2 bites_by_year",
+   "row": "T-2 · bells with any bite, by year",
+   "builder": {
+    "2020": 464,
+    "2023": 40,
+    "2025": 98,
+    "2026": 1
+   },
+   "tolerance": "count_by_year"
+  },
+  {
+   "id": "C9 T-2 twin_max_coin",
+   "row": "T-2 · the twin with all five valid: largest holding of one coin",
+   "builder": 0.3365677868858544,
+   "tolerance": "share"
+  },
+  {
+   "id": "C9 T-2 twin_max_gross",
+   "row": "T-2 · the twin with all five valid: largest sum over coins",
+   "builder": 0.9431137839051209,
+   "tolerance": "share"
+  },
+  {
+   "id": "C9 T-2 twin_deepest_loss",
+   "row": "T-2 · the twin's deepest loss from a high, daily, whole record",
+   "builder": 0.17409804484984912,
+   "tolerance": "share"
+  },
+  {
+   "id": "C9 T-2 S-1b sharpe",
+   "row": "T-2 · S-1b · Sharpe",
+   "builder": 1.6446572969671633,
+   "tolerance": "sharpe"
+  },
+  {
+   "id": "C9 T-2 S-1b sharpe_minus_twin",
+   "row": "T-2 · S-1b · Sharpe minus the twin's",
+   "builder": 0.04404987059108989,
+   "tolerance": "sharpe",
+   "interval_90": [
+    -0.02671837742703522,
+    0.1130901553507084
+   ]
+  },
+  {
+   "id": "C9 T-2 S-1b mean_year_minus_twin",
+   "row": "T-2 · S-1b · mean year minus the twin's, points of %",
+   "builder": -0.8405083364465469,
+   "tolerance": "mean_year"
+  }
+ ]
+}

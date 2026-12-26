@@ -1,0 +1,58 @@
+[
+ {
+  "part": "0",
+  "status": "done",
+  "utc": "2026-12-26T06:46:00Z"
+ },
+ {
+  "part": "A",
+  "status": "done",
+  "utc": "2026-12-26T08:52:10Z",
+  "note": "Parts A to F were built in parallel and committed in the copy in one sitting; this is the time of that commit, not of each part's end"
+ },
+ {
+  "part": "B",
+  "status": "done",
+  "utc": "2026-12-26T08:52:10Z",
+  "note": "Parts A to F were built in parallel and committed in the copy in one sitting; this is the time of that commit, not of each part's end"
+ },
+ {
+  "part": "C",
+  "status": "done",
+  "utc": "2026-12-26T08:52:10Z",
+  "note": "Parts A to F were built in parallel and committed in the copy in one sitting; this is the time of that commit, not of each part's end"
+ },
+ {
+  "part": "D",
+  "status": "done",
+  "utc": "2026-12-26T08:52:10Z",
+  "note": "Parts A to F were built in parallel and committed in the copy in one sitting; this is the time of that commit, not of each part's end"
+ },
+ {
+  "part": "E",
+  "status": "done",
+  "utc": "2026-12-26T08:52:10Z",
+  "note": "Parts A to F were built in parallel and committed in the copy in one sitting; this is the time of that commit, not of each part's end"
+ },
+ {
+  "part": "F",
+  "status": "done",
+  "utc": "2026-12-26T08:52:10Z",
+  "note": "Parts A to F were built in parallel and committed in the copy in one sitting; this is the time of that commit, not of each part's end"
+ },
+ {
+  "part": "F (checkers' findings fixed; all fourteen fixtures in one pass on the committed code b1712f2)",
+  "status": "done: 14 of 14 GREEN",
+  "utc": "2026-12-26T10:47:00Z"
+ },
+ {
+  "part": "G",
+  "status": "done: IN SERVICE 7aa9baa; first seal and OPEN page 5bd84bf; timer com.naiad.engine.watch loaded 10:49:01Z, three runs seen; reviewer's copy 68 files; the build copy removed",
+  "utc": "2026-12-26T10:56:30Z"
+ },
+ {
+  "part": "H",
+  "status": "the build document written; this file committed before publish()",
+  "utc": "2026-12-26T10:57:16Z"
+ }
+]
