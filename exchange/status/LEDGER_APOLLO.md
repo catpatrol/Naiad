@@ -2470,3 +2470,18 @@ PENDING: rulings on one-per-underlying for leveraged funds, on XMR/ZEC in the re
 NEXT: read exchange/status/FORWARD_BREADTH.md from 2026-12-27; the close acts TC10, TC11, X are still the operator's.
 METRICS: operator actions 1 (Sync) · files re-ingested 3 (the build document, FORWARD_BREADTH.md, this ledger).
 === END STATUS ===
+
+=== STATUS_APOLLO — 2026-12-26 — ENGINE-1 · THE CORE, THE TWIN AND THE CALL LOG ===
+NOW: a paper engine exists in ~/NaiadEngine; it equals the audited ruler and runs paper books daily; nothing is live and no key exists.
+LAST EVENT: ENGINE-1 built by HEPHAESTUS in one session; build document exchange/reports/BUILD_2026-12-26_ENGINE1.md.
+FACTS (max 6):
+  [CONFIRMED] BRIDGE HOLDS: the tick replays the sealed seventeen to the ruler's Sharpes 0.958172659 and 1.739148539 (daily diff 1.4e-17).
+  [CONFIRMED] the engine reproduces TC14's Hyperliquid replay to ten decimals: 1.0761484194 and 1.4490646783.
+  [CONFIRMED] blind audit of the reviewer's ENGINE-0 numbers: 91 of 91 rows within tolerance; no DIFFERS row.
+  [CONFIRMED] paper books T-1, T-2, R-ALWAYS, R-OPERATOR opened at the bell of 2026-12-26T00:00Z; first day 2026-12-26.
+  [CONFIRMED] fixtures 14 of 14 GREEN, each with its break shown; four independent checkers' defects fixed before publication.
+  [CONFIRMED] two jobs added to the routine (census_recheck, engine_twin), neither required; the second census waits for 2026-12-29.
+PENDING: operator rulings on the readings listed in section 9; close acts TC10, TC11, X; the routine has not yet run the twin under launchd.
+NEXT: type ~/NaiadEngine/bin/naiad status after the morning routine; make a first paper call when a range is seen; ENGINE-2 is not started.
+METRICS: operator actions 1 (Sync) · files re-ingested 2 (the build document, this ledger).
+=== END STATUS ===

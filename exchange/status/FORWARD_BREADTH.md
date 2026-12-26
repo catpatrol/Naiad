@@ -1,7 +1,7 @@
 # FORWARD BREADTH — paper books, not trades
 
 first day 2026-12-26 · days elapsed: 0
-generated: 2026-12-26T01:09:34Z · this run took 0.4 minutes
+generated: 2026-12-26T03:37:16Z · this run took 0.4 minutes
 
 Paper only: no keys, no orders, no wallet. The Hyperliquid universe is frozen at the census of 2026-12-25; a new listing waits for a new census. A few days of P&L say nothing about a rule.
 
