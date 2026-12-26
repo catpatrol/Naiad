@@ -2455,3 +2455,18 @@ PENDING: the operator's close acts TC10, TC11, X; 28 scratch worktrees (operator
 NEXT: read exchange/status/FORWARD_SETUPS.md from 2026-12-27; nothing was tuned and nothing is live.
 METRICS: operator actions 1 (Sync) · files re-ingested 3 (the build document, FORWARD_SETUPS.md, this ledger).
 === END STATUS ===
+
+=== STATUS_APOLLO — 2026-12-25 — TIER-C14 · THE WHOLE BOARD ===
+NOW: Hyperliquid is counted, replayed against Binance and read once on outside markets; 29 paper streams run daily from 2026-12-26.
+LAST EVENT: TIER-C14 built by HEPHAESTUS in one session; build document exchange/reports/BUILD_2026-12-25_TC14.md.
+FACTS (max 6):
+  [CONFIRMED] census: 596 markets on 11 boards; eligible 39 outside (25 stocks, 8 funds, 5 commodities, 1 currency, 0 rates), 25 home.
+  [CONFIRMED] venue replay DIFFERENT STORY, on BREAK alone (Sharpe -0.157, 90 % -0.286 to -0.042); SAME STORY without XMR and ZEC.
+  [CONFIRMED] OUTSIDE: BREAK REFUTED (EXCESS -0.11) and TREND BASE REFUTED (Sharpe -1.34). SHORT RECORD: 339 days, one regime.
+  [CONFIRMED] STOCKS: BREAK NOT REFUTED (EXCESS +0.03, -0.00 at 15 bps), TREND BASE REFUTED. SHORT RECORD: 309 days, one regime.
+  [CONFIRMED] separate bets on weekly trend P&L: crypto 2.4, outside 4.9, all together 5.7.
+  [CONFIRMED] fees are computed from the venue's formula, not quoted: 0.9 bps on 37 outside markets, 9.0 bps on GOLD and MSTR.
+PENDING: rulings on one-per-underlying for leveraged funds, on XMR/ZEC in the replay, on a delisted member; no mirror of hl_20261225.
+NEXT: read exchange/status/FORWARD_BREADTH.md from 2026-12-27; the close acts TC10, TC11, X are still the operator's.
+METRICS: operator actions 1 (Sync) · files re-ingested 3 (the build document, FORWARD_BREADTH.md, this ledger).
+=== END STATUS ===

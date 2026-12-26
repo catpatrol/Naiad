@@ -1,7 +1,7 @@
 # FORWARD SETUPS — paper books, not trades
 
-pin: 2026-12-25T20:00:00Z · first day 2026-12-26 · days elapsed: 0
-generated: 2026-12-25T23:08:41Z
+pin: 2026-12-26T00:00:00Z · first day 2026-12-26 · days elapsed: 0
+generated: 2026-12-26T01:15:52Z
 
 Paper only: no keys, no orders. Sixteen Binance contracts. Nothing here is scored; a few days of P&L say nothing about a rule.
 
