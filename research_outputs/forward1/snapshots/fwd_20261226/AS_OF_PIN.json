@@ -1,0 +1,24 @@
+{
+  "as_of_last_closed_4h": "2026-12-26T08:00:00Z",
+  "as_of_last_closed_4h_close_ms": 1798272000000,
+  "as_of_last_closed_4h_open_ms": 1798257600000,
+  "cloned_from": "tc12_20261008",
+  "law": "the latest 4h bar closed by the venue clock at step start; write-once per UTC date",
+  "snapshot": "fwd_20261226",
+  "venue_kline_of_pinned_bar": [
+    1798257600000,
+    "49000.10",
+    "49256.70",
+    "48722.20",
+    "49198.30",
+    "28986.656",
+    1798271999999,
+    "1419390653.30610",
+    598765,
+    "16338.928",
+    "800284589.65390",
+    "0"
+  ],
+  "venue_server_time": "2026-12-26T10:00:02Z",
+  "venue_server_time_ms": 1798279202745
+}
