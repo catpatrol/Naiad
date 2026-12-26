@@ -1,13 +1,13 @@
 # FORWARD BREADTH — paper books, not trades
 
 first day 2026-12-26 · days elapsed: 0
-generated: 2026-12-26T03:37:16Z · this run took 0.4 minutes
+generated: 2026-12-26T10:05:06Z · this run took 4.4 minutes
 
 Paper only: no keys, no orders, no wallet. The Hyperliquid universe is frozen at the census of 2026-12-25; a new listing waits for a new census. A few days of P&L say nothing about a rule.
 
 ## Binance, forty-six coins
 
-this run: appended 0 row(s) · pin 2026-12-26T00:00:00Z
+this run: appended 0 row(s) · pin 2026-12-26T08:00:00Z
 
 | panel | stream | markets | days | cumulative P&L | last day | unit |
 |---|---|---:|---:|---:|---:|---|
@@ -18,7 +18,7 @@ this run: appended 0 row(s) · pin 2026-12-26T00:00:00Z
 
 ## Hyperliquid, class by class
 
-this run: appended 0 row(s) · pin 2026-12-26T00:00:00Z
+this run: appended 0 row(s) · pin 2026-12-26T08:00:00Z
 
 | panel | stream | markets | days | cumulative P&L | last day | unit |
 |---|---|---:|---:|---:|---:|---|

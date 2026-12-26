@@ -10,8 +10,8 @@
     "gitattributes_present": true,
     "gitattributes_star_minus_text": false
   },
-  "generated_utc": "2026-12-25T10:00:01Z",
-  "head": "8495750caa8c78c50b14e6a37b0a4d215ccd48d9",
+  "generated_utc": "2026-12-26T10:00:01Z",
+  "head": "b3d75fa3802645a8eece80c8ddc5163aeb488f5d",
   "lane_last_commit": {
     "brief": null,
     "docs": {
@@ -20,9 +20,9 @@
       "subject": "docs: closing 11-entry memory snapshot post-redraft + phase-archive relocation pointer (ruling B, archives to D:/Naiad)"
     },
     "exchange": {
-      "committed_iso": "2026-12-24T20:45:40-03:00",
-      "sha": "8495750caa8c78c50b14e6a37b0a4d215ccd48d9",
-      "subject": "exchange: auto-publish 2026-12-24"
+      "committed_iso": "2026-12-26T00:39:53-03:00",
+      "sha": "b3d75fa3802645a8eece80c8ddc5163aeb488f5d",
+      "subject": "exchange: auto-publish 2026-12-26"
     },
     "ops": {
       "committed_iso": "2026-08-12T07:52:01-03:00",
@@ -38,10 +38,10 @@
   },
   "manifest_version": "1.1",
   "onedrive_running": null,
-  "origin_head": "8495750caa8c78c50b14e6a37b0a4d215ccd48d9",
-  "queue_open": 7,
-  "queue_ratified_unbuilt": 7,
-  "queue_total": 12,
+  "origin_head": "b3d75fa3802645a8eece80c8ddc5163aeb488f5d",
+  "queue_open": 6,
+  "queue_ratified_unbuilt": 6,
+  "queue_total": 16,
   "queue_unratified": 0,
   "reviewer_box": [
     {
@@ -75,8 +75,26 @@
       "match_head": false,
       "path": "exchange/status/FORWARD.md",
       "sha256_head_blob": null,
-      "sha256_worktree": "2214a3c8d8d6b50ed5bd69b2efc1d9298953e131334900f6d6f2426fedc5bf94",
+      "sha256_worktree": "e5d2456e8966f0152a990be6e23af74772ac1b4693f441b8f8b38f5485cf887e",
       "size": 2991,
+      "source_guess": null,
+      "tracked": true
+    },
+    {
+      "match_head": false,
+      "path": "exchange/status/FORWARD_BREADTH.md",
+      "sha256_head_blob": null,
+      "sha256_worktree": "24976a0517ac9de13f75e18f2ad7f5994aa7833a5ee4276ce4de52af3a6f9fcb",
+      "size": 3307,
+      "source_guess": null,
+      "tracked": true
+    },
+    {
+      "match_head": false,
+      "path": "exchange/status/FORWARD_SETUPS.md",
+      "sha256_head_blob": null,
+      "sha256_worktree": "5e180ff2a93b5549a88b7f7e28e5d5a668f644d3f10acc3f2ac2ba599598faf4",
+      "size": 982,
       "source_guess": null,
       "tracked": true
     },
@@ -84,7 +102,7 @@
       "match_head": false,
       "path": "exchange/status/HEARTBEAT.md",
       "sha256_head_blob": null,
-      "sha256_worktree": "8f9472a9a4a3a4f7af11094038fc5bdbdb0678f9e0316f26c5023a090d897b38",
+      "sha256_worktree": "43747fa7e9e4f5ff42a5b08c6191706ad4dd9915b38d8682cd86e8be5c073f77",
       "size": 175,
       "source_guess": null,
       "tracked": true
@@ -102,8 +120,8 @@
       "match_head": false,
       "path": "exchange/status/LEDGER_APOLLO.md",
       "sha256_head_blob": null,
-      "sha256_worktree": "e558fddd95e4c0bc609939a3ffd846e9b61ea49a9d1e4187075eefaf63613604",
-      "size": 175423,
+      "sha256_worktree": "04c024d7750f7426dfb92c665efc72ef8c5e62bfb361747b3a3f0cadd0606f0c",
+      "size": 179737,
       "source_guess": null,
       "tracked": true
     },
@@ -190,15 +208,6 @@
     },
     {
       "match_head": false,
-      "path": "exchange/status/daily/DAILY_2026-12-16.md",
-      "sha256_head_blob": null,
-      "sha256_worktree": "76c4e3991c5cd1c2e5def8aa573a755b7d752765ae012a699045726b38ed14cc",
-      "size": 8797,
-      "source_guess": null,
-      "tracked": true
-    },
-    {
-      "match_head": false,
       "path": "exchange/status/daily/DAILY_2026-12-17.md",
       "sha256_head_blob": null,
       "sha256_worktree": "e59fbab9729afed9039761d26a5f32382aea421cef6afb7d6fe7c832be17eb33",
@@ -253,10 +262,10 @@
     },
     {
       "match_head": false,
-      "path": "exchange/status/daily/MANIFEST_2026-12-16.json",
+      "path": "exchange/status/daily/DAILY_2026-12-25.md",
       "sha256_head_blob": null,
-      "sha256_worktree": "3057bd9ca4851cabb76894ec8d68e0516ac31a7620e6fe7bc2a990b413111b22",
-      "size": 26246,
+      "sha256_worktree": "15e6a5deab7cb4120c25ee587adfa6677cb6a5dc343cb57b00188aefedba3aa5",
+      "size": 9140,
       "source_guess": null,
       "tracked": true
     },
@@ -311,6 +320,15 @@
       "sha256_head_blob": null,
       "sha256_worktree": "733d49555fead26ac005985e743a96f9eea1ee3bf713994911b62a40ac8f235a",
       "size": 26246,
+      "source_guess": null,
+      "tracked": true
+    },
+    {
+      "match_head": false,
+      "path": "exchange/status/daily/MANIFEST_2026-12-25.json",
+      "sha256_head_blob": null,
+      "sha256_worktree": "3ba4b85df1a89ed0b963118f546879fc61a455ef7adf4943d1e1efa90ec5553d",
+      "size": 26453,
       "source_guess": null,
       "tracked": true
     }
@@ -703,7 +721,7 @@
   ],
   "status_porcelain": [
     " M research_outputs/tierc10/close/FIXTURES_CLOSE_ledger_append_root.txt",
-    "?? exchange/reports/2026-12-24_FORWARD-1_APOLLO.md",
+    "?? exchange/queue/2026-12-26_ENGINE2_APOLLO.md",
     "?? pine/SS12_ANCHOR_v12_6.pine",
     "?? pine/SS12_MANTLE_v12_6.pine",
     "?? pine/SS12_SIGNAL_v12_6.pine",
@@ -714,21 +732,7 @@
     "?? \"research_outputs/Cascade Rewire.html\"",
     "?? \"research_outputs/Naiad Daily Brief v2 \\342\\200\\224 Confluence Prototype \\342\\200\\224 2026-07-27.html\"",
     "?? research_outputs/VIZ3-4/",
-    "?? research_outputs/tierc12/closure/FIXTURES_ATTEST.txt",
-    "?? research_outputs/tierc12/closure/FIXTURES_NOT_TC12-ENV.txt",
-    "?? research_outputs/tierc12/env/FIXTURES_ENV.txt",
-    "?? research_outputs/tierc12/env/FIXTURES_TABLES.txt",
-    "?? research_outputs/tierc12/env/LEAN_BLOCK.txt",
-    "?? research_outputs/tierc12/env/SUBSTRATE_VERIFY.json",
-    "?? research_outputs/tierc12/sweep/",
-    "?? scripts/tierc12_asof.py",
-    "?? scripts/tierc12_attest_fixtures.py",
-    "?? scripts/tierc12_env.py",
-    "?? scripts/tierc12_not_fixtures.py",
-    "?? scripts/tierc12_sweep_fixtures.py",
-    "?? scripts/tierc12_tables.py",
-    "?? scripts/tierc12_tables_fixtures.py",
-    "?? scripts/tierc12_worktree_attest.py"
+    "?? research_outputs/engine2/"
   ],
   "untracked_root": []
 }
