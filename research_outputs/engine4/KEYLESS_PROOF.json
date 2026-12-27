@@ -1,0 +1,114 @@
+{
+ "what": "ENGINE-4 Part F2 \u2014 the keyless proof",
+ "utc": "2026-12-26T18:45:43Z",
+ "net": "testnet",
+ "misplaced": false,
+ "public": {
+  "meta": {
+   "request": {
+    "type": "meta"
+   },
+   "http": 200,
+   "first_300": "{\"universe\":[{\"szDecimals\":2,\"name\":\"SOL\",\"maxLeverage\":10,\"marginTableId\":10},{\"szDecimals\":2,\"name\":\"APT\",\"maxLeverage\":3,\"marginTableId\":3},{\"szDecimals\":2,\"name\":\"ATOM\",\"maxLeverage\":10,\"marginTableId\":55},{\"szDecimals\":5,\"name\":\"BTC\",\"maxLeverage\":40,\"marginTableId\":54},{\"szDecimals\":4,\"name\":\"",
+   "bytes": 16843
+  },
+  "allMids": {
+   "request": {
+    "type": "allMids"
+   },
+   "http": 200,
+   "first_300": "{\"#102170\":\"0.5\",\"#102171\":\"0.5\",\"#102180\":\"0.02\",\"#102181\":\"0.98\",\"#102190\":\"0.601\",\"#102191\":\"0.399\",\"#102200\":\"0.4535\",\"#102201\":\"0.5465\",\"#102250\":\"0.27\",\"#102251\":\"0.73\",\"#102310\":\"0.5\",\"#102311\":\"0.5\",\"#102330\":\"0.466\",\"#102331\":\"0.534\",\"#102360\":\"0.5495\",\"#102361\":\"0.4505\",\"#102380\":\"0.593\",\"",
+   "bytes": 58429
+  },
+  "l2Book": {
+   "request": {
+    "type": "l2Book",
+    "coin": "BTC"
+   },
+   "http": 200,
+   "first_300": "{\"coin\":\"BTC\",\"time\":1798310744663,\"levels\":[[{\"px\":\"49624.0\",\"sz\":\"0.60374\",\"n\":1},{\"px\":\"49609.0\",\"sz\":\"1.20951\",\"n\":2},{\"px\":\"49605.0\",\"sz\":\"0.00078\",\"n\":1},{\"px\":\"49596.0\",\"sz\":\"0.01696\",\"n\":3},{\"px\":\"49595.0\",\"sz\":\"0.00025\",\"n\":1},{\"px\":\"49590.0\",\"sz\":\"0.0005\",\"n\":1},{\"px\":\"49589.0\",\"sz\":\"1.813",
+   "bytes": 1562
+  }
+ },
+ "requests": [
+  {
+   "kind": "order",
+   "body": {
+    "action": {
+     "type": "order",
+     "orders": [
+      {
+       "a": 3,
+       "b": true,
+       "p": "49753",
+       "s": "0.00021",
+       "r": false,
+       "t": {
+        "limit": {
+         "tif": "Ioc"
+        }
+       },
+       "c": "0x4406ba7c0236158e534d6dc79b6dc670"
+      }
+     ],
+     "grouping": "na"
+    },
+    "nonce": 1798310745215,
+    "signature": {
+     "r": "0x516f2263f296233e75ef9ef8326db7cc543043899e941982bb8e8d4c0d51b1f7",
+     "s": "0x2d6338ec0efd0bfdb3340507a5e2fbc366add14574d930c9c3384e2aedc307ba",
+     "v": 27
+    },
+    "vaultAddress": null,
+    "expiresAfter": 1798310754663
+   },
+   "http": 200,
+   "words": "{\"status\":\"err\",\"response\":\"User or API Wallet 0xFEf0618013Cea6fD27313430b5B2dabe26E98dA9 does not exist.\"}",
+   "names": [
+    "0xfef0618013cea6fd27313430b5b2dabe26e98da9"
+   ],
+   "names_the_keys_own_address": true,
+   "verdict": "HOLDS"
+  },
+  {
+   "kind": "cancelByCloid",
+   "body": {
+    "action": {
+     "type": "cancelByCloid",
+     "cancels": [
+      {
+       "asset": 3,
+       "cloid": "0x4406ba7c0236158e534d6dc79b6dc670"
+      }
+     ]
+    },
+    "nonce": 1798310745216,
+    "signature": {
+     "r": "0xc63c8d7abb8b03723c227779fa7394f407b2ca37b769e7f06d0bbdaac382a278",
+     "s": "0x7496773746da413af1e6efc96a66f4bd483bd9568b4c8458a1a586e704efec2c",
+     "v": 28
+    },
+    "vaultAddress": null,
+    "expiresAfter": 1798310754663
+   },
+   "http": 200,
+   "words": "{\"status\":\"err\",\"response\":\"User or API Wallet 0xFEf0618013Cea6fD27313430b5B2dabe26E98dA9 does not exist.\"}",
+   "names": [
+    "0xfef0618013cea6fd27313430b5b2dabe26e98da9"
+   ],
+   "names_the_keys_own_address": true,
+   "verdict": "HOLDS"
+  }
+ ],
+ "verdict": "HOLDS",
+ "coin": "BTC",
+ "asset": 3,
+ "sz_decimals": 5,
+ "mid": 49629.5,
+ "size": "0.00021",
+ "limit": "49753",
+ "worth_at_mid": 10.422195,
+ "name": "4406ba7c0236158e534d6dc79b6dc670",
+ "key_address": "0xFEf0618013Cea6fD27313430b5B2dabe26E98dA9",
+ "venue_clock_minus_ours_ms": -552
+}

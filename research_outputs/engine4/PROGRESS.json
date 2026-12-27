@@ -1,0 +1,307 @@
+[
+ {
+  "part": "0",
+  "status": "gate passed: ENGINE-3 in service at b534118 (G0), verify ALL INTACT with ADD-ONS 3 of 3, code equals its commit, timer loaded (last exit code 0); LEAVE ASKED; the copy and the hand's empty interpreter made and marked; contract filed (sha256 64fda4a4…); reviewer's copy of G0 written; stage 1 not begun (day 1 2026-12-27)",
+  "utc": "2026-12-26T17:34:11Z"
+ },
+ {
+  "doing": "Phase 1: mapping ENGINE-3's code and reading the venue's documentation and library, before the design",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-26T17:44:37Z"
+ },
+ {
+  "doing": "phase 1 done: five readers mapped the desk and the door and read the venue's pages (55), its library (0.24.1 at tag 0.24.1) and the test network's public answers (ZEC is delisted there: NO MARKET); the rulings are on the record; the design is written",
+  "utc": "2026-12-26T17:47:44Z"
+ },
+ {
+  "doing": "Parts A to D, first writing: four builders side by side (the hand and its interpreter; the stand-in venue; the desk's second book and the repairs; the door: arming, the watch, the lists)",
+  "files_changed_in_the_copy_in_ten_minutes": 2,
+  "utc": "2026-12-26T17:53:37Z"
+ },
+ {
+  "doing": "Parts A to D, first writing: four builders side by side (the hand and its interpreter; the stand-in venue; the desk's second book and the repairs; the door: arming, the watch, the lists)",
+  "files_changed_in_the_copy_in_ten_minutes": 25,
+  "utc": "2026-12-26T18:02:37Z"
+ },
+ {
+  "doing": "Parts A to D, first writing: four builders side by side (the hand and its interpreter; the stand-in venue; the desk's second book and the repairs; the door: arming, the watch, the lists)",
+  "files_changed_in_the_copy_in_ten_minutes": 14,
+  "utc": "2026-12-26T18:11:37Z"
+ },
+ {
+  "doing": "Parts A to D, first writing: four builders side by side (the hand and its interpreter; the stand-in venue; the desk's second book and the repairs; the door: arming, the watch, the lists)",
+  "files_changed_in_the_copy_in_ten_minutes": 18,
+  "utc": "2026-12-26T18:20:37Z"
+ },
+ {
+  "doing": "Parts A to D, first writing: four builders side by side (the hand and its interpreter; the stand-in venue; the desk's second book and the repairs; the door: arming, the watch, the lists)",
+  "files_changed_in_the_copy_in_ten_minutes": 880,
+  "utc": "2026-12-26T18:29:37Z"
+ },
+ {
+  "doing": "Parts A to D, first writing: four builders side by side (the hand and its interpreter; the stand-in venue; the desk's second book and the repairs; the door: arming, the watch, the lists)",
+  "files_changed_in_the_copy_in_ten_minutes": 5,
+  "utc": "2026-12-26T18:38:37Z"
+ },
+ {
+  "part": "A",
+  "status": "first writing done and committed in the copy; own selfchecks green (hand 135 legs, stand-in 157, desk 155, door 121); not yet joined end to end",
+  "utc": "2026-12-26T18:45:32Z"
+ },
+ {
+  "part": "B",
+  "status": "first writing done and committed in the copy; own selfchecks green (hand 135 legs, stand-in 157, desk 155, door 121); not yet joined end to end",
+  "utc": "2026-12-26T18:45:32Z"
+ },
+ {
+  "part": "C",
+  "status": "first writing done and committed in the copy; own selfchecks green (hand 135 legs, stand-in 157, desk 155, door 121); not yet joined end to end",
+  "utc": "2026-12-26T18:45:32Z"
+ },
+ {
+  "part": "D",
+  "status": "first writing done and committed in the copy; own selfchecks green (hand 135 legs, stand-in 157, desk 155, door 121); not yet joined end to end",
+  "utc": "2026-12-26T18:45:32Z"
+ },
+ {
+  "part": "F2",
+  "status": "the keyless proof sent once at 18:45Z: HOLDS — the test network answered both requests naming the throwaway key's own address; record KEYLESS_PROOF.json",
+  "utc": "2026-12-26T18:48:25Z"
+ },
+ {
+  "doing": "second round of builders ended (join, probe, stage 2 and board, operator page, fixtures written); note: this file was malformed from 18:45Z to now by the lead appending lines to a list, so the ten-minute lines are missing for 18:38Z-21:55Z; repaired",
+  "utc": "2026-12-26T21:53:00Z"
+ },
+ {
+  "part": "E,G",
+  "status": "the probe, stage 2, the board block, the operator page and all seventeen fixtures written; each GREEN by name on a moving tree; committed in the copy; the checkers next",
+  "utc": "2026-12-26T21:53:25Z"
+ },
+ {
+  "doing": "Part J: three blind checkers, each followed by a fixer (workflow wanyfgsz4)",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-26T21:56:37Z"
+ },
+ {
+  "doing": "Part J: three blind checkers, each followed by a fixer (workflow wanyfgsz4)",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-26T22:05:37Z"
+ },
+ {
+  "doing": "Part J: three blind checkers, each followed by a fixer (workflow wanyfgsz4)",
+  "files_changed_in_the_copy_in_ten_minutes": 13,
+  "utc": "2026-12-26T22:14:37Z"
+ },
+ {
+  "doing": "Part J: three blind checkers, each followed by a fixer (workflow wanyfgsz4)",
+  "files_changed_in_the_copy_in_ten_minutes": 24,
+  "utc": "2026-12-26T22:23:37Z"
+ },
+ {
+  "doing": "Part J: three blind checkers, each followed by a fixer (workflow wanyfgsz4)",
+  "files_changed_in_the_copy_in_ten_minutes": 12,
+  "utc": "2026-12-26T22:32:37Z"
+ },
+ {
+  "doing": "Part J: three blind checkers, each followed by a fixer (workflow wanyfgsz4)",
+  "files_changed_in_the_copy_in_ten_minutes": 2104,
+  "utc": "2026-12-26T22:41:37Z"
+ },
+ {
+  "doing": "Part J: three blind checkers, each followed by a fixer (workflow wanyfgsz4)",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-26T22:50:38Z"
+ },
+ {
+  "doing": "Part J: three blind checkers, each followed by a fixer (workflow wanyfgsz4)",
+  "files_changed_in_the_copy_in_ten_minutes": 3,
+  "utc": "2026-12-26T22:59:38Z"
+ },
+ {
+  "doing": "Part J: three blind checkers, each followed by a fixer (workflow wanyfgsz4)",
+  "files_changed_in_the_copy_in_ten_minutes": 1,
+  "utc": "2026-12-26T23:08:38Z"
+ },
+ {
+  "doing": "Part J: three blind checkers, each followed by a fixer (workflow wanyfgsz4)",
+  "files_changed_in_the_copy_in_ten_minutes": 1,
+  "utc": "2026-12-26T23:17:38Z"
+ },
+ {
+  "doing": "Part J: three blind checkers, each followed by a fixer (workflow wanyfgsz4)",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-26T23:26:38Z"
+ },
+ {
+  "doing": "Part J: three blind checkers, each followed by a fixer (workflow wanyfgsz4)",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-26T23:35:38Z"
+ },
+ {
+  "doing": "Part J: three blind checkers, each followed by a fixer (workflow wanyfgsz4)",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-26T23:44:38Z"
+ },
+ {
+  "doing": "Part J: three blind checkers, each followed by a fixer (workflow wanyfgsz4)",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-26T23:53:38Z"
+ },
+ {
+  "doing": "Part J: three blind checkers, each followed by a fixer (workflow wanyfgsz4)",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-27T00:02:38Z"
+ },
+ {
+  "doing": "Part J: three blind checkers, each followed by a fixer (workflow wanyfgsz4)",
+  "files_changed_in_the_copy_in_ten_minutes": 4,
+  "utc": "2026-12-27T00:11:38Z"
+ },
+ {
+  "doing": "Part J: three blind checkers, each followed by a fixer (workflow wanyfgsz4)",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-27T00:20:38Z"
+ },
+ {
+  "doing": "reading the checkers' findings and the fixers' tables; committing; then the one pass",
+  "files_changed_in_the_copy_in_ten_minutes": 1,
+  "utc": "2026-12-27T00:29:38Z"
+ },
+ {
+  "part": "J",
+  "status": "three blind checkers: 34 numbered findings (hand 10, desk 8 + 5 by reading, door 16); fixed, partly fixed or listed with the reason; committed in the copy; the one pass begins",
+  "utc": "2026-12-27T00:30:20Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-E4-1 begins",
+  "utc": "2026-12-27T00:30:20Z"
+ },
+ {
+  "doing": "the one pass of the seventeen fixtures on committed code (about an hour)",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-27T00:38:38Z"
+ },
+ {
+  "doing": "the one pass of the seventeen fixtures on committed code (about an hour)",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-27T00:47:38Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-E4-2 begins",
+  "utc": "2026-12-27T00:50:51Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-E4-3 begins",
+  "utc": "2026-12-27T00:50:53Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-E4-4 begins",
+  "utc": "2026-12-27T00:50:56Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-E4-5 begins",
+  "utc": "2026-12-27T00:51:09Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-E4-6 begins",
+  "utc": "2026-12-27T00:52:31Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-E4-7 begins",
+  "utc": "2026-12-27T00:53:06Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-E4-8 begins",
+  "utc": "2026-12-27T00:55:59Z"
+ },
+ {
+  "doing": "the one pass of the seventeen fixtures on committed code (about an hour)",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-27T00:56:38Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-E4-9 begins",
+  "utc": "2026-12-27T00:57:29Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-E4-10 begins",
+  "utc": "2026-12-27T00:58:38Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-E4-11 begins",
+  "utc": "2026-12-27T00:59:02Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-E4-12 begins",
+  "utc": "2026-12-27T00:59:04Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-E4-13 begins",
+  "utc": "2026-12-27T00:59:27Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-E4-14 begins",
+  "utc": "2026-12-27T00:59:38Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-E4-15 begins",
+  "utc": "2026-12-27T01:02:38Z"
+ },
+ {
+  "doing": "the one pass of the seventeen fixtures on committed code (about an hour)",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-27T01:05:38Z"
+ },
+ {
+  "doing": "the one pass of the seventeen fixtures on committed code (about an hour)",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-27T01:14:38Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-E4-16 begins",
+  "utc": "2026-12-27T01:22:20Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-E4-17 begins",
+  "utc": "2026-12-27T01:23:32Z"
+ },
+ {
+  "doing": "the one pass of the seventeen fixtures on committed code (about an hour)",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-27T01:23:38Z"
+ },
+ {
+  "doing": "the one pass of the fixtures ended: 17 of 17 GREEN",
+  "utc": "2026-12-27T01:23:48Z"
+ },
+ {
+  "part": "fixtures",
+  "status": "17 of 17 GREEN in one pass on committed code 2ec2622 (00:30Z-01:23Z)",
+  "utc": "2026-12-27T01:25:58Z"
+ },
+ {
+  "part": "K",
+  "status": "restore point before-ENGINE4_938afd2.bundle; promoted by bin/promote at 01:25:37Z: IN SERVICE 4e5fb76; verify ALL INTACT; 47 record files unchanged by sha256; NOT ARMED; watching three timer runs",
+  "utc": "2026-12-27T01:25:58Z"
+ },
+ {
+  "doing": "Part K: restore point, promotion, the timer's next three runs",
+  "files_changed_in_the_copy_in_ten_minutes": 84,
+  "utc": "2026-12-27T01:32:38Z"
+ },
+ {
+  "part": "K",
+  "status": "the timer ran three times on the new code (01:30Z, 01:35Z, 01:40Z): nothing due each, last exit code 0; verify ALL INTACT; HAND BUILT; NOT ARMED; no fixture item in the keychain; reviewer copy 4e5fb76 (154 files); the build copy removed",
+  "utc": "2026-12-27T01:41:07Z"
+ },
+ {
+  "doing": "Part L: the build document, the commit, publish",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-27T01:41:38Z"
+ },
+ {
+  "part": "L",
+  "status": "the build document written (57,586 B, 14 sections); STATUS appended; this commit; then the queue copy stamped and publish()",
+  "utc": "2026-12-27T01:42:08Z"
+ }
+]
