@@ -2530,3 +2530,18 @@ PENDING: the operator's errands (section 10): the account and trade-only key on 
 NEXT: the 04:00Z bell writes the board's new block; stage 2 can first be judged eight UTC days after arming; stage 1 day 1 is 2026-12-27.
 METRICS: operator actions 1 (Sync) · files re-ingested 2 (the build document, this ledger).
 === END STATUS ===
+
+=== STATUS_APOLLO — 2026-12-26 — TIER-C15 · THE RECORD, REBUILT BLIND ===
+NOW: a second program has written the ledger of every trade again from the sealed tapes; it agrees with the reviewer's trade for trade; one forward test (sunday) is declared and frozen. Research and paper only; the engine is untouched.
+LAST EVENT: TIER-C15 built 2026-12-27 02:45–03:20 UTC; latch 03:02:08Z; exchange/reports/BUILD_2026-12-26_TC15.md.
+FACTS (max 6):
+  [CONFIRMED] REBUILD: 65 of 66 SAME; the one DIFFERS row (SC12) is a reading of "bars", 5 coin-bars against 1 bar time; nothing tuned.
+  [CONFIRMED] the two ledgers hold the same 42,352 of 42,352 trades; the two events files the same 54,441 bars but for the two no-side bars; both errata confirmed.
+  [CONFIRMED] the sealed eighteen are NOT a blind test: the reviewer's answer page was pasted into the builder session before the go and reached all four Part B sub-builders; 18 printed, all equal the page.
+  [CONFIRMED] bad-print AS THE REVIEWER FOUND · box-twin NO BETTER · monster-guard INSURANCE ONLY · sunday AS THE REVIEWER FOUND.
+  [CONFIRMED] DECLARED: 1 — starting bell 2026-12-28 00:00 UTC; judge frozen (sha256 a910a62e…); today NOT DUE, 0 and 0.
+  [CONFIRMED] fixtures 12 of 12 GREEN in one pass on committed code c3950db; 1,324 of 1,324 other tracked files unchanged; no reviewer's file read before the latch, by a separate checker.
+PENDING: the reviewer's ruling on the sealed eighteen (a fresh sealed set against the latched ledger?) and on SC12's wording; the two errata in the Record; fade-stop stands as a condition before money; close acts TC10, TC11, X.
+NEXT: the sunday test is judged by a later contract, once, on the first snapshots with sixty Sunday trades closed or at 2027-12-28; run the judge from this build's commit.
+METRICS: operator actions 1 (Sync) · files re-ingested 2 (the build document, this ledger).
+=== END STATUS ===
