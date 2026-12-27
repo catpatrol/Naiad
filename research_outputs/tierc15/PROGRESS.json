@@ -1,0 +1,21 @@
+[
+ {
+  "part": "0",
+  "status": "gate passed: contract sha256 74a3afe9… matches; ENGINE-4 closed; seals of fwd_20261225 (5), tc12_20261008 (12), tc13_20261225 (42), hl_20261225 (17) hold; ETH 5m, ruler and box program hashes as pinned; contract filed",
+  "utc": "2026-12-27T02:47:33Z"
+ },
+ {
+  "part": "A",
+  "status": "rulings written: every name of line 3 adopted, none struck; the two errata recorded; a note that the sealed eighteen were pasted into this session before the contract",
+  "utc": "2026-12-27T02:47:40Z"
+ },
+ {
+  "doing": "Part B: the blind rebuild is being written",
+  "utc": "2026-12-27T02:56:40Z"
+ },
+ {
+  "part": "B",
+  "status": "the blind rebuild written and run: 65 of 66 rows SAME before the comparison (SC12 differs by a reading); eighteen answers printed; reruns byte-identical; REBUILD.latch written",
+  "utc": "2026-12-27T03:02:08Z"
+ }
+]

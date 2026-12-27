@@ -1,0 +1,25 @@
+{
+ "B": {
+  "T-1": 0.010468478451804276,
+  "T-2": 0.011967068373961814
+ },
+ "book_sd_daily_in_units": {
+  "T-1": 1.0,
+  "T-2": 0.8747738480864535
+ },
+ "kappa": {
+  "BREAK": 113.97478912509257,
+  "TIDE": 69.62780537321304
+ },
+ "provenance": {
+  "frozen": "computed once by the ENGINE-1 build; a change is a new sizing version with an empty record",
+  "reference": "Binance USDT-M 4h, home five (BTCUSDT, ETHUSDT, SOLUSDT, NEARUSDT, ZECUSDT), sealed snapshot fwd_20261225, whole record; coin-bars past the trend base's warm-up of 1,300 bars; the ruler's daily panel P&L (5 bps, canonical funding); population sd",
+  "ruler_sha256": "b38210637491ba47b541d58e5684e5145898f4e11dba12af85e9ae59ad83609c",
+  "tapes_sha256": "3ccbd670914ba28431e4afe01039b6d7f8910e08b8e5047db1890d554b88ddbe"
+ },
+ "sd_daily_reference": {
+  "BREAK": 0.008773870148620798,
+  "TIDE": 0.014362078405888067
+ },
+ "yearly_swing": 0.2
+}

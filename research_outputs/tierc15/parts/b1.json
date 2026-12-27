@@ -1,0 +1,1123 @@
+{
+ "by_group": {
+  "BOX-DEVIATION": {
+   "17": 307,
+   "30": 540
+  },
+  "BOX-EDGE": {
+   "17": 1233,
+   "30": 2062
+  },
+  "BOX-WICK": {
+   "17": 704,
+   "30": 1214
+  },
+  "BREAK": {
+   "17": 1407,
+   "30": 2036
+  },
+  "SPRING-LONG-20": {
+   "17": 1445,
+   "30": 2238
+  },
+  "SWEEP": {
+   "17": 6925,
+   "30": 12298
+  },
+  "TIDE": {
+   "17": 3639,
+   "30": 6304
+  }
+ },
+ "ledger": {
+  "columns": [
+   "setup",
+   "coin",
+   "symbol",
+   "group",
+   "group3",
+   "side",
+   "bar_a",
+   "bar_b",
+   "bar_e",
+   "entry_bell_ms",
+   "entry_bell",
+   "exit_ms",
+   "exit_time",
+   "entry",
+   "exit",
+   "open",
+   "bars",
+   "move_pct",
+   "weighted_pct",
+   "worst_pct",
+   "swings",
+   "events_inside",
+   "same_bell",
+   "box_birth",
+   "box_bottom",
+   "box_top",
+   "box_age",
+   "box_death",
+   "ended_by_death"
+  ],
+  "rows": 42352,
+  "sha256": "5434ad730c7edcaa1c426f458b005edc34f15a282deb65cb632b341698d550c0"
+ },
+ "other_readings": {
+  "LG11a": {
+   "closed BREAK trades with no event inside (none can exist: bar a is an event)": 0
+  },
+  "LG13.12": {
+   "strictly under (< −x)": [
+    588,
+    10.374149659863946,
+    -9.253302340360792
+   ]
+  },
+  "LG13.2": {
+   "strictly under (< −x)": [
+    2805,
+    37.71836007130125,
+    0.22429329291123096
+   ]
+  },
+  "LG13.20": {
+   "strictly under (< −x)": [
+    155,
+    9.032258064516128,
+    -15.07259080727777
+   ]
+  },
+  "LG13.5": {
+   "strictly under (< −x)": [
+    1901,
+    22.619673855865337,
+    -3.142590556963344
+   ]
+  },
+  "LG14": {
+   "fewer than 6 bars (< 6), closed: share %": 43.7619961612284,
+   "share of TIDE spells with move > 0 (LG3's winners), %": 19.810081826447114
+  },
+  "LG15": {
+   "at least 180 bars (>= 180), closed: count": 728,
+   "open ones included: count >180 · longest": [
+    760,
+    925
+   ]
+  },
+  "LG17a": {
+   "closed trades whose box was already dead before bar e": 0,
+   "closed trades whose wish at bar e is zero and whose box's death bar is exactly e": 1141
+  },
+  "LG17b": {
+   "closed trades whose box was already dead before bar e": 0,
+   "closed trades whose wish at bar e is zero and whose box's death bar is exactly e": 487
+  },
+  "LG17c": {
+   "closed trades whose box was already dead before bar e": 0,
+   "closed trades whose wish at bar e is zero and whose box's death bar is exactly e": 1854
+  },
+  "LG18": {
+   "closed, <= −50 · <= −100": [
+    115,
+    27
+   ],
+   "open ones included: short count · < −50 · < −100 · worst short · worst long": [
+    11871,
+    115,
+    27,
+    -287.915582538,
+    -57.7053824363
+   ]
+  },
+  "LG19": {
+   ">= 100 bars: count · >= 500 bars: count": [
+    310,
+    22
+   ]
+  },
+  "LG3": {
+   "open ones included": [
+    9943,
+    20.164940158905765,
+    1.7913765769352534,
+    -1.73564753004
+   ]
+  },
+  "LG4": {
+   "open ones included": [
+    3443,
+    48.358989253557944,
+    2.9698234945305324,
+    -0.323237160302
+   ]
+  },
+  "LG5": {
+   "open ones included": [
+    19223,
+    60.43281485720231,
+    -0.28366674002188746,
+    1.44230769231
+   ]
+  },
+  "LG6": {
+   "open ones included": [
+    1918,
+    37.64337851929093,
+    -0.48734979643495907,
+    -1.913685281065
+   ]
+  },
+  "LG7": {
+   "open ones included": [
+    847,
+    38.72491145218418,
+    -0.1709571166308383,
+    -1.72921265636
+   ]
+  },
+  "LG8": {
+   "open ones included": [
+    3295,
+    43.55083459787557,
+    -1.0423006012068692,
+    -3.81944444444
+   ]
+  },
+  "LG9": {
+   "open ones included": [
+    3683,
+    55.38962802063535,
+    1.7799613360723594,
+    0.890393779784
+   ]
+  }
+ },
+ "readings": [
+  "LG rows are over CLOSED trades unless the row says 'open ones included' (the contract's own rule); the other reading (open trades included) is given per row under `other_readings` where it changes a figure.",
+  "winners % = 100 × (trades with move > 0) / trades; a move of exactly zero is a loser.",
+  "LG10 tolerance '±0.02; ±0.1' is read as ±0.02 for the two means and ±0.1 for best and worst.",
+  "LG12: n = the closed BREAK trades; shares are of the sum of all closed BREAK moves; 'the best five' and 'the best ⌊n/20⌋' are removed from the mean's numerator and denominator both.",
+  "LG13.x: 'worst point x % or more under the entry' = worst point <= −x per cent (the edge included); 'ended higher' = move > 0.  Other reading (strictly under, < −x) under `other_readings`.",
+  "LG14/LG15: a TIDE spell is a TIDE trade; 'lasting 6 bars or fewer' = bars <= 6; 'longer than 180 bars' = bars > 180; 'the longest spell' is the longest CLOSED spell (the open-included figure is beside it).",
+  "LG17: share % = ended-by-death trades over that setup's closed trades.  Ended by the death of its box = closed, the wish at bar e not of the opposite sign, and the box alive at bar a has its death bar <= e.",
+  "LG18: 'lost more than 50 %' = move < −50 per cent; 'lost more than 100 %' = move < −100 per cent; the four fades = SWEEP, BOX-WICK, BOX-DEVIATION, BOX-EDGE.",
+  "LG19: 'longer than 100 bars' = bars > 100; 'longer than 500 bars' = bars > 500.",
+  "events inside is recorded for BREAK and SWEEP only (the contract defines it for those two); empty elsewhere.",
+  "exit_time is the close time of bar e (its open + 4 h), like the entry bell; for an open trade it is the close time of the tape's last bar."
+ ],
+ "rows": {
+  "LG1": {
+   "difference": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "mine": [
+    42352,
+    9943,
+    3443,
+    19223,
+    1918,
+    847,
+    3295,
+    3683
+   ],
+   "notes": "",
+   "target": [
+    42352,
+    9943,
+    3443,
+    19223,
+    1918,
+    847,
+    3295,
+    3683
+   ],
+   "tolerance": [
+    "exact",
+    "exact",
+    "exact",
+    "exact",
+    "exact",
+    "exact",
+    "exact",
+    "exact"
+   ],
+   "verdict": "SAME",
+   "what": "trades in the ledger, open ones included: all · TIDE · BREAK · SWEEP · BOX-WICK · BOX-DEVIATION · BOX-EDGE · SPRING-LONG-20"
+  },
+  "LG10": {
+   "difference": [
+    -0.0016073504045461817,
+    -0.004249406116330512,
+    -0.009623677000035968,
+    0.026354953999998543
+   ],
+   "mine": [
+    12.838392649595454,
+    -6.26424940611633,
+    390.790376323,
+    -69.973645046
+   ],
+   "notes": "",
+   "target": [
+    12.84,
+    -6.26,
+    390.8,
+    -70.0
+   ],
+   "tolerance": [
+    0.02,
+    0.02,
+    0.1,
+    0.1
+   ],
+   "verdict": "SAME",
+   "what": "BREAK: mean winner % · mean loser % (move <= 0) · best % · worst %"
+  },
+  "LG11a": {
+   "difference": [
+    0,
+    -0.04864864864865126,
+    0.00299742396785474,
+    0.0
+   ],
+   "mine": [
+    1776,
+    26.351351351351347,
+    -3.7270025760321452,
+    18.0
+   ],
+   "notes": "",
+   "target": [
+    1776,
+    26.4,
+    -3.73,
+    18.0
+   ],
+   "tolerance": [
+    "exact",
+    0.1,
+    0.02,
+    0.1
+   ],
+   "verdict": "SAME",
+   "what": "BREAK trades with one event inside: count · winners % · mean move % · mean bars"
+  },
+  "LG11b": {
+   "difference": [
+    0,
+    -0.01823899371069615,
+    0.0022544523335026323,
+    0.02201257861635142
+   ],
+   "mine": [
+    795,
+    53.081761006289305,
+    1.0722544523335027,
+    23.72201257861635
+   ],
+   "notes": "",
+   "target": [
+    795,
+    53.1,
+    1.07,
+    23.7
+   ],
+   "tolerance": [
+    "exact",
+    0.1,
+    0.02,
+    0.1
+   ],
+   "verdict": "SAME",
+   "what": "BREAK trades with two inside: count · winners % · mean move % · mean bars"
+  },
+  "LG11c": {
+   "difference": [
+    0,
+    0.0015503875969073988,
+    -0.0021421075888401475,
+    -0.02868217054263411
+   ],
+   "mine": [
+    645,
+    86.20155038759691,
+    11.39785789241116,
+    30.471317829457366
+   ],
+   "notes": "",
+   "target": [
+    645,
+    86.2,
+    11.4,
+    30.5
+   ],
+   "tolerance": [
+    "exact",
+    0.1,
+    0.02,
+    0.1
+   ],
+   "verdict": "SAME",
+   "what": "BREAK trades with three or four inside: count · winners % · mean move % · mean bars"
+  },
+  "LG11d": {
+   "difference": [
+    0,
+    0.009417040358755457,
+    0.004555945459159716,
+    -0.013452914798207871
+   ],
+   "mine": [
+    223,
+    97.30941704035875,
+    38.74455594545916,
+    42.98654708520179
+   ],
+   "notes": "",
+   "target": [
+    223,
+    97.3,
+    38.74,
+    43.0
+   ],
+   "tolerance": [
+    "exact",
+    0.1,
+    0.02,
+    0.1
+   ],
+   "verdict": "SAME",
+   "what": "BREAK trades with five or more inside: count · winners % · mean move % · mean bars"
+  },
+  "LG12": {
+   "difference": [
+    -0.014841202375706075,
+    -0.030495644817008838,
+    0.0005823269629106065,
+    0.0016895417056415618
+   ],
+   "mine": [
+    40.28515879762429,
+    97.06950435518299,
+    2.5805823269629107,
+    0.09168954170564156
+   ],
+   "notes": "n = 3439, ⌊n/100⌋ = 34, ⌊n/20⌋ = 171",
+   "target": [
+    40.3,
+    97.1,
+    2.58,
+    0.09
+   ],
+   "tolerance": [
+    0.2,
+    0.2,
+    0.02,
+    0.02
+   ],
+   "verdict": "SAME",
+   "what": "BREAK, sorted best first: share of the sum of moves by the best ⌊n/100⌋ % · by the best ⌊n/20⌋ % · mean without the best five % · mean without the best ⌊n/20⌋ %"
+  },
+  "LG13.12": {
+   "difference": [
+    0,
+    -0.025850340136054584,
+    -0.003302340360791689
+   ],
+   "mine": [
+    588,
+    10.374149659863946,
+    -9.253302340360792
+   ],
+   "notes": "",
+   "target": [
+    588,
+    10.4,
+    -9.25
+   ],
+   "tolerance": [
+    "exact",
+    0.1,
+    0.02
+   ],
+   "verdict": "SAME",
+   "what": "BREAK trades whose worst point was 12 % or more under the entry: count · of them ended higher % · their mean move %"
+  },
+  "LG13.2": {
+   "difference": [
+    0,
+    0.018360071301245284,
+    0.004293292911230956
+   ],
+   "mine": [
+    2805,
+    37.71836007130125,
+    0.22429329291123096
+   ],
+   "notes": "",
+   "target": [
+    2805,
+    37.7,
+    0.22
+   ],
+   "tolerance": [
+    "exact",
+    0.1,
+    0.02
+   ],
+   "verdict": "SAME",
+   "what": "BREAK trades whose worst point was 2 % or more under the entry: count · of them ended higher % · their mean move %"
+  },
+  "LG13.20": {
+   "difference": [
+    0,
+    0.032258064516128115,
+    -0.0025908072777696134
+   ],
+   "mine": [
+    155,
+    9.032258064516128,
+    -15.07259080727777
+   ],
+   "notes": "",
+   "target": [
+    155,
+    9.0,
+    -15.07
+   ],
+   "tolerance": [
+    "exact",
+    0.1,
+    0.02
+   ],
+   "verdict": "SAME",
+   "what": "BREAK trades whose worst point was 20 % or more under the entry: count · of them ended higher % · their mean move %"
+  },
+  "LG13.5": {
+   "difference": [
+    0,
+    0.0196738558653351,
+    -0.0025905569633439818
+   ],
+   "mine": [
+    1901,
+    22.619673855865337,
+    -3.142590556963344
+   ],
+   "notes": "",
+   "target": [
+    1901,
+    22.6,
+    -3.14
+   ],
+   "tolerance": [
+    "exact",
+    0.1,
+    0.02
+   ],
+   "verdict": "SAME",
+   "what": "BREAK trades whose worst point was 5 % or more under the entry: count · of them ended higher % · their mean move %"
+  },
+  "LG14": {
+   "difference": [
+    0.025497525002524668,
+    -0.0019748509197693442,
+    0.0,
+    0.037094656025857375
+   ],
+   "mine": [
+    12.425497525002525,
+    0.6980251490802306,
+    8.0,
+    47.23709465602586
+   ],
+   "notes": "",
+   "target": [
+    12.4,
+    0.7,
+    8,
+    47.2
+   ],
+   "tolerance": [
+    0.1,
+    0.02,
+    "exact",
+    0.1
+   ],
+   "verdict": "SAME",
+   "what": "TIDE spells: share ending with a positive weighted result % · mean weighted result % · median bars · share lasting 6 bars or fewer %"
+  },
+  "LG15": {
+   "difference": [
+    0,
+    0.03836860590138258,
+    -0.0257251868602566,
+    0
+   ],
+   "mine": [
+    724,
+    262.93836860590136,
+    93.57427481313974,
+    925
+   ],
+   "notes": "",
+   "target": [
+    724,
+    262.9,
+    93.6,
+    925
+   ],
+   "tolerance": [
+    "exact",
+    0.5,
+    0.5,
+    "exact"
+   ],
+   "verdict": "SAME",
+   "what": "TIDE spells longer than 180 bars: count · their share of the sum of all weighted results % // the share of that sum brought by spells on the long side, of any length % // the longest spell, bars"
+  },
+  "LG16a": {
+   "difference": [
+    0,
+    0.02743041549012304,
+    0.0024497266350314573,
+    0,
+    -0.010676156583635077,
+    0.004979495631295294
+   ],
+   "mine": [
+    9916,
+    58.02743041549012,
+    0.2724497266350315,
+    9273,
+    62.989323843416365,
+    -0.8850205043687047
+   ],
+   "notes": "",
+   "target": [
+    9916,
+    58.0,
+    0.27,
+    9273,
+    63.0,
+    -0.89
+   ],
+   "tolerance": [
+    "exact",
+    0.1,
+    0.02,
+    "exact",
+    0.1,
+    0.02
+   ],
+   "verdict": "SAME",
+   "what": "SWEEP: long trades count · winners % · mean move % // short trades count · winners % · mean move %"
+  },
+  "LG16b": {
+   "difference": [
+    0,
+    -0.038998211091232804,
+    0.0015641542729372404,
+    0,
+    -0.040100250626565526,
+    -0.0024165175330392863
+   ],
+   "mine": [
+    1118,
+    40.16100178890877,
+    0.20156415427293725,
+    798,
+    33.959899749373434,
+    -1.4624165175330393
+   ],
+   "notes": "",
+   "target": [
+    1118,
+    40.2,
+    0.2,
+    798,
+    34.0,
+    -1.46
+   ],
+   "tolerance": [
+    "exact",
+    0.1,
+    0.02,
+    "exact",
+    0.1,
+    0.02
+   ],
+   "verdict": "SAME",
+   "what": "BOX-WICK: long trades count · winners % · mean move % // short trades count · winners % · mean move %"
+  },
+  "LG16c": {
+   "difference": [
+    0,
+    -0.001098901098906424,
+    0.00014340185777661496,
+    0,
+    -0.03061224489795933,
+    -0.00044878987655194713
+   ],
+   "mine": [
+    455,
+    41.098901098901095,
+    0.6901434018577766,
+    392,
+    35.96938775510204,
+    -1.1704487898765519
+   ],
+   "notes": "",
+   "target": [
+    455,
+    41.1,
+    0.69,
+    392,
+    36.0,
+    -1.17
+   ],
+   "tolerance": [
+    "exact",
+    0.1,
+    0.02,
+    "exact",
+    0.1,
+    0.02
+   ],
+   "verdict": "SAME",
+   "what": "BOX-DEVIATION: long trades count · winners % · mean move % // short trades count · winners % · mean move %"
+  },
+  "LG16d": {
+   "difference": [
+    0,
+    -0.042677824267777,
+    0.004454206951601897,
+    0,
+    -0.028488372093029568,
+    0.004076903135726173
+   ],
+   "mine": [
+    1912,
+    46.75732217573222,
+    -0.1855457930483981,
+    1376,
+    39.17151162790697,
+    -2.225923096864274
+   ],
+   "notes": "",
+   "target": [
+    1912,
+    46.8,
+    -0.19,
+    1376,
+    39.2,
+    -2.23
+   ],
+   "tolerance": [
+    "exact",
+    0.1,
+    0.02,
+    "exact",
+    0.1,
+    0.02
+   ],
+   "verdict": "SAME",
+   "what": "BOX-EDGE: long trades count · winners % · mean move % // short trades count · winners % · mean move %"
+  },
+  "LG17a": {
+   "difference": [
+    0,
+    -0.04885177453027012,
+    0.0018542881406791167
+   ],
+   "mine": [
+    1141,
+    59.55114822546973,
+    -5.868145711859321
+   ],
+   "notes": "",
+   "target": [
+    1141,
+    59.6,
+    -5.87
+   ],
+   "tolerance": [
+    "exact",
+    0.1,
+    0.02
+   ],
+   "verdict": "SAME",
+   "what": "BOX-WICK trades ended by the death of their box: count · share % · mean move %"
+  },
+  "LG17b": {
+   "difference": [
+    0,
+    -0.00295159386068633,
+    -0.0015275664327498717
+   ],
+   "mine": [
+    487,
+    57.497048406139314,
+    -5.19152756643275
+   ],
+   "notes": "",
+   "target": [
+    487,
+    57.5,
+    -5.19
+   ],
+   "tolerance": [
+    "exact",
+    0.1,
+    0.02
+   ],
+   "verdict": "SAME",
+   "what": "BOX-DEVIATION trades ended by the death of their box: count · share % · mean move %"
+  },
+  "LG17c": {
+   "difference": [
+    0,
+    -0.013138686131384247,
+    0.0018857558211298198
+   ],
+   "mine": [
+    1854,
+    56.386861313868614,
+    -11.58811424417887
+   ],
+   "notes": "",
+   "target": [
+    1854,
+    56.4,
+    -11.59
+   ],
+   "tolerance": [
+    "exact",
+    0.1,
+    0.02
+   ],
+   "verdict": "SAME",
+   "what": "BOX-EDGE trades ended by the death of their box: count · share % · mean move %"
+  },
+  "LG18": {
+   "difference": [
+    0,
+    0,
+    0,
+    -0.015582538000046497,
+    -0.0053824362999961295
+   ],
+   "mine": [
+    11839,
+    115,
+    27,
+    -287.915582538,
+    -57.7053824363
+   ],
+   "notes": "",
+   "target": [
+    11839,
+    115,
+    27,
+    -287.9,
+    -57.7
+   ],
+   "tolerance": [
+    "exact",
+    "exact",
+    "exact",
+    0.1,
+    0.1
+   ],
+   "verdict": "SAME",
+   "what": "the four fades together, short trades: count · lost more than 50 % · lost more than 100 % · worst move % // worst long move %"
+  },
+  "LG19": {
+   "difference": [
+    0,
+    -0.03101633777233559,
+    0,
+    0.0018587358759170058
+   ],
+   "mine": [
+    309,
+    32.66898366222767,
+    22,
+    -31.948141264124082
+   ],
+   "notes": "",
+   "target": [
+    309,
+    32.7,
+    22,
+    -31.95
+   ],
+   "tolerance": [
+    "exact",
+    0.3,
+    "exact",
+    0.05
+   ],
+   "verdict": "SAME",
+   "what": "BOX-EDGE trades longer than 100 bars: count · their share of the sum of all BOX-EDGE moves % // longer than 500 bars: count · mean move %"
+  },
+  "LG2": {
+   "difference": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "mine": [
+    92,
+    44,
+    4,
+    34,
+    2,
+    0,
+    7,
+    1
+   ],
+   "notes": "",
+   "target": [
+    92,
+    44,
+    4,
+    34,
+    2,
+    0,
+    7,
+    1
+   ],
+   "tolerance": [
+    "exact",
+    "exact",
+    "exact",
+    "exact",
+    "exact",
+    "exact",
+    "exact",
+    "exact"
+   ],
+   "verdict": "SAME",
+   "what": "of them still open at the tape's end: all · the seven"
+  },
+  "LG3": {
+   "difference": [
+    0,
+    0.010081826447112974,
+    0.002998397284567522,
+    0.002427184469999899
+   ],
+   "mine": [
+    9899,
+    19.810081826447114,
+    1.6329983972845674,
+    -1.74757281553
+   ],
+   "notes": "",
+   "target": [
+    9899,
+    19.8,
+    1.63,
+    -1.75
+   ],
+   "tolerance": [
+    "exact",
+    0.1,
+    0.02,
+    0.02
+   ],
+   "verdict": "SAME",
+   "what": "TIDE, closed trades: count · winners % · mean move % · median move %"
+  },
+  "LG4": {
+   "difference": [
+    0,
+    -0.04291945332945346,
+    0.003230599306379034,
+    -0.0032371603019999973
+   ],
+   "mine": [
+    3439,
+    48.357080546670545,
+    2.9732305993063792,
+    -0.323237160302
+   ],
+   "notes": "",
+   "target": [
+    3439,
+    48.4,
+    2.97,
+    -0.32
+   ],
+   "tolerance": [
+    "exact",
+    0.1,
+    0.02,
+    0.02
+   ],
+   "verdict": "SAME",
+   "what": "BREAK, closed trades: count · winners % · mean move % · median move %"
+  },
+  "LG5": {
+   "difference": [
+    0,
+    0.02524362916253864,
+    0.0031073194174773833,
+    0.0035695538100000146
+   ],
+   "mine": [
+    19189,
+    60.42524362916254,
+    -0.2868926805825226,
+    1.44356955381
+   ],
+   "notes": "",
+   "target": [
+    19189,
+    60.4,
+    -0.29,
+    1.44
+   ],
+   "tolerance": [
+    "exact",
+    0.1,
+    0.02,
+    0.02
+   ],
+   "verdict": "SAME",
+   "what": "SWEEP, closed trades: count · winners % · mean move % · median move %"
+  },
+  "LG6": {
+   "difference": [
+    0,
+    -0.021711899791235112,
+    -0.0014716370115978594,
+    0.0009864685699998432
+   ],
+   "mine": [
+    1916,
+    37.578288100208766,
+    -0.49147163701159785,
+    -1.91901353143
+   ],
+   "notes": "",
+   "target": [
+    1916,
+    37.6,
+    -0.49,
+    -1.92
+   ],
+   "tolerance": [
+    "exact",
+    0.1,
+    0.02,
+    0.02
+   ],
+   "verdict": "SAME",
+   "what": "BOX-WICK, closed trades: count · winners % · mean move % · median move %"
+  },
+  "LG7": {
+   "difference": [
+    0,
+    0.024911452184177563,
+    -0.0009571166308382784,
+    0.0007873436399998823
+   ],
+   "mine": [
+    847,
+    38.72491145218418,
+    -0.1709571166308383,
+    -1.72921265636
+   ],
+   "notes": "",
+   "target": [
+    847,
+    38.7,
+    -0.17,
+    -1.73
+   ],
+   "tolerance": [
+    "exact",
+    0.1,
+    0.02,
+    0.02
+   ],
+   "verdict": "SAME",
+   "what": "BOX-DEVIATION, closed trades: count · winners % · mean move % · median move %"
+  },
+  "LG8": {
+   "difference": [
+    0,
+    -0.017274939172750692,
+    0.000573680780481034,
+    -0.00029645649500009696
+   ],
+   "mine": [
+    3288,
+    43.58272506082725,
+    -1.039426319219519,
+    -3.820296456495
+   ],
+   "notes": "",
+   "target": [
+    3288,
+    43.6,
+    -1.04,
+    -3.82
+   ],
+   "tolerance": [
+    "exact",
+    0.1,
+    0.02,
+    0.02
+   ],
+   "verdict": "SAME",
+   "what": "BOX-EDGE, closed trades: count · winners % · mean move % · median move %"
+  },
+  "LG9": {
+   "difference": [
+    0,
+    -0.02248777838131133,
+    0.00024256026803737285,
+    0.0012350217794999674
+   ],
+   "mine": [
+    3682,
+    55.37751222161869,
+    1.7802425602680374,
+    0.8912350217795
+   ],
+   "notes": "",
+   "target": [
+    3682,
+    55.4,
+    1.78,
+    0.89
+   ],
+   "tolerance": [
+    "exact",
+    0.1,
+    0.02,
+    0.02
+   ],
+   "verdict": "SAME",
+   "what": "SPRING-LONG-20, closed trades: count · winners % · mean move % · median move %"
+  }
+ }
+}

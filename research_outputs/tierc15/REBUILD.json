@@ -1,0 +1,3286 @@
+{
+ "counts": {
+  "DIFFERS": 1,
+  "SAME": 65,
+  "by_table": {
+   "BK": {
+    "DIFFERS": 0,
+    "SAME": 3,
+    "rows": 3
+   },
+   "EV": {
+    "DIFFERS": 0,
+    "SAME": 5,
+    "rows": 5
+   },
+   "LG": {
+    "DIFFERS": 0,
+    "SAME": 30,
+    "rows": 30
+   },
+   "SC": {
+    "DIFFERS": 1,
+    "SAME": 13,
+    "rows": 14
+   },
+   "ST": {
+    "DIFFERS": 0,
+    "SAME": 14,
+    "rows": 14
+   }
+  },
+  "differs": [
+   "SC12"
+  ],
+  "rows": 66,
+  "rows_per_table_in_the_contract": {
+   "BK": 3,
+   "EV": 5,
+   "LG": 30,
+   "SC": 14,
+   "ST": 14
+  }
+ },
+ "other_readings": {
+  "b1": {
+   "LG11a": {
+    "closed BREAK trades with no event inside (none can exist: bar a is an event)": 0
+   },
+   "LG13.12": {
+    "strictly under (< −x)": [
+     588,
+     10.374149659863946,
+     -9.253302340360792
+    ]
+   },
+   "LG13.2": {
+    "strictly under (< −x)": [
+     2805,
+     37.71836007130125,
+     0.22429329291123096
+    ]
+   },
+   "LG13.20": {
+    "strictly under (< −x)": [
+     155,
+     9.032258064516128,
+     -15.07259080727777
+    ]
+   },
+   "LG13.5": {
+    "strictly under (< −x)": [
+     1901,
+     22.619673855865337,
+     -3.142590556963344
+    ]
+   },
+   "LG14": {
+    "fewer than 6 bars (< 6), closed: share %": 43.7619961612284,
+    "share of TIDE spells with move > 0 (LG3's winners), %": 19.810081826447114
+   },
+   "LG15": {
+    "at least 180 bars (>= 180), closed: count": 728,
+    "open ones included: count >180 · longest": [
+     760,
+     925
+    ]
+   },
+   "LG17a": {
+    "closed trades whose box was already dead before bar e": 0,
+    "closed trades whose wish at bar e is zero and whose box's death bar is exactly e": 1141
+   },
+   "LG17b": {
+    "closed trades whose box was already dead before bar e": 0,
+    "closed trades whose wish at bar e is zero and whose box's death bar is exactly e": 487
+   },
+   "LG17c": {
+    "closed trades whose box was already dead before bar e": 0,
+    "closed trades whose wish at bar e is zero and whose box's death bar is exactly e": 1854
+   },
+   "LG18": {
+    "closed, <= −50 · <= −100": [
+     115,
+     27
+    ],
+    "open ones included: short count · < −50 · < −100 · worst short · worst long": [
+     11871,
+     115,
+     27,
+     -287.915582538,
+     -57.7053824363
+    ]
+   },
+   "LG19": {
+    ">= 100 bars: count · >= 500 bars: count": [
+     310,
+     22
+    ]
+   },
+   "LG3": {
+    "open ones included": [
+     9943,
+     20.164940158905765,
+     1.7913765769352534,
+     -1.73564753004
+    ]
+   },
+   "LG4": {
+    "open ones included": [
+     3443,
+     48.358989253557944,
+     2.9698234945305324,
+     -0.323237160302
+    ]
+   },
+   "LG5": {
+    "open ones included": [
+     19223,
+     60.43281485720231,
+     -0.28366674002188746,
+     1.44230769231
+    ]
+   },
+   "LG6": {
+    "open ones included": [
+     1918,
+     37.64337851929093,
+     -0.48734979643495907,
+     -1.913685281065
+    ]
+   },
+   "LG7": {
+    "open ones included": [
+     847,
+     38.72491145218418,
+     -0.1709571166308383,
+     -1.72921265636
+    ]
+   },
+   "LG8": {
+    "open ones included": [
+     3295,
+     43.55083459787557,
+     -1.0423006012068692,
+     -3.81944444444
+    ]
+   },
+   "LG9": {
+    "open ones included": [
+     3683,
+     55.38962802063535,
+     1.7799613360723594,
+     0.890393779784
+    ]
+   }
+  },
+  "b2": {
+   "EV1": {
+    "the bars with no side (coin, open time, e20, e55, e120)": [
+     [
+      "BNB",
+      "2023-11-20T16:00:00Z",
+      1,
+      0,
+      -1
+     ],
+     [
+      "PEOPLE",
+      "2026-11-29T00:00:00Z",
+      1,
+      -1,
+      0
+     ]
+    ]
+   },
+   "EV2a": {
+    "count of the bars that have a move": 9210
+   },
+   "EV2b": {
+    "count of the bars that have a move": 18036
+   },
+   "EV2c": {
+    "count of the bars that have a move": 11905
+   },
+   "EV2d": {
+    "count of the bars that have a move": 15230
+   }
+  },
+  "b3": {
+   "SC10 open trades included": [
+    40.45890212024397,
+    44.36468054558507,
+    0.1934007821167778,
+    51.07317073170732,
+    0.5017406911788306,
+    92,
+    4
+   ],
+   "SC10 same bell counted over closed trades only": [
+    40.389648153533,
+    44.34845212383009,
+    0.19398653878034336,
+    51.07317073170732,
+    0.5017406911788306,
+    92,
+    4
+   ],
+   "SC12 bars holding the changed prices = distinct bar opening times across the twelve": [
+    1
+   ],
+   "SC12 signs compared over every common bar (warm-up included)": [
+    0
+   ],
+   "SC2 at-or-over (>=)": [
+    621,
+    446,
+    415,
+    3
+   ],
+   "SC3 at-or-over (>= 25 %)": [
+    125,
+    10
+   ],
+   "SC4 strictly under (<)": [
+    43,
+    36
+   ],
+   "SC5 open trades included": [
+    39,
+    160,
+    -215.84015867783916,
+    94,
+    269.1063829787234
+   ],
+   "SC6 a box named by coin and birth bar": [
+    1904,
+    154,
+    47,
+    76,
+    14.42736737729301
+   ],
+   "SC6 age >= 500 / >= 1000": [
+    1904,
+    155,
+    48,
+    76,
+    14.42736737729301
+   ],
+   "SC6 open trades included": [
+    1907,
+    154,
+    47,
+    76,
+    14.455445544554454
+   ],
+   "SC7 open trades included": [
+    24,
+    18,
+    -10.10353380891643,
+    3.061593186043415
+   ],
+   "SC8 open trades included": [
+    361,
+    35.18005540166205,
+    -0.008384652732843825,
+    49.90266060999351,
+    0.4221293205846304
+   ],
+   "SC9 open trades included": [
+    -0.42552572627688806,
+    -0.4422243866604718,
+    -0.2939425073575365,
+    -0.8361708282945712
+   ]
+  },
+  "b4": {
+   "BK1": {
+    "running maximum started at 0 (deepest %, longest days), T-1 · T-2": [
+     16.03256638084749,
+     301,
+     17.40980448498491,
+     241
+    ]
+   },
+   "BK3": {
+    "HOLD's deepest loss at its own swing %": 84.40579828181669,
+    "running maximum started at 0 (deepest % at T-1's swing, longest days)": [
+     39.76547384696111,
+     837
+    ]
+   },
+   "ST BREAK F17": {
+    "years by R.daily(P, net, <year start>, <year end>)": [
+     1.4443834921290382,
+     3.3949333517872553,
+     1.0594188312004669,
+     1.5123132129587527,
+     2.457562677789448,
+     1.8301247404727077,
+     1.62502019784485
+    ]
+   },
+   "ST BREAK N30": {
+    "years by R.daily(P, net, <year start>, <year end>)": [
+     2.2145522892821923,
+     2.55418601633345,
+     0.31237517136170656,
+     3.008664426337786,
+     1.5156036346581148,
+     0.8150717375500086,
+     0.5328461304563623
+    ]
+   },
+   "ST CARRY-47": {
+    "2026 by R.daily(P, net, 2026-01-01, 2027-01-01)": -0.12122199180421402
+   },
+   "ST TIDE F17": {
+    "years by R.daily(P, net, <year start>, <year end>)": [
+     1.5204682810324286,
+     1.5178914632969394,
+     0.4252436564790482,
+     0.31527001895912055,
+     1.243167364685252,
+     0.5904637382894838,
+     1.185633291619318
+    ]
+   },
+   "ST TIDE N30": {
+    "years by R.daily(P, net, <year start>, <year end>)": [
+     0.6330281180114609,
+     1.1644559027974049,
+     0.6886483213592361,
+     1.1976972414688456,
+     0.9608074201024903,
+     0.06494562955781508,
+     0.5319993192486203
+    ]
+   }
+  }
+ },
+ "readings": {
+  "b1": [
+   "LG rows are over CLOSED trades unless the row says 'open ones included' (the contract's own rule); the other reading (open trades included) is given per row under `other_readings` where it changes a figure.",
+   "winners % = 100 × (trades with move > 0) / trades; a move of exactly zero is a loser.",
+   "LG10 tolerance '±0.02; ±0.1' is read as ±0.02 for the two means and ±0.1 for best and worst.",
+   "LG12: n = the closed BREAK trades; shares are of the sum of all closed BREAK moves; 'the best five' and 'the best ⌊n/20⌋' are removed from the mean's numerator and denominator both.",
+   "LG13.x: 'worst point x % or more under the entry' = worst point <= −x per cent (the edge included); 'ended higher' = move > 0.  Other reading (strictly under, < −x) under `other_readings`.",
+   "LG14/LG15: a TIDE spell is a TIDE trade; 'lasting 6 bars or fewer' = bars <= 6; 'longer than 180 bars' = bars > 180; 'the longest spell' is the longest CLOSED spell (the open-included figure is beside it).",
+   "LG17: share % = ended-by-death trades over that setup's closed trades.  Ended by the death of its box = closed, the wish at bar e not of the opposite sign, and the box alive at bar a has its death bar <= e.",
+   "LG18: 'lost more than 50 %' = move < −50 per cent; 'lost more than 100 %' = move < −100 per cent; the four fades = SWEEP, BOX-WICK, BOX-DEVIATION, BOX-EDGE.",
+   "LG19: 'longer than 100 bars' = bars > 100; 'longer than 500 bars' = bars > 500.",
+   "events inside is recorded for BREAK and SWEEP only (the contract defines it for those two); empty elsewhere.",
+   "exit_time is the close time of bar e (its open + 4 h), like the entry bell; for an open trade it is the close time of the tape's last bar."
+  ],
+  "b2": [
+   "An event bar is a bar t >= 600 with a non-zero event on at least one of the look-backs 20, 55, 120.",
+   "side = the sign of the SUM of the three events; a bar whose events cancel has NO SIDE (side 0), is counted in EV1's 'all' and 'with no side', and belongs to none of EV2a–EV2d; its move is left empty.",
+   "EV2's count is of every event bar of that side and month, those with fewer than 18 bars after them included ('counted and has no move'); the mean is over the bars that have a move.  The other reading (count only the bars that have a move) is under `other_readings`.",
+   "'month not up' = close[t] <= close[t−180] (t >= 600, so the month always exists).",
+   "'swept the 20-bar level only' = a non-zero event on N = 20 and zero on 55 and 120."
+  ],
+  "b3": [
+   "The ledger is recomputed in memory with L.build_ledger() (full-precision floats); LEDGER_TC15.csv is not read.",
+   "Rows over trades are over CLOSED trades (the contract's rule) unless said; the open-included figure is under `other_readings` where it changes one.",
+   "SC1: 'repeating the bar before' = open, high, low and close each equal to the bar before's own (the first bar of a tape has none before it); 'no volume' = volume == 0.",
+   "SC2: 'over' is strict (range > 0.30, gap > 0.03, a wick > 0.15), each a fraction of the close before; a tape's first bar has no close before it and cannot be odd.  The at-or-over reading is under `other_readings`.",
+   "SC3: 'moved more than 25 %' = |close / pc − 1| > 0.25, either direction.",
+   "SC4: 'low at least 30 % under the open' = low / open − 1 <= −0.30 (the edge included); median over the coins that have the bar; the cell is read as six figures, the deepest's coin being the sixth (compared as text).",
+   "SC5: 'has that bar's low as its bottom' = the box alive at bar a has box_bottom equal, as a float, to the low of the coin's bar opening 2025-10-10 20:00 UTC.  Tolerance 'exact; ±1; exact; ±0.5' read as: coins and trades exact, the sum ±1, BOX-EDGE's trades exact, mean bars ±0.5.",
+   "SC6: a box = (coin, bottom, top); 'entered when older than 500 bars' = at least one closed trade entered in it with age (a − birth) > 500; 'top more than 3× bottom' = top > 3 × bottom, strict.  Other readings (box named by its birth bar; age >= 500 / >= 1000) under `other_readings`.",
+   "SC7: BREAK's closed trades; the bar is the trade's bar a; 'passed 30 %' = (high − low) / pc > 0.30; losers = move <= 0.",
+   "SC8–SC10: closed BREAK trades; weekday and year are the entry bell's, UTC; winners % = move > 0; the gap = mean swings of Sunday's trades minus mean swings of the other six days'.  SC9 'through 2024' = bell year <= 2024, 'from 2025' = bell year >= 2025.",
+   "SC8's chance: the distinct UTC dates of all closed BREAK entry bells; each draw takes, without replacement, as many dates as there are distinct Sunday dates (numpy default_rng(20261225), one permutation of the dates per draw, its first k taken); statistic = mean swings of the trades on the drawn dates minus the mean of the rest; 20000 draws; chance = share of draws at or below the real gap.",
+   "SC10: 'same bell' counts open trades too (B1's rule) while the trades counted are the closed ones; 'share %' is of the closed BREAK trades; 'distinct bells' are the distinct entry bells of the closed trades with a same bell of 20 or more.",
+   "SC11: pd.read_parquet of <the coin's snapshot>/funding/<symbol>.parquet (fwd_20261225 for the home five, tc13_20261225 for the 42), every row counted as fetched (no de-duplication, no trimming to the tape); rate in per cent = funding_rate × 100; 'of half a per cent or more' = |rate %| >= 0.5; 'negative among' = rate < 0; BNB's share = its prints with rate == 0 over all its prints.",
+   "SC12: R.load_coin on both snapshots; the bars both hold are matched by open time; two cells differ when |a − b| > 1e-9 × max(|a|, |b|); 'prices' = open, high, low, close; the bar's funding is the loader's f.  The signs of the seven wishes are compared at the same open time over the bars of the tape sealed on 8 October whose own bar number is at or past the setup's warm-up (600; TIDE 1,300); a bar counts once however many setups differ on it.  'Bars holding the changed prices' = a coin's bars with at least one changed price cell (bars are numbered on each coin's own tape); the other reading (distinct bar opening times, whatever the coin) is under `other_readings`.",
+   "SC13: the 17 in the contract's order (the home five, then the twelve) against the markets in the contract's order; on each venue BREAK = R.hold(R.break_events(d, 20), 18), trades by B1's rule on the venue's own tape (warm-up 600 of its own bars), closed, bar a opening at or after 2026-01-01 00:00 UTC; entry gap in bps = |HL entry / Binance entry − 1| × 10,000; move gap = |HL move − Binance move| in per cent points; same length = the matched pairs with equal bars, over the matched pairs.",
+   "SC14: the 48 five-minute bars opening 2020-03-13 00:00 … 03:55 UTC; the bar that prints the high is the one with the highest high; 'the three bars before and the three after' are its six neighbours; 'the other 5-minute bars' are the 47 that are not it."
+  ],
+  "b4": [
+   "TIDE's stream is P.score('TREND BASE') at the ruler's own warm-up for it (1,300); BREAK, NULL, ALWAYS LONG and CARRY-FULL are P.score(<name>) at the ruler's 600; SWEEP and the boxes are P.score(<name>, warm=600, sig=wishes of B1).",
+   "A year's Sharpe = R.sharpe over the days of the all-years daily series dated in that year; the other reading (R.daily on the year's own window) is in other_readings.",
+   "'Without its best month' drops the days of the one calendar month whose sum of daily results is the largest (the days leave the series; they are not set to 0).",
+   "'At triple costs': the ruler's constant COST is set to 0.0015 in the loaded module for one P.score() call and restored (the file is not edited); checked against net − 0.0010 × |p[t−1] − p[t−2]| from the score's pos matrix.",
+   "CARRY-47 is P.score('CARRY-FULL') on a panel of all 47 tapes; its 2026 is the 2026 days of that daily series.",
+   "The books: a coin past warm-up is one whose own bar number is 1,300 or more; n counts such coins among the five at that bell; the held position before the first bell is 0; the cost of the first move is charged.",
+   "The running maximum is that of the cumulative sum itself (no 0 before the first day); the reading with a 0 start is in other_readings.",
+   "A week is Monday to Sunday UTC; the first and the last week are counted though partial; a week or month is positive when its sum is above zero.",
+   "The counts 'of 351' and 'of 81' in BK2 are taken as figures of the cell and compared exactly.",
+   "BK3's differences of Sharpes are taken at full precision, not from the rounded figures.",
+   "HOLD is scaled (by T-1's yearly swing over its own) for its deepest loss alone; its Sharpe and its longest stretch are of the unscaled series (scaling changes neither)."
+  ],
+  "b5": [
+   "a count is every row of the ledger that fits; 'closed' = not open; year, weekday and hour are the entry bell's (UTC); the thirty = the tapes of tc13_20261225 that are not OTHER12",
+   "no answer of the reviewer's and no salt was read or hashed by this program; the fingerprints are the contract's, copied",
+   "S1: the entry bell's UTC year is 2023, open trades included; the other reading — bar a opened in 2023 (not its bell): 375",
+   "S2: every TIDE trade of the ledger on SOL (runs from the 1,300-bar warm-up on), open included; the other reading — closed only: 268",
+   "S3: side −1 and the entry bell at 12:00 UTC (bar a opened 08:00), open included; the other reading — bar a opened at 12:00 UTC (bell 16:00): 1788",
+   "S4: the plain sum of the moves, before costs, of the closed BREAK trades on WLD; the other reading — open ones included: 286.12; trades (closed): 36",
+   "S5: mean over trades, all 47 coins, the entry bell's UTC year 2024; the other reading — bar a opened in 2024: 0.87; trades (by the bell): 807",
+   "S6: bars = e − a of the closed BOX-WICK trade with the most bars; the other reading — open ones included: 74",
+   "S7: events inside (BREAK-event bars among a … b) at least 3, the 17, closed; the other reading — more than three: 184",
+   "S8: bars from bar 600 on where each of the three look-backs has a non-zero event; the other reading — all three non-zero and on one side: 505; event bars on BTC in all: 1601",
+   "S9: the median of bars over closed TIDE trades with side −1, all 47 coins; the other reading — open ones included: 8.0; spells (closed): 4968",
+   "S10: every row of the ledger whose entry bell is 2025-10-11T00:00:00Z, the seven setups, open included; the other reading — by setup: TIDE 2 · BREAK 0 · SWEEP 1 · BOX-WICK 4 · BOX-DEVIATION 0 · BOX-EDGE 3 · SPRING-LONG-20 0; distinct coins: 7",
+   "S11: mean over trades of the worst point (zero or below), closed BREAK trades on INJ; the other reading — open ones included: -8.74; trades (closed): 61",
+   "S12: side +1, the thirty, closed; the other reading — open ones included: 309",
+   "S13: the plain sum of the weighted results (Σ wish[j] × r[j+1], before costs) of closed TIDE trades on BTC; the other reading — open ones included: 268.4; the sum of their moves instead: 467.6",
+   "S14: odd bars whose open time is in UTC 2022, all bars of the 47 tapes (warm-up included); the other reading — the bar's bell in 2022: 68",
+   "S15: the entry bell falls on a Sunday (UTC) and in 2021, all 47 coins, closed; the other reading — bar a opened on a Sunday in 2021: 67",
+   "S16: side −1, the 17, the entry bell's UTC year 2025, closed; the other reading — bar a opened in 2025: 129",
+   "S17: distinct entry-bell times among closed BREAK trades of the 47 coins; the other reading — open ones included: 1961; distinct UTC dates of those bells: 1177",
+   "S18: mean of bars = e − a over closed SWEEP trades, all 47 coins; the other reading — open ones included: 20.78; trades (closed): 19189"
+  ]
+ },
+ "row_order": [
+  "LG1",
+  "LG2",
+  "LG3",
+  "LG4",
+  "LG5",
+  "LG6",
+  "LG7",
+  "LG8",
+  "LG9",
+  "LG10",
+  "LG11a",
+  "LG11b",
+  "LG11c",
+  "LG11d",
+  "LG12",
+  "LG13.2",
+  "LG13.5",
+  "LG13.12",
+  "LG13.20",
+  "LG14",
+  "LG15",
+  "LG16a",
+  "LG16b",
+  "LG16c",
+  "LG16d",
+  "LG17a",
+  "LG17b",
+  "LG17c",
+  "LG18",
+  "LG19",
+  "EV1",
+  "EV2a",
+  "EV2b",
+  "EV2c",
+  "EV2d",
+  "SC1",
+  "SC2",
+  "SC3",
+  "SC4",
+  "SC5",
+  "SC6",
+  "SC7",
+  "SC8",
+  "SC9",
+  "SC10",
+  "SC11",
+  "SC12",
+  "SC13",
+  "SC14",
+  "ST BREAK F17",
+  "ST BREAK N30",
+  "ST TIDE F17",
+  "ST TIDE N30",
+  "ST SWEEP",
+  "ST BOX-WICK",
+  "ST BOX-DEVIATION",
+  "ST BOX-EDGE",
+  "ST NULL",
+  "ST ALWAYS LONG",
+  "ST CARRY-FULL",
+  "ST CARRY-47",
+  "ST EXCESS F17",
+  "ST EXCESS N30",
+  "BK1",
+  "BK2",
+  "BK3"
+ ],
+ "rows": {
+  "BK1": {
+   "difference": [
+    0.0004945481046960687,
+    -0.0028451324069358463,
+    0.032566380847491416,
+    0,
+    -0.0003925736239265287,
+    0.03537345115714885,
+    0.00980448498491171,
+    0
+   ],
+   "mine": [
+    1.156494548104696,
+    19.897154867593063,
+    16.03256638084749,
+    301,
+    1.6006074263760734,
+    19.83537345115715,
+    17.40980448498491,
+    241
+   ],
+   "notes": "days 2020-04-12 … 2026-12-25 (2449 days)",
+   "part": "b4",
+   "target": [
+    1.156,
+    19.9,
+    16.0,
+    301,
+    1.601,
+    19.8,
+    17.4,
+    241
+   ],
+   "the_contracts_cell": {
+    "figure": "1.156 19.9 16.0 301 · 1.601 19.8 17.4 241",
+    "tolerance": "±0.005; ±0.1; ±0.1; exact",
+    "what": "books T-1 · T-2 on the home five (days 2020-04-12 … 2026-12-25): Sharpe · yearly swing % · deepest loss from a high % · longest stretch under a high, days"
+   },
+   "tolerance": [
+    0.005,
+    0.1,
+    0.1,
+    "exact",
+    0.005,
+    0.1,
+    0.1,
+    "exact"
+   ],
+   "verdict": "SAME",
+   "what": "books T-1 · T-2 on the home five: Sharpe · yearly swing % · deepest loss from a high % · longest stretch under a high, days"
+  },
+  "BK2": {
+   "difference": [
+    -0.04985754985754909,
+    0,
+    -0.009876543209877298,
+    0,
+    0.0020219061554196394,
+    0.002332927410221508,
+    -0.015954415954418266,
+    0,
+    -0.04074074074074474,
+    0,
+    0.004573131891834059,
+    -0.001526389218939217
+   ],
+   "mine": [
+    42.45014245014245,
+    351,
+    56.79012345679012,
+    81,
+    1.0520219061554197,
+    0.9623329274102215,
+    45.58404558404558,
+    351,
+    59.25925925925925,
+    81,
+    1.494573131891834,
+    1.4384736107810607
+   ],
+   "notes": "best month dropped: T-1 2020-07, T-2 2020-07; the counts of weeks and months ('of 351', 'of 81') are compared exactly",
+   "part": "b4",
+   "target": [
+    42.5,
+    351,
+    56.8,
+    81,
+    1.05,
+    0.96,
+    45.6,
+    351,
+    59.3,
+    81,
+    1.49,
+    1.44
+   ],
+   "the_contracts_cell": {
+    "figure": "42.5 of 351 56.8 of 81 1.05 0.96 · 45.6 of 351 59.3 of 81 1.49 1.44",
+    "tolerance": "±0.1; ±0.02",
+    "what": "T-1 · T-2: weeks (Monday to Sunday) with a positive sum, % of all weeks · months positive, % of all months · Sharpe without the best month · Sharpe at triple costs"
+   },
+   "tolerance": [
+    0.1,
+    "exact",
+    0.1,
+    "exact",
+    0.02,
+    0.02,
+    0.1,
+    "exact",
+    0.1,
+    "exact",
+    0.02,
+    0.02
+   ],
+   "verdict": "SAME",
+   "what": "T-1 · T-2: weeks (Monday to Sunday) with a positive sum, % of all weeks · weeks · months positive, % of all months · months · Sharpe without the best month · Sharpe at triple costs"
+  },
+  "BK3": {
+   "difference": [
+    3.269879685141586e-05,
+    -0.03452615303888962,
+    0,
+    -0.002538150692155461,
+    0.0015747275792219462,
+    0.0041128782713774625
+   ],
+   "mine": [
+    0.8090326987968515,
+    39.76547384696111,
+    837,
+    0.3474618493078445,
+    0.791574727579222,
+    0.44411287827137746
+   ],
+   "notes": "HOLD's own yearly swing 42.23 %, scaled by 0.4711; HOLD lacks 0 of the books' days",
+   "part": "b4",
+   "target": [
+    0.809,
+    39.8,
+    837,
+    0.35,
+    0.79,
+    0.44
+   ],
+   "the_contracts_cell": {
+    "figure": "0.809 · 39.8 · 837 // 0.35 · 0.79 · 0.44",
+    "tolerance": "±0.005; ±0.2; exact; ±0.01",
+    "what": "HOLD (the ruler's ALWAYS LONG on the home five, warm-up 1,300 bars, on the books' days): Sharpe · deepest loss from a high at T-1's yearly swing % · longest stretch under a high, days // T-1 minus HOLD · T-2 minus HOLD · T-2 minus T-1 (Sharpes)"
+   },
+   "tolerance": [
+    0.005,
+    0.2,
+    "exact",
+    0.01,
+    0.01,
+    0.01
+   ],
+   "verdict": "SAME",
+   "what": "HOLD (the ruler's ALWAYS LONG on the home five, warm-up 1,300, on the books' days): Sharpe · deepest loss from a high at T-1's yearly swing % · longest stretch under a high, days // T-1 minus HOLD · T-2 minus HOLD · T-2 minus T-1 (Sharpes)"
+  },
+  "EV1": {
+   "difference": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "mine": [
+    54441,
+    27248,
+    14086,
+    2
+   ],
+   "notes": "",
+   "part": "b2",
+   "target": [
+    54441,
+    27248,
+    14086,
+    2
+   ],
+   "the_contracts_cell": {
+    "figure": "54,441 · 27,248 · 14,086 · 2",
+    "tolerance": "exact",
+    "what": "swing-failure event bars past warm-up, 47 coins: all · swept the 20-bar level only · swept all three · with no side"
+   },
+   "tolerance": [
+    "exact",
+    "exact",
+    "exact",
+    "exact"
+   ],
+   "verdict": "SAME",
+   "what": "swing-failure event bars past warm-up, 47 coins: all · swept the 20-bar level only · swept all three · with no side"
+  },
+  "EV2a": {
+   "difference": [
+    0,
+    -0.0023029419592932587
+   ],
+   "mine": [
+    9211,
+    1.4576970580407067
+   ],
+   "notes": "9210 of them have 18 bars after and a move",
+   "part": "b2",
+   "target": [
+    9211,
+    1.46
+   ],
+   "the_contracts_cell": {
+    "figure": "9,211 · 1.46",
+    "tolerance": "exact; ±0.02",
+    "what": "event bars, long, month up: count · mean move over the next 18 bars in the fade's direction %"
+   },
+   "tolerance": [
+    "exact",
+    0.02
+   ],
+   "verdict": "SAME",
+   "what": "event bars, long, month up: count · mean move over the next 18 bars in the fade's direction %"
+  },
+  "EV2b": {
+   "difference": [
+    0,
+    0.0026926878680686994
+   ],
+   "mine": [
+    18044,
+    0.1326926878680687
+   ],
+   "notes": "18036 of them have 18 bars after and a move",
+   "part": "b2",
+   "target": [
+    18044,
+    0.13
+   ],
+   "the_contracts_cell": {
+    "figure": "18,044 · 0.13",
+    "tolerance": "exact; ±0.02",
+    "what": "event bars, long, month not up: count · mean move over the next 18 bars in the fade's direction %"
+   },
+   "tolerance": [
+    "exact",
+    0.02
+   ],
+   "verdict": "SAME",
+   "what": "event bars, long, month not up: count · mean move over the next 18 bars in the fade's direction %"
+  },
+  "EV2c": {
+   "difference": [
+    0,
+    -0.0007136916547473282
+   ],
+   "mine": [
+    11944,
+    0.28928630834525265
+   ],
+   "notes": "11905 of them have 18 bars after and a move",
+   "part": "b2",
+   "target": [
+    11944,
+    0.29
+   ],
+   "the_contracts_cell": {
+    "figure": "11,944 · 0.29",
+    "tolerance": "exact; ±0.02",
+    "what": "event bars, short, month not up: count · mean move over the next 18 bars in the fade's direction %"
+   },
+   "tolerance": [
+    "exact",
+    0.02
+   ],
+   "verdict": "SAME",
+   "what": "event bars, short, month not up: count · mean move over the next 18 bars in the fade's direction %"
+  },
+  "EV2d": {
+   "difference": [
+    0,
+    -0.004019888829865259
+   ],
+   "mine": [
+    15240,
+    -1.6540198888298652
+   ],
+   "notes": "15230 of them have 18 bars after and a move",
+   "part": "b2",
+   "target": [
+    15240,
+    -1.65
+   ],
+   "the_contracts_cell": {
+    "figure": "15,240 · -1.65",
+    "tolerance": "exact; ±0.02",
+    "what": "event bars, short, month up: count · mean move over the next 18 bars in the fade's direction %"
+   },
+   "tolerance": [
+    "exact",
+    0.02
+   ],
+   "verdict": "SAME",
+   "what": "event bars, short, month up: count · mean move over the next 18 bars in the fade's direction %"
+  },
+  "LG1": {
+   "difference": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "mine": [
+    42352,
+    9943,
+    3443,
+    19223,
+    1918,
+    847,
+    3295,
+    3683
+   ],
+   "notes": "",
+   "part": "b1",
+   "target": [
+    42352,
+    9943,
+    3443,
+    19223,
+    1918,
+    847,
+    3295,
+    3683
+   ],
+   "the_contracts_cell": {
+    "figure": "42,352 · 9,943 · 3,443 · 19,223 · 1,918 · 847 · 3,295 · 3,683",
+    "tolerance": "exact",
+    "what": "trades in the ledger, open ones included: all · TIDE · BREAK · SWEEP · BOX-WICK · BOX-DEVIATION · BOX-EDGE · SPRING-LONG-20"
+   },
+   "tolerance": [
+    "exact",
+    "exact",
+    "exact",
+    "exact",
+    "exact",
+    "exact",
+    "exact",
+    "exact"
+   ],
+   "verdict": "SAME",
+   "what": "trades in the ledger, open ones included: all · TIDE · BREAK · SWEEP · BOX-WICK · BOX-DEVIATION · BOX-EDGE · SPRING-LONG-20"
+  },
+  "LG10": {
+   "difference": [
+    -0.0016073504045461817,
+    -0.004249406116330512,
+    -0.009623677000035968,
+    0.026354953999998543
+   ],
+   "mine": [
+    12.838392649595454,
+    -6.26424940611633,
+    390.790376323,
+    -69.973645046
+   ],
+   "notes": "",
+   "part": "b1",
+   "target": [
+    12.84,
+    -6.26,
+    390.8,
+    -70.0
+   ],
+   "the_contracts_cell": {
+    "figure": "12.84 · -6.26 · 390.8 · -70.0",
+    "tolerance": "±0.02; ±0.1",
+    "what": "BREAK: mean winner % · mean loser % (move ≤ 0) · best % · worst %"
+   },
+   "tolerance": [
+    0.02,
+    0.02,
+    0.1,
+    0.1
+   ],
+   "verdict": "SAME",
+   "what": "BREAK: mean winner % · mean loser % (move <= 0) · best % · worst %"
+  },
+  "LG11a": {
+   "difference": [
+    0,
+    -0.04864864864865126,
+    0.00299742396785474,
+    0.0
+   ],
+   "mine": [
+    1776,
+    26.351351351351347,
+    -3.7270025760321452,
+    18.0
+   ],
+   "notes": "",
+   "part": "b1",
+   "target": [
+    1776,
+    26.4,
+    -3.73,
+    18.0
+   ],
+   "the_contracts_cell": {
+    "figure": "1,776 · 26.4 · -3.73 · 18.0",
+    "tolerance": "count exact; ±0.1; ±0.02; ±0.1",
+    "what": "BREAK trades with one event inside: count · winners % · mean move % · mean bars"
+   },
+   "tolerance": [
+    "exact",
+    0.1,
+    0.02,
+    0.1
+   ],
+   "verdict": "SAME",
+   "what": "BREAK trades with one event inside: count · winners % · mean move % · mean bars"
+  },
+  "LG11b": {
+   "difference": [
+    0,
+    -0.01823899371069615,
+    0.0022544523335026323,
+    0.02201257861635142
+   ],
+   "mine": [
+    795,
+    53.081761006289305,
+    1.0722544523335027,
+    23.72201257861635
+   ],
+   "notes": "",
+   "part": "b1",
+   "target": [
+    795,
+    53.1,
+    1.07,
+    23.7
+   ],
+   "the_contracts_cell": {
+    "figure": "795 · 53.1 · 1.07 · 23.7",
+    "tolerance": "count exact; ±0.1; ±0.02; ±0.1",
+    "what": "BREAK trades with two inside: count · winners % · mean move % · mean bars"
+   },
+   "tolerance": [
+    "exact",
+    0.1,
+    0.02,
+    0.1
+   ],
+   "verdict": "SAME",
+   "what": "BREAK trades with two inside: count · winners % · mean move % · mean bars"
+  },
+  "LG11c": {
+   "difference": [
+    0,
+    0.0015503875969073988,
+    -0.0021421075888401475,
+    -0.02868217054263411
+   ],
+   "mine": [
+    645,
+    86.20155038759691,
+    11.39785789241116,
+    30.471317829457366
+   ],
+   "notes": "",
+   "part": "b1",
+   "target": [
+    645,
+    86.2,
+    11.4,
+    30.5
+   ],
+   "the_contracts_cell": {
+    "figure": "645 · 86.2 · 11.40 · 30.5",
+    "tolerance": "count exact; ±0.1; ±0.02; ±0.1",
+    "what": "BREAK trades with three or four inside: count · winners % · mean move % · mean bars"
+   },
+   "tolerance": [
+    "exact",
+    0.1,
+    0.02,
+    0.1
+   ],
+   "verdict": "SAME",
+   "what": "BREAK trades with three or four inside: count · winners % · mean move % · mean bars"
+  },
+  "LG11d": {
+   "difference": [
+    0,
+    0.009417040358755457,
+    0.004555945459159716,
+    -0.013452914798207871
+   ],
+   "mine": [
+    223,
+    97.30941704035875,
+    38.74455594545916,
+    42.98654708520179
+   ],
+   "notes": "",
+   "part": "b1",
+   "target": [
+    223,
+    97.3,
+    38.74,
+    43.0
+   ],
+   "the_contracts_cell": {
+    "figure": "223 · 97.3 · 38.74 · 43.0",
+    "tolerance": "count exact; ±0.1; ±0.02; ±0.1",
+    "what": "BREAK trades with five or more inside: count · winners % · mean move % · mean bars"
+   },
+   "tolerance": [
+    "exact",
+    0.1,
+    0.02,
+    0.1
+   ],
+   "verdict": "SAME",
+   "what": "BREAK trades with five or more inside: count · winners % · mean move % · mean bars"
+  },
+  "LG12": {
+   "difference": [
+    -0.014841202375706075,
+    -0.030495644817008838,
+    0.0005823269629106065,
+    0.0016895417056415618
+   ],
+   "mine": [
+    40.28515879762429,
+    97.06950435518299,
+    2.5805823269629107,
+    0.09168954170564156
+   ],
+   "notes": "n = 3439, ⌊n/100⌋ = 34, ⌊n/20⌋ = 171",
+   "part": "b1",
+   "target": [
+    40.3,
+    97.1,
+    2.58,
+    0.09
+   ],
+   "the_contracts_cell": {
+    "figure": "40.3 · 97.1 · 2.58 · 0.09",
+    "tolerance": "±0.2; ±0.02",
+    "what": "BREAK, sorted best first: share of the sum of moves brought by the best ⌊n/100⌋ trades % · by the best ⌊n/20⌋ % · mean without the best five % · mean without the best ⌊n/20⌋ %"
+   },
+   "tolerance": [
+    0.2,
+    0.2,
+    0.02,
+    0.02
+   ],
+   "verdict": "SAME",
+   "what": "BREAK, sorted best first: share of the sum of moves by the best ⌊n/100⌋ % · by the best ⌊n/20⌋ % · mean without the best five % · mean without the best ⌊n/20⌋ %"
+  },
+  "LG13.12": {
+   "difference": [
+    0,
+    -0.025850340136054584,
+    -0.003302340360791689
+   ],
+   "mine": [
+    588,
+    10.374149659863946,
+    -9.253302340360792
+   ],
+   "notes": "",
+   "part": "b1",
+   "target": [
+    588,
+    10.4,
+    -9.25
+   ],
+   "the_contracts_cell": {
+    "figure": "588 · 10.4 · -9.25",
+    "tolerance": "count exact; ±0.1; ±0.02",
+    "what": "BREAK trades whose worst point was 12 % or more under the entry: count · of them ended higher % · their mean move %"
+   },
+   "tolerance": [
+    "exact",
+    0.1,
+    0.02
+   ],
+   "verdict": "SAME",
+   "what": "BREAK trades whose worst point was 12 % or more under the entry: count · of them ended higher % · their mean move %"
+  },
+  "LG13.2": {
+   "difference": [
+    0,
+    0.018360071301245284,
+    0.004293292911230956
+   ],
+   "mine": [
+    2805,
+    37.71836007130125,
+    0.22429329291123096
+   ],
+   "notes": "",
+   "part": "b1",
+   "target": [
+    2805,
+    37.7,
+    0.22
+   ],
+   "the_contracts_cell": {
+    "figure": "2,805 · 37.7 · 0.22",
+    "tolerance": "count exact; ±0.1; ±0.02",
+    "what": "BREAK trades whose worst point was 2 % or more under the entry: count · of them ended higher % · their mean move %"
+   },
+   "tolerance": [
+    "exact",
+    0.1,
+    0.02
+   ],
+   "verdict": "SAME",
+   "what": "BREAK trades whose worst point was 2 % or more under the entry: count · of them ended higher % · their mean move %"
+  },
+  "LG13.20": {
+   "difference": [
+    0,
+    0.032258064516128115,
+    -0.0025908072777696134
+   ],
+   "mine": [
+    155,
+    9.032258064516128,
+    -15.07259080727777
+   ],
+   "notes": "",
+   "part": "b1",
+   "target": [
+    155,
+    9.0,
+    -15.07
+   ],
+   "the_contracts_cell": {
+    "figure": "155 · 9.0 · -15.07",
+    "tolerance": "count exact; ±0.1; ±0.02",
+    "what": "BREAK trades whose worst point was 20 % or more under the entry: count · of them ended higher % · their mean move %"
+   },
+   "tolerance": [
+    "exact",
+    0.1,
+    0.02
+   ],
+   "verdict": "SAME",
+   "what": "BREAK trades whose worst point was 20 % or more under the entry: count · of them ended higher % · their mean move %"
+  },
+  "LG13.5": {
+   "difference": [
+    0,
+    0.0196738558653351,
+    -0.0025905569633439818
+   ],
+   "mine": [
+    1901,
+    22.619673855865337,
+    -3.142590556963344
+   ],
+   "notes": "",
+   "part": "b1",
+   "target": [
+    1901,
+    22.6,
+    -3.14
+   ],
+   "the_contracts_cell": {
+    "figure": "1,901 · 22.6 · -3.14",
+    "tolerance": "count exact; ±0.1; ±0.02",
+    "what": "BREAK trades whose worst point was 5 % or more under the entry: count · of them ended higher % · their mean move %"
+   },
+   "tolerance": [
+    "exact",
+    0.1,
+    0.02
+   ],
+   "verdict": "SAME",
+   "what": "BREAK trades whose worst point was 5 % or more under the entry: count · of them ended higher % · their mean move %"
+  },
+  "LG14": {
+   "difference": [
+    0.025497525002524668,
+    -0.0019748509197693442,
+    0.0,
+    0.037094656025857375
+   ],
+   "mine": [
+    12.425497525002525,
+    0.6980251490802306,
+    8.0,
+    47.23709465602586
+   ],
+   "notes": "",
+   "part": "b1",
+   "target": [
+    12.4,
+    0.7,
+    8,
+    47.2
+   ],
+   "the_contracts_cell": {
+    "figure": "12.4 · 0.70 · 8 · 47.2",
+    "tolerance": "±0.1; ±0.02; exact; ±0.1",
+    "what": "TIDE spells: share ending with a positive weighted result % · mean weighted result % · median bars · share lasting 6 bars or fewer %"
+   },
+   "tolerance": [
+    0.1,
+    0.02,
+    "exact",
+    0.1
+   ],
+   "verdict": "SAME",
+   "what": "TIDE spells: share ending with a positive weighted result % · mean weighted result % · median bars · share lasting 6 bars or fewer %"
+  },
+  "LG15": {
+   "difference": [
+    0,
+    0.03836860590138258,
+    -0.0257251868602566,
+    0
+   ],
+   "mine": [
+    724,
+    262.93836860590136,
+    93.57427481313974,
+    925
+   ],
+   "notes": "",
+   "part": "b1",
+   "target": [
+    724,
+    262.9,
+    93.6,
+    925
+   ],
+   "the_contracts_cell": {
+    "figure": "724 · 262.9 // 93.6 // 925",
+    "tolerance": "count exact; ±0.5; ±0.5; exact",
+    "what": "TIDE spells longer than 180 bars: count · their share of the sum of all weighted results % // the share of that sum brought by spells on the long side, of any length % // the longest spell, bars"
+   },
+   "tolerance": [
+    "exact",
+    0.5,
+    0.5,
+    "exact"
+   ],
+   "verdict": "SAME",
+   "what": "TIDE spells longer than 180 bars: count · their share of the sum of all weighted results % // the share of that sum brought by spells on the long side, of any length % // the longest spell, bars"
+  },
+  "LG16a": {
+   "difference": [
+    0,
+    0.02743041549012304,
+    0.0024497266350314573,
+    0,
+    -0.010676156583635077,
+    0.004979495631295294
+   ],
+   "mine": [
+    9916,
+    58.02743041549012,
+    0.2724497266350315,
+    9273,
+    62.989323843416365,
+    -0.8850205043687047
+   ],
+   "notes": "",
+   "part": "b1",
+   "target": [
+    9916,
+    58.0,
+    0.27,
+    9273,
+    63.0,
+    -0.89
+   ],
+   "the_contracts_cell": {
+    "figure": "9,916 · 58.0 · 0.27 // 9,273 · 63.0 · -0.89",
+    "tolerance": "counts exact; ±0.1; ±0.02",
+    "what": "SWEEP: long trades count · winners % · mean move % // short trades count · winners % · mean move %"
+   },
+   "tolerance": [
+    "exact",
+    0.1,
+    0.02,
+    "exact",
+    0.1,
+    0.02
+   ],
+   "verdict": "SAME",
+   "what": "SWEEP: long trades count · winners % · mean move % // short trades count · winners % · mean move %"
+  },
+  "LG16b": {
+   "difference": [
+    0,
+    -0.038998211091232804,
+    0.0015641542729372404,
+    0,
+    -0.040100250626565526,
+    -0.0024165175330392863
+   ],
+   "mine": [
+    1118,
+    40.16100178890877,
+    0.20156415427293725,
+    798,
+    33.959899749373434,
+    -1.4624165175330393
+   ],
+   "notes": "",
+   "part": "b1",
+   "target": [
+    1118,
+    40.2,
+    0.2,
+    798,
+    34.0,
+    -1.46
+   ],
+   "the_contracts_cell": {
+    "figure": "1,118 · 40.2 · 0.20 // 798 · 34.0 · -1.46",
+    "tolerance": "counts exact; ±0.1; ±0.02",
+    "what": "BOX-WICK: long trades count · winners % · mean move % // short trades count · winners % · mean move %"
+   },
+   "tolerance": [
+    "exact",
+    0.1,
+    0.02,
+    "exact",
+    0.1,
+    0.02
+   ],
+   "verdict": "SAME",
+   "what": "BOX-WICK: long trades count · winners % · mean move % // short trades count · winners % · mean move %"
+  },
+  "LG16c": {
+   "difference": [
+    0,
+    -0.001098901098906424,
+    0.00014340185777661496,
+    0,
+    -0.03061224489795933,
+    -0.00044878987655194713
+   ],
+   "mine": [
+    455,
+    41.098901098901095,
+    0.6901434018577766,
+    392,
+    35.96938775510204,
+    -1.1704487898765519
+   ],
+   "notes": "",
+   "part": "b1",
+   "target": [
+    455,
+    41.1,
+    0.69,
+    392,
+    36.0,
+    -1.17
+   ],
+   "the_contracts_cell": {
+    "figure": "455 · 41.1 · 0.69 // 392 · 36.0 · -1.17",
+    "tolerance": "counts exact; ±0.1; ±0.02",
+    "what": "BOX-DEVIATION: long trades count · winners % · mean move % // short trades count · winners % · mean move %"
+   },
+   "tolerance": [
+    "exact",
+    0.1,
+    0.02,
+    "exact",
+    0.1,
+    0.02
+   ],
+   "verdict": "SAME",
+   "what": "BOX-DEVIATION: long trades count · winners % · mean move % // short trades count · winners % · mean move %"
+  },
+  "LG16d": {
+   "difference": [
+    0,
+    -0.042677824267777,
+    0.004454206951601897,
+    0,
+    -0.028488372093029568,
+    0.004076903135726173
+   ],
+   "mine": [
+    1912,
+    46.75732217573222,
+    -0.1855457930483981,
+    1376,
+    39.17151162790697,
+    -2.225923096864274
+   ],
+   "notes": "",
+   "part": "b1",
+   "target": [
+    1912,
+    46.8,
+    -0.19,
+    1376,
+    39.2,
+    -2.23
+   ],
+   "the_contracts_cell": {
+    "figure": "1,912 · 46.8 · -0.19 // 1,376 · 39.2 · -2.23",
+    "tolerance": "counts exact; ±0.1; ±0.02",
+    "what": "BOX-EDGE: long trades count · winners % · mean move % // short trades count · winners % · mean move %"
+   },
+   "tolerance": [
+    "exact",
+    0.1,
+    0.02,
+    "exact",
+    0.1,
+    0.02
+   ],
+   "verdict": "SAME",
+   "what": "BOX-EDGE: long trades count · winners % · mean move % // short trades count · winners % · mean move %"
+  },
+  "LG17a": {
+   "difference": [
+    0,
+    -0.04885177453027012,
+    0.0018542881406791167
+   ],
+   "mine": [
+    1141,
+    59.55114822546973,
+    -5.868145711859321
+   ],
+   "notes": "",
+   "part": "b1",
+   "target": [
+    1141,
+    59.6,
+    -5.87
+   ],
+   "the_contracts_cell": {
+    "figure": "1,141 · 59.6 · -5.87",
+    "tolerance": "count exact; ±0.1; ±0.02",
+    "what": "BOX-WICK trades ended by the death of their box: count · share % · mean move %"
+   },
+   "tolerance": [
+    "exact",
+    0.1,
+    0.02
+   ],
+   "verdict": "SAME",
+   "what": "BOX-WICK trades ended by the death of their box: count · share % · mean move %"
+  },
+  "LG17b": {
+   "difference": [
+    0,
+    -0.00295159386068633,
+    -0.0015275664327498717
+   ],
+   "mine": [
+    487,
+    57.497048406139314,
+    -5.19152756643275
+   ],
+   "notes": "",
+   "part": "b1",
+   "target": [
+    487,
+    57.5,
+    -5.19
+   ],
+   "the_contracts_cell": {
+    "figure": "487 · 57.5 · -5.19",
+    "tolerance": "count exact; ±0.1; ±0.02",
+    "what": "BOX-DEVIATION trades ended by the death of their box: count · share % · mean move %"
+   },
+   "tolerance": [
+    "exact",
+    0.1,
+    0.02
+   ],
+   "verdict": "SAME",
+   "what": "BOX-DEVIATION trades ended by the death of their box: count · share % · mean move %"
+  },
+  "LG17c": {
+   "difference": [
+    0,
+    -0.013138686131384247,
+    0.0018857558211298198
+   ],
+   "mine": [
+    1854,
+    56.386861313868614,
+    -11.58811424417887
+   ],
+   "notes": "",
+   "part": "b1",
+   "target": [
+    1854,
+    56.4,
+    -11.59
+   ],
+   "the_contracts_cell": {
+    "figure": "1,854 · 56.4 · -11.59",
+    "tolerance": "count exact; ±0.1; ±0.02",
+    "what": "BOX-EDGE trades ended by the death of their box: count · share % · mean move %"
+   },
+   "tolerance": [
+    "exact",
+    0.1,
+    0.02
+   ],
+   "verdict": "SAME",
+   "what": "BOX-EDGE trades ended by the death of their box: count · share % · mean move %"
+  },
+  "LG18": {
+   "difference": [
+    0,
+    0,
+    0,
+    -0.015582538000046497,
+    -0.0053824362999961295
+   ],
+   "mine": [
+    11839,
+    115,
+    27,
+    -287.915582538,
+    -57.7053824363
+   ],
+   "notes": "",
+   "part": "b1",
+   "target": [
+    11839,
+    115,
+    27,
+    -287.9,
+    -57.7
+   ],
+   "the_contracts_cell": {
+    "figure": "11,839 · 115 · 27 · -287.9 // -57.7",
+    "tolerance": "exact; ±0.1",
+    "what": "the four fades together, short trades: count · lost more than 50 % · lost more than 100 % · worst move % // worst long move %"
+   },
+   "tolerance": [
+    "exact",
+    "exact",
+    "exact",
+    0.1,
+    0.1
+   ],
+   "verdict": "SAME",
+   "what": "the four fades together, short trades: count · lost more than 50 % · lost more than 100 % · worst move % // worst long move %"
+  },
+  "LG19": {
+   "difference": [
+    0,
+    -0.03101633777233559,
+    0,
+    0.0018587358759170058
+   ],
+   "mine": [
+    309,
+    32.66898366222767,
+    22,
+    -31.948141264124082
+   ],
+   "notes": "",
+   "part": "b1",
+   "target": [
+    309,
+    32.7,
+    22,
+    -31.95
+   ],
+   "the_contracts_cell": {
+    "figure": "309 · 32.7 // 22 · -31.95",
+    "tolerance": "exact; ±0.3; exact; ±0.05",
+    "what": "BOX-EDGE trades longer than 100 bars: count · their share of the sum of all BOX-EDGE moves % // longer than 500 bars: count · mean move %"
+   },
+   "tolerance": [
+    "exact",
+    0.3,
+    "exact",
+    0.05
+   ],
+   "verdict": "SAME",
+   "what": "BOX-EDGE trades longer than 100 bars: count · their share of the sum of all BOX-EDGE moves % // longer than 500 bars: count · mean move %"
+  },
+  "LG2": {
+   "difference": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "mine": [
+    92,
+    44,
+    4,
+    34,
+    2,
+    0,
+    7,
+    1
+   ],
+   "notes": "",
+   "part": "b1",
+   "target": [
+    92,
+    44,
+    4,
+    34,
+    2,
+    0,
+    7,
+    1
+   ],
+   "the_contracts_cell": {
+    "figure": "92 · 44 · 4 · 34 · 2 · 0 · 7 · 1",
+    "tolerance": "exact",
+    "what": "of them still open at the tape's end: all · TIDE · BREAK · SWEEP · BOX-WICK · BOX-DEVIATION · BOX-EDGE · SPRING-LONG-20"
+   },
+   "tolerance": [
+    "exact",
+    "exact",
+    "exact",
+    "exact",
+    "exact",
+    "exact",
+    "exact",
+    "exact"
+   ],
+   "verdict": "SAME",
+   "what": "of them still open at the tape's end: all · the seven"
+  },
+  "LG3": {
+   "difference": [
+    0,
+    0.010081826447112974,
+    0.002998397284567522,
+    0.002427184469999899
+   ],
+   "mine": [
+    9899,
+    19.810081826447114,
+    1.6329983972845674,
+    -1.74757281553
+   ],
+   "notes": "",
+   "part": "b1",
+   "target": [
+    9899,
+    19.8,
+    1.63,
+    -1.75
+   ],
+   "the_contracts_cell": {
+    "figure": "9,899 · 19.8 · 1.63 · -1.75",
+    "tolerance": "count exact; ±0.1; ±0.02",
+    "what": "TIDE, closed trades: count · winners % · mean move % · median move %"
+   },
+   "tolerance": [
+    "exact",
+    0.1,
+    0.02,
+    0.02
+   ],
+   "verdict": "SAME",
+   "what": "TIDE, closed trades: count · winners % · mean move % · median move %"
+  },
+  "LG4": {
+   "difference": [
+    0,
+    -0.04291945332945346,
+    0.003230599306379034,
+    -0.0032371603019999973
+   ],
+   "mine": [
+    3439,
+    48.357080546670545,
+    2.9732305993063792,
+    -0.323237160302
+   ],
+   "notes": "",
+   "part": "b1",
+   "target": [
+    3439,
+    48.4,
+    2.97,
+    -0.32
+   ],
+   "the_contracts_cell": {
+    "figure": "3,439 · 48.4 · 2.97 · -0.32",
+    "tolerance": "count exact; ±0.1; ±0.02",
+    "what": "BREAK, closed trades: count · winners % · mean move % · median move %"
+   },
+   "tolerance": [
+    "exact",
+    0.1,
+    0.02,
+    0.02
+   ],
+   "verdict": "SAME",
+   "what": "BREAK, closed trades: count · winners % · mean move % · median move %"
+  },
+  "LG5": {
+   "difference": [
+    0,
+    0.02524362916253864,
+    0.0031073194174773833,
+    0.0035695538100000146
+   ],
+   "mine": [
+    19189,
+    60.42524362916254,
+    -0.2868926805825226,
+    1.44356955381
+   ],
+   "notes": "",
+   "part": "b1",
+   "target": [
+    19189,
+    60.4,
+    -0.29,
+    1.44
+   ],
+   "the_contracts_cell": {
+    "figure": "19,189 · 60.4 · -0.29 · 1.44",
+    "tolerance": "count exact; ±0.1; ±0.02",
+    "what": "SWEEP, closed trades: count · winners % · mean move % · median move %"
+   },
+   "tolerance": [
+    "exact",
+    0.1,
+    0.02,
+    0.02
+   ],
+   "verdict": "SAME",
+   "what": "SWEEP, closed trades: count · winners % · mean move % · median move %"
+  },
+  "LG6": {
+   "difference": [
+    0,
+    -0.021711899791235112,
+    -0.0014716370115978594,
+    0.0009864685699998432
+   ],
+   "mine": [
+    1916,
+    37.578288100208766,
+    -0.49147163701159785,
+    -1.91901353143
+   ],
+   "notes": "",
+   "part": "b1",
+   "target": [
+    1916,
+    37.6,
+    -0.49,
+    -1.92
+   ],
+   "the_contracts_cell": {
+    "figure": "1,916 · 37.6 · -0.49 · -1.92",
+    "tolerance": "count exact; ±0.1; ±0.02",
+    "what": "BOX-WICK, closed trades: count · winners % · mean move % · median move %"
+   },
+   "tolerance": [
+    "exact",
+    0.1,
+    0.02,
+    0.02
+   ],
+   "verdict": "SAME",
+   "what": "BOX-WICK, closed trades: count · winners % · mean move % · median move %"
+  },
+  "LG7": {
+   "difference": [
+    0,
+    0.024911452184177563,
+    -0.0009571166308382784,
+    0.0007873436399998823
+   ],
+   "mine": [
+    847,
+    38.72491145218418,
+    -0.1709571166308383,
+    -1.72921265636
+   ],
+   "notes": "",
+   "part": "b1",
+   "target": [
+    847,
+    38.7,
+    -0.17,
+    -1.73
+   ],
+   "the_contracts_cell": {
+    "figure": "847 · 38.7 · -0.17 · -1.73",
+    "tolerance": "count exact; ±0.1; ±0.02",
+    "what": "BOX-DEVIATION, closed trades: count · winners % · mean move % · median move %"
+   },
+   "tolerance": [
+    "exact",
+    0.1,
+    0.02,
+    0.02
+   ],
+   "verdict": "SAME",
+   "what": "BOX-DEVIATION, closed trades: count · winners % · mean move % · median move %"
+  },
+  "LG8": {
+   "difference": [
+    0,
+    -0.017274939172750692,
+    0.000573680780481034,
+    -0.00029645649500009696
+   ],
+   "mine": [
+    3288,
+    43.58272506082725,
+    -1.039426319219519,
+    -3.820296456495
+   ],
+   "notes": "",
+   "part": "b1",
+   "target": [
+    3288,
+    43.6,
+    -1.04,
+    -3.82
+   ],
+   "the_contracts_cell": {
+    "figure": "3,288 · 43.6 · -1.04 · -3.82",
+    "tolerance": "count exact; ±0.1; ±0.02",
+    "what": "BOX-EDGE, closed trades: count · winners % · mean move % · median move %"
+   },
+   "tolerance": [
+    "exact",
+    0.1,
+    0.02,
+    0.02
+   ],
+   "verdict": "SAME",
+   "what": "BOX-EDGE, closed trades: count · winners % · mean move % · median move %"
+  },
+  "LG9": {
+   "difference": [
+    0,
+    -0.02248777838131133,
+    0.00024256026803737285,
+    0.0012350217794999674
+   ],
+   "mine": [
+    3682,
+    55.37751222161869,
+    1.7802425602680374,
+    0.8912350217795
+   ],
+   "notes": "",
+   "part": "b1",
+   "target": [
+    3682,
+    55.4,
+    1.78,
+    0.89
+   ],
+   "the_contracts_cell": {
+    "figure": "3,682 · 55.4 · 1.78 · 0.89",
+    "tolerance": "count exact; ±0.1; ±0.02",
+    "what": "SPRING-LONG-20, closed trades: count · winners % · mean move % · median move %"
+   },
+   "tolerance": [
+    "exact",
+    0.1,
+    0.02,
+    0.02
+   ],
+   "verdict": "SAME",
+   "what": "SPRING-LONG-20, closed trades: count · winners % · mean move % · median move %"
+  },
+  "SC1": {
+   "difference": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "mine": [
+    529882,
+    0,
+    7,
+    1
+   ],
+   "notes": "",
+   "part": "b3",
+   "target": [
+    529882,
+    0,
+    7,
+    1
+   ],
+   "the_contracts_cell": {
+    "figure": "529,882 · 0 · 7 · 1",
+    "tolerance": "exact",
+    "what": "bars on the 47 tapes · bars with no volume · bars repeating the bar before (open, high, low, close all equal) · bars with high = low"
+   },
+   "tolerance": [
+    "exact",
+    "exact",
+    "exact",
+    "exact"
+   ],
+   "verdict": "SAME",
+   "what": "bars on the 47 tapes · bars with no volume · bars repeating the bar before (open, high, low, close all equal) · bars with high = low"
+  },
+  "SC10": {
+   "difference": [
+    -0.01035184646699605,
+    0.04845212383009567,
+    -1.3461219656646373e-05,
+    -0.026829268292679842,
+    -0.0002593088211694239,
+    0,
+    0
+   ],
+   "mine": [
+    40.389648153533,
+    44.34845212383009,
+    0.19398653878034336,
+    51.07317073170732,
+    0.5017406911788306,
+    92,
+    4
+   ],
+   "notes": "",
+   "part": "b3",
+   "target": [
+    40.4,
+    44.3,
+    0.194,
+    51.1,
+    0.502,
+    92,
+    4
+   ],
+   "the_contracts_cell": {
+    "figure": "40.4 · 44.3 · 0.194 // 51.1 · 0.502 // 92 · 4",
+    "tolerance": "±0.1; ±0.005; exact",
+    "what": "BREAK trades alone at their bell (same bell = 1): share % · winners % · mean swings // not alone: winners % · mean swings // with a same bell of 20 or more: trades · distinct bells"
+   },
+   "tolerance": [
+    0.1,
+    0.1,
+    0.005,
+    0.1,
+    0.005,
+    "exact",
+    "exact"
+   ],
+   "verdict": "SAME",
+   "what": "BREAK trades alone at their bell (same bell = 1): share % · winners % · mean swings // not alone: winners % · mean swings // with a same bell of 20 or more: trades · distinct bells"
+  },
+  "SC11": {
+   "difference": [
+    0,
+    0,
+    0,
+    0,
+    -0.006213489113115145
+   ],
+   "mine": [
+    288485,
+    262,
+    70,
+    253,
+    49.89378651088688
+   ],
+   "notes": "",
+   "part": "b3",
+   "target": [
+    288485,
+    262,
+    70,
+    253,
+    49.9
+   ],
+   "the_contracts_cell": {
+    "figure": "288,485 · 262 · 70 · 253 // 49.9",
+    "tolerance": "exact; ±0.1",
+    "what": "funding prints on the 47 tapes · of half a per cent or more · of 1 % or more · negative among the half-per-cent ones // BNB's prints that are exactly zero %"
+   },
+   "tolerance": [
+    "exact",
+    "exact",
+    "exact",
+    "exact",
+    0.1
+   ],
+   "verdict": "SAME",
+   "what": "funding prints on the 47 tapes · of half a per cent or more · of 1 % or more · negative among the half-per-cent ones // BNB's prints that are exactly zero %"
+  },
+  "SC12": {
+   "difference": [
+    0,
+    0,
+    0,
+    4,
+    0
+   ],
+   "mine": [
+    36,
+    30,
+    6,
+    5,
+    0
+   ],
+   "notes": "funding cells that differ: 0; bars both hold: 110169.  'bars holding the changed prices' is counted as a coin's bars (a bar belongs to one coin's tape): 5.  The other reading, distinct bar opening times across the twelve: 1 (2023-11-10T12:00:00Z).  The reading written before the target was looked at is kept (I8).",
+   "part": "b3",
+   "target": [
+    36,
+    30,
+    6,
+    1,
+    0
+   ],
+   "the_contracts_cell": {
+    "figure": "36 · 30 · 6 · 1 // 0",
+    "tolerance": "exact",
+    "what": "cells that differ between the twelve as sealed on 8 October and as fetched on 25 December, on the bars both hold: all · volumes · prices · bars holding the changed prices // bars on which any of the seven setups' position sign differs"
+   },
+   "tolerance": [
+    "exact",
+    "exact",
+    "exact",
+    "exact",
+    "exact"
+   ],
+   "verdict": "DIFFERS",
+   "what": "cells that differ between the twelve as sealed on 8 October and as fetched on 25 December, on the bars both hold: all · volumes · prices · bars holding the changed prices // bars on which any of the seven setups' position sign differs"
+  },
+  "SC13": {
+   "difference": [
+    0,
+    0,
+    0,
+    0.03797468354488842,
+    -0.0039945090350727575,
+    -0.03827160493825943
+   ],
+   "mine": [
+    243,
+    16,
+    18,
+    5.537974683544888,
+    0.05600549096492724,
+    95.06172839506173
+   ],
+   "notes": "",
+   "part": "b3",
+   "target": [
+    243,
+    16,
+    18,
+    5.5,
+    0.06,
+    95.1
+   ],
+   "the_contracts_cell": {
+    "figure": "243 · 16 · 18 // 5.5 · 0.06 · 95.1",
+    "tolerance": "exact; ±0.2; ±0.01; ±0.5",
+    "what": "BREAK on the 17 in 2026, Binance against Hyperliquid, closed trades matched by coin and entry bell: on both · Binance only · Hyperliquid only // median absolute entry-price gap, bps · median absolute move gap % · same length %"
+   },
+   "tolerance": [
+    "exact",
+    "exact",
+    "exact",
+    0.2,
+    0.01,
+    0.5
+   ],
+   "verdict": "SAME",
+   "what": "BREAK on the 17 in 2026, Binance against Hyperliquid, closed trades matched by coin and entry bell: on both · Binance only · Hyperliquid only // median absolute entry-price gap, bps · median absolute move gap % · same length %"
+  },
+  "SC14": {
+   "difference": [
+    null,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mine": [
+    "02:35",
+    323.0,
+    89.0,
+    120.0,
+    140.0
+   ],
+   "notes": "",
+   "part": "b3",
+   "target": [
+    "02:35",
+    323.0,
+    89.0,
+    120.0,
+    140.0
+   ],
+   "the_contracts_cell": {
+    "figure": "02:35 · 323.00 · 89.00 and 120.00 · 140.00",
+    "tolerance": "exact",
+    "what": "Ether, the 4-hour bar opening 2020-03-13 00:00 UTC, read on the 5-minute tape: the bar that prints the high (open time) · that high · lowest low and highest high of the three bars before and the three after · the highest high of the 4-hour bar's other 5-minute bars"
+   },
+   "tolerance": [
+    "exact",
+    "exact",
+    "exact",
+    "exact",
+    "exact"
+   ],
+   "verdict": "SAME",
+   "what": "Ether, the 4-hour bar opening 2020-03-13 00:00 UTC, read on the 5-minute tape: the bar that prints the high (open time) · that high · lowest low and highest high of the three bars before and the three after · the highest high of the 4-hour bar's other 5-minute bars"
+  },
+  "SC2": {
+   "difference": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "mine": [
+    621,
+    446,
+    415,
+    3
+   ],
+   "notes": "",
+   "part": "b3",
+   "target": [
+    621,
+    446,
+    415,
+    3
+   ],
+   "the_contracts_cell": {
+    "figure": "621 · 446 · 415 · 3",
+    "tolerance": "exact",
+    "what": "odd bars (range > 30 %, or a wick > 15 %, or an opening gap > 3 %, each of the close before): all · by range · by wick · by gap"
+   },
+   "tolerance": [
+    "exact",
+    "exact",
+    "exact",
+    "exact"
+   ],
+   "verdict": "SAME",
+   "what": "odd bars (range > 30 %, or a wick > 15 %, or an opening gap > 3 %, each of the close before): all · by range · by wick · by gap"
+  },
+  "SC3": {
+   "difference": [
+    0,
+    0
+   ],
+   "mine": [
+    125,
+    10
+   ],
+   "notes": "",
+   "part": "b3",
+   "target": [
+    125,
+    10
+   ],
+   "the_contracts_cell": {
+    "figure": "125 · 10",
+    "tolerance": "exact",
+    "what": "bars whose close moved more than 25 % from the close before: all · of them not among the odd bars"
+   },
+   "tolerance": [
+    "exact",
+    "exact"
+   ],
+   "verdict": "SAME",
+   "what": "bars whose close moved more than 25 % from the close before: all · of them not among the odd bars"
+  },
+  "SC4": {
+   "difference": [
+    0,
+    0,
+    0,
+    0.004675988573140444,
+    -0.024172185430472837,
+    null
+   ],
+   "mine": [
+    47,
+    43,
+    36,
+    -66.09532401142685,
+    -87.62417218543047,
+    "ORDI"
+   ],
+   "notes": "",
+   "part": "b3",
+   "target": [
+    47,
+    43,
+    36,
+    -66.1,
+    -87.6,
+    "ORDI"
+   ],
+   "the_contracts_cell": {
+    "figure": "47 · 43 · 36 · -66.1 · -87.6 ORDI",
+    "tolerance": "exact; ±0.1",
+    "what": "the bar opening 2025-10-10 20:00 UTC: coins that have it · low at least 30 % under the open · at least 50 % · median low against open % · deepest % and its coin"
+   },
+   "tolerance": [
+    "exact",
+    "exact",
+    "exact",
+    0.1,
+    0.1,
+    "exact"
+   ],
+   "verdict": "SAME",
+   "what": "the bar opening 2025-10-10 20:00 UTC: coins that have it · low at least 30 % under the open · at least 50 % · median low against open % · deepest % and its coin"
+  },
+  "SC5": {
+   "difference": [
+    0,
+    0,
+    -0.021525948499345304,
+    0,
+    0.02857142857146755
+   ],
+   "mine": [
+    39,
+    157,
+    -198.52152594849935,
+    91,
+    272.42857142857144
+   ],
+   "notes": "",
+   "part": "b3",
+   "target": [
+    39,
+    157,
+    -198.5,
+    91,
+    272.4
+   ],
+   "the_contracts_cell": {
+    "figure": "39 · 157 · -198.5 // 91 · 272.4",
+    "tolerance": "exact; ±1; exact; ±0.5",
+    "what": "closed box trades (three setups) whose box has that bar's low as its bottom: coins · trades · sum of their moves % // BOX-EDGE among them: trades · mean bars"
+   },
+   "tolerance": [
+    "exact",
+    "exact",
+    1,
+    "exact",
+    0.5
+   ],
+   "verdict": "SAME",
+   "what": "closed box trades (three setups) whose box has that bar's low as its bottom: coins · trades · sum of their moves % // BOX-EDGE among them: trades · mean bars"
+  },
+  "SC6": {
+   "difference": [
+    0,
+    0,
+    0,
+    0,
+    0.0273673772930092
+   ],
+   "mine": [
+    1904,
+    154,
+    47,
+    76,
+    14.42736737729301
+   ],
+   "notes": "",
+   "part": "b3",
+   "target": [
+    1904,
+    154,
+    47,
+    76,
+    14.4
+   ],
+   "the_contracts_cell": {
+    "figure": "1,904 · 154 · 47 · 76 // 14.4",
+    "tolerance": "exact; ±0.1",
+    "what": "distinct boxes (a box is its coin, bottom and top) in which a closed trade was entered · of them, boxes entered when older than 500 bars · than 1,000 · boxes with top more than 3× bottom // share of closed box trades in a box with top more than 2× bottom %"
+   },
+   "tolerance": [
+    "exact",
+    "exact",
+    "exact",
+    "exact",
+    0.1
+   ],
+   "verdict": "SAME",
+   "what": "distinct boxes (a box is its coin, bottom and top) in which a closed trade was entered · of them, boxes entered when older than 500 bars · than 1,000 · boxes with top more than 3× bottom // share of closed box trades in a box with top more than 2× bottom %"
+  },
+  "SC7": {
+   "difference": [
+    0,
+    0,
+    -0.003533808916429848,
+    -0.00486827454510852
+   ],
+   "mine": [
+    24,
+    18,
+    -10.10353380891643,
+    3.0651317254548913
+   ],
+   "notes": "",
+   "part": "b3",
+   "target": [
+    24,
+    18,
+    -10.1,
+    3.07
+   ],
+   "the_contracts_cell": {
+    "figure": "24 · 18 · -10.10 // 3.07",
+    "tolerance": "exact; ±0.02",
+    "what": "BREAK trades entered at the close of a bar whose range (high − low) passed 30 % of the close before: count · losers among them · mean move % // all other BREAK trades: mean move %"
+   },
+   "tolerance": [
+    "exact",
+    "exact",
+    0.02,
+    0.02
+   ],
+   "verdict": "SAME",
+   "what": "BREAK trades entered at the close of a bar whose range (high − low) passed 30 % of the close before: count · losers among them · mean move % // all other BREAK trades: mean move %"
+  },
+  "SC8": {
+   "difference": [
+    0,
+    -0.01994459833795048,
+    -0.00038465273284382477,
+    0.002534113060427501,
+    -0.0003091036650239576
+   ],
+   "mine": [
+    361,
+    35.18005540166205,
+    -0.008384652732843825,
+    49.902534113060426,
+    0.42269089633497603
+   ],
+   "notes": "the chance (reported, not a target): 0.00440 (88 of 20000 draws at or below the real gap -0.431076); inside 0.002–0.008",
+   "part": "b3",
+   "target": [
+    361,
+    35.2,
+    -0.008,
+    49.9,
+    0.423
+   ],
+   "the_contracts_cell": {
+    "figure": "361 · 35.2 · -0.008 // 49.9 · 0.423",
+    "tolerance": "exact; ±0.1; ±0.005",
+    "what": "BREAK trades entered at a bell on a Sunday (UTC): count · winners % · mean swings // on the other six days: winners % · mean swings"
+   },
+   "tolerance": [
+    "exact",
+    0.1,
+    0.005,
+    0.1,
+    0.005
+   ],
+   "verdict": "SAME",
+   "what": "BREAK trades entered at a bell on a Sunday (UTC): count · winners % · mean swings // on the other six days: winners % · mean swings"
+  },
+  "SC9": {
+   "difference": [
+    -0.00048726964046647003,
+    0.0004136343216056271,
+    5.749264246346364e-05,
+    0.0004354773334317441
+   ],
+   "mine": [
+    -0.42648726964046646,
+    -0.4425863656783944,
+    -0.2939425073575365,
+    -0.8375645226665682
+   ],
+   "notes": "",
+   "part": "b3",
+   "target": [
+    -0.426,
+    -0.443,
+    -0.294,
+    -0.838
+   ],
+   "the_contracts_cell": {
+    "figure": "-0.426 · -0.443 · -0.294 · -0.838",
+    "tolerance": "±0.005",
+    "what": "the same gap (Sunday minus the other days, mean swings) on the 17 · on the 30 · entered through 2024 · entered from 2025"
+   },
+   "tolerance": [
+    0.005,
+    0.005,
+    0.005,
+    0.005
+   ],
+   "verdict": "SAME",
+   "what": "the same gap (Sunday minus the other days, mean swings) on the 17 · on the 30 · entered through 2024 · entered from 2025"
+  },
+  "ST ALWAYS LONG": {
+   "difference": [
+    -0.001480041844892921,
+    -0.0008663091805509171,
+    0.0019408542716916697,
+    0.0005270088688804631
+   ],
+   "mine": [
+    0.7585199581551071,
+    0.3691336908194491,
+    -0.00805914572830833,
+    -0.6994729911311195
+   ],
+   "notes": "",
+   "part": "b4",
+   "target": [
+    0.76,
+    0.37,
+    -0.01,
+    -0.7
+   ],
+   "the_contracts_cell": {
+    "figure": "0.76 · 0.37 // -0.01 · -0.70",
+    "tolerance": "±0.02",
+    "what": "ALWAYS LONG: Sharpe all years, the 17 · the 30 // from 2025, the 17 · the 30"
+   },
+   "tolerance": [
+    0.02,
+    0.02,
+    0.02,
+    0.02
+   ],
+   "verdict": "SAME",
+   "what": "ALWAYS LONG: Sharpe all years, the 17 · the 30 // from 2025, the 17 · the 30"
+  },
+  "ST BOX-DEVIATION": {
+   "difference": [
+    -0.0006389439641931727,
+    -0.004324930644345859,
+    0.003641608527694906,
+    0.0028423280879370516
+   ],
+   "mine": [
+    -0.5806389439641931,
+    -0.25432493064434586,
+    0.3836416085276949,
+    -1.057157671912063
+   ],
+   "notes": "",
+   "part": "b4",
+   "target": [
+    -0.58,
+    -0.25,
+    0.38,
+    -1.06
+   ],
+   "the_contracts_cell": {
+    "figure": "-0.58 · -0.25 // 0.38 · -1.06",
+    "tolerance": "±0.02",
+    "what": "BOX-DEVIATION: Sharpe all years, the 17 · the 30 // from 2025, the 17 · the 30"
+   },
+   "tolerance": [
+    0.02,
+    0.02,
+    0.02,
+    0.02
+   ],
+   "verdict": "SAME",
+   "what": "BOX-DEVIATION: Sharpe all years, the 17 · the 30 // from 2025, the 17 · the 30"
+  },
+  "ST BOX-EDGE": {
+   "difference": [
+    0.003557496635572588,
+    -0.004808817145440902,
+    -0.004030759864558142,
+    0.004372605877861702
+   ],
+   "mine": [
+    -0.7964425033644275,
+    -0.6448088171454409,
+    -1.0940307598645582,
+    -1.0456273941221383
+   ],
+   "notes": "",
+   "part": "b4",
+   "target": [
+    -0.8,
+    -0.64,
+    -1.09,
+    -1.05
+   ],
+   "the_contracts_cell": {
+    "figure": "-0.80 · -0.64 // -1.09 · -1.05",
+    "tolerance": "±0.02",
+    "what": "BOX-EDGE: Sharpe all years, the 17 · the 30 // from 2025, the 17 · the 30"
+   },
+   "tolerance": [
+    0.02,
+    0.02,
+    0.02,
+    0.02
+   ],
+   "verdict": "SAME",
+   "what": "BOX-EDGE: Sharpe all years, the 17 · the 30 // from 2025, the 17 · the 30"
+  },
+  "ST BOX-WICK": {
+   "difference": [
+    -0.003350068822915442,
+    0.00016101693944386986,
+    -0.0031400631484622687,
+    0.004701054212211009
+   ],
+   "mine": [
+    -0.7533500688229154,
+    -0.4698389830605561,
+    -0.5731400631484622,
+    -0.625298945787789
+   ],
+   "notes": "",
+   "part": "b4",
+   "target": [
+    -0.75,
+    -0.47,
+    -0.57,
+    -0.63
+   ],
+   "the_contracts_cell": {
+    "figure": "-0.75 · -0.47 // -0.57 · -0.63",
+    "tolerance": "±0.02",
+    "what": "BOX-WICK: Sharpe all years, the 17 · the 30 // from 2025, the 17 · the 30"
+   },
+   "tolerance": [
+    0.02,
+    0.02,
+    0.02,
+    0.02
+   ],
+   "verdict": "SAME",
+   "what": "BOX-WICK: Sharpe all years, the 17 · the 30 // from 2025, the 17 · the 30"
+  },
+  "ST BREAK F17": {
+   "difference": [
+    -0.00046298595392979536,
+    0.004383492129038213,
+    0.00493335178725518,
+    -0.0005811687995331827,
+    0.0023132129587526418,
+    -0.00243732221055204,
+    0.00012474047270760735,
+    -0.004979802155149926,
+    0.0036079605191776665,
+    -0.001418319351418118,
+    -0.0022530591898974883
+   ],
+   "mine": [
+    1.7395370140460702,
+    1.4443834921290382,
+    3.3949333517872553,
+    1.0594188312004669,
+    1.5123132129587527,
+    2.457562677789448,
+    1.8301247404727077,
+    1.62502019784485,
+    1.7136079605191776,
+    1.6785816806485818,
+    1.5677469408101026
+   ],
+   "notes": "best month dropped: 2020-01; daily series 2019-12-17 … 2026-12-25 (2566 days)",
+   "part": "b4",
+   "target": [
+    1.74,
+    1.44,
+    3.39,
+    1.06,
+    1.51,
+    2.46,
+    1.83,
+    1.63,
+    1.71,
+    1.68,
+    1.57
+   ],
+   "the_contracts_cell": {
+    "figure": "1.74 · 1.44 3.39 1.06 1.51 2.46 1.83 1.63 · 1.71 · 1.68 · 1.57",
+    "tolerance": "±0.02",
+    "what": "BREAK, the 17: Sharpe all years · 2020 … 2026 · from 2025 · without its best month · at triple costs"
+   },
+   "tolerance": [
+    0.02,
+    0.02,
+    0.02,
+    0.02,
+    0.02,
+    0.02,
+    0.02,
+    0.02,
+    0.02,
+    0.02,
+    0.02
+   ],
+   "verdict": "SAME",
+   "what": "BREAK, the 17: Sharpe all years · 2020 … 2026 · from 2025 · without its best month · at triple costs"
+  },
+  "ST BREAK N30": {
+   "difference": [
+    0.0021189894473481186,
+    0.004552289282192312,
+    0.004186016333450393,
+    0.002375171361706563,
+    -0.0013355736622138181,
+    -0.0043963653418852555,
+    -0.0049282624499913386,
+    0.0028461304563622836,
+    -0.00176116633485901,
+    -0.0024888636830515676,
+    -0.0018810616514637335
+   ],
+   "mine": [
+    1.6121189894473482,
+    2.2145522892821923,
+    2.55418601633345,
+    0.31237517136170656,
+    3.008664426337786,
+    1.5156036346581148,
+    0.8150717375500086,
+    0.5328461304563623,
+    0.658238833665141,
+    1.5875111363169485,
+    1.4781189383485362
+   ],
+   "notes": "best month dropped: 2020-11; daily series 2020-03-28 … 2026-12-25 (2464 days)",
+   "part": "b4",
+   "target": [
+    1.61,
+    2.21,
+    2.55,
+    0.31,
+    3.01,
+    1.52,
+    0.82,
+    0.53,
+    0.66,
+    1.59,
+    1.48
+   ],
+   "the_contracts_cell": {
+    "figure": "1.61 · 2.21 2.55 0.31 3.01 1.52 0.82 0.53 · 0.66 · 1.59 · 1.48",
+    "tolerance": "±0.02",
+    "what": "BREAK, the 30: Sharpe all years · 2020 … 2026 · from 2025 · without its best month · at triple costs"
+   },
+   "tolerance": [
+    0.02,
+    0.02,
+    0.02,
+    0.02,
+    0.02,
+    0.02,
+    0.02,
+    0.02,
+    0.02,
+    0.02,
+    0.02
+   ],
+   "verdict": "SAME",
+   "what": "BREAK, the 30: Sharpe all years · 2020 … 2026 · from 2025 · without its best month · at triple costs"
+  },
+  "ST CARRY-47": {
+   "difference": [
+    0.002297081380843613,
+    -0.0012219918042140204,
+    -0.0005565385378186738
+   ],
+   "mine": [
+    1.7822970813808436,
+    -0.12122199180421402,
+    0.7094434614621813
+   ],
+   "notes": "daily series 2019-12-17 … 2026-12-25 (2566 days)",
+   "part": "b4",
+   "target": [
+    1.78,
+    -0.12,
+    0.71
+   ],
+   "the_contracts_cell": {
+    "figure": "1.78 · -0.12 · 0.71",
+    "tolerance": "±0.02",
+    "what": "CARRY-FULL ranked across all 47: Sharpe all years · 2026 · at triple costs"
+   },
+   "tolerance": [
+    0.02,
+    0.02,
+    0.02
+   ],
+   "verdict": "SAME",
+   "what": "CARRY-FULL ranked across all 47: Sharpe all years · 2026 · at triple costs"
+  },
+  "ST CARRY-FULL": {
+   "difference": [
+    -0.0037096485595216055,
+    -0.0023217971472908605,
+    -0.0031727229321568684,
+    -0.0024100998502307736
+   ],
+   "mine": [
+    0.9362903514404783,
+    1.4976782028527091,
+    0.23682727706784312,
+    1.2175899001497692
+   ],
+   "notes": "",
+   "part": "b4",
+   "target": [
+    0.94,
+    1.5,
+    0.24,
+    1.22
+   ],
+   "the_contracts_cell": {
+    "figure": "0.94 · 1.50 // 0.24 · 1.22",
+    "tolerance": "±0.02",
+    "what": "CARRY-FULL: Sharpe all years, the 17 · the 30 // from 2025, the 17 · the 30"
+   },
+   "tolerance": [
+    0.02,
+    0.02,
+    0.02,
+    0.02
+   ],
+   "verdict": "SAME",
+   "what": "CARRY-FULL: Sharpe all years, the 17 · the 30 // from 2025, the 17 · the 30"
+  },
+  "ST EXCESS F17": {
+   "difference": [
+    9.974498387843589e-05,
+    -0.002880326219786955
+   ],
+   "mine": [
+    1.0300997449838785,
+    1.757119673780213
+   ],
+   "notes": "RA BREAK 2.2595 − RA NULL 1.2294; from 2025 2.3855 − 0.6284",
+   "part": "b4",
+   "target": [
+    1.03,
+    1.76
+   ],
+   "the_contracts_cell": {
+    "figure": "1.03 · 1.76",
+    "tolerance": "±0.05",
+    "what": "EXCESS of BREAK over the null, the 17: all years · from 2025"
+   },
+   "tolerance": [
+    0.05,
+    0.05
+   ],
+   "verdict": "SAME",
+   "what": "EXCESS of BREAK over the null, the 17: all years · from 2025"
+  },
+  "ST EXCESS N30": {
+   "difference": [
+    -0.0035268711309075496,
+    0.004576318312320193
+   ],
+   "mine": [
+    1.1264731288690923,
+    1.5145763183123202
+   ],
+   "notes": "RA BREAK 1.7848 − RA NULL 0.6583; from 2025 1.0860 − -0.4286",
+   "part": "b4",
+   "target": [
+    1.13,
+    1.51
+   ],
+   "the_contracts_cell": {
+    "figure": "1.13 · 1.51",
+    "tolerance": "±0.05",
+    "what": "EXCESS of BREAK over the null, the 30: all years · from 2025"
+   },
+   "tolerance": [
+    0.05,
+    0.05
+   ],
+   "verdict": "SAME",
+   "what": "EXCESS of BREAK over the null, the 30: all years · from 2025"
+  },
+  "ST NULL": {
+   "difference": [
+    -0.004857023924004666,
+    0.002955876888846909,
+    0.0003689368832775486,
+    0.004977067084633968
+   ],
+   "mine": [
+    1.3451429760759954,
+    0.9129558768888469,
+    0.5903689368832775,
+    -0.415022932915366
+   ],
+   "notes": "",
+   "part": "b4",
+   "target": [
+    1.35,
+    0.91,
+    0.59,
+    -0.42
+   ],
+   "the_contracts_cell": {
+    "figure": "1.35 · 0.91 // 0.59 · -0.42",
+    "tolerance": "±0.02",
+    "what": "NULL: Sharpe all years, the 17 · the 30 // from 2025, the 17 · the 30"
+   },
+   "tolerance": [
+    0.02,
+    0.02,
+    0.02,
+    0.02
+   ],
+   "verdict": "SAME",
+   "what": "NULL: Sharpe all years, the 17 · the 30 // from 2025, the 17 · the 30"
+  },
+  "ST SWEEP": {
+   "difference": [
+    -0.0023028269370274357,
+    -0.004662450047599465,
+    -0.003109997437150569,
+    -3.591537134451164e-05
+   ],
+   "mine": [
+    -0.7323028269370274,
+    -0.8646624500475995,
+    -0.5431099974371506,
+    0.01996408462865549
+   ],
+   "notes": "",
+   "part": "b4",
+   "target": [
+    -0.73,
+    -0.86,
+    -0.54,
+    0.02
+   ],
+   "the_contracts_cell": {
+    "figure": "-0.73 · -0.86 // -0.54 · 0.02",
+    "tolerance": "±0.02",
+    "what": "SWEEP: Sharpe all years, the 17 · the 30 // from 2025, the 17 · the 30"
+   },
+   "tolerance": [
+    0.02,
+    0.02,
+    0.02,
+    0.02
+   ],
+   "verdict": "SAME",
+   "what": "SWEEP: Sharpe all years, the 17 · the 30 // from 2025, the 17 · the 30"
+  },
+  "ST TIDE F17": {
+   "difference": [
+    0.0009499508087125186,
+    0.00046828103242857466,
+    -0.0021085367030606594,
+    -0.004756343520951778,
+    -0.004729981040879461,
+    0.0031673646852519166,
+    0.00046373828948387263,
+    -0.004366708380681983,
+    0.0024698230652597797,
+    0.0009437157716254418,
+    -0.0024724375630633677
+   ],
+   "mine": [
+    0.9509499508087125,
+    1.5204682810324286,
+    1.5178914632969394,
+    0.4252436564790482,
+    0.31527001895912055,
+    1.243167364685252,
+    0.5904637382894838,
+    1.185633291619318,
+    0.9124698230652598,
+    0.8309437157716254,
+    0.6375275624369366
+   ],
+   "notes": "best month dropped: 2020-07; daily series 2020-04-12 … 2026-12-25 (2449 days)",
+   "part": "b4",
+   "target": [
+    0.95,
+    1.52,
+    1.52,
+    0.43,
+    0.32,
+    1.24,
+    0.59,
+    1.19,
+    0.91,
+    0.83,
+    0.64
+   ],
+   "the_contracts_cell": {
+    "figure": "0.95 · 1.52 1.52 0.43 0.32 1.24 0.59 1.19 · 0.91 · 0.83 · 0.64",
+    "tolerance": "±0.02",
+    "what": "TIDE, the 17: Sharpe all years · 2020 … 2026 · from 2025 · without its best month · at triple costs"
+   },
+   "tolerance": [
+    0.02,
+    0.02,
+    0.02,
+    0.02,
+    0.02,
+    0.02,
+    0.02,
+    0.02,
+    0.02,
+    0.02,
+    0.02
+   ],
+   "verdict": "SAME",
+   "what": "TIDE, the 17: Sharpe all years · 2020 … 2026 · from 2025 · without its best month · at triple costs"
+  },
+  "ST TIDE N30": {
+   "difference": [
+    -0.004581973934251082,
+    0.0030281180114608564,
+    0.0044559027974049314,
+    -0.0013516786407637982,
+    -0.0023027585311543586,
+    0.0008074201024903527,
+    0.004945629557815079,
+    0.0019993192486202904,
+    -0.002791793227287287,
+    0.0042495256435659545,
+    0.004605458378672211
+   ],
+   "mine": [
+    0.7254180260657489,
+    0.6330281180114609,
+    1.1644559027974049,
+    0.6886483213592361,
+    1.1976972414688456,
+    0.9608074201024903,
+    0.06494562955781508,
+    0.5319993192486203,
+    0.2972082067727127,
+    0.654249525643566,
+    0.4846054583786722
+   ],
+   "notes": "best month dropped: 2020-11; daily series 2020-07-23 … 2026-12-25 (2347 days)",
+   "part": "b4",
+   "target": [
+    0.73,
+    0.63,
+    1.16,
+    0.69,
+    1.2,
+    0.96,
+    0.06,
+    0.53,
+    0.3,
+    0.65,
+    0.48
+   ],
+   "the_contracts_cell": {
+    "figure": "0.73 · 0.63 1.16 0.69 1.20 0.96 0.06 0.53 · 0.30 · 0.65 · 0.48",
+    "tolerance": "±0.02",
+    "what": "TIDE, the 30: Sharpe all years · 2020 … 2026 · from 2025 · without its best month · at triple costs"
+   },
+   "tolerance": [
+    0.02,
+    0.02,
+    0.02,
+    0.02,
+    0.02,
+    0.02,
+    0.02,
+    0.02,
+    0.02,
+    0.02,
+    0.02
+   ],
+   "verdict": "SAME",
+   "what": "TIDE, the 30: Sharpe all years · 2020 … 2026 · from 2025 · without its best month · at triple costs"
+  }
+ },
+ "rule": "SAME = every figure of the cell inside its tolerance: exact = equal; ±x = |mine − target| <= x + 1e-9, the full-precision figure against the target as printed; text compared as text",
+ "sealed": {
+  "S1": {
+   "answer": "375",
+   "fingerprint_of_the_reviewers": "4d59fc285146e21049575ec8489b6161bc8d0f41a60dd15132c001d5e58fc14f",
+   "full_precision": 375,
+   "other_reading": {
+    "bar a opened in 2023 (not its bell)": "375"
+   },
+   "question": "BREAK trades, open ones included, on the thirty unseen coins, entered in 2023 (the UTC year of the entry bell): count",
+   "reading": "the entry bell's UTC year is 2023, open trades included"
+  },
+  "S10": {
+   "answer": "10",
+   "fingerprint_of_the_reviewers": "c504c7df3f88e4a1f56723a39aff745c1bf6c1aac0f64d5d2887ec0d3bd2ba5a",
+   "full_precision": 10,
+   "other_reading": {
+    "by setup": "TIDE 2 · BREAK 0 · SWEEP 1 · BOX-WICK 4 · BOX-DEVIATION 0 · BOX-EDGE 3 · SPRING-LONG-20 0",
+    "distinct coins": "7"
+   },
+   "question": "trades of all seven setups, open ones included, entered at the bell 2025-10-11 00:00 UTC (the close of the bar that opened 2025-10-10 20:00): count",
+   "reading": "every row of the ledger whose entry bell is 2025-10-11T00:00:00Z, the seven setups, open included"
+  },
+  "S11": {
+   "answer": "-8.74",
+   "fingerprint_of_the_reviewers": "59d4ed6174be5bd96dae676ae7ba704608708fe29acc05b1efe6c9c1f2469822",
+   "full_precision": -8.739642862621325,
+   "other_reading": {
+    "open ones included": "-8.74",
+    "trades (closed)": "61"
+   },
+   "question": "closed BREAK trades on INJ: the mean of their worst points, in per cent, two decimals",
+   "reading": "mean over trades of the worst point (zero or below), closed BREAK trades on INJ",
+   "rounding": {
+    "decimals": 2,
+    "distance_from_the_nearest_edge_in_last_digits": 0.464286,
+    "rule": "half away from zero on the decimal value"
+   }
+  },
+  "S12": {
+   "answer": "309",
+   "fingerprint_of_the_reviewers": "4b599d018e6c4123b6c219fe7da4b9ce08fc1d24e09ebc43ae53626ba7c89fdc",
+   "full_precision": 309,
+   "other_reading": {
+    "open ones included": "309"
+   },
+   "question": "closed BOX-DEVIATION long trades on the thirty unseen coins: count",
+   "reading": "side +1, the thirty, closed"
+  },
+  "S13": {
+   "answer": "233.8",
+   "fingerprint_of_the_reviewers": "2e060bc976978b209736d3837de979490389640c628ab0cfaf96cf5ffd6d2458",
+   "full_precision": 233.83061376901176,
+   "other_reading": {
+    "open ones included": "268.4",
+    "the sum of their moves instead": "467.6"
+   },
+   "question": "closed TIDE spells on BTC: the sum of their weighted results, in per cent, one decimal",
+   "reading": "the plain sum of the weighted results (Σ wish[j] × r[j+1], before costs) of closed TIDE trades on BTC",
+   "rounding": {
+    "decimals": 1,
+    "distance_from_the_nearest_edge_in_last_digits": 0.193862,
+    "rule": "half away from zero on the decimal value"
+   }
+  },
+  "S14": {
+   "answer": "68",
+   "fingerprint_of_the_reviewers": "6cc7f783138928733c63faaa6787d08a549a827903a6bd4a55463ca3ec23bdc5",
+   "full_precision": 68,
+   "other_reading": {
+    "the bar's bell in 2022": "68"
+   },
+   "question": "odd bars (SC2's three tests) on the 47 tapes whose bar opened in 2022: count",
+   "reading": "odd bars whose open time is in UTC 2022, all bars of the 47 tapes (warm-up included)"
+  },
+  "S15": {
+   "answer": "63",
+   "fingerprint_of_the_reviewers": "d6dcada1276add138fa1c7690d5ae94c03815ea603197cf34074315518fa0d28",
+   "full_precision": 63,
+   "other_reading": {
+    "bar a opened on a Sunday in 2021": "67"
+   },
+   "question": "closed BREAK trades entered at a Sunday bell (UTC) in 2021: count",
+   "reading": "the entry bell falls on a Sunday (UTC) and in 2021, all 47 coins, closed"
+  },
+  "S16": {
+   "answer": "129",
+   "fingerprint_of_the_reviewers": "6fb74e39a6a99424e1264b52cf922a9485b8c8ff64405dcec04fc3cb5fe302f0",
+   "full_precision": 129,
+   "other_reading": {
+    "bar a opened in 2025": "129"
+   },
+   "question": "closed BOX-EDGE short trades on the 17 entered in 2025: count",
+   "reading": "side −1, the 17, the entry bell's UTC year 2025, closed"
+  },
+  "S17": {
+   "answer": "1957",
+   "fingerprint_of_the_reviewers": "fef78e6849eeccb1a89726ae2e3371d01261865562ecf46c99c2f1dfc0639f50",
+   "full_precision": 1957,
+   "other_reading": {
+    "distinct UTC dates of those bells": "1177",
+    "open ones included": "1961"
+   },
+   "question": "closed BREAK trades: the number of distinct entry bells among them",
+   "reading": "distinct entry-bell times among closed BREAK trades of the 47 coins"
+  },
+  "S18": {
+   "answer": "20.80",
+   "fingerprint_of_the_reviewers": "4963f847c22c5f03e4672a936809ded04e35ae81733a52ca676a1d04d6ec0bf7",
+   "full_precision": 20.79993746417218,
+   "other_reading": {
+    "open ones included": "20.78",
+    "trades (closed)": "19189"
+   },
+   "question": "closed SWEEP trades: the mean of their bars, two decimals",
+   "reading": "mean of bars = e − a over closed SWEEP trades, all 47 coins",
+   "rounding": {
+    "decimals": 2,
+    "distance_from_the_nearest_edge_in_last_digits": 0.493746,
+    "rule": "half away from zero on the decimal value"
+   }
+  },
+  "S2": {
+   "answer": "269",
+   "fingerprint_of_the_reviewers": "a89504f20a0d5720bff514d88c68f4e0ddd7a3262ed5c3e18b3a303559dee861",
+   "full_precision": 269,
+   "other_reading": {
+    "closed only": "268"
+   },
+   "question": "TIDE spells, open ones included, on SOL: count",
+   "reading": "every TIDE trade of the ledger on SOL (runs from the 1,300-bar warm-up on), open included"
+  },
+  "S3": {
+   "answer": "1328",
+   "fingerprint_of_the_reviewers": "18a1e07585a2562215625e78b4f5ceaf311a9f183a8c267e58669df523471dbe",
+   "full_precision": 1328,
+   "other_reading": {
+    "bar a opened at 12:00 UTC (bell 16:00)": "1788"
+   },
+   "question": "SWEEP trades, open ones included, short, entered at the 12:00 UTC bell: count",
+   "reading": "side −1 and the entry bell at 12:00 UTC (bar a opened 08:00), open included"
+  },
+  "S4": {
+   "answer": "286.12",
+   "fingerprint_of_the_reviewers": "15d6ac66ceb7e386a5fbf5395b3cbb0cdc95afd218730b455fbe14eb6aea3b70",
+   "full_precision": 286.120211482483,
+   "other_reading": {
+    "open ones included": "286.12",
+    "trades (closed)": "36"
+   },
+   "question": "closed BREAK trades on WLD: the sum of their moves, in per cent, two decimals",
+   "reading": "the plain sum of the moves, before costs, of the closed BREAK trades on WLD",
+   "rounding": {
+    "decimals": 2,
+    "distance_from_the_nearest_edge_in_last_digits": 0.478852,
+    "rule": "half away from zero on the decimal value"
+   }
+  },
+  "S5": {
+   "answer": "0.81",
+   "fingerprint_of_the_reviewers": "f38f9315ae44a25c6122976766c9e65904fd0e2c0949960035a1d9e983f29b69",
+   "full_precision": 0.813515271231397,
+   "other_reading": {
+    "bar a opened in 2024": "0.87",
+    "trades (by the bell)": "807"
+   },
+   "question": "closed SPRING-LONG-20 trades entered in 2024: their mean move, in per cent, two decimals",
+   "reading": "mean over trades, all 47 coins, the entry bell's UTC year 2024",
+   "rounding": {
+    "decimals": 2,
+    "distance_from_the_nearest_edge_in_last_digits": 0.148473,
+    "rule": "half away from zero on the decimal value"
+   }
+  },
+  "S6": {
+   "answer": "74",
+   "fingerprint_of_the_reviewers": "318f4bbd33754ccf723b3907d1aea7bc6393828512e32fcbda8cecbe4c3fcd21",
+   "full_precision": 74,
+   "other_reading": {
+    "open ones included": "74"
+   },
+   "question": "the longest closed BOX-WICK trade: its bars",
+   "reading": "bars = e − a of the closed BOX-WICK trade with the most bars"
+  },
+  "S7": {
+   "answer": "372",
+   "fingerprint_of_the_reviewers": "ecfd35f0d4a7831c78f1399b870deb14f9d4b2fff8a70f8340432494e152b07b",
+   "full_precision": 372,
+   "other_reading": {
+    "more than three": "184"
+   },
+   "question": "closed BREAK trades on the 17 with three or more events inside: count",
+   "reading": "events inside (BREAK-event bars among a … b) at least 3, the 17, closed"
+  },
+  "S8": {
+   "answer": "505",
+   "fingerprint_of_the_reviewers": "13024b69860e088f41aa21a6fe57b46d4bbe4011d93bf84be9828ccd8f7704f5",
+   "full_precision": 505,
+   "other_reading": {
+    "all three non-zero and on one side": "505",
+    "event bars on BTC in all": "1601"
+   },
+   "question": "swing-failure event bars on BTC, past warm-up, that swept all three look-backs: count",
+   "reading": "bars from bar 600 on where each of the three look-backs has a non-zero event"
+  },
+  "S9": {
+   "answer": "8.0",
+   "fingerprint_of_the_reviewers": "c9939ac0d5bd625450f0b76f36638a39e20ad3b5912d24eab7c72d38778bdb39",
+   "full_precision": 8.0,
+   "other_reading": {
+    "open ones included": "8.0",
+    "spells (closed)": "4968"
+   },
+   "question": "closed TIDE short spells: the median of their bars, one decimal",
+   "reading": "the median of bars over closed TIDE trades with side −1, all 47 coins",
+   "rounding": {
+    "decimals": 1,
+    "distance_from_the_nearest_edge_in_last_digits": 0.5,
+    "rule": "half away from zero on the decimal value"
+   }
+  }
+ },
+ "sealed_answers": {
+  "S1": "375",
+  "S10": "10",
+  "S11": "-8.74",
+  "S12": "309",
+  "S13": "233.8",
+  "S14": "68",
+  "S15": "63",
+  "S16": "129",
+  "S17": "1957",
+  "S18": "20.80",
+  "S2": "269",
+  "S3": "1328",
+  "S4": "286.12",
+  "S5": "0.81",
+  "S6": "74",
+  "S7": "372",
+  "S8": "505",
+  "S9": "8.0"
+ },
+ "sha256": {
+  "LEDGER_TC15.csv": "5434ad730c7edcaa1c426f458b005edc34f15a282deb65cb632b341698d550c0",
+  "SWEEP_EVENTS_TC15.csv": "36e4ee2e0cf9d9346fc81d6ea1bfb300bf9509049d490eee2e0ae4dbbbcfafc3",
+  "contract": "74a3afe975572f35d80585c24315e978a4558a7ff59a4586f840bf272e30bda8",
+  "parts": {
+   "b1.json": "5658a0e626d197f1650c577aa96a6b8fec4416d19293400c4bfa49c814fb73a3",
+   "b2.json": "dd54545653fb876cf8b9ee31fd14ef95cbfeb554bdfc7aab9ac82b28bccd3ddf",
+   "b3.json": "71e841ab78db85e6ecb0d7f96dadac0a7ed182784561528887e3bed2f3921a4e",
+   "b4.json": "f48bdcb03c797875be15d02ec17b74aea23ac01d444aafaf15345c91ef1ddb24",
+   "b5.json": "4698f89814b0b50415f950c93bf1056164530d45c5f00aca7f9872c12e0c1019"
+  },
+  "programs": {
+   "tierc15_audit.py": "ebf54252d3f8a06501b13a0c1df81244b4fd8a5908e32ac34c45acc3656b8dbf",
+   "tierc15_core_checks.py": "392325f7ebd9047692073ab7f2efc5266faf51a929bc6cbc561dbea6ac2580a0",
+   "tierc15_events.py": "5f8ef263e619e2ee0e073e5c0446e7c7bec0b1b57d38c6716ad181a646defb8d",
+   "tierc15_gate.py": "bcee788b84d0a60b486c5dfe52999579ec00c85ec059318ccc051c21a72e1dd4",
+   "tierc15_latch.py": "e4d55db78d8cabc85e962ba201787926f8ec4d2233cd8dd535b366054167c347",
+   "tierc15_ledger.py": "5abadde9d7acc526b49629e7b8396892720e97751ea9db5dcf996f093c7585b2",
+   "tierc15_lib.py": "679464fb8abdb961d691d00d31108f2435a451c51713f783f40ce8ac512a53c5",
+   "tierc15_rebuild.py": "167c77020530aa875deea35dcb83c3503ebe8f04ac0c5c435ea27e2704feb2a3",
+   "tierc15_screens.py": "3413285d876b82e03af416bce985dc1fbf18f46a721275970829e05c63ec3831",
+   "tierc15_sealed.py": "2d1f6976ccfb0aad5473491f53b1955921c90ef6c439d0761ce9e44e8ff32269",
+   "tierc15_streams.py": "b3e4b0990a62d454c04f7dda51815d3059956763221cfd93cd7966c1a7a1e59c"
+  },
+  "the_box_program engine_2635bf0/setups/_box.py": "404cd4a060a208140ac1cec17c68177305ac824fa377f3c89c70505e489bb821",
+  "the_ruler scripts/tierc13_ruler.py": "b38210637491ba47b541d58e5684e5145898f4e11dba12af85e9ae59ad83609c"
+ },
+ "verdict_line": "REBUILD (before the comparison): 65 of 66 SAME",
+ "what": "TIER-C15 Part B, the rebuild written blind: every open row against the reviewer's figure as the contract prints it, and the eighteen sealed answers"
+}

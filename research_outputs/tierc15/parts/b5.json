@@ -1,0 +1,271 @@
+{
+ "check_sc2": {
+  "by_open_year": {
+   "2019": 3,
+   "2020": 58,
+   "2021": 198,
+   "2022": 68,
+   "2023": 48,
+   "2024": 134,
+   "2025": 76,
+   "2026": 36
+  },
+  "mine": [
+   621,
+   446,
+   415,
+   3
+  ],
+  "what": "odd bars on the 47 tapes: all · by range · by wick · by gap (the contract's SC2 prints 621 · 446 · 415 · 3; a check of this program's three tests, not a row)"
+ },
+ "inputs": {
+  "LEDGER_TC15.csv": "5434ad730c7edcaa1c426f458b005edc34f15a282deb65cb632b341698d550c0",
+  "SWEEP_EVENTS_TC15.csv": "36e4ee2e0cf9d9346fc81d6ea1bfb300bf9509049d490eee2e0ae4dbbbcfafc3",
+  "event_rows": 54441,
+  "ledger_rows": 42352
+ },
+ "readings": [
+  "a count is every row of the ledger that fits; 'closed' = not open; year, weekday and hour are the entry bell's (UTC); the thirty = the tapes of tc13_20261225 that are not OTHER12",
+  "no answer of the reviewer's and no salt was read or hashed by this program; the fingerprints are the contract's, copied",
+  "S1: the entry bell's UTC year is 2023, open trades included; the other reading — bar a opened in 2023 (not its bell): 375",
+  "S2: every TIDE trade of the ledger on SOL (runs from the 1,300-bar warm-up on), open included; the other reading — closed only: 268",
+  "S3: side −1 and the entry bell at 12:00 UTC (bar a opened 08:00), open included; the other reading — bar a opened at 12:00 UTC (bell 16:00): 1788",
+  "S4: the plain sum of the moves, before costs, of the closed BREAK trades on WLD; the other reading — open ones included: 286.12; trades (closed): 36",
+  "S5: mean over trades, all 47 coins, the entry bell's UTC year 2024; the other reading — bar a opened in 2024: 0.87; trades (by the bell): 807",
+  "S6: bars = e − a of the closed BOX-WICK trade with the most bars; the other reading — open ones included: 74",
+  "S7: events inside (BREAK-event bars among a … b) at least 3, the 17, closed; the other reading — more than three: 184",
+  "S8: bars from bar 600 on where each of the three look-backs has a non-zero event; the other reading — all three non-zero and on one side: 505; event bars on BTC in all: 1601",
+  "S9: the median of bars over closed TIDE trades with side −1, all 47 coins; the other reading — open ones included: 8.0; spells (closed): 4968",
+  "S10: every row of the ledger whose entry bell is 2025-10-11T00:00:00Z, the seven setups, open included; the other reading — by setup: TIDE 2 · BREAK 0 · SWEEP 1 · BOX-WICK 4 · BOX-DEVIATION 0 · BOX-EDGE 3 · SPRING-LONG-20 0; distinct coins: 7",
+  "S11: mean over trades of the worst point (zero or below), closed BREAK trades on INJ; the other reading — open ones included: -8.74; trades (closed): 61",
+  "S12: side +1, the thirty, closed; the other reading — open ones included: 309",
+  "S13: the plain sum of the weighted results (Σ wish[j] × r[j+1], before costs) of closed TIDE trades on BTC; the other reading — open ones included: 268.4; the sum of their moves instead: 467.6",
+  "S14: odd bars whose open time is in UTC 2022, all bars of the 47 tapes (warm-up included); the other reading — the bar's bell in 2022: 68",
+  "S15: the entry bell falls on a Sunday (UTC) and in 2021, all 47 coins, closed; the other reading — bar a opened on a Sunday in 2021: 67",
+  "S16: side −1, the 17, the entry bell's UTC year 2025, closed; the other reading — bar a opened in 2025: 129",
+  "S17: distinct entry-bell times among closed BREAK trades of the 47 coins; the other reading — open ones included: 1961; distinct UTC dates of those bells: 1177",
+  "S18: mean of bars = e − a over closed SWEEP trades, all 47 coins; the other reading — open ones included: 20.78; trades (closed): 19189"
+ ],
+ "rows": {},
+ "sealed": {
+  "S1": {
+   "answer": "375",
+   "fingerprint_of_the_reviewers": "4d59fc285146e21049575ec8489b6161bc8d0f41a60dd15132c001d5e58fc14f",
+   "full_precision": 375,
+   "other_reading": {
+    "bar a opened in 2023 (not its bell)": "375"
+   },
+   "question": "BREAK trades, open ones included, on the thirty unseen coins, entered in 2023 (the UTC year of the entry bell): count",
+   "reading": "the entry bell's UTC year is 2023, open trades included"
+  },
+  "S10": {
+   "answer": "10",
+   "fingerprint_of_the_reviewers": "c504c7df3f88e4a1f56723a39aff745c1bf6c1aac0f64d5d2887ec0d3bd2ba5a",
+   "full_precision": 10,
+   "other_reading": {
+    "by setup": "TIDE 2 · BREAK 0 · SWEEP 1 · BOX-WICK 4 · BOX-DEVIATION 0 · BOX-EDGE 3 · SPRING-LONG-20 0",
+    "distinct coins": "7"
+   },
+   "question": "trades of all seven setups, open ones included, entered at the bell 2025-10-11 00:00 UTC (the close of the bar that opened 2025-10-10 20:00): count",
+   "reading": "every row of the ledger whose entry bell is 2025-10-11T00:00:00Z, the seven setups, open included"
+  },
+  "S11": {
+   "answer": "-8.74",
+   "fingerprint_of_the_reviewers": "59d4ed6174be5bd96dae676ae7ba704608708fe29acc05b1efe6c9c1f2469822",
+   "full_precision": -8.739642862621325,
+   "other_reading": {
+    "open ones included": "-8.74",
+    "trades (closed)": "61"
+   },
+   "question": "closed BREAK trades on INJ: the mean of their worst points, in per cent, two decimals",
+   "reading": "mean over trades of the worst point (zero or below), closed BREAK trades on INJ",
+   "rounding": {
+    "decimals": 2,
+    "distance_from_the_nearest_edge_in_last_digits": 0.464286,
+    "rule": "half away from zero on the decimal value"
+   }
+  },
+  "S12": {
+   "answer": "309",
+   "fingerprint_of_the_reviewers": "4b599d018e6c4123b6c219fe7da4b9ce08fc1d24e09ebc43ae53626ba7c89fdc",
+   "full_precision": 309,
+   "other_reading": {
+    "open ones included": "309"
+   },
+   "question": "closed BOX-DEVIATION long trades on the thirty unseen coins: count",
+   "reading": "side +1, the thirty, closed"
+  },
+  "S13": {
+   "answer": "233.8",
+   "fingerprint_of_the_reviewers": "2e060bc976978b209736d3837de979490389640c628ab0cfaf96cf5ffd6d2458",
+   "full_precision": 233.83061376901176,
+   "other_reading": {
+    "open ones included": "268.4",
+    "the sum of their moves instead": "467.6"
+   },
+   "question": "closed TIDE spells on BTC: the sum of their weighted results, in per cent, one decimal",
+   "reading": "the plain sum of the weighted results (Σ wish[j] × r[j+1], before costs) of closed TIDE trades on BTC",
+   "rounding": {
+    "decimals": 1,
+    "distance_from_the_nearest_edge_in_last_digits": 0.193862,
+    "rule": "half away from zero on the decimal value"
+   }
+  },
+  "S14": {
+   "answer": "68",
+   "fingerprint_of_the_reviewers": "6cc7f783138928733c63faaa6787d08a549a827903a6bd4a55463ca3ec23bdc5",
+   "full_precision": 68,
+   "other_reading": {
+    "the bar's bell in 2022": "68"
+   },
+   "question": "odd bars (SC2's three tests) on the 47 tapes whose bar opened in 2022: count",
+   "reading": "odd bars whose open time is in UTC 2022, all bars of the 47 tapes (warm-up included)"
+  },
+  "S15": {
+   "answer": "63",
+   "fingerprint_of_the_reviewers": "d6dcada1276add138fa1c7690d5ae94c03815ea603197cf34074315518fa0d28",
+   "full_precision": 63,
+   "other_reading": {
+    "bar a opened on a Sunday in 2021": "67"
+   },
+   "question": "closed BREAK trades entered at a Sunday bell (UTC) in 2021: count",
+   "reading": "the entry bell falls on a Sunday (UTC) and in 2021, all 47 coins, closed"
+  },
+  "S16": {
+   "answer": "129",
+   "fingerprint_of_the_reviewers": "6fb74e39a6a99424e1264b52cf922a9485b8c8ff64405dcec04fc3cb5fe302f0",
+   "full_precision": 129,
+   "other_reading": {
+    "bar a opened in 2025": "129"
+   },
+   "question": "closed BOX-EDGE short trades on the 17 entered in 2025: count",
+   "reading": "side −1, the 17, the entry bell's UTC year 2025, closed"
+  },
+  "S17": {
+   "answer": "1957",
+   "fingerprint_of_the_reviewers": "fef78e6849eeccb1a89726ae2e3371d01261865562ecf46c99c2f1dfc0639f50",
+   "full_precision": 1957,
+   "other_reading": {
+    "distinct UTC dates of those bells": "1177",
+    "open ones included": "1961"
+   },
+   "question": "closed BREAK trades: the number of distinct entry bells among them",
+   "reading": "distinct entry-bell times among closed BREAK trades of the 47 coins"
+  },
+  "S18": {
+   "answer": "20.80",
+   "fingerprint_of_the_reviewers": "4963f847c22c5f03e4672a936809ded04e35ae81733a52ca676a1d04d6ec0bf7",
+   "full_precision": 20.79993746417218,
+   "other_reading": {
+    "open ones included": "20.78",
+    "trades (closed)": "19189"
+   },
+   "question": "closed SWEEP trades: the mean of their bars, two decimals",
+   "reading": "mean of bars = e − a over closed SWEEP trades, all 47 coins",
+   "rounding": {
+    "decimals": 2,
+    "distance_from_the_nearest_edge_in_last_digits": 0.493746,
+    "rule": "half away from zero on the decimal value"
+   }
+  },
+  "S2": {
+   "answer": "269",
+   "fingerprint_of_the_reviewers": "a89504f20a0d5720bff514d88c68f4e0ddd7a3262ed5c3e18b3a303559dee861",
+   "full_precision": 269,
+   "other_reading": {
+    "closed only": "268"
+   },
+   "question": "TIDE spells, open ones included, on SOL: count",
+   "reading": "every TIDE trade of the ledger on SOL (runs from the 1,300-bar warm-up on), open included"
+  },
+  "S3": {
+   "answer": "1328",
+   "fingerprint_of_the_reviewers": "18a1e07585a2562215625e78b4f5ceaf311a9f183a8c267e58669df523471dbe",
+   "full_precision": 1328,
+   "other_reading": {
+    "bar a opened at 12:00 UTC (bell 16:00)": "1788"
+   },
+   "question": "SWEEP trades, open ones included, short, entered at the 12:00 UTC bell: count",
+   "reading": "side −1 and the entry bell at 12:00 UTC (bar a opened 08:00), open included"
+  },
+  "S4": {
+   "answer": "286.12",
+   "fingerprint_of_the_reviewers": "15d6ac66ceb7e386a5fbf5395b3cbb0cdc95afd218730b455fbe14eb6aea3b70",
+   "full_precision": 286.120211482483,
+   "other_reading": {
+    "open ones included": "286.12",
+    "trades (closed)": "36"
+   },
+   "question": "closed BREAK trades on WLD: the sum of their moves, in per cent, two decimals",
+   "reading": "the plain sum of the moves, before costs, of the closed BREAK trades on WLD",
+   "rounding": {
+    "decimals": 2,
+    "distance_from_the_nearest_edge_in_last_digits": 0.478852,
+    "rule": "half away from zero on the decimal value"
+   }
+  },
+  "S5": {
+   "answer": "0.81",
+   "fingerprint_of_the_reviewers": "f38f9315ae44a25c6122976766c9e65904fd0e2c0949960035a1d9e983f29b69",
+   "full_precision": 0.813515271231397,
+   "other_reading": {
+    "bar a opened in 2024": "0.87",
+    "trades (by the bell)": "807"
+   },
+   "question": "closed SPRING-LONG-20 trades entered in 2024: their mean move, in per cent, two decimals",
+   "reading": "mean over trades, all 47 coins, the entry bell's UTC year 2024",
+   "rounding": {
+    "decimals": 2,
+    "distance_from_the_nearest_edge_in_last_digits": 0.148473,
+    "rule": "half away from zero on the decimal value"
+   }
+  },
+  "S6": {
+   "answer": "74",
+   "fingerprint_of_the_reviewers": "318f4bbd33754ccf723b3907d1aea7bc6393828512e32fcbda8cecbe4c3fcd21",
+   "full_precision": 74,
+   "other_reading": {
+    "open ones included": "74"
+   },
+   "question": "the longest closed BOX-WICK trade: its bars",
+   "reading": "bars = e − a of the closed BOX-WICK trade with the most bars"
+  },
+  "S7": {
+   "answer": "372",
+   "fingerprint_of_the_reviewers": "ecfd35f0d4a7831c78f1399b870deb14f9d4b2fff8a70f8340432494e152b07b",
+   "full_precision": 372,
+   "other_reading": {
+    "more than three": "184"
+   },
+   "question": "closed BREAK trades on the 17 with three or more events inside: count",
+   "reading": "events inside (BREAK-event bars among a … b) at least 3, the 17, closed"
+  },
+  "S8": {
+   "answer": "505",
+   "fingerprint_of_the_reviewers": "13024b69860e088f41aa21a6fe57b46d4bbe4011d93bf84be9828ccd8f7704f5",
+   "full_precision": 505,
+   "other_reading": {
+    "all three non-zero and on one side": "505",
+    "event bars on BTC in all": "1601"
+   },
+   "question": "swing-failure event bars on BTC, past warm-up, that swept all three look-backs: count",
+   "reading": "bars from bar 600 on where each of the three look-backs has a non-zero event"
+  },
+  "S9": {
+   "answer": "8.0",
+   "fingerprint_of_the_reviewers": "c9939ac0d5bd625450f0b76f36638a39e20ad3b5912d24eab7c72d38778bdb39",
+   "full_precision": 8.0,
+   "other_reading": {
+    "open ones included": "8.0",
+    "spells (closed)": "4968"
+   },
+   "question": "closed TIDE short spells: the median of their bars, one decimal",
+   "reading": "the median of bars over closed TIDE trades with side −1, all 47 coins",
+   "rounding": {
+    "decimals": 1,
+    "distance_from_the_nearest_edge_in_last_digits": 0.5,
+    "rule": "half away from zero on the decimal value"
+   }
+  }
+ }
+}

@@ -1,0 +1,225 @@
+{
+ "by_coin_all_three": {
+  "1000BONK": 187,
+  "1000FLOKI": 210,
+  "1000PEPE": 229,
+  "1000SATS": 105,
+  "1000SHIB": 249,
+  "AAVE": 364,
+  "ADA": 373,
+  "APE": 242,
+  "APT": 260,
+  "ARB": 261,
+  "AVAX": 442,
+  "BCH": 366,
+  "BNB": 403,
+  "BTC": 505,
+  "CRV": 395,
+  "DOGE": 271,
+  "DOT": 418,
+  "ENA": 179,
+  "ENS": 288,
+  "ETC": 334,
+  "ETH": 480,
+  "FET": 255,
+  "FIL": 283,
+  "GALA": 284,
+  "HBAR": 360,
+  "HYPE": 101,
+  "INJ": 284,
+  "LINK": 474,
+  "LTC": 395,
+  "MNT": 193,
+  "NEAR": 426,
+  "OP": 267,
+  "ORDI": 136,
+  "PEOPLE": 242,
+  "PUMP": 104,
+  "SEI": 212,
+  "SOL": 429,
+  "STX": 217,
+  "SUI": 224,
+  "TIA": 209,
+  "TRB": 316,
+  "UNI": 379,
+  "WLD": 189,
+  "XLM": 375,
+  "XMR": 416,
+  "XRP": 310,
+  "ZEC": 445
+ },
+ "events": {
+  "columns": [
+   "coin",
+   "symbol",
+   "group",
+   "bar",
+   "open_ms",
+   "open_time",
+   "bell_time",
+   "e20",
+   "e55",
+   "e120",
+   "swept",
+   "side",
+   "month_up",
+   "move18_pct"
+  ],
+  "rows": 54441,
+  "sha256": "36e4ee2e0cf9d9346fc81d6ea1bfb300bf9509049d490eee2e0ae4dbbbcfafc3"
+ },
+ "other_readings": {
+  "EV1": {
+   "the bars with no side (coin, open time, e20, e55, e120)": [
+    [
+     "BNB",
+     "2023-11-20T16:00:00Z",
+     1,
+     0,
+     -1
+    ],
+    [
+     "PEOPLE",
+     "2026-11-29T00:00:00Z",
+     1,
+     -1,
+     0
+    ]
+   ]
+  },
+  "EV2a": {
+   "count of the bars that have a move": 9210
+  },
+  "EV2b": {
+   "count of the bars that have a move": 18036
+  },
+  "EV2c": {
+   "count of the bars that have a move": 11905
+  },
+  "EV2d": {
+   "count of the bars that have a move": 15230
+  }
+ },
+ "readings": [
+  "An event bar is a bar t >= 600 with a non-zero event on at least one of the look-backs 20, 55, 120.",
+  "side = the sign of the SUM of the three events; a bar whose events cancel has NO SIDE (side 0), is counted in EV1's 'all' and 'with no side', and belongs to none of EV2a–EV2d; its move is left empty.",
+  "EV2's count is of every event bar of that side and month, those with fewer than 18 bars after them included ('counted and has no move'); the mean is over the bars that have a move.  The other reading (count only the bars that have a move) is under `other_readings`.",
+  "'month not up' = close[t] <= close[t−180] (t >= 600, so the month always exists).",
+  "'swept the 20-bar level only' = a non-zero event on N = 20 and zero on 55 and 120."
+ ],
+ "rows": {
+  "EV1": {
+   "difference": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "mine": [
+    54441,
+    27248,
+    14086,
+    2
+   ],
+   "notes": "",
+   "target": [
+    54441,
+    27248,
+    14086,
+    2
+   ],
+   "tolerance": [
+    "exact",
+    "exact",
+    "exact",
+    "exact"
+   ],
+   "verdict": "SAME",
+   "what": "swing-failure event bars past warm-up, 47 coins: all · swept the 20-bar level only · swept all three · with no side"
+  },
+  "EV2a": {
+   "difference": [
+    0,
+    -0.0023029419592932587
+   ],
+   "mine": [
+    9211,
+    1.4576970580407067
+   ],
+   "notes": "9210 of them have 18 bars after and a move",
+   "target": [
+    9211,
+    1.46
+   ],
+   "tolerance": [
+    "exact",
+    0.02
+   ],
+   "verdict": "SAME",
+   "what": "event bars, long, month up: count · mean move over the next 18 bars in the fade's direction %"
+  },
+  "EV2b": {
+   "difference": [
+    0,
+    0.0026926878680686994
+   ],
+   "mine": [
+    18044,
+    0.1326926878680687
+   ],
+   "notes": "18036 of them have 18 bars after and a move",
+   "target": [
+    18044,
+    0.13
+   ],
+   "tolerance": [
+    "exact",
+    0.02
+   ],
+   "verdict": "SAME",
+   "what": "event bars, long, month not up: count · mean move over the next 18 bars in the fade's direction %"
+  },
+  "EV2c": {
+   "difference": [
+    0,
+    -0.0007136916547473282
+   ],
+   "mine": [
+    11944,
+    0.28928630834525265
+   ],
+   "notes": "11905 of them have 18 bars after and a move",
+   "target": [
+    11944,
+    0.29
+   ],
+   "tolerance": [
+    "exact",
+    0.02
+   ],
+   "verdict": "SAME",
+   "what": "event bars, short, month not up: count · mean move over the next 18 bars in the fade's direction %"
+  },
+  "EV2d": {
+   "difference": [
+    0,
+    -0.004019888829865259
+   ],
+   "mine": [
+    15240,
+    -1.6540198888298652
+   ],
+   "notes": "15230 of them have 18 bars after and a move",
+   "target": [
+    15240,
+    -1.65
+   ],
+   "tolerance": [
+    "exact",
+    0.02
+   ],
+   "verdict": "SAME",
+   "what": "event bars, short, month up: count · mean move over the next 18 bars in the fade's direction %"
+  }
+ }
+}
