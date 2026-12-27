@@ -2515,3 +2515,18 @@ PENDING: the first desk tick on a real close (20:00Z); rulings on section 13's r
 NEXT: type ~/NaiadEngine/bin/naiad status after 17:00 Buenos Aires; stage 1 day 1 is 2026-12-27; ENGINE-4 reads the rule of the hand again before any key.
 METRICS: operator actions 1 (Sync) · files re-ingested 2 (the build document, this ledger).
 === END STATUS ===
+
+=== STATUS_APOLLO — 2026-12-26 — ENGINE-4 · THE VENUE'S HAND, ON THE TEST NETWORK ===
+NOW: the engine in service holds a hand that can sign for the venue's test network and a second desk book for mock dollars; nothing is armed, no key of the operator's exists on this Mac yet.
+LAST EVENT: ENGINE-4 built aside, promoted to ~/NaiadEngine at 4e5fb76 (from 938afd2) at 01:25:37Z on 2026-12-27; exchange/reports/BUILD_2026-12-26_ENGINE4.md.
+FACTS (max 6):
+  [CONFIRMED] fixtures 17 of 17 GREEN in one pass on committed code 2ec2622; 503 green legs, 125 red legs seen to fail.
+  [CONFIRMED] HAND SIGNS: the test network answered a keyless order and cancel by naming the throwaway key's own address, both times.
+  [CONFIRMED] the test network lists BTC, ETH, SOL, NEAR and not ZEC (NO MARKET).
+  [CONFIRMED] three blind checkers: 34 findings, 6 of rank A; 25 fixed, 7 partly, 2 accepted, each named in section 12.
+  [CONFIRMED] promotion: verify ALL INTACT; 47 earlier files kept their sha256; the timer's next three runs: nothing due; restore point b938a52c….
+  [CONFIRMED] NOT ARMED; ~/venvs/naiad unchanged (4,694 files); no fixture item left in the keychain.
+PENDING: the operator's errands (section 10): the account and trade-only key on the venue's screen, the two keychain items, arm testnet, probe testnet; rulings on section 12's readings; the unified collateral mode; custody before money.
+NEXT: the 04:00Z bell writes the board's new block; stage 2 can first be judged eight UTC days after arming; stage 1 day 1 is 2026-12-27.
+METRICS: operator actions 1 (Sync) · files re-ingested 2 (the build document, this ledger).
+=== END STATUS ===
