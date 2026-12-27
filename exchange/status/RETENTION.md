@@ -1,6 +1,6 @@
 # RETENTION — archive estate vs the rule
 
-Generated 2026-12-13T11:30:10Z by `scripts/backup_estate.py`.
+Generated 2026-12-27T11:00:51Z by `scripts/backup_estate.py`.
 
 **Rule:** keep the newest 4 estate generations and the newest 4 workflow generations. **Phase archives are permanent evidence and are never prunable.**
 **This report never deletes anything.** It names what falls outside the generation rule; acting on it is the operator's call.
@@ -9,16 +9,15 @@ Generated 2026-12-13T11:30:10Z by `scripts/backup_estate.py`.
 
 Location: `/Volumes/LaCie/naiad-backups`
 
-4 generation(s) present; 4 within the rule, 0 outside it.
+5 generation(s) present; 4 within the rule, 1 outside it.
 
 | generation | size (B) | within rule |
 |---|---:|---|
+| `naiad_estate_2026-12-27.zip` | 633,529,438 | yes |
 | `naiad_estate_2026-12-13.zip` | 633,529,440 | yes |
 | `naiad_estate_2026-10-11.zip` | 633,529,438 | yes |
 | `naiad_estate_2026-10-04.zip` | 633,529,438 | yes |
-| `naiad_estate_2026-09-27.zip` | 633,529,440 | yes |
-
-Nothing to consider: fewer than 5 generations exist.
+| `naiad_estate_2026-09-27.zip` | 633,529,440 | **NO — outside the rule** |
 
 ## Workflow generations
 
