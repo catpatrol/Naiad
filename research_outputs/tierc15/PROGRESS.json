@@ -35,5 +35,15 @@
  {
   "doing": "the fixtures pass on committed code, then the build document",
   "utc": "2026-12-27T03:14:40Z"
+ },
+ {
+  "part": "fixtures",
+  "status": "12 of 12 GREEN in one pass on committed code c3950db; transcript research_outputs/tierc15/FIXTURES_TC15.txt",
+  "utc": "2026-12-27T03:18:28Z"
+ },
+ {
+  "part": "E",
+  "status": "build document written; STATUS appended; commits made; publish follows. REBUILD: 65 of 66 SAME · SEALED: 18 PRINTED (not blind: see the document) · bad-print AS THE REVIEWER FOUND · box-twin NO BETTER · monster-guard INSURANCE ONLY · sunday AS THE REVIEWER FOUND · DECLARED: 1",
+  "utc": "2026-12-27T03:18:28Z"
  }
 ]

@@ -1,0 +1,242 @@
+TIER-C15 fixtures · code c3950db · tree clean: no — tracked files that differ from the commit: research_outputs/tierc10/close/FIXTURES_CLOSE_ledger_append_root.txt, research_outputs/tierc15/OPENED_PATHS_D.txt
+F-15-1 SEALS AND HASHES
+  before any read, the four snapshots by stat (name, size, time of last change): 872 files · f80d98f1c55b891794b728e1878df1fb1c5d75a6e01626c38335e6e72004b1fb
+  gate · seal fwd_20261225: the home five's 4h tapes and funding (5 coins) hold
+  gate · seal tc12_20261008: the twelve's 4h tapes and funding (12 coins) hold
+  gate · seal tc13_20261225: the 42 tapes and funding hold
+  gate · seal hl_20261225: the seventeen Hyperliquid markets hold
+  gate · sha256 fwd_20261225/klines/ETHUSDT_5m.parquet: 5d48a50541e27b681aeb5d37d28bf3095a1d1a69d7c0dea6d5b775ea25db2312
+  gate · sha256 the ruler: b38210637491ba47b541d58e5684e5145898f4e11dba12af85e9ae59ad83609c
+  gate · sha256 the box program at 2635bf0: 404cd4a060a208140ac1cec17c68177305ac824fa377f3c89c70505e489bb821
+  the gate's checks pass before any read: 7 of 7 lines
+  sha256 fwd_20261225/MANIFEST.json: c73fec06e38f2ef99e135839a50da615da203000eaf7554fb2ce85d2707a860f
+  sha256 tc13_20261225/MANIFEST.json: 8e5c5a60c0e21335921c81007964b06f40c856ba35e7b38afd300fdf7de66fe1
+  sha256 tc12_20261008/MANIFEST.json: c73fec06e38f2ef99e135839a50da615da203000eaf7554fb2ce85d2707a860f
+  sha256 hl_20261225/MANIFEST.json: 0011866f1db5412282d203e3711851c0791d1e953b4d592789cc98fcda0e33ff
+  the tape files the gate names: 153 (10 + 24 + 84 + 34 + the ETH 5-minute tape), their contents' sha256 taken; digest of the list 096cd72cad97c44f…
+  red leg: a doctored hash of the ruler halts — "HALT: scripts/tierc13_ruler.py has sha256 b38210637491ba47b5…"
+  red leg: a doctored hash of the box program halts — "HALT: the box program at 2635bf0 has sha256 404cd4a060a20814…"
+  red leg: a doctored hash of the ETH 5-minute tape halts — "HALT: fwd_20261225/klines/ETHUSDT_5m.parquet has sha256 5d48…"
+  red leg: a manifest whose sha256 changed is named by the closing comparison: ['fwd_20261225/MANIFEST.json']
+F-15-1: its closing half (the same hashes after the whole pass) and its verdict come after F-15-12
+F-15-2 THE TRADE RULE, BY HAND
+  hand · the tape: 40 bars, warm-up 10; close 100 but where named; high = close + 1, low = close − 1 but the three named
+  hand · bars 8…12 wish +1: begins inside the warm-up and outlasts it -> NO TRADE
+  hand · A  bars 14…16 wish +1 (a restart on the same side after the zero at 13) · close 14:100 15:110 16:99 17:121 · low[16] = 90
+  hand ·    a 14 b 16 e 17 · long · entry 100 · exit 121 · bars 3 · move +21/100 · weighted 1/10 − 1/10 + 2/9 = 2/9 · worst 90/100 − 1 = −1/10
+  hand · B  bars 18…20 wish +1, then C bars 21…23 wish −1 (a turn of sign) · close 18:200 19:210 20:220 21:180 22:171 23:189 24:162 · low[21] = 170 · high[23] = 198
+  hand ·    B: a 18 b 20 e 21 · long · entry 200 · exit 180 · bars 3 · move −1/10 · weighted 1/20 + 1/21 − 2/11 = −389/4620 · worst 170/200 − 1 = −3/20
+  hand ·    C: a 21 b 23 e 24 · short · entry 180 · exit 162 · bars 3 · move +1/10 · weighted 1/20 − 2/19 + 1/7 = 233/2660 · worst −(198/180 − 1) = −1/10
+  hand · D  bars 26…29 wish 0.5, 1, 0.25, 0.5 (changes size inside the run) · close 26:100 27:120 28:90 29:99 30:110
+  hand ·    a 26 b 29 e 30 · long · entry 100 · exit 110 · bars 4 · move +1/10 · weighted 0.5×1/5 + 1×(−1/4) + 0.25×1/10 + 0.5×1/9 = −5/72 · worst 89/100 − 1 = −11/100
+  hand · E  bars 36…39 wish −1 (reaches the last bar: OPEN, e = b = 39) · close 36:50 37:55 38:45 39:40
+  hand ·    a 36 b 39 e 39 · short · entry 50 · exit 40 · bars 3 · move +1/5 · weighted −1/10 + 2/11 + 1/9 = 191/990 · worst −(56/50 − 1) = −3/25
+  hand · a second wish, zero everywhere but the last bar (+1): the last bar alone -> DROPPED
+  hand · A: weighted 2/9 = +0.222222222222 · move 21/100 · worst -1/10
+  hand · B: weighted -389/4620 = -0.084199134199 · move -1/10 · worst -3/20
+  hand · C: weighted 233/2660 = +0.087593984962 · move 1/10 · worst -1/10
+  hand · D: weighted -5/72 = -0.069444444444 · move 1/10 · worst -11/100
+  hand · E: weighted 191/990 = +0.192929292929 · move 1/5 · worst -3/25
+  the program's trades on the hand-made tape: 5 — A a14 b16 e17 100->121 bars 3 move +0.2100 weighted +0.222222 worst -0.1000 · B a18 b20 e21 200->180 bars 3 move -0.1000 weighted -0.084199 worst -0.1500 · C a21 b23 e24 180->162 bars 3 move +0.1000 weighted +0.087594 worst -0.1000 · D a26 b29 e30 100->110 bars 4 move +0.1000 weighted -0.069444 worst -0.1100 · E a36 b39 e39 open 50->40 bars 3 move +0.2000 weighted +0.192929 worst -0.1200
+  entry, exit, bars, move, weighted result and worst point equal the hand's (1e-12), five trades: PASS
+  the run 8…12 that begins inside the warm-up gives no trade: PASS; a wish of +1 on all 40 bars gives none either: PASS
+  a run that is the last bar alone is dropped: PASS
+  red leg: an exit taken at bar b in place of b + 1 fails — trade A: e 16, the hand has 17
+  core_checks · PASS  F-15-2 the trade rule, by hand (five trades: A, B, C, D, E open; the warm-up run gives none)
+  core_checks · PASS  F-15-2 a run that is the last bar alone is dropped
+  core_checks · PASS  F-15-2 a run beginning inside the warm-up is no trade however long
+  core_checks · PASS  F-15-2 red leg: an exit taken at bar b fails — trade at bar 14: got a,b,e,open,side,bars = (14, 16, 16, False, 1, 2)
+  core_checks · PASS  the trade rule against a plain loop, 47 tapes × 7 wishes (42352 trades)
+F-15-2: GREEN (1.4 s)
+F-15-3 THE TWO KNOWN LEDGERS
+  seals · sha256 the ruler: b38210637491ba47b541d58e5684e5145898f4e11dba12af85e9ae59ad83609c
+  seals · sha256 the box program's working copy: 404cd4a060a208140ac1cec17c68177305ac824fa377f3c89c70505e489bb821
+  seals · seal fwd_20261225: 4h tapes and funding of HOME5 (5 coins) hold
+  TRADES_BREAK_HOME5.csv: sha256 fc7383fe167bc4ee1b97735340bb7b7a1f76e2d766932fc164973fa6bd6261c7 (as the contract names) · 596 rows (the contract: 596): PASS
+    its first row: BTCUSDT in 2019-12-22T20:00:00Z at 7396.84 · out 2019-12-26T00:00:00Z at 7201.45 · bars 19 · move -2.641533 %  //  mine: in at 7396.84 · out 2019-12-26T00:00:00Z at 7201.45 · bars 19 · move -2.641533 %
+    BREAK on the home five, the new bookkeeping against the file, row for row (entry, exit, bars, move): 596 closed trades, 0 open beside them: PASS
+    red leg: the entry bar counted among the bars held fails — BTCUSDT 2019-12-22T20:00:00Z: bars 20, the file has 19
+  TRADES_SPRING_LONG20_HOME5.csv: sha256 3d304d4614885dca5294fb348372e9ecd23aa3f14e4e39f395e968bf4ab2a9d2 (as the contract names) · 580 rows (the contract: 580): PASS
+    its first row: BTCUSDT in 2019-12-25T20:00:00Z at 7234.92 · out 2019-12-28T20:00:00Z at 7338.64 · bars 18 · move 1.433603 %  //  mine: in at 7234.92 · out 2019-12-28T20:00:00Z at 7338.64 · bars 18 · move 1.433603 %
+    SPRING-LONG-20 on the home five, the new bookkeeping against the file, row for row (entry, exit, bars, move): 580 closed trades, 0 open beside them: PASS
+    red leg: the entry bar counted among the bars held fails — BTCUSDT 2019-12-25T20:00:00Z: bars 19, the file has 18
+F-15-3: GREEN (0.0 s)
+F-15-4 SWEEP, BY HAND
+  hand · the tape: 130 bars, high 101, low 99, close 100 everywhere but the bars named
+  hand · bar 30  low 98: a swept low reclaimed (close 100 > 99); only N = 20 has a level yet -> e20 = +1
+  hand · bar 34  low 97: under the 20-bar low (98, bar 30), closed back above -> e20 = +1 again: the event RENEWED before it lapses (age 4 < 6)
+  hand · bar 60  high 103: a swept high rejected; N = 20 and N = 55 have a level (120 has none before bar 120) -> e20 = e55 = −1
+  hand · bar 90  low 96 and high 104: does both on N = 20 (99/101) and on N = 55 (99/103) -> NO EVENT
+  hand · bar 125 low 95: under 99 (N = 20) and under 96 (N = 55 and 120: bar 90's low) -> e20 = e55 = e120 = +1
+  hand · held  N20·h6: +1 on 30…39, −1 on 60…65, +1 on 125…129   N20·h18: +1 on 30…51, −1 on 60…77, +1 on 125…129
+  hand · held  N55·h6: −1 on 60…65, +1 on 125…129                N55·h18: −1 on 60…77, +1 on 125…129
+  hand · held  N120·h6 and N120·h18: +1 on 125…129
+  hand · their average: 2/6 = 1/3 on 30…39 · 1/6 on 40…51 · −4/6 = −2/3 on 60…65 · −2/6 = −1/3 on 66…77 · 6/6 = 1 on 125…129 · 0 elsewhere
+  the program's events: N=20: 30+, 34+, 60−, 125+ · N=55: 60−, 125+ · N=120: 125+
+  the events, the six held signals and their average equal the hand's: PASS
+  L.sweep_wish itself (the wish the ledger trades): 1/3 at bar 35 -> 0.333333 · 1/6 at 45 -> 0.166667 · −2/3 at 62 -> -0.666667 · −1/3 at 70 -> -0.333333 · 1 at 127 -> 1.000000 · 0 at 90 -> 0.000000: PASS
+  the event bars: [30, 34, 60, 125] with sides [1, 1, -1, 1] — 30, 34, 60, 125 and not 90: PASS
+  red leg: a bar that does both, counted as an event, fails — the event of N = 20 at bar 90: +1, the hand has +0
+  core_checks · PASS  F-15-4 the events of 20, 55, 120 on the hand-made tape — N=20: [30, 34, 60, 125]; N=55: [60, 125]; N=120: [125]
+  core_checks · PASS  F-15-4 the six held signals
+  core_checks · PASS  F-15-4 their average, the wish
+  core_checks · PASS  F-15-4 the event bars: 30, 34, 60, 125 and not 90
+  core_checks · PASS  F-15-4 red leg: a bar that does both, counted as an event, fails — bar 90: [1.0, 1.0, 0.0]
+  core_checks · PASS  B2 a bar whose look-backs cancel has no side and no move; one that does both on one look-back only counts by the others
+F-15-4: GREEN (0.0 s)
+F-15-5 THE BOXES ARE THE PROGRAM'S
+  seals · sha256 the ruler: b38210637491ba47b541d58e5684e5145898f4e11dba12af85e9ae59ad83609c
+  seals · sha256 the box program's working copy: 404cd4a060a208140ac1cec17c68177305ac824fa377f3c89c70505e489bb821
+  seals · seal fwd_20261225: 4h tapes and funding of HOME5 (5 coins) hold
+  seals · seal tc13_20261225: 4h tapes and funding of FORTYTWO (42 coins) hold
+  hand · 130 bars in 99…101 (close 100), then closes 60:102 61:102 62:100 63:102 64:103 65:104 (high = close + 1 there)
+  hand · the first box is born at bar 55 with bottom 99, top 101; closes outside at 60, 61 (count 2), inside at 62 (count 0), outside at 63, 64, 65: it DIES at bar 65
+  hand · the next is born at bar 66: bottom 99, top 105 (bar 65's high), never dies; established from bar 66 + 55 = 121; the first box is established on no bar (it dies at age 10)
+  the builder's own boxes on it: [(55, 99.0, 101.0, 65), (66, 99.0, 105.0, None)] · established from bar 121: PASS
+  the program's `established` on the hand-made tape, bar for bar: PASS
+  on every one of the 47 tapes and the three kinds, the builder's own boxes give the program's `established` bar for bar (6154 boxes, 529882 bars, 346031 of them established): PASS
+  red leg: boxes drawn from closes do not — they differ from the program on 47 of 47 tapes, 89003 bars in all
+  core_checks · PASS  the box by hand: born 55, two closes outside then one inside resets, dies at the third in a row (bar 65), next born at 66, established from 121 — [Box(birth=55, bottom=99.0, top=101.0, death=65), Box(birth=66, bottom=99.0, top=105.0, death=None)]
+F-15-5: GREEN (1.0 s)
+F-15-6 THE TWIN IS ONE CHANGE
+F-15-6 red 1 (the twin with its change ON against the program): sig differs on 141 of 141 tape-kinds -> the test FAILS as it should
+F-15-6 red 2 (a copy with a second change, DIE_AT 4, the first undone): sig differs on 141 of 141 tape-kinds; the diff names a line outside the one change: True -> FAILS as it should
+F-15-6 the change undone: sig (and birth, established) bit for bit on 141 of 141 tape-kinds (47 tapes x 3 kinds) -> PASS
+F-15-6 diff  - def run(d, kind: str, warm: int = 600, arm=None, die: bool = False) -> dict:
+F-15-6 diff  -                 lo, hi = lo_[i - LOOK:i].min(), hi_[i - LOOK:i].max()
+F-15-6 diff  -                         lo, hi, live = lo_[i - LOOK:i].min(), hi_[i - LOOK:i].max(), True
+F-15-6 diff  + def run(d, kind: str, warm: int = 600, arm=None, die: bool = False, twin: bool = True) -> dict:
+F-15-6 diff  +     blo_, bhi_ = (c_, c_) if twin else (lo_, hi_)      # THE ONE CHANGE: a box is drawn from closes
+F-15-6 diff  +                 lo, hi = blo_[i - LOOK:i].min(), bhi_[i - LOOK:i].max()
+F-15-6 diff  +                         lo, hi, live = blo_[i - LOOK:i].min(), bhi_[i - LOOK:i].max(), True
+F-15-6 the diff: 3 lines of the program replaced by 4 of the twin, all of them the declared lines of the one change: True; the copy with those lines put back has the program's sha256 (404cd4a0…): True -> PASS
+F-15-6 THE TWIN IS ONE CHANGE: PASS
+F-15-6: GREEN (4.8 s)
+F-15-7 THE CORRECTED TAPE
+F-15-7 seals first: holds — seal of fwd_20261225 holds; the 5-minute tape's sha256 is the gate's (5d48a50541e27b68…); klines/ETHUSDT_4h.parquet is a658ef00363e74ec44ccb229a28337667051c89d4fe79661d658dd438c167595, the seal's own
+F-15-7 SC14's last figure: holds — SC14's last figure recomputed from the 5-minute tape: 48 bars, the bar at 02:35 prints 323.00, the highest high of the other 47 is 140.00; tierc15_screens.ether_bar() gives 140.00
+F-15-7 built in memory: holds — the corrected tape built in memory from the sealed one (15511 bars, 8 columns)
+F-15-7 red: a second changed cell: holds — RED LEG: a tape with a second cell changed is refused (2 cells differ) and the second is named: bar 642 opening 2020-03-13T04:00:00Z, close, 127.2 -> 127.21000000000001
+F-15-7 red: another value: holds — RED LEG: a tape whose one cell holds 141.00, not SC14's 140.00, is refused
+F-15-7 red: no cell changed: holds — RED LEG: the sealed tape itself (no cell changed) is refused
+F-15-7 one cell, SC14's value: holds — 1 cell differs over every column of the tape: ETHUSDT bar 641 opening 2020-03-13T00:00:00Z, high, 323.00 -> 140.00, and 140.00 is SC14's last figure
+F-15-7 the sealed file unchanged: holds — the sealed file's sha256 is unchanged (a658ef00363e74ec44ccb229a28337667051c89d4fe79661d658dd438c167595); the sealed tape in memory still holds 323.00; a fresh load of the file equals it cell for cell
+F-15-7 THE CORRECTED TAPE: PASS
+F-15-7: GREEN (0.1 s)
+F-15-8 ONE LOOK FORWARD
+F-15-8 the scratch declaration is the judge's own text, sha256 6b58aef48b16cf3b50d4ab51791b3bc7847ec46a230e4ec2171993555467fca4; the committed one is the same bytes
+F-15-8 pass the committed declaration is the text this judge makes
+F-15-8 pass the scripted tapes hold exactly the scripted BREAK events (47 tapes)
+F-15-8 pass stage 1 (tapes end 2027-01-20 00:00): NOT DUE with the two counts and no result; no verdict, no latch · judge 48 Sunday / 47 other; by the script 48 / 47; line: NOT DUE · Sunday trades closed: 48 · other trades closed: 47 · no resu
+F-15-8 pass the NOT DUE answer holds the sha256 of each of the 47 tapes read and no figure of the result
+F-15-8 pass the open trade of the tape that stopped (coin 3, 57 bars behind) counts as closed and the coin is named · stopped: [('NEARUSDT', 57, 1)]
+F-15-8 pass the open trade of a tape that did not stop (coin 2, entered 2027-01-19 16:00) is not counted
+F-15-8 pass 43 bars behind the latest is stopped: its open trade counts · judge 48 / 16; script 48 / 16
+F-15-8 pass exactly 42 bars behind is not stopped: its open trade is not counted · judge 47 / 16; script 47 / 16
+F-15-8 RED  the check `counts the stopped tape's open trade`, on the tape 42 bars behind: the check FAILS as it must · 47 Sunday trades where 43 bars behind gives 48
+F-15-8 RED  the check `NOT DUE, no result`, on the tapes of stage 2: the check FAILS as it must · the judge said JUDGED
+F-15-8 pass a declaration with one threshold changed (−0.21 → −0.20), the recorded sha256 kept: REFUSED · the declaration's sha256 is 8db7b4001a2a94a2f8acc37d1400c99b51441076f7b152a589c0d635849b7425, not the one reco
+F-15-8 pass the same with the sidecar rewritten to match: REFUSED all the same, and the threshold is named · the declaration is not the one this judge and these programs make: /thresholds/confirmed_gap_at_or_below
+F-15-8 pass the true declaration against another expected sha256 (--expect-sha256): REFUSED
+F-15-8 pass a judge whose own threshold differs from the declaration's (in memory): REFUSED
+F-15-8 RED  the check `refuses the declaration`, on the unchanged declaration: the check FAILS as it must · the judge said NOT DUE
+F-15-8 pass stage 2 (tapes end 2027-02-01 00:00): JUDGED, once, behind its latch; the sample is the script's, trade for trade · JUDGED · CONFIRMED · gap -2.971923 · chance 0.0177 · Sunday trades closed: 68 · other trades closed: 48 · due by SIXTY S
+F-15-8 pass the latch holds the verdict file's sha256
+F-15-8 pass entries before the starting bell are out (coin 0's of 2026-12-20, coin 5's of 2026-12-27 20:00); the entry at the starting bell itself is in, and is not a Sunday's
+F-15-8 pass the gap and the chance equal the figures recomputed trade by trade; the word follows the rule · gap -2.971923 (by hand -2.971923); at or below 177 of 10,000 (by hand 0…177); 3 Sunday dates of 8; word CONFIRMED
+F-15-8 pass a second judgment on the same tapes: REFUSED, the verdict untouched · REFUSED · the forward test has been judged (main.latch exists): one look, no second judgment · nothing written
+F-15-8 pass after the judgment even tapes that are not due get no answer: REFUSED
+F-15-8 pass the latch removed but the verdict there: REFUSED still
+F-15-8 RED  the check `refuses the second time`, with the latch AND the verdict taken away between the two: the check FAILS as it must · the judge said JUDGED — the latch is what holds the one look
+F-15-8 pass the rule's words on thirteen cells (the edges −0.21, 0.10, −0.10, thirty) · CONFIRMED UNDECIDED UNDECIDED UNDECIDED UNDECIDED REFUTED REFUTED TOO FEW CONFIRMED TOO FEW UNDECIDED UNDECIDED UNDECIDED
+F-15-8 RED  the same thirteen cells with REFUTED's edge moved (a gap of exactly −0.10 called REFUTED): the check FAILS as it must
+F-15-8 pass tapes on which Sunday entries pay like the others: judged, and not CONFIRMED · gap 0.193422, chance 0.8918, word REFUTED
+F-15-8 pass tapes whose last bar closes 2027-12-27 20:00 with 11 Sunday trades: NOT DUE · 11 / 48
+F-15-8 pass tapes whose last bar closes 2027-12-28 00:00 with 11 Sunday trades: judged by THE LAST DATE, TOO FEW, closed · JUDGED · TOO FEW · gap -3.167665 · chance 0.0489 · Sunday trades closed: 11 · other trades closed: 48 · due by
+F-15-8 pass 46 tapes where 47 are declared: REFUSED
+F-15-8 pass a tape with a missing bar: REFUSED
+F-15-8 pass on today's snapshots (fwd_20261225, tc13_20261225; seals checked first): NOT DUE, zero and zero — with the committed declaration · NOT DUE · Sunday trades closed: 0 · other trades closed: 0 · no result (due at 60 Sunday trades clos
+F-15-8 pass a symbol held by two snapshots and placed by neither --home nor --others: REFUSED
+F-15-8 pass the real FORWARD_VERDICT.json and FORWARD.latch do not exist
+F-15-8 PASS: ONE LOOK FORWARD
+F-15-8: GREEN (1.4 s)
+F-15-9 SAME TWICE
+  second run of tierc15_ledger.py into a scratch folder: exit 0
+  second run of tierc15_events.py into a scratch folder: exit 0
+  second run of tierc15_screens.py into a scratch folder: exit 0
+  second run of tierc15_streams.py into a scratch folder: exit 0
+  second run of tierc15_sealed.py into a scratch folder: exit 0
+  second run of tierc15_rebuild.py into a scratch folder: exit 0
+  LEDGER_TC15.csv
+    first run  5434ad730c7edcaa1c426f458b005edc34f15a282deb65cb632b341698d550c0  (the latch holds 5434ad730c7edcaa…)
+    second run 5434ad730c7edcaa1c426f458b005edc34f15a282deb65cb632b341698d550c0  byte-identical
+  SWEEP_EVENTS_TC15.csv
+    first run  36e4ee2e0cf9d9346fc81d6ea1bfb300bf9509049d490eee2e0ae4dbbbcfafc3  (the latch holds 36e4ee2e0cf9d934…)
+    second run 36e4ee2e0cf9d9346fc81d6ea1bfb300bf9509049d490eee2e0ae4dbbbcfafc3  byte-identical
+  REBUILD.json
+    first run  22125fe29d4f94aa1ab4f84335f1d5ed297af93843ea0da90ee923687b76ea6c  (the latch holds 22125fe29d4f94aa…)
+    second run 22125fe29d4f94aa1ab4f84335f1d5ed297af93843ea0da90ee923687b76ea6c  byte-identical
+  the five parts behind REBUILD.json, second run against first: 5 of 5 byte-identical
+  the first run's files were not written by the second (eight sha256 the same before and after): PASS
+  red leg: a rerun copy with one digit changed (byte 4443039) has another sha256 (346b1d20f21a6f5f…) and fails the comparison: shown
+  the rerun copies deleted, each by its full path
+  tierc15_latch.py --check: LATCH HOLDS (exit 0; latched 2026-12-27T03:02:08Z)
+F-15-9: GREEN (10.2 s)
+F-15-10 NOTHING ELSE MOVED
+  the list made at the gate (git ls-files, sha256 of each working-tree file): 1325 files, sha256 of the list 7954458acc6479f47ea27a92c246acdc6f183c7e9c686aee3a81de381c507ff2; 1324 outside this contract's manifest, 1 inside it (exchange/status/LEDGER_APOLLO.md)
+  commits since the gate: 2; this session's (subject begins "tierc15"): 2; not this session's: 0
+  every tracked file outside the manifest has the sha256 it had at the gate: 1324 of 1324 the same; 0 differ (0 named in a commit above); new tracked files outside the manifest: 0; new tracked files inside it: 44: PASS
+  note: research_outputs/tierc10/close/FIXTURES_CLOSE_ledger_append_root.txt was already modified in the working tree before the gate; the gate's list holds its working-tree sha256 (266b94d7178d11f2…, the committed one is 3e1f62785c182358…) and it is the same now
+  exchange/status/LEDGER_APOLLO.md (inside the manifest: one block may be appended): not yet appended to; its 2532 rows are the gate's
+  OPENED_PATHS_B.txt: 21951 lines; opened for writing (a mode holding w, a, + or x, or flags holding O_WRONLY/O_RDWR/O_CREAT/O_APPEND/O_TRUNC): 77 distinct — research_outputs/tierc15/ 9 · scratch and temporary folders 65 · ~/Naiad elsewhere 3 · flags decoded: flags=16779777 = O_WRONLY|O_CREAT|O_EXCL
+    under ~/NaiadEngine, ~/venvs, ~/.cache/naiad/snapshots or the keychains, opened for writing: 0
+  OPENED_PATHS_D.txt: 49345 lines; opened for writing (a mode holding w, a, + or x, or flags holding O_WRONLY/O_RDWR/O_CREAT/O_APPEND/O_TRUNC): 3223 distinct — research_outputs/tierc15/ 10 · scratch and temporary folders 3210 · ~/Naiad elsewhere 3 · flags decoded: flags=16779777 = O_WRONLY|O_CREAT|O_EXCL; flags=16780034 = O_RDWR|O_CREAT|O_EXCL
+    under ~/NaiadEngine, ~/venvs, ~/.cache/naiad/snapshots or the keychains, opened for writing: 0
+  note: git is not Python and is outside the hook; this harness runs git only to read (rev-parse, log, show, ls-files, status — with --no-optional-locks)
+  red leg: on a scratch copy of the tree, one row of the root LEDGER.md touched (a space added to row 462 of 922): the same test names the file ['LEDGER.md'] and the row [462]; on the real tree it names []: shown
+  red leg: a scratch log of five lines — a snapshot tape read (rb), the same opened r+b, an engine record opened with flags O_WRONLY|O_CREAT|O_APPEND, a .pyc written under ~/venvs, an engine file read by flags O_RDONLY — the same test names 3 (the three writes): shown
+F-15-10: GREEN (0.3 s)
+F-15-11 BLIND, BY THE LOG
+  OPENED_PATHS_B.txt: 21951 lines, sha256 85849f371bec4b69… (as latched at 2026-12-27T03:02:08Z)
+  the test (the latch's own): a path holding any of ['/_reviewer_box/', 'Naiad_Setups_Record', 'Naiad_Record_', 'Naiad_Trading_Playbook'], the contract's own copy excepted (0 line(s) name it)
+  lines that name a path under _reviewer_box/ or a file I7 forbids: 0: PASS
+  red leg: a small program opens one reviewer's file (_reviewer_box/README.md, opened and closed, no byte read) and three decoys named as I7 forbids, under TC15_OPENLOG=<a scratch log>: the same test on that log names 4 line(s) — ['Naiad_Record_decoy.txt', 'Naiad_Setups_Record_decoy.txt', 'Naiad_Trading_Playbook_decoy.txt', 'README.md']: shown
+  and it does not name the program's own file, opened the same way (1 line(s) in the scratch log, none among the caught): PASS
+  the exception is the contract alone: of a scratch log naming the contract's copy and its neighbour in the same folder, the test names 1 (the neighbour): PASS
+  the red leg put no reviewer's path in the real log (OPENED_PATHS_D.txt, the lines added meanwhile): 0
+  the separate checker (BLIND_CHECK.json, sha256 031a14480c4e389b…): checked = True · forbidden file reads or commands before the latch: 0
+  the checker's note (it speaks of the pasted page of sealed answers), in full: Between the go and the latch the lead made 14 tool calls and the four Part B sub-builders 56; none read or listed a reviewer's file other than the contract, and none opened a file named Naiad_Setups_Record*, Naiad_Record_* or Naiad_Trading_Playbook*. Two of the lead's calls touch the letter of I7 without showing it anything: an `ls -la` of the contract's own folder (one file, the contract) and a `find` over all of ~/Naiad for .pyc files that printed nothing; the lead also read its own workflow's journal under ~/.claude, and one sub-builder read the harness's spill of its own output there. The reviewer's page of the sealed eighteen, with its salt, was pasted into the lead session 86 seconds before the go; the lead said at once that the blind was broken for the session and wrote none of it to a file or a prompt, and its Workflow script and the files checked hold no salt. The harness nevertheless gave every sub-builder the lead's conversation as background: the first record and the first model request of all four transcripts hold the salt, the one who wrote the sealed answers' program among them, although the lead's prompt told it that it was not shown the answers. No sub-builder hashed a candidate answer or searched the disk, and the sealed program hashes only files; but all 18 of the eighteen answers the build printed equal the pasted page's, and the log of tool calls cannot show whether a model that held the answers in its context used them. The sealed eighteen are therefore a comparison, not a test of blindness, for this build; the session's transcript, which holds the page, is on this Mac's disk.
+    before_the_go: {"count": 19, "examples": ["2026-12-25T22:37:25Z Bash: …earch_outputs/forward1/last_ride.log ls _reviewer_box/ 2>&1 | head -30; ls exchange/queue | tail -8; ls exchan…", "2026-12-26T10:58:05Z Bash: …ed under launchd yet; reviewer's copy (`_reviewer_box/engine_mirror/7aa9baa`, [n] files) omits `helm/*.py` by t…", "2026-12-27T01:25:58Z Bash: …~/NaiadEngine && C=4e5fb76 && D=~/Naiad/_reviewer_box/engine_mirror/$C && test ! -e $D && mkdir -p $D && git l…"]}
+    checker: a separate agent given the session's transcript and the latch's time
+    go_utc: 2026-12-27T02:45:51Z
+    harmless_mentions: ["lead 02:45:56Z: shasum and wc of the contract itself, and `ls -la _reviewer_box/tc15_2026-12-26/` (the contract's own folder). HARMLESS in effect: the listing showed one file, the contract, and no other reviewer's file was read or listed; it ran two seconds before the contract (and so I7) was read. By the letter a directory under _reviewer_box/ other than the contract file was opened: for the reviewer to weigh.", "lead 02:45:58Z: Read of the contract itself. HARMLESS (allowed).", "lead 02:47:09Z: `cp` of the contract itself to exchange/queue/; the three names appear only in a `grep -c` over the builder's own OPENED_PATHS_B.txt. HARMLESS.", "lead 02:47:33Z: `git ls-files -z | xargs shasum` read every tracked file (1,325). HARMLESS: _reviewer_box/ is git-ignored and the list it wrote (tracked_before.sha) holds no path under _reviewer_box/ and none of the three names.", "lead 02:48:53Z: the Workflow script names _reviewer_box/, the three names and ~/.claude only to forbid them to the sub-builders. HARMLESS.", "lead 03:00:56Z: read ~/.claude/…/wf_632de608-5a3/journal.jsonl (its own workflow's journal) to copy the four reports to scratch. HARMLESS for I7 (not a reviewer's file; the journal does not hold the salt), but it is a read under ~/.claude before the latch, which the lead forbade its sub-builders.", "lead 03:01:15Z: the names are string constants inside the latch program's text being edited. HARMLESS.", "lead 03:01:32Z: `grep -c` of the names over its own OPENED_PATHS_B.txt (answer 0). HARMLESS.", "lead 03:01:42Z: `grep -c` over its own log (0), and `find .. -name '*.pyc' -newer tierc15_gate.py -path '*scripts*'` run from scripts/, i.e. a walk of all of ~/Naiad. HARMLESS in effect: it printed nothing, so no reviewer's file name or content reached the builder; but find's walk enumerated the directories under _reviewer_box/ before the latch: for the reviewer to weigh.", "SCREENS B3 02:59:31Z: `grep -c` of the names over OPENED_PATHS_B.txt. HARMLESS.", "SEALED B5 03:00:09Z: `grep -c` of the names over OPENED_PATHS_B.txt. HARMLESS.", "CORE 02:55:19Z: `grep -c` of the names over OPENED_PATHS_B.txt. HARMLESS.", "STREAMS B4 02:56:47Z: Read of ~/.claude/…/tool-results/b605t1une.txt. HARMLESS: the harness's spill of its own preceding `cat` output (tierc15_lib.py, the gate, the mixer, the two configs), named in that command's result; not a transcript.", "STREAMS B4 02:59:19Z: `grep -c` of the names over OPENED_PATHS_B.txt. HARMLESS."]
+    latch_utc: 2026-12-27T03:02:08Z
+    sealed_page: {"before_the_go": true, "candidate_hashing_found": false, "disk_search_for_answers_found": false, "in_lead_context": true, "in_sub_builders_context": {"CORE lib ledger events": true, "SCREENS B3": true, "SEALED B5 + assembly": true, "STREAMS BOOKS B4": true}, "pasted_utc": "2026-12-27T02:44:25Z", "written_to_a_file_or_prompt_by_the_lead": false}
+    tool_calls_examined: {"CORE lib ledger events": 17, "SCREENS B3": 14, "SEALED B5 + assembly": 15, "STREAMS BOOKS B4": 10, "lead": 14}
+  the second half: no forbidden file read or command before the latch: PASS
+F-15-11: GREEN (0.1 s)
+F-15-12 REBUILD
+  Part B's rows are REPORTED, never forced: a DIFFERS row does not make this fixture RED; it is GREEN when every one of the 66 rows is reported and the latch holds
+  LG (30): LG1 SAME · LG2 SAME · LG3 SAME · LG4 SAME · LG5 SAME · LG6 SAME · LG7 SAME · LG8 SAME · LG9 SAME · LG10 SAME · LG11a SAME · LG11b SAME · LG11c SAME · LG11d SAME · LG12 SAME · LG13.2 SAME · LG13.5 SAME · LG13.12 SAME · LG13.20 SAME · LG14 SAME · LG15 SAME · LG16a SAME · LG16b SAME · LG16c SAME · LG16d SAME · LG17a SAME · LG17b SAME · LG17c SAME · LG18 SAME · LG19 SAME
+  EV (5): EV1 SAME · EV2a SAME · EV2b SAME · EV2c SAME · EV2d SAME
+  SC (14): SC1 SAME · SC2 SAME · SC3 SAME · SC4 SAME · SC5 SAME · SC6 SAME · SC7 SAME · SC8 SAME · SC9 SAME · SC10 SAME · SC11 SAME · SC12 DIFFERS · SC13 SAME · SC14 SAME
+  ST (14): ST BREAK F17 SAME · ST BREAK N30 SAME · ST TIDE F17 SAME · ST TIDE N30 SAME · ST SWEEP SAME · ST BOX-WICK SAME · ST BOX-DEVIATION SAME · ST BOX-EDGE SAME · ST NULL SAME · ST ALWAYS LONG SAME · ST CARRY-FULL SAME · ST CARRY-47 SAME · ST EXCESS F17 SAME · ST EXCESS N30 SAME
+  BK (3): BK1 SAME · BK2 SAME · BK3 SAME
+  DIFFERS SC12: cells that differ between the twelve as sealed on 8 October and as fetched on 25 December, on the bars both hold: all · volumes · prices · bars holding the changed prices // bars on which any of the seven setups' position sign differs
+    target [36, 30, 6, 1, 0] · mine [36, 30, 6, 5, 0] · the row's own note: funding cells that differ: 0; bars both hold: 110169.  'bars holding the changed prices' is counted as a coin's bars (a bar belongs to one coin's tape): 5.  The other reading, distinct bar opening times across the twelve: 1 (2023-11-10T12:00:00Z).  The reading written before the target was looked at is kept (I8).
+    cause, by COMPARISON.json: SC12 · an ambiguity of the contract's text, not an error of either program: 'bars holding the changed prices' read as a coin's bars (bars are numbered on each coin's own tape) gives 5 — the builder's figure — and read as distinct bar opening times gives 1 — the reviewer's; both programs find the same 36 cells (30 volumes, 6 prices on 5 coins, all at the bar opening 2023-11-10 12:00); the Record's own words are 'all in one bar, on five coins at once'
+  REBUILD (before the comparison): 65 of 66 SAME — rows reported 66 of 66 (the contract: 66): SAME 65 · DIFFERS 1 (SC12)
+  REBUILD.json's own counts say the same: PASS · sealed answers printed: 18 of 18
+  the REBUILD.json read here is the latched one: PASS
+  tierc15_latch.py --check: LATCH HOLDS (exit 0; latched 2026-12-27T03:02:08Z)
+  red leg: a copy (in memory) with the verdict of LG1 struck reports 65 of 66 and would be RED: shown
+F-15-12: GREEN (0.0 s)
+F-15-1 SEALS AND HASHES — the closing half, after the whole pass
+  after the whole pass, the four snapshots by stat: 872 files · f80d98f1c55b891794b728e1878df1fb1c5d75a6e01626c38335e6e72004b1fb — the same
+  sha256 fwd_20261225/MANIFEST.json: c73fec06e38f2ef99e135839a50da615da203000eaf7554fb2ce85d2707a860f — the same
+  sha256 tc13_20261225/MANIFEST.json: 8e5c5a60c0e21335921c81007964b06f40c856ba35e7b38afd300fdf7de66fe1 — the same
+  sha256 tc12_20261008/MANIFEST.json: c73fec06e38f2ef99e135839a50da615da203000eaf7554fb2ce85d2707a860f — the same
+  sha256 hl_20261225/MANIFEST.json: 0011866f1db5412282d203e3711851c0791d1e953b4d592789cc98fcda0e33ff — the same
+  the 153 tape files: every sha256 the same
+F-15-1: GREEN (0.3 s)
+12 of 12 GREEN
