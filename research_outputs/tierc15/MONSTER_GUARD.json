@@ -1,0 +1,1066 @@
+{
+ "against_the_reviewer": "8 of 8 SAME",
+ "break_events_all_bars_47": 7096,
+ "break_events_past_warmup_47": 6826,
+ "dropped_events": [
+  {
+   "bar": 697,
+   "bar_close": "2021-01-08T12:00:00Z",
+   "bar_open": "2021-01-08T08:00:00Z",
+   "break_trade": {
+    "bars": 18,
+    "move_pct": -8.846495683087852,
+    "open": false,
+    "worst_point_pct": -9.66226510919248
+   },
+   "break_wish_before": 0.0,
+   "close": 3.1504,
+   "close_before": 2.4178,
+   "coin": "SOL",
+   "group": "17",
+   "high": 3.5346,
+   "low": 2.3386,
+   "move_18_bars_pct": -8.846495683087852,
+   "opens_a_trade_in_break": true,
+   "range_of_close_before": 0.49466457109769213,
+   "symbol": "SOLUSDT",
+   "year_of_close": 2021,
+   "year_of_open": 2021
+  },
+  {
+   "bar": 969,
+   "bar_close": "2021-02-22T20:00:00Z",
+   "bar_open": "2021-02-22T16:00:00Z",
+   "break_trade": {
+    "bars": 23,
+    "move_pct": 8.826141272445387,
+    "open": false,
+    "worst_point_pct": -14.207769532955039
+   },
+   "break_wish_before": 0.0,
+   "close": 13.2878,
+   "close_before": 10.272,
+   "coin": "SOL",
+   "group": "17",
+   "high": 13.7299,
+   "low": 10.2004,
+   "move_18_bars_pct": 15.039359412393317,
+   "opens_a_trade_in_break": true,
+   "range_of_close_before": 0.3436039719626169,
+   "symbol": "SOLUSDT",
+   "year_of_close": 2021,
+   "year_of_open": 2021
+  },
+  {
+   "bar": 7520,
+   "bar_close": "2024-02-23T16:00:00Z",
+   "bar_open": "2024-02-23T12:00:00Z",
+   "break_trade": {
+    "bars": 18,
+    "move_pct": -5.541429197720293,
+    "open": false,
+    "worst_point_pct": -11.44234984655853
+   },
+   "break_wish_before": 0.0,
+   "close": 11.405,
+   "close_before": 7.143,
+   "coin": "UNI",
+   "group": "17",
+   "high": 12.6,
+   "low": 7.091,
+   "move_18_bars_pct": -5.541429197720293,
+   "opens_a_trade_in_break": true,
+   "range_of_close_before": 0.7712445751084978,
+   "symbol": "UNIUSDT",
+   "year_of_close": 2024,
+   "year_of_open": 2024
+  },
+  {
+   "bar": 1215,
+   "bar_close": "2021-01-29T00:00:00Z",
+   "bar_open": "2021-01-28T20:00:00Z",
+   "break_trade": {
+    "bars": 19,
+    "move_pct": 2.8383437947362644,
+    "open": false,
+    "worst_point_pct": -39.02929192820175
+   },
+   "break_wish_before": 0.0,
+   "close": 0.036324,
+   "close_before": 0.021825,
+   "coin": "DOGE",
+   "group": "17",
+   "high": 0.038,
+   "low": 0.021121,
+   "move_18_bars_pct": 1.54443343244135,
+   "opens_a_trade_in_break": true,
+   "range_of_close_before": 0.7733791523482244,
+   "symbol": "DOGEUSDT",
+   "year_of_close": 2021,
+   "year_of_open": 2021
+  },
+  {
+   "bar": 1216,
+   "bar_close": "2021-01-29T04:00:00Z",
+   "bar_open": "2021-01-29T00:00:00Z",
+   "break_trade": null,
+   "break_wish_before": 1.0,
+   "close": 0.081865,
+   "close_before": 0.036324,
+   "coin": "DOGE",
+   "group": "17",
+   "high": 0.0887,
+   "low": 0.0315,
+   "move_18_bars_pct": -54.36999938923838,
+   "opens_a_trade_in_break": false,
+   "range_of_close_before": 1.5747164409206034,
+   "symbol": "DOGEUSDT",
+   "year_of_close": 2021,
+   "year_of_open": 2021
+  },
+  {
+   "bar": 1253,
+   "bar_close": "2021-02-04T08:00:00Z",
+   "bar_open": "2021-02-04T04:00:00Z",
+   "break_trade": {
+    "bars": 18,
+    "move_pct": 20.219337686202454,
+    "open": false,
+    "worst_point_pct": -18.63392892051452
+   },
+   "break_wish_before": 0.0,
+   "close": 0.051154,
+   "close_before": 0.038523,
+   "coin": "DOGE",
+   "group": "17",
+   "high": 0.0529,
+   "low": 0.037893,
+   "move_18_bars_pct": 20.219337686202454,
+   "opens_a_trade_in_break": true,
+   "range_of_close_before": 0.3895594839446564,
+   "symbol": "DOGEUSDT",
+   "year_of_close": 2021,
+   "year_of_open": 2021
+  },
+  {
+   "bar": 1590,
+   "bar_close": "2021-04-01T12:00:00Z",
+   "bar_open": "2021-04-01T08:00:00Z",
+   "break_trade": {
+    "bars": 18,
+    "move_pct": -14.86972079806348,
+    "open": false,
+    "worst_point_pct": -17.156560568928448
+   },
+   "break_wish_before": 0.0,
+   "close": 0.066511,
+   "close_before": 0.054139,
+   "coin": "DOGE",
+   "group": "17",
+   "high": 0.07045,
+   "low": 0.053816,
+   "move_18_bars_pct": -14.86972079806348,
+   "opens_a_trade_in_break": true,
+   "range_of_close_before": 0.307246162655387,
+   "symbol": "DOGEUSDT",
+   "year_of_close": 2021,
+   "year_of_open": 2021
+  },
+  {
+   "bar": 2849,
+   "bar_close": "2021-10-28T08:00:00Z",
+   "bar_open": "2021-10-28T04:00:00Z",
+   "break_trade": {
+    "bars": 18,
+    "move_pct": -17.560945917156157,
+    "open": false,
+    "worst_point_pct": -21.72444228018383
+   },
+   "break_wish_before": 0.0,
+   "close": 0.32857,
+   "close_before": 0.23586,
+   "coin": "DOGE",
+   "group": "17",
+   "high": 0.33671,
+   "low": 0.23475,
+   "move_18_bars_pct": -17.560945917156157,
+   "opens_a_trade_in_break": true,
+   "range_of_close_before": 0.43229034172814396,
+   "symbol": "DOGEUSDT",
+   "year_of_close": 2021,
+   "year_of_open": 2021
+  },
+  {
+   "bar": 9478,
+   "bar_close": "2024-11-06T04:00:00Z",
+   "bar_open": "2024-11-06T00:00:00Z",
+   "break_trade": {
+    "bars": 18,
+    "move_pct": -5.689826420091759,
+    "open": false,
+    "worst_point_pct": -12.405997256775292
+   },
+   "break_wish_before": 0.0,
+   "close": 0.21143,
+   "close_before": 0.16991,
+   "coin": "DOGE",
+   "group": "17",
+   "high": 0.22,
+   "low": 0.1689,
+   "move_18_bars_pct": -5.689826420091759,
+   "opens_a_trade_in_break": true,
+   "range_of_close_before": 0.3007474545347537,
+   "symbol": "DOGEUSDT",
+   "year_of_close": 2024,
+   "year_of_open": 2024
+  },
+  {
+   "bar": 615,
+   "bar_close": "2024-03-04T04:00:00Z",
+   "bar_open": "2024-03-04T00:00:00Z",
+   "break_trade": {
+    "bars": 21,
+    "move_pct": -6.019577930333075,
+    "open": false,
+    "worst_point_pct": -25.047673531655224
+   },
+   "break_wish_before": 0.0,
+   "close": 0.031464,
+   "close_before": 0.027224,
+   "coin": "1000BONK",
+   "group": "17",
+   "high": 0.03411,
+   "low": 0.02551,
+   "move_18_bars_pct": -11.120645817442155,
+   "opens_a_trade_in_break": true,
+   "range_of_close_before": 0.3158977372906259,
+   "symbol": "1000BONKUSDT",
+   "year_of_close": 2024,
+   "year_of_open": 2024
+  },
+  {
+   "bar": 1031,
+   "bar_close": "2023-10-25T16:00:00Z",
+   "bar_open": "2023-10-25T12:00:00Z",
+   "break_trade": {
+    "bars": 26,
+    "move_pct": 12.44746201099256,
+    "open": false,
+    "worst_point_pct": -7.88878111865502
+   },
+   "break_wish_before": 0.0,
+   "close": 0.03093,
+   "close_before": 0.02494,
+   "coin": "1000FLOKI",
+   "group": "30",
+   "high": 0.03268,
+   "low": 0.02492,
+   "move_18_bars_pct": 21.629485935984484,
+   "opens_a_trade_in_break": true,
+   "range_of_close_before": 0.3111467522052927,
+   "symbol": "1000FLOKIUSDT",
+   "year_of_close": 2023,
+   "year_of_open": 2023
+  },
+  {
+   "bar": 1854,
+   "bar_close": "2024-03-10T20:00:00Z",
+   "bar_open": "2024-03-10T16:00:00Z",
+   "break_trade": {
+    "bars": 18,
+    "move_pct": -3.596254787913178,
+    "open": false,
+    "worst_point_pct": -13.164987941551987
+   },
+   "break_wish_before": 0.0,
+   "close": 0.28196,
+   "close_before": 0.22156,
+   "coin": "1000FLOKI",
+   "group": "30",
+   "high": 0.295,
+   "low": 0.22157,
+   "move_18_bars_pct": -3.596254787913178,
+   "opens_a_trade_in_break": true,
+   "range_of_close_before": 0.33142263946560746,
+   "symbol": "1000FLOKIUSDT",
+   "year_of_close": 2024,
+   "year_of_open": 2024
+  },
+  {
+   "bar": 1523,
+   "bar_close": "2021-05-13T04:00:00Z",
+   "bar_open": "2021-05-13T00:00:00Z",
+   "break_trade": {
+    "bars": 18,
+    "move_pct": -16.036308623298034,
+    "open": false,
+    "worst_point_pct": -20.247100353000512
+   },
+   "break_wish_before": 0.0,
+   "close": 3.966,
+   "close_before": 3.31,
+   "coin": "CRV",
+   "group": "30",
+   "high": 4.239,
+   "low": 2.946,
+   "move_18_bars_pct": -16.036308623298034,
+   "opens_a_trade_in_break": true,
+   "range_of_close_before": 0.3906344410876132,
+   "symbol": "CRVUSDT",
+   "year_of_close": 2021,
+   "year_of_open": 2021
+  },
+  {
+   "bar": 4587,
+   "bar_close": "2024-01-03T16:00:00Z",
+   "bar_open": "2024-01-03T12:00:00Z",
+   "break_trade": {
+    "bars": 22,
+    "move_pct": -4.911634756995575,
+    "open": false,
+    "worst_point_pct": -17.128129602356413
+   },
+   "break_wish_before": 0.0,
+   "close": 13.58,
+   "close_before": 10.224,
+   "coin": "ENS",
+   "group": "30",
+   "high": 14.876,
+   "low": 7.8,
+   "move_18_bars_pct": -3.247422680412382,
+   "opens_a_trade_in_break": true,
+   "range_of_close_before": 0.6920970266040688,
+   "symbol": "ENSUSDT",
+   "year_of_close": 2024,
+   "year_of_open": 2024
+  },
+  {
+   "bar": 4957,
+   "bar_close": "2024-03-05T08:00:00Z",
+   "bar_open": "2024-03-05T04:00:00Z",
+   "break_trade": {
+    "bars": 18,
+    "move_pct": -10.892028679881903,
+    "open": false,
+    "worst_point_pct": -32.26135245325461
+   },
+   "break_wish_before": 0.0,
+   "close": 28.452,
+   "close_before": 22.245,
+   "coin": "ENS",
+   "group": "30",
+   "high": 30.296,
+   "low": 22.221,
+   "move_18_bars_pct": -10.892028679881903,
+   "opens_a_trade_in_break": true,
+   "range_of_close_before": 0.3630029220049449,
+   "symbol": "ENSUSDT",
+   "year_of_close": 2024,
+   "year_of_open": 2024
+  },
+  {
+   "bar": 6801,
+   "bar_close": "2024-04-23T20:00:00Z",
+   "bar_open": "2024-04-23T16:00:00Z",
+   "break_trade": {
+    "bars": 19,
+    "move_pct": -11.631239550991157,
+    "open": false,
+    "worst_point_pct": -12.936868083751296
+   },
+   "break_wish_before": 0.0,
+   "close": 0.12561,
+   "close_before": 0.10113,
+   "coin": "HBAR",
+   "group": "30",
+   "high": 0.13186,
+   "low": 0.09935,
+   "move_18_bars_pct": -11.20929862272112,
+   "opens_a_trade_in_break": true,
+   "range_of_close_before": 0.3214674181746268,
+   "symbol": "HBARUSDT",
+   "year_of_close": 2024,
+   "year_of_open": 2024
+  },
+  {
+   "bar": 8051,
+   "bar_close": "2024-11-18T04:00:00Z",
+   "bar_open": "2024-11-18T00:00:00Z",
+   "break_trade": {
+    "bars": 24,
+    "move_pct": 13.997025632053205,
+    "open": false,
+    "worst_point_pct": -8.074534161490677
+   },
+   "break_wish_before": 0.0,
+   "close": 0.11431,
+   "close_before": 0.09018,
+   "coin": "HBAR",
+   "group": "30",
+   "high": 0.11447,
+   "low": 0.08719,
+   "move_18_bars_pct": 10.287813839559078,
+   "opens_a_trade_in_break": true,
+   "range_of_close_before": 0.30250609891328456,
+   "symbol": "HBARUSDT",
+   "year_of_close": 2024,
+   "year_of_open": 2024
+  },
+  {
+   "bar": 1933,
+   "bar_close": "2022-11-11T12:00:00Z",
+   "bar_open": "2022-11-11T08:00:00Z",
+   "break_trade": {
+    "bars": 18,
+    "move_pct": -31.365198375507653,
+    "open": false,
+    "worst_point_pct": -37.23836301155888
+   },
+   "break_wish_before": 0.0,
+   "close": 0.03201,
+   "close_before": 0.02593,
+   "coin": "PEOPLE",
+   "group": "30",
+   "high": 0.03396,
+   "low": 0.02554,
+   "move_18_bars_pct": -31.365198375507653,
+   "opens_a_trade_in_break": true,
+   "range_of_close_before": 0.3247204010798302,
+   "symbol": "PEOPLEUSDT",
+   "year_of_close": 2022,
+   "year_of_open": 2022
+  },
+  {
+   "bar": 4464,
+   "bar_close": "2024-01-07T08:00:00Z",
+   "bar_open": "2024-01-07T04:00:00Z",
+   "break_trade": {
+    "bars": 18,
+    "move_pct": -30.375223347230495,
+    "open": false,
+    "worst_point_pct": -40.28191383760175
+   },
+   "break_wish_before": 0.0,
+   "close": 0.05037,
+   "close_before": 0.04095,
+   "coin": "PEOPLE",
+   "group": "30",
+   "high": 0.05285,
+   "low": 0.03868,
+   "move_18_bars_pct": -30.375223347230495,
+   "opens_a_trade_in_break": true,
+   "range_of_close_before": 0.3460317460317461,
+   "symbol": "PEOPLEUSDT",
+   "year_of_close": 2024,
+   "year_of_open": 2024
+  },
+  {
+   "bar": 4811,
+   "bar_close": "2024-03-05T04:00:00Z",
+   "bar_open": "2024-03-05T00:00:00Z",
+   "break_trade": {
+    "bars": 18,
+    "move_pct": -29.101675332177923,
+    "open": false,
+    "worst_point_pct": -51.51646447140381
+   },
+   "break_wish_before": 0.0,
+   "close": 0.06924,
+   "close_before": 0.05449,
+   "coin": "PEOPLE",
+   "group": "30",
+   "high": 0.07073,
+   "low": 0.05382,
+   "move_18_bars_pct": -29.101675332177923,
+   "opens_a_trade_in_break": true,
+   "range_of_close_before": 0.31033217104055794,
+   "symbol": "PEOPLEUSDT",
+   "year_of_close": 2024,
+   "year_of_open": 2024
+  },
+  {
+   "bar": 1414,
+   "bar_close": "2021-04-27T00:00:00Z",
+   "bar_open": "2021-04-26T20:00:00Z",
+   "break_trade": {
+    "bars": 19,
+    "move_pct": -7.669406144581037,
+    "open": false,
+    "worst_point_pct": -10.957911657497332
+   },
+   "break_wish_before": 0.0,
+   "close": 88.338,
+   "close_before": 73.247,
+   "coin": "TRB",
+   "group": "30",
+   "high": 92.0,
+   "low": 68.549,
+   "move_18_bars_pct": -5.987230863275139,
+   "opens_a_trade_in_break": true,
+   "range_of_close_before": 0.32016328313787584,
+   "symbol": "TRBUSDT",
+   "year_of_close": 2021,
+   "year_of_open": 2021
+  },
+  {
+   "bar": 7287,
+   "bar_close": "2023-12-31T20:00:00Z",
+   "bar_open": "2023-12-31T16:00:00Z",
+   "break_trade": {
+    "bars": 18,
+    "move_pct": -69.97364504596872,
+    "open": false,
+    "worst_point_pct": -75.27105855677833
+   },
+   "break_wish_before": 0.0,
+   "close": 442.801,
+   "close_before": 288.364,
+   "coin": "TRB",
+   "group": "30",
+   "high": 464.4,
+   "low": 278.6,
+   "move_18_bars_pct": -69.97364504596872,
+   "opens_a_trade_in_break": true,
+   "range_of_close_before": 0.6443245342691875,
+   "symbol": "TRBUSDT",
+   "year_of_close": 2023,
+   "year_of_open": 2023
+  },
+  {
+   "bar": 9175,
+   "bar_close": "2024-11-10T12:00:00Z",
+   "bar_open": "2024-11-10T08:00:00Z",
+   "break_trade": {
+    "bars": 18,
+    "move_pct": -33.60793751962024,
+    "open": false,
+    "worst_point_pct": -35.990905718172385
+   },
+   "break_wish_before": 0.0,
+   "close": 105.121,
+   "close_before": 62.136,
+   "coin": "TRB",
+   "group": "30",
+   "high": 106.94,
+   "low": 62.045,
+   "move_18_bars_pct": -33.60793751962024,
+   "opens_a_trade_in_break": true,
+   "range_of_close_before": 0.7225280030899961,
+   "symbol": "TRBUSDT",
+   "year_of_close": 2024,
+   "year_of_open": 2024
+  },
+  {
+   "bar": 12310,
+   "bar_close": "2026-04-17T00:00:00Z",
+   "bar_open": "2026-04-16T20:00:00Z",
+   "break_trade": {
+    "bars": 18,
+    "move_pct": -23.383063309537057,
+    "open": false,
+    "worst_point_pct": -25.191296541700513
+   },
+   "break_wish_before": 0.0,
+   "close": 23.393,
+   "close_before": 19.345,
+   "coin": "TRB",
+   "group": "30",
+   "high": 24.88,
+   "low": 18.437,
+   "move_18_bars_pct": -23.383063309537057,
+   "opens_a_trade_in_break": true,
+   "range_of_close_before": 0.3330576376324631,
+   "symbol": "TRBUSDT",
+   "year_of_close": 2026,
+   "year_of_open": 2026
+  },
+  {
+   "bar": 7705,
+   "bar_close": "2023-07-13T16:00:00Z",
+   "bar_open": "2023-07-13T12:00:00Z",
+   "break_trade": {
+    "bars": 18,
+    "move_pct": 30.258489609731388,
+    "open": false,
+    "worst_point_pct": -1.6725798276735926
+   },
+   "break_wish_before": 0.0,
+   "close": 0.5919,
+   "close_before": 0.4733,
+   "coin": "XRP",
+   "group": "30",
+   "high": 0.6463,
+   "low": 0.4715,
+   "move_18_bars_pct": 30.258489609731388,
+   "opens_a_trade_in_break": true,
+   "range_of_close_before": 0.36932178322417075,
+   "symbol": "XRPUSDT",
+   "year_of_close": 2023,
+   "year_of_open": 2023
+  }
+ ],
+ "dropped_inside_warmup": 2,
+ "dropped_lower_18_bars_later": 19,
+ "dropped_move_18_mean_pct": -11.511817219761276,
+ "dropped_move_18_median_pct": -10.892028679881903,
+ "dropped_past_warmup": 25,
+ "dropped_per_year_of_close": {
+  "2021": 9,
+  "2022": 1,
+  "2023": 3,
+  "2024": 11,
+  "2026": 1
+ },
+ "dropped_per_year_of_open": {
+  "2021": 9,
+  "2022": 1,
+  "2023": 3,
+  "2024": 11,
+  "2026": 1
+ },
+ "dropped_that_open_a_trade_in_break": 24,
+ "dropped_with_18_bars_after": 25,
+ "dropped_with_break_flat_the_bar_before": 24,
+ "groups": {
+  "17": {
+   "BREAK": {
+    "closed": 1404,
+    "deepest_worst_point": {
+     "bar_a": 12603,
+     "bars": 19,
+     "coin": "LTC",
+     "entry_bell": "2025-10-10T00:00:00Z",
+     "move_pct": -21.376350921805475,
+     "worst_point_pct": -58.99554990464082
+    },
+    "mean_move_pct": 3.24021369529408,
+    "median_move_pct": 0.03946758735310363,
+    "sharpe": 1.7395370140460702,
+    "sharpe_ci": [
+     1.0566380440162504,
+     2.3793342696839073
+    ],
+    "trades_open_included": 1407,
+    "winners": 704,
+    "worst_trade": {
+     "bar_a": 2218,
+     "bars": 18,
+     "coin": "SOL",
+     "entry_bell": "2021-09-19T00:00:00Z",
+     "exit_time": "2021-09-22T00:00:00Z",
+     "move_pct": -26.579525846786588,
+     "worst_point_pct": -31.703973337745538
+    }
+   },
+   "BREAK-G": {
+    "closed": 1397,
+    "deepest_worst_point": {
+     "bar_a": 12603,
+     "bars": 19,
+     "coin": "LTC",
+     "entry_bell": "2025-10-10T00:00:00Z",
+     "move_pct": -21.376350921805475,
+     "worst_point_pct": -58.99554990464082
+    },
+    "mean_move_pct": 3.259491305389342,
+    "median_move_pct": 0.05308036052809051,
+    "sharpe": 1.7222631932303731,
+    "sharpe_ci": [
+     1.0582462387370681,
+     2.3454052513030574
+    ],
+    "trades_open_included": 1400,
+    "winners": 702,
+    "worst_trade": {
+     "bar_a": 2218,
+     "bars": 18,
+     "coin": "SOL",
+     "entry_bell": "2021-09-19T00:00:00Z",
+     "exit_time": "2021-09-22T00:00:00Z",
+     "move_pct": -26.579525846786588,
+     "worst_point_pct": -31.703973337745538
+    }
+   },
+   "BREAK-G_minus_BREAK": -0.01727382081569706,
+   "days": 2566,
+   "days_that_differ": 31,
+   "dropped_past_warmup": 10,
+   "paired_ci": [
+    -0.06090038378095985,
+    0.015167621563017045
+   ]
+  },
+  "30": {
+   "BREAK": {
+    "closed": 2035,
+    "deepest_worst_point": {
+     "bar_a": 7287,
+     "bars": 18,
+     "coin": "TRB",
+     "entry_bell": "2023-12-31T20:00:00Z",
+     "move_pct": -69.97364504596872,
+     "worst_point_pct": -75.27105855677833
+    },
+    "mean_move_pct": 2.7890319424184624,
+    "median_move_pct": -0.54826383120119,
+    "sharpe": 1.6121189894473482,
+    "sharpe_ci": [
+     0.9892082575301451,
+     2.2096293799339723
+    ],
+    "trades_open_included": 2036,
+    "winners": 959,
+    "worst_trade": {
+     "bar_a": 7287,
+     "bars": 18,
+     "coin": "TRB",
+     "entry_bell": "2023-12-31T20:00:00Z",
+     "exit_time": "2024-01-03T20:00:00Z",
+     "move_pct": -69.97364504596872,
+     "worst_point_pct": -75.27105855677833
+    }
+   },
+   "BREAK-G": {
+    "closed": 2025,
+    "deepest_worst_point": {
+     "bar_a": 2988,
+     "bars": 18,
+     "coin": "XRP",
+     "entry_bell": "2021-05-18T12:00:00Z",
+     "move_pct": -32.25671391829654,
+     "worst_point_pct": -50.29008912016268
+    },
+    "mean_move_pct": 2.8844606593577025,
+    "median_move_pct": -0.5078051532819261,
+    "sharpe": 1.639421967275239,
+    "sharpe_ci": [
+     0.9988173294001246,
+     2.2305673773614583
+    ],
+    "trades_open_included": 2026,
+    "winners": 957,
+    "worst_trade": {
+     "bar_a": 10758,
+     "bars": 18,
+     "coin": "XLM",
+     "entry_bell": "2024-12-17T12:00:00Z",
+     "exit_time": "2024-12-20T12:00:00Z",
+     "move_pct": -32.27217602217601,
+     "worst_point_pct": -32.29816354816355
+    }
+   },
+   "BREAK-G_minus_BREAK": 0.027302977827890818,
+   "days": 2464,
+   "days_that_differ": 43,
+   "dropped_past_warmup": 15,
+   "paired_ci": [
+    0.0028925763712033055,
+    0.057060923994863136
+   ]
+  },
+  "47": {
+   "BREAK": {
+    "closed": 3439,
+    "deepest_worst_point": {
+     "bar_a": 7287,
+     "bars": 18,
+     "coin": "TRB",
+     "entry_bell": "2023-12-31T20:00:00Z",
+     "move_pct": -69.97364504596872,
+     "worst_point_pct": -75.27105855677833
+    },
+    "mean_move_pct": 2.9732305993063277,
+    "median_move_pct": -0.3232371603016815,
+    "sharpe": 1.7315841662774882,
+    "sharpe_ci": [
+     1.115978960212107,
+     2.309271296593567
+    ],
+    "trades_open_included": 3443,
+    "winners": 1663,
+    "worst_trade": {
+     "bar_a": 7287,
+     "bars": 18,
+     "coin": "TRB",
+     "entry_bell": "2023-12-31T20:00:00Z",
+     "exit_time": "2024-01-03T20:00:00Z",
+     "move_pct": -69.97364504596872,
+     "worst_point_pct": -75.27105855677833
+    }
+   },
+   "BREAK-G": {
+    "closed": 3422,
+    "deepest_worst_point": {
+     "bar_a": 12603,
+     "bars": 19,
+     "coin": "LTC",
+     "entry_bell": "2025-10-10T00:00:00Z",
+     "move_pct": -21.376350921805475,
+     "worst_point_pct": -58.99554990464082
+    },
+    "mean_move_pct": 3.037563468389321,
+    "median_move_pct": -0.30965373792147255,
+    "sharpe": 1.738526104416184,
+    "sharpe_ci": [
+     1.1299508210165055,
+     2.308795789407798
+    ],
+    "trades_open_included": 3426,
+    "winners": 1659,
+    "worst_trade": {
+     "bar_a": 10758,
+     "bars": 18,
+     "coin": "XLM",
+     "entry_bell": "2024-12-17T12:00:00Z",
+     "exit_time": "2024-12-20T12:00:00Z",
+     "move_pct": -32.27217602217601,
+     "worst_point_pct": -32.29816354816355
+    }
+   },
+   "BREAK-G_minus_BREAK": 0.006941938138695702,
+   "days": 2566,
+   "days_that_differ": 74,
+   "dropped_past_warmup": 25,
+   "paired_ci": [
+    -0.021949754624145012,
+    0.03190000434957577
+   ]
+  }
+ },
+ "own_wish_reproduces_the_ruler": {
+  "17": {
+   "daily": true,
+   "gross": true,
+   "held": true,
+   "net": true,
+   "past": true,
+   "pos": true,
+   "wish_is_the_rulers": true
+  },
+  "30": {
+   "daily": true,
+   "gross": true,
+   "held": true,
+   "net": true,
+   "past": true,
+   "pos": true,
+   "wish_is_the_rulers": true
+  },
+  "47": {
+   "daily": true,
+   "gross": true,
+   "held": true,
+   "net": true,
+   "past": true,
+   "pos": true,
+   "wish_is_the_rulers": true
+  }
+ },
+ "readings": [
+  "The walk starts at bar 0 of each tape, so an event dropped inside the warm-up changes the wish that the walk carries into bar 600; such drops are counted apart (dropped_inside_warmup) and are not in the 'past warm-up' figures.",
+  "'Range over 0.30 of the close before' = (high[t] - low[t]) / close[t-1] > 0.30, strictly.",
+  "'Past warm-up' = the event's bar number is 600 or more.",
+  "'Opens a trade in BREAK' = the bar is the entry bar a of a trade of plain BREAK by B1's rule (warm-up 600, an open trade counts). The other reading — plain BREAK's wish is 0 at the bar before — is dropped_with_break_flat_the_bar_before.",
+  "A dropped event's year is the year of its bar's close (the bell a trade would enter on); the count by the bar's open is beside it (dropped_per_year_of_open).",
+  "'Stood lower' = close[t+18] < close[t]; mean and median are over the dropped events that have 18 bars after them.",
+  "'The worst trade' = the closed trade with the lowest move (before costs and funding); the closed trade with the deepest worst point is beside it (deepest_worst_point).",
+  "Closed trades, winners and moves are B1's rule applied to each wish with warm-up 600 (L.trades).",
+  "wide_bar_events_past_warmup_47 counts every BREAK event past warm-up on a bar over 0.30, dropped or not: the ones not dropped fell inside a standing BREAK-G trade."
+ ],
+ "rows": {
+  "D3-1 events past warm-up": {
+   "difference": [
+    0
+   ],
+   "mine": [
+    6826
+   ],
+   "notes": "",
+   "target": [
+    6826
+   ],
+   "tolerance": [
+    "exact"
+   ],
+   "verdict": "SAME",
+   "what": "BREAK events past warm-up on the 47 tapes"
+  },
+  "D3-2 dropped": {
+   "difference": [
+    0
+   ],
+   "mine": [
+    25
+   ],
+   "notes": "",
+   "target": [
+    25
+   ],
+   "tolerance": [
+    "exact"
+   ],
+   "verdict": "SAME",
+   "what": "events dropped past warm-up"
+  },
+  "D3-3 per year": {
+   "difference": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "mine": [
+    9,
+    1,
+    3,
+    11,
+    1
+   ],
+   "notes": "",
+   "target": [
+    9,
+    1,
+    3,
+    11,
+    1
+   ],
+   "tolerance": [
+    "exact",
+    "exact",
+    "exact",
+    "exact",
+    "exact"
+   ],
+   "verdict": "SAME",
+   "what": "dropped per year (the year of the bar's close) 2021 2022 2023 2024 2026"
+  },
+  "D3-4 open a trade": {
+   "difference": [
+    0
+   ],
+   "mine": [
+    24
+   ],
+   "notes": "",
+   "target": [
+    24
+   ],
+   "tolerance": [
+    "exact"
+   ],
+   "verdict": "SAME",
+   "what": "of the dropped, open a trade in BREAK"
+  },
+  "D3-5 lower 18 bars later": {
+   "difference": [
+    0,
+    -0.0018172197612766894,
+    -0.0020286798819029173
+   ],
+   "mine": [
+    19,
+    -11.511817219761276,
+    -10.892028679881903
+   ],
+   "notes": "",
+   "target": [
+    19,
+    -11.51,
+    -10.89
+   ],
+   "tolerance": [
+    "exact",
+    0.02,
+    0.02
+   ],
+   "verdict": "SAME",
+   "what": "stood lower 18 bars later · mean % · median %"
+  },
+  "D3-6 BREAK-G minus BREAK, the 17": {
+   "difference": [
+    -0.0002738208156970595,
+    9.961621904015089e-05,
+    0.00016762156301704592
+   ],
+   "mine": [
+    -0.01727382081569706,
+    -0.06090038378095985,
+    0.015167621563017045
+   ],
+   "notes": "",
+   "target": [
+    -0.017,
+    -0.061,
+    0.015
+   ],
+   "tolerance": [
+    0.005,
+    0.01,
+    0.01
+   ],
+   "verdict": "SAME",
+   "what": "BREAK-G minus BREAK · its paired interval, the 17"
+  },
+  "D3-6 BREAK-G minus BREAK, the 30": {
+   "difference": [
+    0.0003029778278908178,
+    -0.00010742362879669455,
+    6.092399486313377e-05
+   ],
+   "mine": [
+    0.027302977827890818,
+    0.0028925763712033055,
+    0.057060923994863136
+   ],
+   "notes": "",
+   "target": [
+    0.027,
+    0.003,
+    0.057
+   ],
+   "tolerance": [
+    0.005,
+    0.01,
+    0.01
+   ],
+   "verdict": "SAME",
+   "what": "BREAK-G minus BREAK · its paired interval, the 30"
+  },
+  "D3-6 BREAK-G minus BREAK, the 47": {
+   "difference": [
+    -5.8061861304297725e-05,
+    5.024537585498687e-05,
+    -9.999565042423386e-05
+   ],
+   "mine": [
+    0.006941938138695702,
+    -0.021949754624145012,
+    0.03190000434957577
+   ],
+   "notes": "",
+   "target": [
+    0.007,
+    -0.022,
+    0.032
+   ],
+   "tolerance": [
+    0.005,
+    0.01,
+    0.01
+   ],
+   "verdict": "SAME",
+   "what": "BREAK-G minus BREAK · its paired interval, the 47"
+  }
+ },
+ "rule": "HELPS if BREAK-G minus BREAK is above +0.05 on the 17 and on the 30 and both paired intervals lie wholly above zero; HURTS if below -0.05 on either; otherwise INSURANCE ONLY",
+ "seals": [
+  "sha256 the ruler: b38210637491ba47b541d58e5684e5145898f4e11dba12af85e9ae59ad83609c",
+  "sha256 the box program's working copy: 404cd4a060a208140ac1cec17c68177305ac824fa377f3c89c70505e489bb821",
+  "seal fwd_20261225: 4h tapes and funding of HOME5 (5 coins) hold",
+  "seal tc13_20261225: 4h tapes and funding of FORTYTWO (42 coins) hold"
+ ],
+ "what": "D3 monster-guard: BREAK-G = BREAK, but an event on a bar whose range is over 0.30 of the close before does not OPEN a trade",
+ "wide_bar_events_past_warmup_47": 66,
+ "word": "INSURANCE ONLY"
+}

@@ -1,0 +1,747 @@
+{
+ "errata": {
+  "i": {
+   "close_moves_over_25_per_cent": {
+    "his_screens_json_sum_of_abs_return_over_25pct": 125,
+    "on_the_47_tapes": 125,
+    "outside_his_odd_bars_file": 10,
+    "those_outside": [
+     "1000PEPE · 2023-05-12T16:00:00Z",
+     "1000SATS · 2026-04-16T12:00:00Z",
+     "1000SHIB · 2021-09-08T12:00:00Z",
+     "APE · 2024-10-20T04:00:00Z",
+     "GALA · 2024-02-27T16:00:00Z",
+     "PEOPLE · 2022-05-20T20:00:00Z",
+     "PEOPLE · 2022-11-11T04:00:00Z",
+     "TRB · 2023-11-09T16:00:00Z",
+     "TRB · 2024-05-05T12:00:00Z",
+     "UNI · 2021-09-26T08:00:00Z"
+    ]
+   },
+   "erratum": "the odd-bar list was made by three tests (range, wick, opening gap): 621; the 125 bars whose close moved more than 25 % are a count of their own, 10 of them outside the 621",
+   "his_code": {
+    "line_found": true,
+    "note": "the line has FOUR conditions — range, opening gap, either wick, and zero volume; the close-move test is not among them.  Zero volume names no bar (no tape has one), so the 621 are the bars of three tests.",
+    "the_list_is_made_by_this_line_of_rec_d": "np.flatnonzero((rng > 0.30) | (np.abs(gap) > 0.03) | (lw > 0.15) | (uw > 0.15) | (v == 0))"
+   },
+   "his_odd_bars_file": {
+    "distinct_tests_that_name_a_row": 3,
+    "other_words_in_why": [],
+    "rows": 621,
+    "rows_by_test_named_in_why": {
+     "open gap>3%": 3,
+     "range>30%": 446,
+     "wick>15%": 415
+    }
+   },
+   "the_rebuilds_odd_bars": {
+    "by_gap": 3,
+    "by_range": 446,
+    "by_wick": 415,
+    "in_his_only": 0,
+    "in_mine_only": 0,
+    "rows": 621,
+    "same_bars_as_his_file": true
+   },
+   "verdict": "CONFIRMED"
+  },
+  "ii": {
+   "effect_on_his_short_counts": "his file holds two more shorts than there are short event bars; the contract's EV2 rows (targets) do not count them — see events.side",
+   "erratum": "the two no-side event bars are filed in the Record's events file among the shorts with a move of zero",
+   "his_code": {
+    "line_found": true,
+    "line_of_rec_c": "'side': 'long' if side > 0 else 'short'",
+    "note": "side = sign of the sum of the three events = 0; `'long' if side > 0 else 'short'` files it as short, and every forward move is side × (…) = 0 (written −0); level and extreme are then the HIGH side's.  His file has no way to say 'no side'."
+   },
+   "his_events_with_a_move_of_exactly_zero_over_18_bars": 70,
+   "no_side_bars_in_the_rebuild": 2,
+   "of_them_with_a_move_of_exactly_zero_over_6_bars_too": 2,
+   "the_two": [
+    {
+     "bar_opening": "2023-11-20T16:00:00Z",
+     "coin": "BNB",
+     "his": {
+      "event_close": "2023-11-20 20:00",
+      "extreme": 269.34,
+      "level": 258.31,
+      "looks": "20+120",
+      "move_18_bars_pct": -0.0,
+      "move_6_bars_pct": -0.0,
+      "side": "short"
+     },
+     "in_his": 1,
+     "in_mine": 1,
+     "mine": {
+      "e120": -1,
+      "e20": 1,
+      "e55": 0,
+      "move18_pct": null,
+      "side": 0,
+      "swept": "20+120"
+     }
+    },
+    {
+     "bar_opening": "2026-11-29T00:00:00Z",
+     "coin": "PEOPLE",
+     "his": {
+      "event_close": "2026-11-29 04:00",
+      "extreme": 0.005447,
+      "level": 0.005195,
+      "looks": "20+55",
+      "move_18_bars_pct": -0.0,
+      "move_6_bars_pct": -0.0,
+      "side": "short"
+     },
+     "in_his": 1,
+     "in_mine": 1,
+     "mine": {
+      "e120": 0,
+      "e20": 1,
+      "e55": -1,
+      "move18_pct": null,
+      "side": 0,
+      "swept": "20+55"
+     }
+    }
+   ],
+   "verdict": "CONFIRMED"
+  }
+ },
+ "events": {
+  "an event bar is matched by": "coin and bell (the close time of the bar, UTC)",
+  "group": {
+   "differ": 0
+  },
+  "in_his_only_first": [],
+  "in_mine_only_first": [],
+  "month": {
+   "differ": 0,
+   "first": [],
+   "what": "mine month_up (close[t] > close[t−180]) against his month_pct > 0"
+  },
+  "move_over_the_next_18_bars": {
+   "compared": 54381,
+   "differ": 0,
+   "differ_beyond_his_eight_digits": 0,
+   "empty_in_both": 58,
+   "empty_in_his_only": 0,
+   "empty_in_mine_only": 2,
+   "largest_abs_difference": 4.973000017116647e-06,
+   "largest_at": {
+    "his": -131.42077,
+    "key": "CRV · bell 2021-01-14T20:00:00Z",
+    "mine": -131.420765027
+   },
+   "largest_relative_difference": 4.959166541722877e-08,
+   "mine_empty_his_a_figure_first": [
+    {
+     "key": "BNB · bell 2023-11-20T20:00:00Z",
+     "move18_pct": null,
+     "move_18_bars_pct": -0.0,
+     "move_6_bars_pct": -0.0,
+     "side": 0,
+     "side_his": "short"
+    },
+    {
+     "key": "PEOPLE · bell 2026-11-29T04:00:00Z",
+     "move18_pct": null,
+     "move_18_bars_pct": -0.0,
+     "move_6_bars_pct": -0.0,
+     "side": 0,
+     "side_his": "short"
+    }
+   ]
+  },
+  "rows": {
+   "his": 54441,
+   "in_both": 54441,
+   "in_his_only": 0,
+   "in_mine_only": 0,
+   "mine": 54441
+  },
+  "side": {
+   "differ": 2,
+   "differ_where_mine_has_a_side": 0,
+   "first": [
+    {
+     "e120": -1,
+     "e20": 1,
+     "e55": 0,
+     "key": "BNB · bell 2023-11-20T20:00:00Z",
+     "move18_pct": null,
+     "move_18_bars_pct": -0.0,
+     "side": 0,
+     "side_his": "short"
+    },
+    {
+     "e120": 0,
+     "e20": 1,
+     "e55": -1,
+     "key": "PEOPLE · bell 2026-11-29T04:00:00Z",
+     "move18_pct": null,
+     "move_18_bars_pct": -0.0,
+     "side": 0,
+     "side_his": "short"
+    }
+   ],
+   "mine_no_side_filed_by_him_as": {
+    "short": 2
+   }
+  },
+  "swept_look_backs": {
+   "differ": 0,
+   "first": []
+  }
+ },
+ "findings": [
+  {
+   "kind": "ambiguity of the contract's text",
+   "text": "SC12 · an ambiguity of the contract's text, not an error of either program: 'bars holding the changed prices' read as a coin's bars (bars are numbered on each coin's own tape) gives 5 — the builder's figure — and read as distinct bar opening times gives 1 — the reviewer's; both programs find the same 36 cells (30 volumes, 6 prices on 5 coins, all at the bar opening 2023-11-10 12:00); the Record's own words are 'all in one bar, on five coins at once'",
+   "where": "SC12, fourth figure"
+  },
+  {
+   "kind": "reviewer's error (erratum i, confirmed)",
+   "text": "the Record says 621 bars are odd 'by the four tests … 446 by range, 415 by wick and 125 by the size of the move'; his list (rec_d.py) is made by range, opening gap, wick and zero volume — the close-move test is not in it, zero volume names no bar, and 10 of the 125 close-moves are outside the 621",
+   "where": "the Record, chapter on the tapes"
+  },
+  {
+   "kind": "reviewer's error (erratum ii, confirmed)",
+   "text": "an event bar whose look-backs cancel has side 0; rec_c.py writes `'long' if side > 0 else 'short'`, so BNB (bell 2023-11-20 20:00) and PEOPLE (bell 2026-11-29 04:00) are filed as shorts with moves of −0 and with the high side's level and extreme; his file therefore holds 27186 shorts where 27184 bars are short",
+   "where": "Naiad_Record_sweep_events.csv; rec_c.py"
+  },
+  {
+   "kind": "note on his code, no effect on a figure",
+   "text": "the list's fourth condition is zero volume (v == 0), which the Record's table does not name as an odd-bar test and which the contract's B3 leaves out; it names no bar on these tapes",
+   "where": "rec_d.py, the odd-bar line"
+  },
+  {
+   "kind": "difference of bookkeeping, not an error",
+   "text": "his ledger carries an events count for SPRING-LONG-20 trades too; the contract defines events inside for BREAK and SWEEP only and the rebuild leaves it empty elsewhere",
+   "where": "his ledger's `events` on SPRING-LONG-20"
+  },
+  {
+   "kind": "two wordings, checked: no difference on these tapes",
+   "text": "the contract's rule (the wish at e not opposite, and the box alive at a dies at e or is already dead) and his exit_reason 'box died' (not a flip, and the box dies at e, or no box at e, or another box at e and the close not past the middle) are worded differently; trades named by one and not the other: BOX-WICK 0 mine only, 0 his only of 1141 · BOX-DEVIATION 0 mine only, 0 his only of 487 · BOX-EDGE 0 mine only, 0 his only of 1854",
+   "where": "B1, 'ended by the death of its box' against his exit_reason"
+  }
+ ],
+ "inputs": {
+  "seals": [
+   "sha256 the ruler: b38210637491ba47b541d58e5684e5145898f4e11dba12af85e9ae59ad83609c",
+   "sha256 the box program's working copy: 404cd4a060a208140ac1cec17c68177305ac824fa377f3c89c70505e489bb821",
+   "seal fwd_20261225: 4h tapes and funding of HOME5 (5 coins) hold",
+   "seal tc13_20261225: 4h tapes and funding of FORTYTWO (42 coins) hold"
+  ],
+  "sha256": {
+   "LEDGER_TC15.csv": "5434ad730c7edcaa1c426f458b005edc34f15a282deb65cb632b341698d550c0",
+   "REBUILD.json": "22125fe29d4f94aa1ab4f84335f1d5ed297af93843ea0da90ee923687b76ea6c",
+   "SWEEP_EVENTS_TC15.csv": "36e4ee2e0cf9d9346fc81d6ea1bfb300bf9509049d490eee2e0ae4dbbbcfafc3",
+   "_reviewer_box/record_2026-12-26/Naiad_Record_odd_bars.csv": "afc6632bcbbaf1727d9de8377b174343af94e727551118069c02889e195c9edd",
+   "_reviewer_box/record_2026-12-26/Naiad_Record_revised_bars.csv": "373a92685bf58863eac9f4ba52e0a044e2909aed953027a131f0e18b9b8f1beb",
+   "_reviewer_box/record_2026-12-26/Naiad_Record_sweep_events.csv": "6b701d296eaf2cefb98520c2b4009591c0505095e62b72e6db548d7d4738c9c9",
+   "_reviewer_box/record_2026-12-26/Naiad_Record_trades.csv": "ec29eb160843daaa2b0db28325f62b56c7c30f589b713ec9abf5ef5ec81ab20c",
+   "_reviewer_box/record_2026-12-26/rec_c.py": "2cf27fe09e00f9430dbfb809b62db9b1cada44113e75ae1692818552148c1fb3",
+   "_reviewer_box/record_2026-12-26/rec_d.py": "424ab6d3acefaa5c663b3a92b2a677b6c10741d1a7c468f7a5b9dbed23e3dbe9",
+   "_reviewer_box/record_2026-12-26/screens.json": "e650d02ad8a88c1f02720f8d88033fef0f95e7e5bb6e8f01a2a92cd12a9126a3"
+  }
+ },
+ "ledgers": {
+  "a trade is matched by": "setup, coin, entry bell (the close time of bar a, UTC) and side",
+  "among_the_trades_in_both": {
+   "bars": {
+    "compared": 42352,
+    "differ": 0,
+    "empty_in_both": 0,
+    "empty_in_his_only": 0,
+    "empty_in_mine_only": 0,
+    "largest_abs_difference": 0.0
+   },
+   "box age": {
+    "compared": 6060,
+    "differ": 0,
+    "empty_in_both": 0,
+    "empty_in_his_only": 0,
+    "empty_in_mine_only": 0,
+    "largest_abs_difference": 0.0
+   },
+   "box bottom (his box_low)": {
+    "compared": 6060,
+    "differ": 0,
+    "differ_beyond_his_eight_digits": 0,
+    "empty_in_both": 0,
+    "empty_in_his_only": 0,
+    "empty_in_mine_only": 0,
+    "largest_abs_difference": 0.0,
+    "largest_relative_difference": 0.0
+   },
+   "box top (his box_high)": {
+    "compared": 6060,
+    "differ": 0,
+    "differ_beyond_his_eight_digits": 0,
+    "empty_in_both": 0,
+    "empty_in_his_only": 0,
+    "empty_in_mine_only": 0,
+    "largest_abs_difference": 0.0,
+    "largest_relative_difference": 0.0
+   },
+   "entry price": {
+    "compared": 42352,
+    "differ": 0,
+    "differ_beyond_his_eight_digits": 0,
+    "empty_in_both": 0,
+    "empty_in_his_only": 0,
+    "empty_in_mine_only": 0,
+    "largest_abs_difference": 0.0,
+    "largest_relative_difference": 0.0
+   },
+   "events inside (BREAK and SWEEP; his events)": {
+    "compared": 22666,
+    "differ": 0,
+    "empty_in_both": 0,
+    "empty_in_his_only": 0,
+    "empty_in_mine_only": 0,
+    "largest_abs_difference": 0.0
+   },
+   "exit price": {
+    "compared": 42352,
+    "differ": 0,
+    "differ_beyond_his_eight_digits": 0,
+    "empty_in_both": 0,
+    "empty_in_his_only": 0,
+    "empty_in_mine_only": 0,
+    "largest_abs_difference": 0.0,
+    "largest_relative_difference": 0.0
+   },
+   "exit time, ms": {
+    "compared": 42352,
+    "differ": 0,
+    "empty_in_both": 0,
+    "empty_in_his_only": 0,
+    "empty_in_mine_only": 0,
+    "largest_abs_difference": 0.0
+   },
+   "move %": {
+    "compared": 42352,
+    "differ": 0,
+    "differ_beyond_his_eight_digits": 0,
+    "empty_in_both": 0,
+    "empty_in_his_only": 0,
+    "empty_in_mine_only": 0,
+    "largest_abs_difference": 7.709999863436678e-06,
+    "largest_at": {
+     "his": 1642.5125,
+     "key": "TIDE · BNB · 2020-12-14T00:00:00Z · side 1",
+     "mine": 1642.51250771
+    },
+    "largest_relative_difference": 4.968259351301355e-08
+   },
+   "open (still open at the tape's end)": {
+    "compared": 42352,
+    "differ": 0,
+    "empty_in_both": 0,
+    "empty_in_his_only": 0,
+    "empty_in_mine_only": 0,
+    "largest_abs_difference": 0.0
+   },
+   "same bell (his same_bar)": {
+    "compared": 42352,
+    "differ": 0,
+    "empty_in_both": 0,
+    "empty_in_his_only": 0,
+    "empty_in_mine_only": 0,
+    "largest_abs_difference": 0.0
+   },
+   "swings": {
+    "compared": 42352,
+    "differ": 0,
+    "differ_beyond_his_eight_digits": 0,
+    "empty_in_both": 0,
+    "empty_in_his_only": 0,
+    "empty_in_mine_only": 0,
+    "largest_abs_difference": 2.8369999824917613e-06,
+    "largest_at": {
+     "his": 141.98563,
+     "key": "TIDE · ZEC · 2025-09-02T00:00:00Z · side 1",
+     "mine": 141.985627163
+    },
+    "largest_relative_difference": 4.953033490900955e-08
+   },
+   "weighted result %": {
+    "compared": 42352,
+    "differ": 0,
+    "differ_beyond_his_eight_digits": 0,
+    "empty_in_both": 0,
+    "empty_in_his_only": 0,
+    "empty_in_mine_only": 0,
+    "largest_abs_difference": 4.904000007854847e-06,
+    "largest_at": {
+     "his": 163.24031,
+     "key": "BREAK · 1000FLOKI · 2024-02-26T16:00:00Z · side 1",
+     "mine": 163.240314904
+    },
+    "largest_relative_difference": 4.971972884376913e-08
+   },
+   "worst point % (his mae_pct)": {
+    "compared": 42352,
+    "differ": 0,
+    "differ_beyond_his_eight_digits": 0,
+    "empty_in_both": 0,
+    "empty_in_his_only": 0,
+    "empty_in_mine_only": 0,
+    "largest_abs_difference": 4.861000007849725e-06,
+    "largest_at": {
+     "his": -135.09303,
+     "key": "SWEEP · NEAR · 2021-08-10T16:00:00Z · side -1",
+     "mine": -135.093034861
+    },
+    "largest_relative_difference": 4.968239717745068e-08
+   }
+  },
+  "by_setup": {
+   "BOX-DEVIATION": {
+    "his": 847,
+    "in_both": 847,
+    "in_his_only": 0,
+    "in_mine_only": 0,
+    "mine": 847
+   },
+   "BOX-EDGE": {
+    "his": 3295,
+    "in_both": 3295,
+    "in_his_only": 0,
+    "in_mine_only": 0,
+    "mine": 3295
+   },
+   "BOX-WICK": {
+    "his": 1918,
+    "in_both": 1918,
+    "in_his_only": 0,
+    "in_mine_only": 0,
+    "mine": 1918
+   },
+   "BREAK": {
+    "his": 3443,
+    "in_both": 3443,
+    "in_his_only": 0,
+    "in_mine_only": 0,
+    "mine": 3443
+   },
+   "SPRING-LONG-20": {
+    "his": 3683,
+    "in_both": 3683,
+    "in_his_only": 0,
+    "in_mine_only": 0,
+    "mine": 3683
+   },
+   "SWEEP": {
+    "his": 19223,
+    "in_both": 19223,
+    "in_his_only": 0,
+    "in_mine_only": 0,
+    "mine": 19223
+   },
+   "TIDE": {
+    "his": 9943,
+    "in_both": 9943,
+    "in_his_only": 0,
+    "in_mine_only": 0,
+    "mine": 9943
+   }
+  },
+  "ended_by_the_death_of_its_box_against_his_exit_reason": {
+   "BOX-DEVIATION": {
+    "both": 487,
+    "closed": 847,
+    "his_box_died": 487,
+    "his_only": 0,
+    "his_reasons_where_mine_says_death": {
+     "box died": 487
+    },
+    "his_reasons_where_mine_says_no": {
+     "clock": 314,
+     "middle": 46
+    },
+    "mine_ended_by_death": 487,
+    "mine_only": 0
+   },
+   "BOX-EDGE": {
+    "both": 1854,
+    "closed": 3288,
+    "his_box_died": 1854,
+    "his_only": 0,
+    "his_reasons_where_mine_says_death": {
+     "box died": 1854
+    },
+    "his_reasons_where_mine_says_no": {
+     "clock": 699,
+     "flip": 5,
+     "middle": 730
+    },
+    "mine_ended_by_death": 1854,
+    "mine_only": 0
+   },
+   "BOX-WICK": {
+    "both": 1141,
+    "closed": 1916,
+    "his_box_died": 1141,
+    "his_only": 0,
+    "his_reasons_where_mine_says_death": {
+     "box died": 1141
+    },
+    "his_reasons_where_mine_says_no": {
+     "clock": 652,
+     "middle": 123
+    },
+    "mine_ended_by_death": 1141,
+    "mine_only": 0
+   }
+  },
+  "figures_that_differ_in_entry_exit_bars_or_move": 0,
+  "in_his_only_first": [],
+  "in_mine_only_first": [],
+  "labels_among_the_trades_in_both": {
+   "group (home five / other twelve / thirty) differs": 0,
+   "his entry_hour differs from the entry bell's UTC hour": 0,
+   "his weekday differs from the entry bell's UTC weekday": 0,
+   "his year column differs from the entry bell's UTC year": 0
+  },
+  "rows": {
+   "found_in_the_other_on_the_opposite_side": 0,
+   "his": 42352,
+   "in_both": 42352,
+   "in_his_only": 0,
+   "in_mine_only": 0,
+   "mine": 42352
+  },
+  "trades_that_differ": {
+   "count": 0,
+   "more_than_one_in_a_thousand": false,
+   "of": 42352,
+   "per_thousand": 0.0,
+   "what": "trades in one ledger only, plus trades in both whose entry price, exit price, bars or move differ beyond his eight digits"
+  }
+ },
+ "rule": "his figures keep eight significant digits: a figure differs beyond rounding when |mine − his| > 0.51 unit of his eighth significant digit; counts, bars and times compare exactly",
+ "sc12": {
+  "a_stage_script_counts_those_bars": false,
+  "cause_in_one_line": "SC12 · an ambiguity of the contract's text, not an error of either program: 'bars holding the changed prices' read as a coin's bars (bars are numbered on each coin's own tape) gives 5 — the builder's figure — and read as distinct bar opening times gives 1 — the reviewer's; both programs find the same 36 cells (30 volumes, 6 prices on 5 coins, all at the bar opening 2023-11-10 12:00); the Record's own words are 'all in one bar, on five coins at once'",
+  "from_his_file_of_revised_cells": {
+   "by_field": {
+    "close": 5,
+    "high": 1,
+    "volume": 30
+   },
+   "cells": 36,
+   "file": "Naiad_Record_revised_bars.csv",
+   "price_cells": 6,
+   "reading_a_coins_bars": 5,
+   "reading_distinct_bar_opening_times": 1,
+   "the_bar_opening_times": [
+    "2023-11-10 12:00"
+   ],
+   "the_coin_bars": [
+    "XMR · 2023-11-10 12:00",
+    "BNB · 2023-11-10 12:00",
+    "UNI · 2023-11-10 12:00",
+    "1000PEPE · 2023-11-10 12:00",
+    "DOGE · 2023-11-10 12:00"
+   ]
+  },
+  "his_rule_for_a_cell_that_differs_is_in_rec_d": true,
+  "matches_mine": {
+   "reading_a_coins_bars_equals_my_figure": true,
+   "reading_distinct_times_equals_the_target": true
+  },
+  "row": {
+   "mine": [
+    36,
+    30,
+    6,
+    5,
+    0
+   ],
+   "target": [
+    36,
+    30,
+    6,
+    1,
+    0
+   ],
+   "verdict": "DIFFERS"
+  },
+  "the_records_sentence": "The six prices are all in one bar, on five coins at once",
+  "the_records_sentence_found_in_his_book": true,
+  "what_his_code_counts": "rec_d.py (stage D, part 2) lists every cell that differs (np.isclose, rtol 1e-9, atol 1e-12) into `revisions` and counts sign differences per setup; it prints the cells by field and counts no bars. No rec_*.py computes the figure 1: it is a count made outside the stage scripts, and it equals the number of distinct bar opening times in his own Naiad_Record_revised_bars.csv, not the number of coin-bars (5).  The Record's own sentence (Naiad_Setups_Record.html, 'Prices that changed after they were sealed') says which he counted: 'The six prices are all in one bar, on five coins at once' — the bar as an opening time, 1, with the five coins named beside it.",
+  "whose": "an ambiguity of the contract's text (the word 'bars'); no error of the rebuild's data or of the reviewer's file"
+ },
+ "sealed": {
+  "answers": {
+   "S1": {
+    "his_files_full_precision": 375,
+    "question": "BREAK trades, open ones included, on the thirty unseen coins, entered in 2023 (the UTC year of the entry bell): count",
+    "same": true,
+    "the_answer_his_own_files_give": "375",
+    "the_rebuilds_answer": "375"
+   },
+   "S10": {
+    "his_files_full_precision": 10,
+    "question": "trades of all seven setups, open ones included, entered at the bell 2025-10-11 00:00 UTC (the close of the bar that opened 2025-10-10 20:00): count",
+    "same": true,
+    "the_answer_his_own_files_give": "10",
+    "the_rebuilds_answer": "10"
+   },
+   "S11": {
+    "his_files_distance_from_the_nearest_rounding_edge_in_last_digits": 0.464286,
+    "his_files_full_precision": -8.739642864032787,
+    "question": "closed BREAK trades on INJ: the mean of their worst points, in per cent, two decimals",
+    "same": true,
+    "the_answer_his_own_files_give": "-8.74",
+    "the_rebuilds_answer": "-8.74"
+   },
+   "S12": {
+    "his_files_full_precision": 309,
+    "question": "closed BOX-DEVIATION long trades on the thirty unseen coins: count",
+    "same": true,
+    "the_answer_his_own_files_give": "309",
+    "the_rebuilds_answer": "309"
+   },
+   "S13": {
+    "his_files_distance_from_the_nearest_rounding_edge_in_last_digits": 0.193854,
+    "his_files_full_precision": 233.83061461071,
+    "question": "closed TIDE spells on BTC: the sum of their weighted results, in per cent, one decimal",
+    "same": true,
+    "the_answer_his_own_files_give": "233.8",
+    "the_rebuilds_answer": "233.8"
+   },
+   "S14": {
+    "his_files_full_precision": 68,
+    "question": "odd bars (SC2's three tests) on the 47 tapes whose bar opened in 2022: count",
+    "same": true,
+    "the_answer_his_own_files_give": "68",
+    "the_rebuilds_answer": "68"
+   },
+   "S15": {
+    "his_files_full_precision": 63,
+    "question": "closed BREAK trades entered at a Sunday bell (UTC) in 2021: count",
+    "same": true,
+    "the_answer_his_own_files_give": "63",
+    "the_rebuilds_answer": "63"
+   },
+   "S16": {
+    "his_files_full_precision": 129,
+    "question": "closed BOX-EDGE short trades on the 17 entered in 2025: count",
+    "same": true,
+    "the_answer_his_own_files_give": "129",
+    "the_rebuilds_answer": "129"
+   },
+   "S17": {
+    "his_files_full_precision": 1957,
+    "question": "closed BREAK trades: the number of distinct entry bells among them",
+    "same": true,
+    "the_answer_his_own_files_give": "1957",
+    "the_rebuilds_answer": "1957"
+   },
+   "S18": {
+    "his_files_distance_from_the_nearest_rounding_edge_in_last_digits": 0.493746,
+    "his_files_full_precision": 20.79993746417218,
+    "question": "closed SWEEP trades: the mean of their bars, two decimals",
+    "same": true,
+    "the_answer_his_own_files_give": "20.80",
+    "the_rebuilds_answer": "20.80"
+   },
+   "S2": {
+    "his_files_full_precision": 269,
+    "question": "TIDE spells, open ones included, on SOL: count",
+    "same": true,
+    "the_answer_his_own_files_give": "269",
+    "the_rebuilds_answer": "269"
+   },
+   "S3": {
+    "his_files_full_precision": 1328,
+    "question": "SWEEP trades, open ones included, short, entered at the 12:00 UTC bell: count",
+    "same": true,
+    "the_answer_his_own_files_give": "1328",
+    "the_rebuilds_answer": "1328"
+   },
+   "S4": {
+    "his_files_distance_from_the_nearest_rounding_edge_in_last_digits": 0.478565,
+    "his_files_full_precision": 286.12021434999997,
+    "question": "closed BREAK trades on WLD: the sum of their moves, in per cent, two decimals",
+    "same": true,
+    "the_answer_his_own_files_give": "286.12",
+    "the_rebuilds_answer": "286.12"
+   },
+   "S5": {
+    "his_files_distance_from_the_nearest_rounding_edge_in_last_digits": 0.148473,
+    "his_files_full_precision": 0.8135152664789344,
+    "question": "closed SPRING-LONG-20 trades entered in 2024: their mean move, in per cent, two decimals",
+    "same": true,
+    "the_answer_his_own_files_give": "0.81",
+    "the_rebuilds_answer": "0.81"
+   },
+   "S6": {
+    "his_files_full_precision": 74,
+    "question": "the longest closed BOX-WICK trade: its bars",
+    "same": true,
+    "the_answer_his_own_files_give": "74",
+    "the_rebuilds_answer": "74"
+   },
+   "S7": {
+    "his_files_full_precision": 372,
+    "question": "closed BREAK trades on the 17 with three or more events inside: count",
+    "same": true,
+    "the_answer_his_own_files_give": "372",
+    "the_rebuilds_answer": "372"
+   },
+   "S8": {
+    "his_files_full_precision": 505,
+    "question": "swing-failure event bars on BTC, past warm-up, that swept all three look-backs: count",
+    "same": true,
+    "the_answer_his_own_files_give": "505",
+    "the_rebuilds_answer": "505"
+   },
+   "S9": {
+    "his_files_distance_from_the_nearest_rounding_edge_in_last_digits": 0.5,
+    "his_files_full_precision": 8.0,
+    "question": "closed TIDE short spells: the median of their bars, one decimal",
+    "same": true,
+    "the_answer_his_own_files_give": "8.0",
+    "the_rebuilds_answer": "8.0"
+   }
+  },
+  "caveats": [
+   "his figures keep eight significant digits, so a sum or mean of his file can differ from his full-precision figure in a far decimal",
+   "S8 on his file reads `looks` = 20+55+120 (his file has no signed event per look-back)",
+   "S14 on his file counts the rows of Naiad_Record_odd_bars.csv whose bar_open is in 2022"
+  ],
+  "differ": [],
+  "of": 18,
+  "same": 18,
+  "the_rebuilds_answers_recomputed_now_equal_the_latched_ones": true,
+  "what": "the eighteen questions of B5 asked, with tierc15_sealed.answers() unchanged, of the REVIEWER's ledger, events file and odd-bars file, beside the answers the rebuild latched.  This is a comparison of two ledgers, NOT a blind test and not the opening of the seal: no fingerprint is computed here, no salt is read, and the reviewer's own page of answers is not used."
+ },
+ "verdict": {
+  "differs": [
+   {
+    "cause": "SC12 · an ambiguity of the contract's text, not an error of either program: 'bars holding the changed prices' read as a coin's bars (bars are numbered on each coin's own tape) gives 5 — the builder's figure — and read as distinct bar opening times gives 1 — the reviewer's; both programs find the same 36 cells (30 volumes, 6 prices on 5 coins, all at the bar opening 2023-11-10 12:00); the Record's own words are 'all in one bar, on five coins at once'",
+    "id": "SC12"
+   }
+  ],
+  "differs_rows_without_a_cause": [],
+  "errata": {
+   "i": "CONFIRMED",
+   "ii": "CONFIRMED"
+  },
+  "events_file": {
+   "in_his_only": 0,
+   "in_mine_only": 0,
+   "side_differs": 2
+  },
+  "line": "REBUILD: 65 of 66 SAME",
+  "of": 42352,
+  "sealed_on_his_files": "18 of 18 the same as the rebuild's (a comparison of two ledgers, not a blind test)",
+  "the_two_ledgers_differ_in_more_than_one_trade_in_a_thousand": false,
+  "trades_that_differ": 0
+ },
+ "what": "TIER-C15 · PART C · the rebuilt ledger and events file against the reviewer's Record, whole"
+}

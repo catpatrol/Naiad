@@ -17,5 +17,23 @@
   "part": "B",
   "status": "the blind rebuild written and run: 65 of 66 rows SAME before the comparison (SC12 differs by a reading); eighteen answers printed; reruns byte-identical; REBUILD.latch written",
   "utc": "2026-12-27T03:02:08Z"
+ },
+ {
+  "doing": "Part B: the blind rebuild is being written",
+  "utc": "2026-12-27T03:05:40Z"
+ },
+ {
+  "part": "C",
+  "status": "comparison written: REBUILD 65 of 66 SAME (SC12: an ambiguity of the text, 5 coin-bars against 1 bar time); the two ledgers agree on 42,352 of 42,352 trades, the two events files on 54,441 bars but for the two no-side bars; both errata CONFIRMED",
+  "utc": "2026-12-27T03:14:36Z"
+ },
+ {
+  "part": "D",
+  "status": "bad-print AS THE REVIEWER FOUND (21 of 21); box-twin NO BETTER; monster-guard INSURANCE ONLY; sunday AS THE REVIEWER FOUND; the judge frozen and DECLARED_TC15.json written 2026-12-27 about 03:12 UTC; today NOT DUE, 0 and 0",
+  "utc": "2026-12-27T03:14:36Z"
+ },
+ {
+  "doing": "the fixtures pass on committed code, then the build document",
+  "utc": "2026-12-27T03:14:40Z"
  }
 ]

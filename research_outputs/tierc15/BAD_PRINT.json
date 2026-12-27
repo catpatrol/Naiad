@@ -1,0 +1,1470 @@
+{
+ "claims": [
+  {
+   "claim": "the corrected bar is an event bar, long, on all three look-backs",
+   "id": "i.a",
+   "mine": [
+    1,
+    1,
+    1
+   ],
+   "reviewer": [
+    1,
+    1,
+    1
+   ],
+   "verdict": "CONFIRMED"
+  },
+  {
+   "claim": "on the sealed tape the bar sweeps both sides and is none",
+   "id": "i.b",
+   "mine": {
+    "both sides on each look-back": true,
+    "conditions": {
+     "120": {
+      "HIGH": 277.26,
+      "LOW": 95.0,
+      "down": true,
+      "up": true
+     },
+     "20": {
+      "HIGH": 206.32,
+      "LOW": 95.0,
+      "down": true,
+      "up": true
+     },
+     "55": {
+      "HIGH": 251.8,
+      "LOW": 95.0,
+      "down": true,
+      "up": true
+     }
+    },
+    "events": [
+     0,
+     0,
+     0
+    ]
+   },
+   "reviewer": {
+    "both sides": true,
+    "events": [
+     0,
+     0,
+     0
+    ]
+   },
+   "verdict": "CONFIRMED"
+  },
+  {
+   "claim": "no other event of the three look-backs changes",
+   "id": "i.c",
+   "mine": 0,
+   "reviewer": 0,
+   "verdict": "CONFIRMED"
+  },
+  {
+   "claim": "no BREAK event changes",
+   "id": "i.d",
+   "mine": 0,
+   "reviewer": 0,
+   "verdict": "CONFIRMED"
+  },
+  {
+   "claim": "TIDE's wish does not change on any bar past its warm-up",
+   "id": "ii.a",
+   "mine": 0,
+   "reviewer": 0,
+   "verdict": "CONFIRMED"
+  },
+  {
+   "claim": "BREAK's wish does not change on any bar past its warm-up",
+   "id": "ii.b",
+   "mine": 0,
+   "reviewer": 0,
+   "verdict": "CONFIRMED"
+  },
+  {
+   "claim": "SPRING-LONG-20's wish does not change on any bar past its warm-up",
+   "id": "ii.c",
+   "mine": 0,
+   "reviewer": 0,
+   "verdict": "CONFIRMED"
+  },
+  {
+   "claim": "the trend base changes on 16 bars, all inside its warm-up",
+   "id": "ii.d",
+   "mine": {
+    "bars": 16,
+    "first bar": 1110,
+    "last bar": 1125,
+    "past warm-up": 0,
+    "warm-up": 1300
+   },
+   "reviewer": {
+    "bars": 16,
+    "past warm-up": 0
+   },
+   "verdict": "CONFIRMED"
+  },
+  {
+   "claim": "ETH's ledger has 1,340 trades on either tape",
+   "id": "iii.a",
+   "mine": [
+    1340,
+    1340
+   ],
+   "reviewer": [
+    1340,
+    1340
+   ],
+   "verdict": "CONFIRMED"
+  },
+  {
+   "claim": "four trades are on the sealed tape only — the four trades of the box born at the bar opening 2020-03-16 16:00: BOX-EDGE long at the bell 2020-03-28 00:00, BOX-EDGE short 2020-07-24 00:00, BOX-WICK short and BOX-DEVIATION short 2020-07-27 08:00",
+   "id": "iii.b",
+   "mine": {
+    "all in the box born at that bar": true,
+    "trades": [
+     [
+      "BOX-EDGE",
+      1,
+      "2020-03-28T00:00:00Z",
+      57,
+      17.445
+     ],
+     [
+      "BOX-EDGE",
+      -1,
+      "2020-07-24T00:00:00Z",
+      43,
+      -19.6182
+     ],
+     [
+      "BOX-WICK",
+      -1,
+      "2020-07-27T08:00:00Z",
+      23,
+      -2.9098
+     ],
+     [
+      "BOX-DEVIATION",
+      -1,
+      "2020-07-27T08:00:00Z",
+      23,
+      -2.9098
+     ]
+    ],
+    "trades entered in that box on the sealed tape": 4
+   },
+   "reviewer": [
+    [
+     "BOX-DEVIATION",
+     -1,
+     "2020-07-27T08:00:00Z"
+    ],
+    [
+     "BOX-EDGE",
+     -1,
+     "2020-07-24T00:00:00Z"
+    ],
+    [
+     "BOX-EDGE",
+     1,
+     "2020-03-28T00:00:00Z"
+    ],
+    [
+     "BOX-WICK",
+     -1,
+     "2020-07-27T08:00:00Z"
+    ]
+   ],
+   "verdict": "CONFIRMED"
+  },
+  {
+   "claim": "four trades are on the corrected tape only: BOX-EDGE short 2020-04-30 04:00, BOX-EDGE short 2020-05-29 00:00 (332 bars), BOX-WICK short 2020-06-02 00:00, BOX-DEVIATION short 2020-06-02 16:00",
+   "id": "iii.c",
+   "mine": {
+    "all in the box born at that bar": true,
+    "bars of BOX-EDGE short 2020-05-29": 332,
+    "trades": [
+     [
+      "BOX-EDGE",
+      -1,
+      "2020-04-30T04:00:00Z",
+      29,
+      8.4252
+     ],
+     [
+      "BOX-EDGE",
+      -1,
+      "2020-05-29T00:00:00Z",
+      332,
+      -19.2447
+     ],
+     [
+      "BOX-WICK",
+      -1,
+      "2020-06-02T00:00:00Z",
+      22,
+      2.8325
+     ],
+     [
+      "BOX-DEVIATION",
+      -1,
+      "2020-06-02T16:00:00Z",
+      18,
+      -3.5361
+     ]
+    ]
+   },
+   "reviewer": {
+    "bars of BOX-EDGE short 2020-05-29": 332,
+    "trades": [
+     [
+      "BOX-DEVIATION",
+      -1,
+      "2020-06-02T16:00:00Z"
+     ],
+     [
+      "BOX-EDGE",
+      -1,
+      "2020-04-30T04:00:00Z"
+     ],
+     [
+      "BOX-EDGE",
+      -1,
+      "2020-05-29T00:00:00Z"
+     ],
+     [
+      "BOX-WICK",
+      -1,
+      "2020-06-02T00:00:00Z"
+     ]
+    ]
+   },
+   "verdict": "CONFIRMED"
+  },
+  {
+   "claim": "one trade is on both with other figures: the SWEEP long of 2020-03-08 20:00 — 36 bars and −40.33 % sealed, 44 bars and −42.55 % corrected",
+   "id": "iii.d",
+   "mine": {
+    "count": 1,
+    "on both with only box columns different": 0,
+    "trades": [
+     {
+      "bell": "2020-03-08T20:00:00Z",
+      "corrected": [
+       44,
+       -42.54959898691432
+      ],
+      "sealed": [
+       36,
+       -40.33112893391492
+      ],
+      "setup": "SWEEP",
+      "side": 1
+     }
+    ]
+   },
+   "reviewer": {
+    "bell": "2020-03-08T20:00:00Z",
+    "corrected": [
+     44,
+     -42.55
+    ],
+    "sealed": [
+     36,
+     -40.33
+    ],
+    "setup": "SWEEP",
+    "side": 1
+   },
+   "verdict": "CONFIRMED"
+  },
+  {
+   "claim": "on the sealed tape the box born at the bar opening 2020-03-16 16:00 is 84.23 to 323.00 and dies at the bar opening 2020-07-31 00:00",
+   "id": "iii.e",
+   "mine": [
+    84.23,
+    323.0,
+    "2020-07-31T00:00:00Z"
+   ],
+   "reviewer": [
+    84.23,
+    323.0,
+    "2020-07-31T00:00:00Z"
+   ],
+   "verdict": "CONFIRMED"
+  },
+  {
+   "claim": "on the corrected tape that box is 84.23 to 251.80 and dies at the bar opening 2020-07-23 04:00",
+   "id": "iii.f",
+   "mine": [
+    84.23,
+    251.8,
+    "2020-07-23T04:00:00Z"
+   ],
+   "reviewer": [
+    84.23,
+    251.8,
+    "2020-07-23T04:00:00Z"
+   ],
+   "verdict": "CONFIRMED"
+  },
+  {
+   "claim": "TIDE: Sharpe, corrected minus sealed, on the home five · the 17 · all 47 (±0.005)",
+   "id": "iv.a",
+   "mine": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reviewer": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "verdict": "CONFIRMED"
+  },
+  {
+   "claim": "BREAK: Sharpe, corrected minus sealed, on the home five · the 17 · all 47 (±0.005)",
+   "id": "iv.b",
+   "mine": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reviewer": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "verdict": "CONFIRMED"
+  },
+  {
+   "claim": "SPRING-LONG-20: Sharpe, corrected minus sealed, on the home five · the 17 · all 47 (±0.005)",
+   "id": "iv.c",
+   "mine": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reviewer": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "verdict": "CONFIRMED"
+  },
+  {
+   "claim": "SWEEP: Sharpe, corrected minus sealed, on the home five · the 17 · all 47 (±0.005)",
+   "id": "iv.d",
+   "mine": [
+    0.0019996834357571824,
+    0.002223194262594097,
+    0.0023732139649158546
+   ],
+   "reviewer": [
+    0.002,
+    0.002,
+    0.002
+   ],
+   "verdict": "CONFIRMED"
+  },
+  {
+   "claim": "BOX-WICK: Sharpe, corrected minus sealed, on the home five · the 17 · all 47 (±0.005)",
+   "id": "iv.e",
+   "mine": [
+    0.02626870632387529,
+    0.018189553922549395,
+    0.012270631118731612
+   ],
+   "reviewer": [
+    0.026,
+    0.018,
+    0.012
+   ],
+   "verdict": "CONFIRMED"
+  },
+  {
+   "claim": "BOX-DEVIATION: Sharpe, corrected minus sealed, on the home five · the 17 · all 47 (±0.005)",
+   "id": "iv.f",
+   "mine": [
+    -0.005070777157516804,
+    -0.004655345250650145,
+    -0.0018306012485229672
+   ],
+   "reviewer": [
+    -0.005,
+    -0.005,
+    -0.002
+   ],
+   "verdict": "CONFIRMED"
+  },
+  {
+   "claim": "BOX-EDGE: Sharpe, corrected minus sealed, on the home five · the 17 · all 47 (±0.005)",
+   "id": "iv.g",
+   "mine": [
+    -0.00894516751789598,
+    -0.016225284873210954,
+    -0.015492461363542653
+   ],
+   "reviewer": [
+    -0.009,
+    -0.016,
+    -0.015
+   ],
+   "verdict": "CONFIRMED"
+  }
+ ],
+ "claims_confirmed": 21,
+ "claims_in_all": 21,
+ "events": {
+  "bar": 641,
+  "bar_open": "2020-03-13T00:00:00Z",
+  "bars_with_a_changed_event_by_lookback": {
+   "120": [
+    641
+   ],
+   "20": [
+    641
+   ],
+   "55": [
+    641
+   ]
+  },
+  "break_events_changed": [],
+  "break_events_corrected": 292,
+  "break_events_sealed": 292,
+  "corrected_conditions": {
+   "120": {
+    "HIGH": 277.26,
+    "LOW": 95.0,
+    "down": false,
+    "up": true
+   },
+   "20": {
+    "HIGH": 206.32,
+    "LOW": 95.0,
+    "down": false,
+    "up": true
+   },
+   "55": {
+    "HIGH": 251.8,
+    "LOW": 95.0,
+    "down": false,
+    "up": true
+   }
+  },
+  "corrected_events_20_55_120": [
+   1,
+   1,
+   1
+  ],
+  "other_bars_with_a_changed_event": [],
+  "sealed_conditions": {
+   "120": {
+    "HIGH": 277.26,
+    "LOW": 95.0,
+    "down": true,
+    "up": true
+   },
+   "20": {
+    "HIGH": 206.32,
+    "LOW": 95.0,
+    "down": true,
+    "up": true
+   },
+   "55": {
+    "HIGH": 251.8,
+    "LOW": 95.0,
+    "down": true,
+    "up": true
+   }
+  },
+  "sealed_events_20_55_120": [
+   0,
+   0,
+   0
+  ],
+  "sweep_event_bars_any_lookback_corrected": 1554,
+  "sweep_event_bars_any_lookback_sealed": 1553
+ },
+ "ledger": {
+  "boxes_corrected": 218,
+  "boxes_on_the_corrected_tape_only": [
+   {
+    "birth_bar": 663,
+    "birth_open": "2020-03-16T16:00:00Z",
+    "bottom": 84.23,
+    "death_bar": 1434,
+    "death_open": "2020-07-23T04:00:00Z",
+    "top": 251.8
+   },
+   {
+    "birth_bar": 1435,
+    "birth_open": "2020-07-23T08:00:00Z",
+    "bottom": 229.84,
+    "death_bar": 1439,
+    "death_open": "2020-07-24T00:00:00Z",
+    "top": 270.8
+   },
+   {
+    "birth_bar": 1440,
+    "birth_open": "2020-07-24T04:00:00Z",
+    "bottom": 229.84,
+    "death_bar": 1447,
+    "death_open": "2020-07-25T08:00:00Z",
+    "top": 280.48
+   },
+   {
+    "birth_bar": 1448,
+    "birth_open": "2020-07-25T12:00:00Z",
+    "bottom": 230.17,
+    "death_bar": 1451,
+    "death_open": "2020-07-26T00:00:00Z",
+    "top": 287.76
+   },
+   {
+    "birth_bar": 1452,
+    "birth_open": "2020-07-26T04:00:00Z",
+    "bottom": 231.81,
+    "death_bar": 1454,
+    "death_open": "2020-07-26T12:00:00Z",
+    "top": 309.39
+   },
+   {
+    "birth_bar": 1455,
+    "birth_open": "2020-07-26T16:00:00Z",
+    "bottom": 232.35,
+    "death_bar": 1481,
+    "death_open": "2020-07-31T00:00:00Z",
+    "top": 321.99
+   }
+  ],
+  "boxes_on_the_sealed_tape_only": [
+   {
+    "birth_bar": 663,
+    "birth_open": "2020-03-16T16:00:00Z",
+    "bottom": 84.23,
+    "death_bar": 1481,
+    "death_open": "2020-07-31T00:00:00Z",
+    "top": 323.0
+   }
+  ],
+  "boxes_sealed": 213,
+  "corrected_only": [
+   {
+    "bar_a": 929,
+    "bar_b": 957,
+    "bar_e": 958,
+    "bars": 29,
+    "bell": "2020-04-30T04:00:00Z",
+    "box_birth_bar": 663,
+    "box_birth_open": "2020-03-16T16:00:00Z",
+    "box_bottom": 84.23,
+    "box_death_open": "2020-07-23T04:00:00Z",
+    "box_top": 251.8,
+    "ended_by_death": 0,
+    "entry": 225.75,
+    "exit": 206.73,
+    "exit_time": "2020-05-05T00:00:00Z",
+    "move_pct": 8.425249169435222,
+    "open": 0,
+    "setup": "BOX-EDGE",
+    "side": -1,
+    "weighted_pct": 8.342264610414018,
+    "worst_pct": -0.7751937984496138
+   },
+   {
+    "bar_a": 1102,
+    "bar_b": 1433,
+    "bar_e": 1434,
+    "bars": 332,
+    "bell": "2020-05-29T00:00:00Z",
+    "box_birth_bar": 663,
+    "box_birth_open": "2020-03-16T16:00:00Z",
+    "box_bottom": 84.23,
+    "box_death_open": "2020-07-23T04:00:00Z",
+    "box_top": 251.8,
+    "ended_by_death": 1,
+    "entry": 220.32,
+    "exit": 262.72,
+    "exit_time": "2020-07-23T08:00:00Z",
+    "move_pct": -19.244734931009468,
+    "open": 0,
+    "setup": "BOX-EDGE",
+    "side": -1,
+    "weighted_pct": -19.758769807334353,
+    "worst_pct": -22.9121278140886
+   },
+   {
+    "bar_a": 1126,
+    "bar_b": 1147,
+    "bar_e": 1148,
+    "bars": 22,
+    "bell": "2020-06-02T00:00:00Z",
+    "box_birth_bar": 663,
+    "box_birth_open": "2020-03-16T16:00:00Z",
+    "box_bottom": 84.23,
+    "box_death_open": "2020-07-23T04:00:00Z",
+    "box_top": 251.8,
+    "ended_by_death": 0,
+    "entry": 248.9,
+    "exit": 241.85,
+    "exit_time": "2020-06-05T16:00:00Z",
+    "move_pct": 2.8324628364805204,
+    "open": 0,
+    "setup": "BOX-WICK",
+    "side": -1,
+    "weighted_pct": 2.510770192721745,
+    "worst_pct": -2.2418642024909508
+   },
+   {
+    "bar_a": 1130,
+    "bar_b": 1147,
+    "bar_e": 1148,
+    "bars": 18,
+    "bell": "2020-06-02T16:00:00Z",
+    "box_birth_bar": 663,
+    "box_birth_open": "2020-03-16T16:00:00Z",
+    "box_bottom": 84.23,
+    "box_death_open": "2020-07-23T04:00:00Z",
+    "box_top": 251.8,
+    "ended_by_death": 0,
+    "entry": 233.59,
+    "exit": 241.85,
+    "exit_time": "2020-06-05T16:00:00Z",
+    "move_pct": -3.5361102786934273,
+    "open": 0,
+    "setup": "BOX-DEVIATION",
+    "side": -1,
+    "weighted_pct": -3.5322210835226464,
+    "worst_pct": -6.323044650884024
+   }
+  ],
+  "latched_ledger_eth_rows": 1340,
+  "latched_ledger_eth_rows_equal_the_sealed_ledger_here": true,
+  "on_both_with_only_box_columns_different": [],
+  "on_both_with_other_figures": [
+   {
+    "corrected": {
+     "bar_a": 615,
+     "bar_b": 658,
+     "bar_e": 659,
+     "bars": 44,
+     "bell": "2020-03-08T20:00:00Z",
+     "entry": 213.21,
+     "exit": 122.49,
+     "exit_time": "2020-03-16T04:00:00Z",
+     "move_pct": -42.54959898691432,
+     "open": 0,
+     "setup": "SWEEP",
+     "side": 1,
+     "weighted_pct": -38.11369950379754,
+     "worst_pct": -60.49434829510811
+    },
+    "figures_that_differ": [
+     "bar_b",
+     "bar_e",
+     "bars",
+     "exit",
+     "move_pct",
+     "weighted_pct",
+     "swings",
+     "events_inside",
+     "exit_time"
+    ],
+    "sealed": {
+     "bar_a": 615,
+     "bar_b": 650,
+     "bar_e": 651,
+     "bars": 36,
+     "bell": "2020-03-08T20:00:00Z",
+     "entry": 213.21,
+     "exit": 127.22,
+     "exit_time": "2020-03-14T20:00:00Z",
+     "move_pct": -40.33112893391492,
+     "open": 0,
+     "setup": "SWEEP",
+     "side": 1,
+     "weighted_pct": -39.77800868698866,
+     "worst_pct": -60.49434829510811
+    }
+   }
+  ],
+  "open_trades_corrected": 2,
+  "open_trades_sealed": 2,
+  "sealed_only": [
+   {
+    "bar_a": 730,
+    "bar_b": 786,
+    "bar_e": 787,
+    "bars": 57,
+    "bell": "2020-03-28T00:00:00Z",
+    "box_birth_bar": 663,
+    "box_birth_open": "2020-03-16T16:00:00Z",
+    "box_bottom": 84.23,
+    "box_death_open": "2020-07-31T00:00:00Z",
+    "box_top": 323.0,
+    "ended_by_death": 0,
+    "entry": 131.27,
+    "exit": 154.17,
+    "exit_time": "2020-04-06T12:00:00Z",
+    "move_pct": 17.44496076788298,
+    "open": 0,
+    "setup": "BOX-EDGE",
+    "side": 1,
+    "weighted_pct": 16.699409270220556,
+    "worst_pct": -5.736268759046248
+   },
+   {
+    "bar_a": 1438,
+    "bar_b": 1480,
+    "bar_e": 1481,
+    "bars": 43,
+    "bell": "2020-07-24T00:00:00Z",
+    "box_birth_bar": 663,
+    "box_birth_open": "2020-03-16T16:00:00Z",
+    "box_bottom": 84.23,
+    "box_death_open": "2020-07-31T00:00:00Z",
+    "box_top": 323.0,
+    "ended_by_death": 1,
+    "entry": 275.56,
+    "exit": 329.62,
+    "exit_time": "2020-07-31T04:00:00Z",
+    "move_pct": -19.618231964000586,
+    "open": 0,
+    "setup": "BOX-EDGE",
+    "side": -1,
+    "weighted_pct": -18.578385089128858,
+    "worst_pct": -24.611699811293363
+   },
+   {
+    "bar_a": 1458,
+    "bar_b": 1480,
+    "bar_e": 1481,
+    "bars": 23,
+    "bell": "2020-07-27T08:00:00Z",
+    "box_birth_bar": 663,
+    "box_birth_open": "2020-03-16T16:00:00Z",
+    "box_bottom": 84.23,
+    "box_death_open": "2020-07-31T00:00:00Z",
+    "box_top": 323.0,
+    "ended_by_death": 1,
+    "entry": 320.3,
+    "exit": 329.62,
+    "exit_time": "2020-07-31T04:00:00Z",
+    "move_pct": -2.909772088666873,
+    "open": 0,
+    "setup": "BOX-WICK",
+    "side": -1,
+    "weighted_pct": -3.1845684289232734,
+    "worst_pct": -7.205744614423981
+   },
+   {
+    "bar_a": 1458,
+    "bar_b": 1480,
+    "bar_e": 1481,
+    "bars": 23,
+    "bell": "2020-07-27T08:00:00Z",
+    "box_birth_bar": 663,
+    "box_birth_open": "2020-03-16T16:00:00Z",
+    "box_bottom": 84.23,
+    "box_death_open": "2020-07-31T00:00:00Z",
+    "box_top": 323.0,
+    "ended_by_death": 1,
+    "entry": 320.3,
+    "exit": 329.62,
+    "exit_time": "2020-07-31T04:00:00Z",
+    "move_pct": -2.909772088666873,
+    "open": 0,
+    "setup": "BOX-DEVIATION",
+    "side": -1,
+    "weighted_pct": -3.1845684289232734,
+    "worst_pct": -7.205744614423981
+   }
+  ],
+  "the_box_corrected": {
+   "birth_bar": 663,
+   "birth_open": "2020-03-16T16:00:00Z",
+   "bottom": 84.23,
+   "death_bar": 1434,
+   "death_open": "2020-07-23T04:00:00Z",
+   "top": 251.8
+  },
+  "the_box_sealed": {
+   "birth_bar": 663,
+   "birth_open": "2020-03-16T16:00:00Z",
+   "bottom": 84.23,
+   "death_bar": 1481,
+   "death_open": "2020-07-31T00:00:00Z",
+   "top": 323.0
+  },
+  "trades_by_setup_corrected": {
+   "BOX-DEVIATION": 30,
+   "BOX-EDGE": 109,
+   "BOX-WICK": 62,
+   "BREAK": 134,
+   "SPRING-LONG-20": 128,
+   "SWEEP": 560,
+   "TIDE": 317
+  },
+  "trades_by_setup_sealed": {
+   "BOX-DEVIATION": 30,
+   "BOX-EDGE": 109,
+   "BOX-WICK": 62,
+   "BREAK": 134,
+   "SPRING-LONG-20": 128,
+   "SWEEP": 560,
+   "TIDE": 317
+  },
+  "trades_corrected": 1340,
+  "trades_in_the_box_corrected": 4,
+  "trades_in_the_box_sealed": 4,
+  "trades_sealed": 1340
+ },
+ "note": "Hindsight on bars both programs have seen: a description, never evidence for adopting anything.  Whatever the word, no tape in service changes.",
+ "part": "D1 bad-print",
+ "readings": [
+  "The corrected value is recomputed from the sealed 5-minute tape (the 48 bars opening 2020-03-13 00:00 … 03:55 UTC; the bar with the highest high is set aside; the highest high of the other 47) and is not hard-coded.",
+  "(i) 'no other event changes' is checked on EVERY bar of the tape, warm-up included, on each of the three look-backs separately; 'sweeps both sides' = on the sealed tape both conditions hold (low < LOW and close > LOW; high > HIGH and close < HIGH) on each look-back, so the event is 0.",
+  "(ii) 'past warm-up' = bar number >= 600 (TIDE >= 1,300); TIDE's wish is the ruler's trend base with NaN as 0; a bar 'changes' when the two wishes differ at all (not only in sign).  All seven wishes are compared; the four fades' counts are given beside.",
+  "(iii) a trade is named by (setup, side, bar a); 'on both with other figures' = the same name with any of bar b, bar e, bars, entry, exit, move, weighted result, worst point, swings or events inside different (floats to 1e-12).  The box columns of a box trade are compared separately and listed if they alone differ.  A bell is the close time of bar a (B1's rule); a box's birth and death are given as their bars' OPEN times, as the contract words them.  Trades are counted open ones included.",
+  "(iv) the difference is taken at full precision and compared with the reviewer's three-decimal figure, ±0.005; the other reading (each Sharpe rounded to three decimals first, then subtracted) is beside it.  The paired interval is R.sharpe_diff_ci(<corrected daily>, <sealed daily>): 1,000 draws, seed 20261225, 90 %.",
+  "SPRING-LONG-20's stream is P.score('SPRING-LONG-20') (the ruler's own name, warm-up 600); its wish equals L.wishes' bar for bar (checked, HALT otherwise).",
+  "Percentages (a trade's move) are compared ±0.02; prices to the cent; counts, bars and dates exactly."
+ ],
+ "seals": [
+  "seal fwd_20261225: the home five's 4h tapes and funding (5 coins) hold",
+  "seal tc12_20261008: the twelve's 4h tapes and funding (12 coins) hold",
+  "seal tc13_20261225: the 42 tapes and funding hold",
+  "seal hl_20261225: the seventeen Hyperliquid markets hold",
+  "sha256 fwd_20261225/klines/ETHUSDT_5m.parquet: 5d48a50541e27b681aeb5d37d28bf3095a1d1a69d7c0dea6d5b775ea25db2312",
+  "sha256 the ruler: b38210637491ba47b541d58e5684e5145898f4e11dba12af85e9ae59ad83609c",
+  "sha256 the box program at 2635bf0: 404cd4a060a208140ac1cec17c68177305ac824fa377f3c89c70505e489bb821",
+  "sha256 the ruler: b38210637491ba47b541d58e5684e5145898f4e11dba12af85e9ae59ad83609c",
+  "sha256 the box program's working copy: 404cd4a060a208140ac1cec17c68177305ac824fa377f3c89c70505e489bb821",
+  "seal fwd_20261225: 4h tapes and funding of HOME5 (5 coins) hold",
+  "seal tc13_20261225: 4h tapes and funding of FORTYTWO (42 coins) hold"
+ ],
+ "streams": {
+  "BOX-DEVIATION": {
+   "17": {
+    "corrected": -0.5852942892148433,
+    "corrected_interval": [
+     -1.1116721460234094,
+     0.0019422189545097593
+    ],
+    "corrected_minus_sealed": -0.004655345250650145,
+    "days": 2566,
+    "days_that_differ": 9,
+    "difference_of_rounded": -0.004,
+    "first_day_that_differs": "2020-06-02",
+    "last_day_that_differs": "2020-07-31",
+    "paired_interval": [
+     -0.041138567390880315,
+     0.03214129418592403
+    ],
+    "sealed": -0.5806389439641931,
+    "sealed_interval": [
+     -1.1113200325171528,
+     0.00923602605338008
+    ]
+   },
+   "47": {
+    "corrected": -0.5524590636204627,
+    "corrected_interval": [
+     -1.0341219095699439,
+     -0.04344241524963098
+    ],
+    "corrected_minus_sealed": -0.0018306012485229672,
+    "days": 2566,
+    "days_that_differ": 9,
+    "difference_of_rounded": -0.001,
+    "first_day_that_differs": "2020-06-02",
+    "last_day_that_differs": "2020-07-31",
+    "paired_interval": [
+     -0.03064701674835079,
+     0.027965851004814548
+    ],
+    "sealed": -0.5506284623719397,
+    "sealed_interval": [
+     -1.0322793509406114,
+     -0.0457925174643796
+    ]
+   },
+   "home5": {
+    "corrected": -0.2245440774940471,
+    "corrected_interval": [
+     -0.7982190891784282,
+     0.34363403517464647
+    ],
+    "corrected_minus_sealed": -0.005070777157516804,
+    "days": 2566,
+    "days_that_differ": 9,
+    "difference_of_rounded": -0.006,
+    "first_day_that_differs": "2020-06-02",
+    "last_day_that_differs": "2020-07-31",
+    "paired_interval": [
+     -0.05756913387846024,
+     0.04955413909785748
+    ],
+    "sealed": -0.21947330033653029,
+    "sealed_interval": [
+     -0.7864661617781469,
+     0.3509411987694515
+    ]
+   }
+  },
+  "BOX-EDGE": {
+   "17": {
+    "corrected": -0.8126677882376384,
+    "corrected_interval": [
+     -1.377550180854616,
+     -0.22665402357205325
+    ],
+    "corrected_minus_sealed": -0.016225284873210954,
+    "days": 2566,
+    "days_that_differ": 80,
+    "difference_of_rounded": -0.017,
+    "first_day_that_differs": "2020-03-28",
+    "last_day_that_differs": "2020-07-31",
+    "paired_interval": [
+     -0.07982415137384238,
+     0.03315965493835636
+    ],
+    "sealed": -0.7964425033644275,
+    "sealed_interval": [
+     -1.3657426137067867,
+     -0.19857587837909477
+    ]
+   },
+   "47": {
+    "corrected": -0.8288135655402784,
+    "corrected_interval": [
+     -1.348568010753493,
+     -0.28461520706397275
+    ],
+    "corrected_minus_sealed": -0.015492461363542653,
+    "days": 2566,
+    "days_that_differ": 80,
+    "difference_of_rounded": -0.016,
+    "first_day_that_differs": "2020-03-28",
+    "last_day_that_differs": "2020-07-31",
+    "paired_interval": [
+     -0.054752256652367326,
+     0.012853628079067174
+    ],
+    "sealed": -0.8133211041767358,
+    "sealed_interval": [
+     -1.3339618566541833,
+     -0.2715969369720705
+    ]
+   },
+   "home5": {
+    "corrected": -0.5475053553324742,
+    "corrected_interval": [
+     -1.0756593034742092,
+     0.029712726082953608
+    ],
+    "corrected_minus_sealed": -0.00894516751789598,
+    "days": 2566,
+    "days_that_differ": 80,
+    "difference_of_rounded": -0.009,
+    "first_day_that_differs": "2020-03-28",
+    "last_day_that_differs": "2020-07-31",
+    "paired_interval": [
+     -0.07082279876813041,
+     0.04659189752573369
+    ],
+    "sealed": -0.5385601878145783,
+    "sealed_interval": [
+     -1.08227237041749,
+     0.050222039742912734
+    ]
+   }
+  },
+  "BOX-WICK": {
+   "17": {
+    "corrected": -0.735160514900366,
+    "corrected_interval": [
+     -1.2790414261293004,
+     -0.15147099437024278
+    ],
+    "corrected_minus_sealed": 0.018189553922549395,
+    "days": 2566,
+    "days_that_differ": 9,
+    "difference_of_rounded": 0.018,
+    "first_day_that_differs": "2020-06-02",
+    "last_day_that_differs": "2020-07-31",
+    "paired_interval": [
+     0.0,
+     0.045375244876397464
+    ],
+    "sealed": -0.7533500688229154,
+    "sealed_interval": [
+     -1.2894790467656831,
+     -0.1695073001587826
+    ]
+   },
+   "47": {
+    "corrected": -0.7447637195700769,
+    "corrected_interval": [
+     -1.2731843650659487,
+     -0.24272873146820179
+    ],
+    "corrected_minus_sealed": 0.012270631118731612,
+    "days": 2566,
+    "days_that_differ": 9,
+    "difference_of_rounded": 0.012,
+    "first_day_that_differs": "2020-06-02",
+    "last_day_that_differs": "2020-07-31",
+    "paired_interval": [
+     0.0,
+     0.0304818094080925
+    ],
+    "sealed": -0.7570343506888085,
+    "sealed_interval": [
+     -1.2894616473045,
+     -0.25677582041204466
+    ]
+   },
+   "home5": {
+    "corrected": -0.4462200485801954,
+    "corrected_interval": [
+     -1.035563037779066,
+     0.16186522511407697
+    ],
+    "corrected_minus_sealed": 0.02626870632387529,
+    "days": 2566,
+    "days_that_differ": 9,
+    "difference_of_rounded": 0.026,
+    "first_day_that_differs": "2020-06-02",
+    "last_day_that_differs": "2020-07-31",
+    "paired_interval": [
+     0.0,
+     0.06688176441222607
+    ],
+    "sealed": -0.4724887549040707,
+    "sealed_interval": [
+     -1.0703135394683567,
+     0.13489167844988087
+    ]
+   }
+  },
+  "BREAK": {
+   "17": {
+    "corrected": 1.7395370140460702,
+    "corrected_interval": [
+     1.0566380440162504,
+     2.3793342696839073
+    ],
+    "corrected_minus_sealed": 0.0,
+    "days": 2566,
+    "days_that_differ": 0,
+    "difference_of_rounded": 0.0,
+    "first_day_that_differs": null,
+    "last_day_that_differs": null,
+    "paired_interval": [
+     0.0,
+     0.0
+    ],
+    "sealed": 1.7395370140460702,
+    "sealed_interval": [
+     1.0566380440162504,
+     2.3793342696839073
+    ]
+   },
+   "47": {
+    "corrected": 1.7315841662774882,
+    "corrected_interval": [
+     1.115978960212107,
+     2.309271296593567
+    ],
+    "corrected_minus_sealed": 0.0,
+    "days": 2566,
+    "days_that_differ": 0,
+    "difference_of_rounded": 0.0,
+    "first_day_that_differs": null,
+    "last_day_that_differs": null,
+    "paired_interval": [
+     0.0,
+     0.0
+    ],
+    "sealed": 1.7315841662774882,
+    "sealed_interval": [
+     1.115978960212107,
+     2.309271296593567
+    ]
+   },
+   "home5": {
+    "corrected": 1.7025919154228335,
+    "corrected_interval": [
+     1.075244736800482,
+     2.278363393405958
+    ],
+    "corrected_minus_sealed": 0.0,
+    "days": 2566,
+    "days_that_differ": 0,
+    "difference_of_rounded": 0.0,
+    "first_day_that_differs": null,
+    "last_day_that_differs": null,
+    "paired_interval": [
+     0.0,
+     0.0
+    ],
+    "sealed": 1.7025919154228335,
+    "sealed_interval": [
+     1.075244736800482,
+     2.278363393405958
+    ]
+   }
+  },
+  "SPRING-LONG-20": {
+   "17": {
+    "corrected": 1.0783876293919548,
+    "corrected_interval": [
+     0.4632196489193889,
+     1.704393968595472
+    ],
+    "corrected_minus_sealed": 0.0,
+    "days": 2566,
+    "days_that_differ": 0,
+    "difference_of_rounded": 0.0,
+    "first_day_that_differs": null,
+    "last_day_that_differs": null,
+    "paired_interval": [
+     0.0,
+     0.0
+    ],
+    "sealed": 1.0783876293919548,
+    "sealed_interval": [
+     0.4632196489193889,
+     1.704393968595472
+    ]
+   },
+   "47": {
+    "corrected": 0.9564297741995862,
+    "corrected_interval": [
+     0.3611857504793396,
+     1.5705853748088117
+    ],
+    "corrected_minus_sealed": 0.0,
+    "days": 2566,
+    "days_that_differ": 0,
+    "difference_of_rounded": 0.0,
+    "first_day_that_differs": null,
+    "last_day_that_differs": null,
+    "paired_interval": [
+     0.0,
+     0.0
+    ],
+    "sealed": 0.9564297741995862,
+    "sealed_interval": [
+     0.3611857504793396,
+     1.5705853748088117
+    ]
+   },
+   "home5": {
+    "corrected": 1.2772180813939584,
+    "corrected_interval": [
+     0.6963403648618265,
+     1.870317161805831
+    ],
+    "corrected_minus_sealed": 0.0,
+    "days": 2566,
+    "days_that_differ": 0,
+    "difference_of_rounded": 0.0,
+    "first_day_that_differs": null,
+    "last_day_that_differs": null,
+    "paired_interval": [
+     0.0,
+     0.0
+    ],
+    "sealed": 1.2772180813939584,
+    "sealed_interval": [
+     0.6963403648618265,
+     1.870317161805831
+    ]
+   }
+  },
+  "SWEEP": {
+   "17": {
+    "corrected": -0.7300796326744333,
+    "corrected_interval": [
+     -1.2311791041946014,
+     -0.26774731078867886
+    ],
+    "corrected_minus_sealed": 0.002223194262594097,
+    "days": 2566,
+    "days_that_differ": 4,
+    "difference_of_rounded": 0.002,
+    "first_day_that_differs": "2020-03-13",
+    "last_day_that_differs": "2020-03-16",
+    "paired_interval": [
+     0.0,
+     0.005790225021537694
+    ],
+    "sealed": -0.7323028269370274,
+    "sealed_interval": [
+     -1.2327707115500488,
+     -0.2693386855783573
+    ]
+   },
+   "47": {
+    "corrected": -0.7670626350967553,
+    "corrected_interval": [
+     -1.2526034493068854,
+     -0.3163625300042356
+    ],
+    "corrected_minus_sealed": 0.0023732139649158546,
+    "days": 2566,
+    "days_that_differ": 4,
+    "difference_of_rounded": 0.002,
+    "first_day_that_differs": "2020-03-13",
+    "last_day_that_differs": "2020-03-16",
+    "paired_interval": [
+     0.0,
+     0.006009659907381381
+    ],
+    "sealed": -0.7694358490616712,
+    "sealed_interval": [
+     -1.256476733638593,
+     -0.31628153170310647
+    ]
+   },
+   "home5": {
+    "corrected": -0.8296412194411712,
+    "corrected_interval": [
+     -1.3626346429839944,
+     -0.3400468036726963
+    ],
+    "corrected_minus_sealed": 0.0019996834357571824,
+    "days": 2566,
+    "days_that_differ": 4,
+    "difference_of_rounded": 0.002,
+    "first_day_that_differs": "2020-03-13",
+    "last_day_that_differs": "2020-03-16",
+    "paired_interval": [
+     0.0,
+     0.00538460203202527
+    ],
+    "sealed": -0.8316409028769284,
+    "sealed_interval": [
+     -1.3641146355771816,
+     -0.3417766218920672
+    ]
+   }
+  },
+  "TIDE": {
+   "17": {
+    "corrected": 0.9509499508087125,
+    "corrected_interval": [
+     0.4046520500299578,
+     1.4902674332443708
+    ],
+    "corrected_minus_sealed": 0.0,
+    "days": 2449,
+    "days_that_differ": 0,
+    "difference_of_rounded": 0.0,
+    "first_day_that_differs": null,
+    "last_day_that_differs": null,
+    "paired_interval": [
+     0.0,
+     0.0
+    ],
+    "sealed": 0.9509499508087125,
+    "sealed_interval": [
+     0.4046520500299578,
+     1.4902674332443708
+    ]
+   },
+   "47": {
+    "corrected": 0.8544464289184404,
+    "corrected_interval": [
+     0.3532733466773588,
+     1.3305432169400517
+    ],
+    "corrected_minus_sealed": 0.0,
+    "days": 2449,
+    "days_that_differ": 0,
+    "difference_of_rounded": 0.0,
+    "first_day_that_differs": null,
+    "last_day_that_differs": null,
+    "paired_interval": [
+     0.0,
+     0.0
+    ],
+    "sealed": 0.8544464289184404,
+    "sealed_interval": [
+     0.3532733466773588,
+     1.3305432169400517
+    ]
+   },
+   "home5": {
+    "corrected": 1.1094348560333882,
+    "corrected_interval": [
+     0.561080893235914,
+     1.6346731990226895
+    ],
+    "corrected_minus_sealed": 0.0,
+    "days": 2449,
+    "days_that_differ": 0,
+    "difference_of_rounded": 0.0,
+    "first_day_that_differs": null,
+    "last_day_that_differs": null,
+    "paired_interval": [
+     0.0,
+     0.0
+    ],
+    "sealed": 1.1094348560333882,
+    "sealed_interval": [
+     0.561080893235914,
+     1.6346731990226895
+    ]
+   }
+  }
+ },
+ "the_change": {
+  "bar": 641,
+  "bar_open": "2020-03-13T00:00:00Z",
+  "built": "in memory; the snapshot is not written",
+  "cells_that_differ": [
+   [
+    641,
+    "2020-03-13T00:00:00Z",
+    "high",
+    323.0,
+    140.0
+   ]
+  ],
+  "column": "high",
+  "corrected_value": 140.0,
+  "sc14": {
+   "bars": 48,
+   "bars_at_that_high": 1,
+   "highest_high_of_the_others": 140.0,
+   "its_high": 323.0,
+   "printing_bar": "02:35"
+  },
+  "sealed_bar": {
+   "close": 124.62,
+   "high": 323.0,
+   "low": 84.23,
+   "open": 106.97
+  },
+  "sealed_file": "fwd_20261225/klines/ETHUSDT_4h.parquet",
+  "sealed_file_sha256_after": "a658ef00363e74ec44ccb229a28337667051c89d4fe79661d658dd438c167595",
+  "sealed_file_sha256_before": "a658ef00363e74ec44ccb229a28337667051c89d4fe79661d658dd438c167595",
+  "sealed_value": 323.0,
+  "snapshot": "fwd_20261225",
+  "symbol": "ETHUSDT"
+ },
+ "wishes": {
+  "BOX-DEVIATION": {
+   "bars_changed": 41,
+   "bars_changed_in_sign": 41,
+   "bars_changed_in_sign_past_warmup": 41,
+   "bars_changed_inside_warmup": 0,
+   "bars_changed_past_warmup": 41,
+   "first_changed_bar": 1130,
+   "first_changed_open": "2020-06-02T12:00:00Z",
+   "last_changed_bar": 1480,
+   "last_changed_open": "2020-07-30T20:00:00Z",
+   "warmup": 600
+  },
+  "BOX-EDGE": {
+   "bars_changed": 461,
+   "bars_changed_in_sign": 461,
+   "bars_changed_in_sign_past_warmup": 461,
+   "bars_changed_inside_warmup": 0,
+   "bars_changed_past_warmup": 461,
+   "first_changed_bar": 730,
+   "first_changed_open": "2020-03-27T20:00:00Z",
+   "last_changed_bar": 1480,
+   "last_changed_open": "2020-07-30T20:00:00Z",
+   "warmup": 600
+  },
+  "BOX-WICK": {
+   "bars_changed": 45,
+   "bars_changed_in_sign": 45,
+   "bars_changed_in_sign_past_warmup": 45,
+   "bars_changed_inside_warmup": 0,
+   "bars_changed_past_warmup": 45,
+   "first_changed_bar": 1126,
+   "first_changed_open": "2020-06-01T20:00:00Z",
+   "last_changed_bar": 1480,
+   "last_changed_open": "2020-07-30T20:00:00Z",
+   "warmup": 600
+  },
+  "BREAK": {
+   "bars_changed": 0,
+   "bars_changed_in_sign": 0,
+   "bars_changed_in_sign_past_warmup": 0,
+   "bars_changed_inside_warmup": 0,
+   "bars_changed_past_warmup": 0,
+   "first_changed_bar": null,
+   "first_changed_open": null,
+   "last_changed_bar": null,
+   "last_changed_open": null,
+   "warmup": 600
+  },
+  "SPRING-LONG-20": {
+   "bars_changed": 0,
+   "bars_changed_in_sign": 0,
+   "bars_changed_in_sign_past_warmup": 0,
+   "bars_changed_inside_warmup": 0,
+   "bars_changed_past_warmup": 0,
+   "first_changed_bar": null,
+   "first_changed_open": null,
+   "last_changed_bar": null,
+   "last_changed_open": null,
+   "warmup": 600
+  },
+  "SWEEP": {
+   "bars_changed": 14,
+   "bars_changed_in_sign": 8,
+   "bars_changed_in_sign_past_warmup": 8,
+   "bars_changed_inside_warmup": 0,
+   "bars_changed_past_warmup": 14,
+   "first_changed_bar": 641,
+   "first_changed_open": "2020-03-13T00:00:00Z",
+   "last_changed_bar": 658,
+   "last_changed_open": "2020-03-15T20:00:00Z",
+   "warmup": 600
+  },
+  "TIDE": {
+   "bars_changed": 16,
+   "bars_changed_in_sign": 0,
+   "bars_changed_in_sign_past_warmup": 0,
+   "bars_changed_inside_warmup": 16,
+   "bars_changed_past_warmup": 0,
+   "changed_bars": [
+    1110,
+    1111,
+    1112,
+    1113,
+    1114,
+    1115,
+    1116,
+    1117,
+    1118,
+    1119,
+    1120,
+    1121,
+    1122,
+    1123,
+    1124,
+    1125
+   ],
+   "first_changed_bar": 1110,
+   "first_changed_open": "2020-05-30T04:00:00Z",
+   "last_changed_bar": 1125,
+   "last_changed_open": "2020-06-01T16:00:00Z",
+   "warmup": 1300
+  }
+ },
+ "word": "AS THE REVIEWER FOUND"
+}

@@ -1,0 +1,605 @@
+{
+ "against_the_reviewer": "7 of 7 SAME",
+ "best_day_to_skip": {
+  "17": "Sunday",
+  "30": "Sunday"
+ },
+ "break": {
+  "17": {
+   "days": 2566,
+   "sharpe": 1.7395370140460702,
+   "sharpe_ci": [
+    1.0566380440162504,
+    2.3793342696839073
+   ]
+  },
+  "30": {
+   "days": 2464,
+   "sharpe": 1.6121189894473482,
+   "sharpe_ci": [
+    0.9892082575301451,
+    2.2096293799339723
+   ]
+  }
+ },
+ "break_events_past_warmup_47": 6826,
+ "days": {
+  "Friday": {
+   "17": {
+    "minus_break": -0.06688950358719792,
+    "minus_break_ci": [
+     -0.21621261990433613,
+     0.10641335915800108
+    ],
+    "sharpe": 1.6726475104588723,
+    "sharpe_ci": [
+     1.004719638919022,
+     2.3235792606322
+    ]
+   },
+   "30": {
+    "minus_break": -0.056690742313702414,
+    "minus_break_ci": [
+     -0.1878479793941514,
+     0.07211684096913748
+    ],
+    "sharpe": 1.5554282471336458,
+    "sharpe_ci": [
+     0.9201497450372329,
+     2.146094314456657
+    ]
+   },
+   "events_on_the_day_past_warmup_47": 1019,
+   "kept_inside_a_standing_trade": 406,
+   "refused_if_the_weekday_were_the_bars_open": 626,
+   "refused_inside_warmup": 15,
+   "refused_past_warmup_47": 613,
+   "refused_past_warmup_by_group": {
+    "17": 233,
+    "30": 380
+   }
+  },
+  "Monday": {
+   "17": {
+    "minus_break": -0.11219377140619846,
+    "minus_break_ci": [
+     -0.2638863134633499,
+     0.03483979502172008
+    ],
+    "sharpe": 1.6273432426398717,
+    "sharpe_ci": [
+     0.929386185362515,
+     2.2689233467283203
+    ]
+   },
+   "30": {
+    "minus_break": -0.00461994236757568,
+    "minus_break_ci": [
+     -0.12280455832927066,
+     0.12323785232725604
+    ],
+    "sharpe": 1.6074990470797725,
+    "sharpe_ci": [
+     1.0004809230985934,
+     2.1747385598702196
+    ]
+   },
+   "events_on_the_day_past_warmup_47": 1231,
+   "kept_inside_a_standing_trade": 381,
+   "refused_if_the_weekday_were_the_bars_open": 869,
+   "refused_inside_warmup": 31,
+   "refused_past_warmup_47": 850,
+   "refused_past_warmup_by_group": {
+    "17": 401,
+    "30": 449
+   }
+  },
+  "Saturday": {
+   "17": {
+    "minus_break": 0.027767671027671303,
+    "minus_break_ci": [
+     -0.06671684161190596,
+     0.12535816464864996
+    ],
+    "sharpe": 1.7673046850737415,
+    "sharpe_ci": [
+     1.0778101703853329,
+     2.4209502194456736
+    ]
+   },
+   "30": {
+    "minus_break": -0.13107119914130405,
+    "minus_break_ci": [
+     -0.2540570915957139,
+     -0.0033641196750866824
+    ],
+    "sharpe": 1.4810477903060442,
+    "sharpe_ci": [
+     0.8462632080932865,
+     2.0562713994409267
+    ]
+   },
+   "events_on_the_day_past_warmup_47": 912,
+   "kept_inside_a_standing_trade": 373,
+   "refused_if_the_weekday_were_the_bars_open": 514,
+   "refused_inside_warmup": 25,
+   "refused_past_warmup_47": 539,
+   "refused_past_warmup_by_group": {
+    "17": 178,
+    "30": 361
+   }
+  },
+  "Sunday": {
+   "17": {
+    "minus_break": 0.07246412678283498,
+    "minus_break_ci": [
+     -0.04109978034758126,
+     0.2164642092901047
+    ],
+    "sharpe": 1.8120011408289052,
+    "sharpe_ci": [
+     1.145345457528117,
+     2.4605703941456674
+    ]
+   },
+   "30": {
+    "minus_break": 0.054429581871846544,
+    "minus_break_ci": [
+     -0.04216776120581272,
+     0.17219925994716015
+    ],
+    "sharpe": 1.6665485713191948,
+    "sharpe_ci": [
+     1.0135832395223623,
+     2.2393155373968807
+    ]
+   },
+   "events_on_the_day_past_warmup_47": 759,
+   "kept_inside_a_standing_trade": 338,
+   "refused_if_the_weekday_were_the_bars_open": 517,
+   "refused_inside_warmup": 11,
+   "refused_past_warmup_47": 421,
+   "refused_past_warmup_by_group": {
+    "17": 191,
+    "30": 230
+   }
+  },
+  "Thursday": {
+   "17": {
+    "minus_break": -0.1437379869635973,
+    "minus_break_ci": [
+     -0.24973702715798005,
+     -0.03804392752763016
+    ],
+    "sharpe": 1.595799027082473,
+    "sharpe_ci": [
+     0.9384452687899131,
+     2.2225559652629197
+    ]
+   },
+   "30": {
+    "minus_break": -0.19511932542492416,
+    "minus_break_ci": [
+     -0.3065472949004691,
+     -0.08708126516159721
+    ],
+    "sharpe": 1.416999664022424,
+    "sharpe_ci": [
+     0.7528455104563788,
+     2.0188192160646032
+    ]
+   },
+   "events_on_the_day_past_warmup_47": 993,
+   "kept_inside_a_standing_trade": 362,
+   "refused_if_the_weekday_were_the_bars_open": 632,
+   "refused_inside_warmup": 26,
+   "refused_past_warmup_47": 631,
+   "refused_past_warmup_by_group": {
+    "17": 242,
+    "30": 389
+   }
+  },
+  "Tuesday": {
+   "17": {
+    "minus_break": 0.03757977063626017,
+    "minus_break_ci": [
+     -0.0984185148303801,
+     0.17842836068198278
+    ],
+    "sharpe": 1.7771167846823304,
+    "sharpe_ci": [
+     1.0719332498828769,
+     2.413707195920798
+    ]
+   },
+   "30": {
+    "minus_break": 0.04485672684328135,
+    "minus_break_ci": [
+     -0.06044846019457737,
+     0.16319476918560435
+    ],
+    "sharpe": 1.6569757162906296,
+    "sharpe_ci": [
+     1.0300169879042258,
+     2.245075283610607
+    ]
+   },
+   "events_on_the_day_past_warmup_47": 1017,
+   "kept_inside_a_standing_trade": 441,
+   "refused_if_the_weekday_were_the_bars_open": 575,
+   "refused_inside_warmup": 22,
+   "refused_past_warmup_47": 576,
+   "refused_past_warmup_by_group": {
+    "17": 236,
+    "30": 340
+   }
+  },
+  "Wednesday": {
+   "17": {
+    "minus_break": -0.1426094856851725,
+    "minus_break_ci": [
+     -0.2984753389664685,
+     0.004955710305379985
+    ],
+    "sharpe": 1.5969275283608977,
+    "sharpe_ci": [
+     0.92042092037577,
+     2.2369879076830785
+    ]
+   },
+   "30": {
+    "minus_break": -0.03888800866137099,
+    "minus_break_ci": [
+     -0.18061434394253886,
+     0.1370763450703723
+    ],
+    "sharpe": 1.5732309807859772,
+    "sharpe_ci": [
+     0.9938917096284829,
+     2.134489836584787
+    ]
+   },
+   "events_on_the_day_past_warmup_47": 895,
+   "kept_inside_a_standing_trade": 355,
+   "refused_if_the_weekday_were_the_bars_open": 546,
+   "refused_inside_warmup": 31,
+   "refused_past_warmup_47": 540,
+   "refused_past_warmup_by_group": {
+    "17": 235,
+    "30": 305
+   }
+  }
+ },
+ "own_wish_reproduces_the_ruler": {
+  "17": {
+   "daily": true,
+   "gross": true,
+   "held": true,
+   "net": true,
+   "past": true,
+   "pos": true,
+   "wish_is_the_rulers": true
+  },
+  "30": {
+   "daily": true,
+   "gross": true,
+   "held": true,
+   "net": true,
+   "past": true,
+   "pos": true,
+   "wish_is_the_rulers": true
+  },
+  "47": {
+   "daily": true,
+   "gross": true,
+   "held": true,
+   "net": true,
+   "past": true,
+   "pos": true,
+   "wish_is_the_rulers": true
+  }
+ },
+ "readings": [
+  "A bar's close time is its open_time + 4h; a bar opening Saturday 20:00 UTC closes on Sunday 00:00 and is a Sunday bar. The count with the weekday of the bar's OPEN in its place is beside each day (refused_if_the_weekday_were_the_bars_open); no stream is scored on that reading.",
+  "The walk is D3's: an event on W is refused only when BREAK-W's own wish is 0 at the bar before; an event on W inside a standing BREAK-W trade is kept and renews it (kept_inside_a_standing_trade).",
+  "The walk starts at bar 0; refusals inside the warm-up are counted apart.",
+  "Seven weekdays are seven separate single changes, each scored once; the seven refused counts do not add to all events."
+ ],
+ "rows": {
+  "D4-1 Monday": {
+   "difference": [
+    0,
+    -0.00019377140619845912,
+    0.00011368653665011497,
+    -0.0001602049782799264,
+    0.00038005763242432,
+    0.0001954416707293377,
+    0.00023785232725603844
+   ],
+   "mine": [
+    850,
+    -0.11219377140619846,
+    -0.2638863134633499,
+    0.03483979502172008,
+    -0.00461994236757568,
+    -0.12280455832927066,
+    0.12323785232725604
+   ],
+   "notes": "",
+   "target": [
+    850,
+    -0.112,
+    -0.264,
+    0.035,
+    -0.005,
+    -0.123,
+    0.123
+   ],
+   "tolerance": [
+    "exact",
+    0.005,
+    0.01,
+    0.01,
+    0.005,
+    0.01,
+    0.01
+   ],
+   "verdict": "SAME",
+   "what": "Monday: refused · the 17: BREAK-W minus BREAK, its paired interval · the 30: the same"
+  },
+  "D4-2 Tuesday": {
+   "difference": [
+    0,
+    -0.00042022936373983105,
+    -0.00041851483038009285,
+    0.0004283606819827923,
+    -0.00014327315671865126,
+    -0.0004484601945773728,
+    0.00019476918560434875
+   ],
+   "mine": [
+    576,
+    0.03757977063626017,
+    -0.0984185148303801,
+    0.17842836068198278,
+    0.04485672684328135,
+    -0.06044846019457737,
+    0.16319476918560435
+   ],
+   "notes": "",
+   "target": [
+    576,
+    0.038,
+    -0.098,
+    0.178,
+    0.045,
+    -0.06,
+    0.163
+   ],
+   "tolerance": [
+    "exact",
+    0.005,
+    0.01,
+    0.01,
+    0.005,
+    0.01,
+    0.01
+   ],
+   "verdict": "SAME",
+   "what": "Tuesday: refused · the 17: BREAK-W minus BREAK, its paired interval · the 30: the same"
+  },
+  "D4-3 Wednesday": {
+   "difference": [
+    0,
+    0.0003905143148274781,
+    -0.00047533896646850815,
+    -4.428969462001546e-05,
+    0.0001119913386290125,
+    0.0003856560574611312,
+    7.634507037229676e-05
+   ],
+   "mine": [
+    540,
+    -0.1426094856851725,
+    -0.2984753389664685,
+    0.004955710305379985,
+    -0.03888800866137099,
+    -0.18061434394253886,
+    0.1370763450703723
+   ],
+   "notes": "",
+   "target": [
+    540,
+    -0.143,
+    -0.298,
+    0.005,
+    -0.039,
+    -0.181,
+    0.137
+   ],
+   "tolerance": [
+    "exact",
+    0.005,
+    0.01,
+    0.01,
+    0.005,
+    0.01,
+    0.01
+   ],
+   "verdict": "SAME",
+   "what": "Wednesday: refused · the 17: BREAK-W minus BREAK, its paired interval · the 30: the same"
+  },
+  "D4-4 Thursday": {
+   "difference": [
+    0,
+    0.0002620130364026918,
+    0.00026297284201995397,
+    -4.3927527630160945e-05,
+    -0.00011932542492415488,
+    0.00045270509953088123,
+    -8.126516159721875e-05
+   ],
+   "mine": [
+    631,
+    -0.1437379869635973,
+    -0.24973702715798005,
+    -0.03804392752763016,
+    -0.19511932542492416,
+    -0.3065472949004691,
+    -0.08708126516159721
+   ],
+   "notes": "",
+   "target": [
+    631,
+    -0.144,
+    -0.25,
+    -0.038,
+    -0.195,
+    -0.307,
+    -0.087
+   ],
+   "tolerance": [
+    "exact",
+    0.005,
+    0.01,
+    0.01,
+    0.005,
+    0.01,
+    0.01
+   ],
+   "verdict": "SAME",
+   "what": "Thursday: refused · the 17: BREAK-W minus BREAK, its paired interval · the 30: the same"
+  },
+  "D4-5 Friday": {
+   "difference": [
+    0,
+    0.00011049641280208577,
+    -0.00021261990433613098,
+    0.00041335915800108647,
+    0.0003092576862975885,
+    0.00015202060584859622,
+    0.00011684096913748554
+   ],
+   "mine": [
+    613,
+    -0.06688950358719792,
+    -0.21621261990433613,
+    0.10641335915800108,
+    -0.056690742313702414,
+    -0.1878479793941514,
+    0.07211684096913748
+   ],
+   "notes": "",
+   "target": [
+    613,
+    -0.067,
+    -0.216,
+    0.106,
+    -0.057,
+    -0.188,
+    0.072
+   ],
+   "tolerance": [
+    "exact",
+    0.005,
+    0.01,
+    0.01,
+    0.005,
+    0.01,
+    0.01
+   ],
+   "verdict": "SAME",
+   "what": "Friday: refused · the 17: BREAK-W minus BREAK, its paired interval · the 30: the same"
+  },
+  "D4-6 Saturday": {
+   "difference": [
+    0,
+    -0.00023232897232869712,
+    0.0002831583880940486,
+    0.0003581646486499612,
+    -7.119914130404581e-05,
+    -5.709159571387623e-05,
+    -0.0003641196750866823
+   ],
+   "mine": [
+    539,
+    0.027767671027671303,
+    -0.06671684161190596,
+    0.12535816464864996,
+    -0.13107119914130405,
+    -0.2540570915957139,
+    -0.0033641196750866824
+   ],
+   "notes": "",
+   "target": [
+    539,
+    0.028,
+    -0.067,
+    0.125,
+    -0.131,
+    -0.254,
+    -0.003
+   ],
+   "tolerance": [
+    "exact",
+    0.005,
+    0.01,
+    0.01,
+    0.005,
+    0.01,
+    0.01
+   ],
+   "verdict": "SAME",
+   "what": "Saturday: refused · the 17: BREAK-W minus BREAK, its paired interval · the 30: the same"
+  },
+  "D4-7 Sunday": {
+   "difference": [
+    0,
+    0.00046412678283498654,
+    -9.978034758125615e-05,
+    0.00046420929010471124,
+    0.00042958187184654467,
+    -0.00016776120581271647,
+    0.00019925994716016304
+   ],
+   "mine": [
+    421,
+    0.07246412678283498,
+    -0.04109978034758126,
+    0.2164642092901047,
+    0.054429581871846544,
+    -0.04216776120581272,
+    0.17219925994716015
+   ],
+   "notes": "",
+   "target": [
+    421,
+    0.072,
+    -0.041,
+    0.216,
+    0.054,
+    -0.042,
+    0.172
+   ],
+   "tolerance": [
+    "exact",
+    0.005,
+    0.01,
+    0.01,
+    0.005,
+    0.01,
+    0.01
+   ],
+   "verdict": "SAME",
+   "what": "Sunday: refused · the 17: BREAK-W minus BREAK, its paired interval · the 30: the same"
+  }
+ },
+ "seals": [
+  "sha256 the ruler: b38210637491ba47b541d58e5684e5145898f4e11dba12af85e9ae59ad83609c",
+  "sha256 the box program's working copy: 404cd4a060a208140ac1cec17c68177305ac824fa377f3c89c70505e489bb821",
+  "seal fwd_20261225: 4h tapes and funding of HOME5 (5 coins) hold",
+  "seal tc13_20261225: 4h tapes and funding of FORTYTWO (42 coins) hold"
+ ],
+ "what": "D4 sunday, the repetition: for each weekday W, BREAK-W = BREAK, but an event on a bar whose close time falls on W (UTC) does not OPEN a trade",
+ "word": "AS THE REVIEWER FOUND"
+}

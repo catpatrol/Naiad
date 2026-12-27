@@ -1,0 +1,1447 @@
+{
+ "cascade": {
+  "bar_opening": "2025-10-10 20:00 UTC",
+  "program_bottom_is_the_bars_low": 39,
+  "rows": [
+   {
+    "bar": 13345,
+    "bottom_is_the_low": false,
+    "bottom_over_low_pct": 6.51411346923898,
+    "close": 112714.9,
+    "coin": "BTC",
+    "group": "17",
+    "low": 101516.5,
+    "program_bottom_is_the_low": true,
+    "program_box_birth": 13382,
+    "program_box_bottom": 101516.5,
+    "symbol": "BTCUSDT",
+    "twin_box_birth": 13382,
+    "twin_box_birth_open": "2025-10-17T00:00:00Z",
+    "twin_box_bottom": 108129.4,
+    "twin_box_top": 123381.8
+   },
+   {
+    "bar": 12868,
+    "bottom_is_the_low": false,
+    "bottom_over_low_pct": 10.507941176470581,
+    "close": 3819.99,
+    "coin": "ETH",
+    "group": "17",
+    "low": 3400.0,
+    "program_bottom_is_the_low": true,
+    "program_box_birth": 12871,
+    "program_box_bottom": 3400.0,
+    "symbol": "ETHUSDT",
+    "twin_box_birth": 12871,
+    "twin_box_birth_open": "2025-10-11T08:00:00Z",
+    "twin_box_bottom": 3757.27,
+    "twin_box_top": 4720.86
+   },
+   {
+    "bar": 11116,
+    "bottom_is_the_low": false,
+    "bottom_over_low_pct": 29.225651189127966,
+    "close": 187.65,
+    "coin": "SOL",
+    "group": "17",
+    "low": 141.28,
+    "program_bottom_is_the_low": true,
+    "program_box_birth": 11119,
+    "program_box_bottom": 141.28,
+    "symbol": "SOLUSDT",
+    "twin_box_birth": 11119,
+    "twin_box_birth_open": "2025-10-11T08:00:00Z",
+    "twin_box_bottom": 182.57,
+    "twin_box_top": 236.48
+   },
+   {
+    "bar": 10929,
+    "bottom_is_the_low": false,
+    "bottom_over_low_pct": 54.1153596889177,
+    "close": 2.378,
+    "coin": "NEAR",
+    "group": "17",
+    "low": 1.543,
+    "program_bottom_is_the_low": true,
+    "program_box_birth": 10932,
+    "program_box_bottom": 1.543,
+    "symbol": "NEARUSDT",
+    "twin_box_birth": 10932,
+    "twin_box_birth_open": "2025-10-11T08:00:00Z",
+    "twin_box_bottom": 2.378,
+    "twin_box_top": 3.156
+   },
+   {
+    "bar": 12447,
+    "bottom_is_the_low": false,
+    "bottom_over_low_pct": -14.999321297678847,
+    "close": 225.33,
+    "coin": "ZEC",
+    "group": "17",
+    "low": 147.34,
+    "program_bottom_is_the_low": false,
+    "program_box_birth": 12452,
+    "program_box_bottom": 121.58,
+    "symbol": "ZECUSDT",
+    "twin_box_birth": 12452,
+    "twin_box_birth_open": "2025-10-11T16:00:00Z",
+    "twin_box_bottom": 125.24,
+    "twin_box_top": 267.45
+   },
+   {
+    "bar": 3338,
+    "bottom_is_the_low": false,
+    "bottom_over_low_pct": 240.234375,
+    "close": 0.4355,
+    "coin": "ENA",
+    "group": "17",
+    "low": 0.128,
+    "program_bottom_is_the_low": true,
+    "program_box_birth": 3340,
+    "program_box_bottom": 0.128,
+    "symbol": "ENAUSDT",
+    "twin_box_birth": 3339,
+    "twin_box_birth_open": "2025-10-11T00:00:00Z",
+    "twin_box_bottom": 0.4355,
+    "twin_box_top": 0.6423
+   },
+   {
+    "bar": 556,
+    "bottom_is_the_low": false,
+    "bottom_over_low_pct": 167.9373723621511,
+    "close": 0.004023,
+    "coin": "PUMP",
+    "group": "17",
+    "low": 0.001469,
+    "program_bottom_is_the_low": true,
+    "program_box_birth": 559,
+    "program_box_bottom": 0.001469,
+    "symbol": "PUMPUSDT",
+    "twin_box_birth": 559,
+    "twin_box_birth_open": "2025-10-11T08:00:00Z",
+    "twin_box_bottom": 0.003936,
+    "twin_box_top": 0.007321
+   },
+   {
+    "bar": 801,
+    "bottom_is_the_low": false,
+    "bottom_over_low_pct": 79.44267440201627,
+    "close": 37.735,
+    "coin": "HYPE",
+    "group": "17",
+    "low": 21.029,
+    "program_bottom_is_the_low": true,
+    "program_box_birth": 804,
+    "program_box_bottom": 21.029,
+    "symbol": "HYPEUSDT",
+    "twin_box_birth": 804,
+    "twin_box_birth_open": "2025-10-11T08:00:00Z",
+    "twin_box_bottom": 37.735,
+    "twin_box_top": 51.274
+   },
+   {
+    "bar": 4438,
+    "bottom_is_the_low": false,
+    "bottom_over_low_pct": 45.766904892798244,
+    "close": 1.7185,
+    "coin": "MNT",
+    "group": "17",
+    "low": 1.0914,
+    "program_bottom_is_the_low": true,
+    "program_box_birth": 4445,
+    "program_box_bottom": 1.0914,
+    "symbol": "MNTUSDT_BYBIT",
+    "twin_box_birth": 4445,
+    "twin_box_birth_open": "2025-10-12T00:00:00Z",
+    "twin_box_bottom": 1.5909,
+    "twin_box_top": 2.7174
+   },
+   {
+    "bar": 5347,
+    "bottom_is_the_low": false,
+    "bottom_over_low_pct": 358.0525665902275,
+    "close": 2.5967,
+    "coin": "SUI",
+    "group": "17",
+    "low": 0.5669,
+    "program_bottom_is_the_low": true,
+    "program_box_birth": 5350,
+    "program_box_bottom": 0.5669,
+    "symbol": "SUIUSDT",
+    "twin_box_birth": 5350,
+    "twin_box_birth_open": "2025-10-11T08:00:00Z",
+    "twin_box_bottom": 2.5967,
+    "twin_box_top": 3.682
+   },
+   {
+    "bar": 12609,
+    "bottom_is_the_low": false,
+    "bottom_over_low_pct": 87.53875968992246,
+    "close": 96.77,
+    "coin": "LTC",
+    "group": "17",
+    "low": 51.6,
+    "program_bottom_is_the_low": true,
+    "program_box_birth": 12612,
+    "program_box_bottom": 51.6,
+    "symbol": "LTCUSDT",
+    "twin_box_birth": 12612,
+    "twin_box_birth_open": "2025-10-11T08:00:00Z",
+    "twin_box_bottom": 96.77,
+    "twin_box_top": 132.13
+   },
+   {
+    "bar": 12459,
+    "bottom_is_the_low": false,
+    "bottom_over_low_pct": 8.28272922717157,
+    "close": 293.27,
+    "coin": "XMR",
+    "group": "17",
+    "low": 265.13,
+    "program_bottom_is_the_low": false,
+    "program_box_birth": 12556,
+    "program_box_bottom": 286.47,
+    "symbol": "XMRUSDT",
+    "twin_box_birth": 12502,
+    "twin_box_birth_open": "2025-10-18T00:00:00Z",
+    "twin_box_bottom": 287.09,
+    "twin_box_top": 343.48
+   },
+   {
+    "bar": 12417,
+    "bottom_is_the_low": false,
+    "bottom_over_low_pct": 14.749878581835851,
+    "close": 1102.85,
+    "coin": "BNB",
+    "group": "17",
+    "low": 823.6,
+    "program_bottom_is_the_low": false,
+    "program_box_birth": 12566,
+    "program_box_bottom": 934.94,
+    "symbol": "BNBUSDT",
+    "twin_box_birth": 12566,
+    "twin_box_birth_open": "2025-11-04T16:00:00Z",
+    "twin_box_bottom": 945.08,
+    "twin_box_top": 1180.04
+   },
+   {
+    "bar": 11092,
+    "bottom_is_the_low": false,
+    "bottom_over_low_pct": 155.71302037201065,
+    "close": 5.774,
+    "coin": "UNI",
+    "group": "17",
+    "low": 2.258,
+    "program_bottom_is_the_low": true,
+    "program_box_birth": 11095,
+    "program_box_bottom": 2.258,
+    "symbol": "UNIUSDT",
+    "twin_box_birth": 11094,
+    "twin_box_birth_open": "2025-10-11T04:00:00Z",
+    "twin_box_bottom": 5.774,
+    "twin_box_top": 8.455
+   },
+   {
+    "bar": 5335,
+    "bottom_is_the_low": false,
+    "bottom_over_low_pct": 140.1160276736812,
+    "close": 0.0066637,
+    "coin": "1000PEPE",
+    "group": "17",
+    "low": 0.0027752,
+    "program_bottom_is_the_low": true,
+    "program_box_birth": 5336,
+    "program_box_bottom": 0.0027752,
+    "symbol": "1000PEPEUSDT",
+    "twin_box_birth": 5336,
+    "twin_box_birth_open": "2025-10-11T00:00:00Z",
+    "twin_box_bottom": 0.0066637,
+    "twin_box_top": 0.0103077
+   },
+   {
+    "bar": 11511,
+    "bottom_is_the_low": false,
+    "bottom_over_low_pct": 127.90697674418605,
+    "close": 0.19312,
+    "coin": "DOGE",
+    "group": "17",
+    "low": 0.08385,
+    "program_bottom_is_the_low": true,
+    "program_box_birth": 11514,
+    "program_box_bottom": 0.08385,
+    "symbol": "DOGEUSDT",
+    "twin_box_birth": 11514,
+    "twin_box_birth_open": "2025-10-11T08:00:00Z",
+    "twin_box_bottom": 0.1911,
+    "twin_box_top": 0.2684
+   },
+   {
+    "bar": 4130,
+    "bottom_is_the_low": false,
+    "bottom_over_low_pct": 228.60045720091438,
+    "close": 0.012937,
+    "coin": "1000BONK",
+    "group": "17",
+    "low": 0.003937,
+    "program_bottom_is_the_low": true,
+    "program_box_birth": 4131,
+    "program_box_bottom": 0.003937,
+    "symbol": "1000BONKUSDT",
+    "twin_box_birth": 4131,
+    "twin_box_birth_open": "2025-10-11T00:00:00Z",
+    "twin_box_bottom": 0.012937,
+    "twin_box_top": 0.021781
+   },
+   {
+    "bar": 5329,
+    "bottom_is_the_low": false,
+    "bottom_over_low_pct": 341.6116248348745,
+    "close": 0.06686,
+    "coin": "1000FLOKI",
+    "group": "30",
+    "low": 0.01514,
+    "program_bottom_is_the_low": true,
+    "program_box_birth": 5332,
+    "program_box_bottom": 0.01514,
+    "symbol": "1000FLOKIUSDT",
+    "twin_box_birth": 5332,
+    "twin_box_birth_open": "2025-10-11T08:00:00Z",
+    "twin_box_bottom": 0.06686,
+    "twin_box_top": 0.11464
+   },
+   {
+    "bar": 4010,
+    "bottom_is_the_low": false,
+    "bottom_over_low_pct": 300.0,
+    "close": 2.48e-05,
+    "coin": "1000SATS",
+    "group": "30",
+    "low": 6.2e-06,
+    "program_bottom_is_the_low": true,
+    "program_box_birth": 4013,
+    "program_box_bottom": 6.2e-06,
+    "symbol": "1000SATSUSDT",
+    "twin_box_birth": 4013,
+    "twin_box_birth_open": "2025-10-11T08:00:00Z",
+    "twin_box_bottom": 2.48e-05,
+    "twin_box_top": 4.18e-05
+   },
+   {
+    "bar": 9685,
+    "bottom_is_the_low": false,
+    "bottom_over_low_pct": 38.632246376811594,
+    "close": 0.00972,
+    "coin": "1000SHIB",
+    "group": "30",
+    "low": 0.006624,
+    "program_bottom_is_the_low": false,
+    "program_box_birth": 9830,
+    "program_box_bottom": 0.008917,
+    "symbol": "1000SHIBUSDT",
+    "twin_box_birth": 9830,
+    "twin_box_birth_open": "2025-11-04T00:00:00Z",
+    "twin_box_bottom": 0.009183,
+    "twin_box_top": 0.010601
+   },
+   {
+    "bar": 10924,
+    "bottom_is_the_low": false,
+    "bottom_over_low_pct": 179.87751531058618,
+    "close": 223.93,
+    "coin": "AAVE",
+    "group": "30",
+    "low": 80.01,
+    "program_bottom_is_the_low": true,
+    "program_box_birth": 10927,
+    "program_box_bottom": 80.01,
+    "symbol": "AAVEUSDT",
+    "twin_box_birth": 10926,
+    "twin_box_birth_open": "2025-10-11T04:00:00Z",
+    "twin_box_bottom": 223.93,
+    "twin_box_top": 300.32
+   },
+   {
+    "bar": 12477,
+    "bottom_is_the_low": false,
+    "bottom_over_low_pct": 131.38899015676267,
+    "close": 0.6347,
+    "coin": "ADA",
+    "group": "30",
+    "low": 0.2743,
+    "program_bottom_is_the_low": true,
+    "program_box_birth": 12480,
+    "program_box_bottom": 0.2743,
+    "symbol": "ADAUSDT",
+    "twin_box_birth": 12480,
+    "twin_box_birth_open": "2025-10-11T08:00:00Z",
+    "twin_box_bottom": 0.6347,
+    "twin_box_top": 0.878
+   },
+   {
+    "bar": 7820,
+    "bottom_is_the_low": false,
+    "bottom_over_low_pct": 140.85163007318698,
+    "close": 0.383,
+    "coin": "APE",
+    "group": "30",
+    "low": 0.1503,
+    "program_bottom_is_the_low": true,
+    "program_box_birth": 7823,
+    "program_box_bottom": 0.1503,
+    "symbol": "APEUSDT",
+    "twin_box_birth": 7823,
+    "twin_box_birth_open": "2025-10-11T08:00:00Z",
+    "twin_box_bottom": 0.362,
+    "twin_box_top": 0.5852
+   },
+   {
+    "bar": 6527,
+    "bottom_is_the_low": false,
+    "bottom_over_low_pct": 109.2386311437758,
+    "close": 3.6441,
+    "coin": "APT",
+    "group": "30",
+    "low": 1.7416,
+    "program_bottom_is_the_low": true,
+    "program_box_birth": 6533,
+    "program_box_bottom": 1.7416,
+    "symbol": "APTUSDT",
+    "twin_box_birth": 6530,
+    "twin_box_birth_open": "2025-10-11T08:00:00Z",
+    "twin_box_bottom": 3.6441,
+    "twin_box_top": 5.5853
+   },
+   {
+    "bar": 5594,
+    "bottom_is_the_low": false,
+    "bottom_over_low_pct": 184.24591738712778,
+    "close": 0.2959,
+    "coin": "ARB",
+    "group": "30",
+    "low": 0.1041,
+    "program_bottom_is_the_low": true,
+    "program_box_birth": 5596,
+    "program_box_bottom": 0.1041,
+    "symbol": "ARBUSDT",
+    "twin_box_birth": 5595,
+    "twin_box_birth_open": "2025-10-11T00:00:00Z",
+    "twin_box_bottom": 0.2959,
+    "twin_box_top": 0.4636
+   },
+   {
+    "bar": 11062,
+    "bottom_is_the_low": false,
+    "bottom_over_low_pct": 144.37329538716946,
+    "close": 20.608,
+    "coin": "AVAX",
+    "group": "30",
+    "low": 8.433,
+    "program_bottom_is_the_low": true,
+    "program_box_birth": 11065,
+    "program_box_bottom": 8.433,
+    "symbol": "AVAXUSDT",
+    "twin_box_birth": 11065,
+    "twin_box_birth_open": "2025-10-11T08:00:00Z",
+    "twin_box_bottom": 20.608,
+    "twin_box_top": 31.317
+   },
+   {
+    "bar": 12735,
+    "bottom_is_the_low": false,
+    "bottom_over_low_pct": 11.471598070320322,
+    "close": 512.97,
+    "coin": "BCH",
+    "group": "30",
+    "low": 460.18,
+    "program_bottom_is_the_low": true,
+    "program_box_birth": 12738,
+    "program_box_bottom": 460.18,
+    "symbol": "BCHUSDT",
+    "twin_box_birth": 12738,
+    "twin_box_birth_open": "2025-10-11T08:00:00Z",
+    "twin_box_bottom": 512.97,
+    "twin_box_top": 609.36
+   },
+   {
+    "bar": 11194,
+    "bottom_is_the_low": false,
+    "bottom_over_low_pct": 160.20942408376962,
+    "close": 0.497,
+    "coin": "CRV",
+    "group": "30",
+    "low": 0.191,
+    "program_bottom_is_the_low": true,
+    "program_box_birth": 11197,
+    "program_box_bottom": 0.191,
+    "symbol": "CRVUSDT",
+    "twin_box_birth": 11197,
+    "twin_box_birth_open": "2025-10-11T08:00:00Z",
+    "twin_box_bottom": 0.497,
+    "twin_box_top": 0.801
+   },
+   {
+    "bar": 11254,
+    "bottom_is_the_low": false,
+    "bottom_over_low_pct": 211.78343949044586,
+    "close": 2.937,
+    "coin": "DOT",
+    "group": "30",
+    "low": 0.942,
+    "program_bottom_is_the_low": true,
+    "program_box_birth": 11257,
+    "program_box_bottom": 0.942,
+    "symbol": "DOTUSDT",
+    "twin_box_birth": 11257,
+    "twin_box_birth_open": "2025-10-11T08:00:00Z",
+    "twin_box_bottom": 2.937,
+    "twin_box_top": 4.398
+   },
+   {
+    "bar": 8465,
+    "bottom_is_the_low": false,
+    "bottom_over_low_pct": 124.61561881564927,
+    "close": 14.755,
+    "coin": "ENS",
+    "group": "30",
+    "low": 6.569,
+    "program_bottom_is_the_low": true,
+    "program_box_birth": 8467,
+    "program_box_bottom": 6.569,
+    "symbol": "ENSUSDT",
+    "twin_box_birth": 8467,
+    "twin_box_birth_open": "2025-10-11T04:00:00Z",
+    "twin_box_bottom": 14.755,
+    "twin_box_top": 22.092
+   },
+   {
+    "bar": 12567,
+    "bottom_is_the_low": false,
+    "bottom_over_low_pct": 87.33795993191045,
+    "close": 14.307,
+    "coin": "ETC",
+    "group": "30",
+    "low": 7.637,
+    "program_bottom_is_the_low": true,
+    "program_box_birth": 12570,
+    "program_box_bottom": 7.637,
+    "symbol": "ETCUSDT",
+    "twin_box_birth": 12570,
+    "twin_box_birth_open": "2025-10-11T08:00:00Z",
+    "twin_box_bottom": 14.307,
+    "twin_box_top": 20.324
+   },
+   {
+    "bar": 5987,
+    "bottom_is_the_low": false,
+    "bottom_over_low_pct": 200.4340277777778,
+    "close": 0.3461,
+    "coin": "FET",
+    "group": "30",
+    "low": 0.1152,
+    "program_bottom_is_the_low": true,
+    "program_box_birth": 5988,
+    "program_box_bottom": 0.1152,
+    "symbol": "FETUSDT",
+    "twin_box_birth": 5988,
+    "twin_box_birth_open": "2025-10-11T00:00:00Z",
+    "twin_box_bottom": 0.3461,
+    "twin_box_top": 0.6158
+   },
+   {
+    "bar": 10924,
+    "bottom_is_the_low": false,
+    "bottom_over_low_pct": 20.782041998551758,
+    "close": 1.668,
+    "coin": "FIL",
+    "group": "30",
+    "low": 1.381,
+    "program_bottom_is_the_low": true,
+    "program_box_birth": 10927,
+    "program_box_bottom": 1.381,
+    "symbol": "FILUSDT",
+    "twin_box_birth": 10927,
+    "twin_box_birth_open": "2025-10-11T08:00:00Z",
+    "twin_box_bottom": 1.668,
+    "twin_box_top": 2.419
+   },
+   {
+    "bar": 8903,
+    "bottom_is_the_low": false,
+    "bottom_over_low_pct": 291.11969111969114,
+    "close": 0.01013,
+    "coin": "GALA",
+    "group": "30",
+    "low": 0.00259,
+    "program_bottom_is_the_low": true,
+    "program_box_birth": 8906,
+    "program_box_bottom": 0.00259,
+    "symbol": "GALAUSDT",
+    "twin_box_birth": 8906,
+    "twin_box_birth_open": "2025-10-11T08:00:00Z",
+    "twin_box_bottom": 0.01013,
+    "twin_box_top": 0.01656
+   },
+   {
+    "bar": 10012,
+    "bottom_is_the_low": false,
+    "bottom_over_low_pct": 58.81163084702907,
+    "close": 0.16373,
+    "coin": "HBAR",
+    "group": "30",
+    "low": 0.0791,
+    "program_bottom_is_the_low": false,
+    "program_box_birth": 10391,
+    "program_box_bottom": 0.12308,
+    "symbol": "HBARUSDT",
+    "twin_box_birth": 10268,
+    "twin_box_birth_open": "2025-11-22T12:00:00Z",
+    "twin_box_bottom": 0.12562,
+    "twin_box_top": 0.17785
+   },
+   {
+    "bar": 6905,
+    "bottom_is_the_low": false,
+    "bottom_over_low_pct": 214.27003293084522,
+    "close": 8.589,
+    "coin": "INJ",
+    "group": "30",
+    "low": 2.733,
+    "program_bottom_is_the_low": true,
+    "program_box_birth": 6908,
+    "program_box_bottom": 2.733,
+    "symbol": "INJUSDT",
+    "twin_box_birth": 6907,
+    "twin_box_birth_open": "2025-10-11T04:00:00Z",
+    "twin_box_bottom": 8.589,
+    "twin_box_top": 13.385
+   },
+   {
+    "bar": 12561,
+    "bottom_is_the_low": false,
+    "bottom_over_low_pct": 111.59970602645761,
+    "close": 17.275,
+    "coin": "LINK",
+    "group": "30",
+    "low": 8.164,
+    "program_bottom_is_the_low": true,
+    "program_box_birth": 12564,
+    "program_box_bottom": 8.164,
+    "symbol": "LINKUSDT",
+    "twin_box_birth": 12564,
+    "twin_box_birth_open": "2025-10-11T08:00:00Z",
+    "twin_box_bottom": 17.275,
+    "twin_box_top": 23.436
+   },
+   {
+    "bar": 7364,
+    "bottom_is_the_low": false,
+    "bottom_over_low_pct": 114.19068736141904,
+    "close": 0.4951,
+    "coin": "OP",
+    "group": "30",
+    "low": 0.2255,
+    "program_bottom_is_the_low": true,
+    "program_box_birth": 7367,
+    "program_box_bottom": 0.2255,
+    "symbol": "OPUSDT",
+    "twin_box_birth": 7367,
+    "twin_box_birth_open": "2025-10-11T08:00:00Z",
+    "twin_box_bottom": 0.483,
+    "twin_box_top": 0.7632
+   },
+   {
+    "bar": 4220,
+    "bottom_is_the_low": false,
+    "bottom_over_low_pct": 489.40914158305463,
+    "close": 5.287,
+    "coin": "ORDI",
+    "group": "30",
+    "low": 0.897,
+    "program_bottom_is_the_low": true,
+    "program_box_birth": 4221,
+    "program_box_bottom": 0.897,
+    "symbol": "ORDIUSDT",
+    "twin_box_birth": 4221,
+    "twin_box_birth_open": "2025-10-11T00:00:00Z",
+    "twin_box_bottom": 5.287,
+    "twin_box_top": 8.854
+   },
+   {
+    "bar": 8320,
+    "bottom_is_the_low": false,
+    "bottom_over_low_pct": 66.66666666666667,
+    "close": 0.0114,
+    "coin": "PEOPLE",
+    "group": "30",
+    "low": 0.00684,
+    "program_bottom_is_the_low": true,
+    "program_box_birth": 8323,
+    "program_box_bottom": 0.00684,
+    "symbol": "PEOPLEUSDT",
+    "twin_box_birth": 8323,
+    "twin_box_birth_open": "2025-10-11T08:00:00Z",
+    "twin_box_bottom": 0.0114,
+    "twin_box_top": 0.01827
+   },
+   {
+    "bar": 4715,
+    "bottom_is_the_low": false,
+    "bottom_over_low_pct": 149.6470588235294,
+    "close": 0.2122,
+    "coin": "SEI",
+    "group": "30",
+    "low": 0.085,
+    "program_bottom_is_the_low": true,
+    "program_box_birth": 4718,
+    "program_box_bottom": 0.085,
+    "symbol": "SEIUSDT",
+    "twin_box_birth": 4718,
+    "twin_box_birth_open": "2025-10-11T08:00:00Z",
+    "twin_box_bottom": 0.2122,
+    "twin_box_top": 0.3053
+   },
+   {
+    "bar": 5774,
+    "bottom_is_the_low": false,
+    "bottom_over_low_pct": 109.69337289812069,
+    "close": 0.424,
+    "coin": "STX",
+    "group": "30",
+    "low": 0.2022,
+    "program_bottom_is_the_low": true,
+    "program_box_birth": 5775,
+    "program_box_bottom": 0.2022,
+    "symbol": "STXUSDT",
+    "twin_box_birth": 5775,
+    "twin_box_birth_open": "2025-10-11T00:00:00Z",
+    "twin_box_bottom": 0.424,
+    "twin_box_top": 0.658
+   },
+   {
+    "bar": 4261,
+    "bottom_is_the_low": false,
+    "bottom_over_low_pct": 300.086467790748,
+    "close": 0.9254,
+    "coin": "TIA",
+    "group": "30",
+    "low": 0.2313,
+    "program_bottom_is_the_low": true,
+    "program_box_birth": 4263,
+    "program_box_bottom": 0.2313,
+    "symbol": "TIAUSDT",
+    "twin_box_birth": 4263,
+    "twin_box_birth_open": "2025-10-11T04:00:00Z",
+    "twin_box_bottom": 0.9254,
+    "twin_box_top": 1.5629
+   },
+   {
+    "bar": 11182,
+    "bottom_is_the_low": false,
+    "bottom_over_low_pct": 151.09356662754726,
+    "close": 23.545,
+    "coin": "TRB",
+    "group": "30",
+    "low": 9.373,
+    "program_bottom_is_the_low": true,
+    "program_box_birth": 11185,
+    "program_box_bottom": 9.373,
+    "symbol": "TRBUSDT",
+    "twin_box_birth": 11185,
+    "twin_box_birth_open": "2025-10-11T08:00:00Z",
+    "twin_box_bottom": 23.535,
+    "twin_box_top": 34.823
+   },
+   {
+    "bar": 4856,
+    "bottom_is_the_low": false,
+    "bottom_over_low_pct": 219.27619047619044,
+    "close": 0.8701,
+    "coin": "WLD",
+    "group": "30",
+    "low": 0.2625,
+    "program_bottom_is_the_low": false,
+    "program_box_birth": 4976,
+    "program_box_bottom": 0.7654,
+    "symbol": "WLDUSDT",
+    "twin_box_birth": 4930,
+    "twin_box_birth_open": "2025-10-23T04:00:00Z",
+    "twin_box_bottom": 0.8381,
+    "twin_box_top": 0.9751
+   },
+   {
+    "bar": 12543,
+    "bottom_is_the_low": false,
+    "bottom_over_low_pct": -21.932924183249657,
+    "close": 0.3188,
+    "coin": "XLM",
+    "group": "30",
+    "low": 0.16131,
+    "program_bottom_is_the_low": false,
+    "program_box_birth": 14980,
+    "program_box_bottom": 0.12471,
+    "symbol": "XLMUSDT",
+    "twin_box_birth": 14980,
+    "twin_box_birth_open": "2026-11-21T00:00:00Z",
+    "twin_box_bottom": 0.12593,
+    "twin_box_top": 0.1495
+   },
+   {
+    "bar": 12627,
+    "bottom_is_the_low": false,
+    "bottom_over_low_pct": 89.7981682496608,
+    "close": 2.3666,
+    "coin": "XRP",
+    "group": "30",
+    "low": 1.1792,
+    "program_bottom_is_the_low": false,
+    "program_box_birth": 12776,
+    "program_box_bottom": 2.2283,
+    "symbol": "XRPUSDT",
+    "twin_box_birth": 12668,
+    "twin_box_birth_open": "2025-10-17T16:00:00Z",
+    "twin_box_bottom": 2.2381,
+    "twin_box_top": 2.9081
+   }
+  ],
+  "tapes": 47,
+  "tapes_with_a_program_box_born_after": 47,
+  "tapes_with_a_twin_box_born_after": 47,
+  "tapes_with_the_bar": 47,
+  "twin_bottom_is_the_bars_low": 0,
+  "twin_bottom_is_the_bars_low_born_at_or_after": 0
+ },
+ "checks": {
+  "original_trades_equal_the_latched_ledger": 6,
+  "tapes": 47,
+  "twin_established_equals_close_drawn_boxes": 47,
+  "twin_undone_equals_program": 141
+ },
+ "compare": {
+  "D2 BOX-DEVIATION 17": {
+   "difference": [
+    0.0003345201994127689,
+    0.00019998370022988876,
+    -0.000195780242067789,
+    0,
+    0
+   ],
+   "mine": [
+    0.31033452019941277,
+    -0.6068000162997701,
+    0.9178042197579322,
+    307,
+    403
+   ],
+   "notes": "",
+   "target": [
+    0.31,
+    -0.607,
+    0.918,
+    307,
+    403
+   ],
+   "tolerance": [
+    0.005,
+    0.01,
+    0.01,
+    "exact",
+    1
+   ],
+   "verdict": "SAME",
+   "what": "BOX-DEVIATION, the 17: twin minus original · paired interval low · high · trades original · twin"
+  },
+  "D2 BOX-DEVIATION 30": {
+   "difference": [
+    -0.0004563776060404201,
+    -0.0001316382182980913,
+    0.0004344249301544978,
+    0,
+    0
+   ],
+   "mine": [
+    -0.2054563776060404,
+    -0.8751316382182981,
+    0.4944344249301545,
+    540,
+    634
+   ],
+   "notes": "",
+   "target": [
+    -0.205,
+    -0.875,
+    0.494,
+    540,
+    634
+   ],
+   "tolerance": [
+    0.005,
+    0.01,
+    0.01,
+    "exact",
+    1
+   ],
+   "verdict": "SAME",
+   "what": "BOX-DEVIATION, the 30: twin minus original · paired interval low · high · trades original · twin"
+  },
+  "D2 BOX-DEVIATION twin Sharpe": {
+   "difference": [
+    -0.00030442376478034827,
+    0.00021869174961375304
+   ],
+   "mine": [
+    -0.27030442376478037,
+    -0.45978130825038627
+   ],
+   "notes": "",
+   "target": [
+    -0.27,
+    -0.46
+   ],
+   "tolerance": [
+    0.005,
+    0.005
+   ],
+   "verdict": "SAME",
+   "what": "BOX-DEVIATION: the twin's own Sharpe, the 17 · the 30"
+  },
+  "D2 BOX-EDGE 17": {
+   "difference": [
+    -0.00038224136294857936,
+    -0.00041357317099688373,
+    0.0002413641936320765,
+    0,
+    0
+   ],
+   "mine": [
+    0.04761775863705142,
+    -0.5064135731709969,
+    0.565241364193632,
+    1233,
+    1332
+   ],
+   "notes": "",
+   "target": [
+    0.048,
+    -0.506,
+    0.565,
+    1233,
+    1332
+   ],
+   "tolerance": [
+    0.005,
+    0.01,
+    0.01,
+    "exact",
+    1
+   ],
+   "verdict": "SAME",
+   "what": "BOX-EDGE, the 17: twin minus original · paired interval low · high · trades original · twin"
+  },
+  "D2 BOX-EDGE 30": {
+   "difference": [
+    0.0004739048086207509,
+    -5.275963724016286e-06,
+    -0.0002912377067782676,
+    0,
+    0
+   ],
+   "mine": [
+    -0.37752609519137925,
+    -0.769005275963724,
+    -0.03229123770677827,
+    2062,
+    2319
+   ],
+   "notes": "",
+   "target": [
+    -0.378,
+    -0.769,
+    -0.032,
+    2062,
+    2319
+   ],
+   "tolerance": [
+    0.005,
+    0.01,
+    0.01,
+    "exact",
+    1
+   ],
+   "verdict": "SAME",
+   "what": "BOX-EDGE, the 30: twin minus original · paired interval low · high · trades original · twin"
+  },
+  "D2 BOX-EDGE twin Sharpe": {
+   "difference": [
+    0.00017525527262396423,
+    -0.00033491233682014787
+   ],
+   "mine": [
+    -0.748824744727376,
+    -1.0223349123368202
+   ],
+   "notes": "",
+   "target": [
+    -0.749,
+    -1.022
+   ],
+   "tolerance": [
+    0.005,
+    0.005
+   ],
+   "verdict": "SAME",
+   "what": "BOX-EDGE: the twin's own Sharpe, the 17 · the 30"
+  },
+  "D2 BOX-WICK 17": {
+   "difference": [
+    -7.749585538990855e-05,
+    -1.6910369529221647e-05,
+    0.0002657954716902,
+    0,
+    0
+   ],
+   "mine": [
+    -0.06407749585538991,
+    -0.6890169103695292,
+    0.4352657954716902,
+    704,
+    859
+   ],
+   "notes": "",
+   "target": [
+    -0.064,
+    -0.689,
+    0.435,
+    704,
+    859
+   ],
+   "tolerance": [
+    0.005,
+    0.01,
+    0.01,
+    "exact",
+    1
+   ],
+   "verdict": "SAME",
+   "what": "BOX-WICK, the 17: twin minus original · paired interval low · high · trades original · twin"
+  },
+  "D2 BOX-WICK 30": {
+   "difference": [
+    -0.0004759183621573515,
+    -0.0003216744670777594,
+    -1.7383587526675903e-06,
+    0,
+    0
+   ],
+   "mine": [
+    -0.22447591836215736,
+    -0.7113216744670777,
+    0.2839982616412473,
+    1214,
+    1458
+   ],
+   "notes": "",
+   "target": [
+    -0.224,
+    -0.711,
+    0.284,
+    1214,
+    1458
+   ],
+   "tolerance": [
+    0.005,
+    0.01,
+    0.01,
+    "exact",
+    1
+   ],
+   "verdict": "SAME",
+   "what": "BOX-WICK, the 30: twin minus original · paired interval low · high · trades original · twin"
+  },
+  "D2 BOX-WICK twin Sharpe": {
+   "difference": [
+    -0.00042756467830540323,
+    -0.0003149014227135094
+   ],
+   "mine": [
+    -0.8174275646783054,
+    -0.6943149014227135
+   ],
+   "notes": "",
+   "target": [
+    -0.817,
+    -0.694
+   ],
+   "tolerance": [
+    0.005,
+    0.005
+   ],
+   "verdict": "SAME",
+   "what": "BOX-WICK: the twin's own Sharpe, the 17 · the 30"
+  },
+  "D2 cascade": {
+   "difference": [
+    0
+   ],
+   "mine": [
+    0
+   ],
+   "notes": "",
+   "target": [
+    0
+   ],
+   "tolerance": [
+    "exact"
+   ],
+   "verdict": "SAME",
+   "what": "tapes (of 47) whose first twin box born after the cascade bar has that bar's low for its bottom"
+  }
+ },
+ "contract": "exchange/queue/2026-12-26_TC15_APOLLO.md · PART D · D2 box-twin",
+ "program_sha256": "404cd4a060a208140ac1cec17c68177305ac824fa377f3c89c70505e489bb821",
+ "readings": [
+  "THE ONE CHANGE touches both places where the program draws a channel of 55 bars: the mechanical box (the only one run here) and the called box that names no bounds (arm=..., never run here). BOX-WICK's entry still tests the bar's LOW and HIGH against the box, as the contract says (not the three entries).",
+  "Trades are B1's (tierc15_lib.trades, warm-up 600), open ones included; winners and mean move are over closed trades, before costs and funding. Ended by the death of its box: B1's rule on closed trades, the twin's boxes kept by tierc15_lib.boxes(d, 'closes') and shown equal to the twin's own `established`.",
+  "The share of trades in a box whose top is more than twice its bottom is over all trades, open ones included (wide_box_share_pct); the other reading, over closed trades, is beside it (wide_box_share_pct_of_closed). BOX-EDGE's trades longer than 100 bars: bars > 100, open ones included (longer_than_100_bars); closed ones alone beside it.",
+  "The cascade: 'born after the bar' is read as a birth bar later than that bar; the other reading (born at or after) is counted beside it. A tape without that bar, or without a twin box born after it, has nulls.",
+  "Intervals: R.sharpe_ci on the stream's daily series; paired = R.sharpe_diff_ci(twin daily, original daily) (1,000 draws, seed 20261225, 90 %). Hindsight, a description; nothing is tuned."
+ ],
+ "rule": {
+  "of_those_paired_intervals_wholly_above_zero": [],
+  "setups_with_twin_minus_original_above_zero_on_both_groups": []
+ },
+ "seals": [
+  "sha256 the ruler: b38210637491ba47b541d58e5684e5145898f4e11dba12af85e9ae59ad83609c",
+  "sha256 the box program's working copy: 404cd4a060a208140ac1cec17c68177305ac824fa377f3c89c70505e489bb821",
+  "seal fwd_20261225: 4h tapes and funding of HOME5 (5 coins) hold",
+  "seal tc13_20261225: 4h tapes and funding of FORTYTWO (42 coins) hold"
+ ],
+ "setups": {
+  "BOX-DEVIATION": {
+   "17": {
+    "first_day": "2019-12-17",
+    "last_day": "2026-12-25",
+    "original": {
+     "closed": 307,
+     "days": 2566,
+     "ended_by_death": 168,
+     "ended_by_death_pct_of_closed": 54.72312703583062,
+     "interval": [
+      -1.1113200325171528,
+      0.00923602605338008
+     ],
+     "mean_move_pct": -0.11276316183575039,
+     "open": 0,
+     "sharpe": -0.5806389439641931,
+     "trades": 307,
+     "wide_box_closed_trades": 34,
+     "wide_box_share_pct": 11.074918566775244,
+     "wide_box_share_pct_of_closed": 11.074918566775244,
+     "wide_box_trades": 34,
+     "winners": 129,
+     "winners_pct": 42.01954397394137,
+     "youngest_box_age_at_entry": 55
+    },
+    "paired_interval": [
+     -0.6068000162997701,
+     0.9178042197579322
+    ],
+    "twin": {
+     "closed": 403,
+     "days": 2566,
+     "ended_by_death": 239,
+     "ended_by_death_pct_of_closed": 59.30521091811414,
+     "interval": [
+      -1.110247438568956,
+      0.20154109024432798
+     ],
+     "mean_move_pct": -0.19883000493479386,
+     "open": 0,
+     "sharpe": -0.27030442376478037,
+     "trades": 403,
+     "wide_box_closed_trades": 17,
+     "wide_box_share_pct": 4.218362282878412,
+     "wide_box_share_pct_of_closed": 4.218362282878412,
+     "wide_box_trades": 17,
+     "winners": 152,
+     "winners_pct": 37.71712158808933,
+     "youngest_box_age_at_entry": 55
+    },
+    "twin_minus_original": 0.31033452019941277
+   },
+   "30": {
+    "first_day": "2020-03-28",
+    "last_day": "2026-12-25",
+    "original": {
+     "closed": 540,
+     "days": 2464,
+     "ended_by_death": 319,
+     "ended_by_death_pct_of_closed": 59.074074074074076,
+     "interval": [
+      -0.8057380740697565,
+      0.28954052682743553
+     ],
+     "mean_move_pct": -0.2040414575980267,
+     "open": 0,
+     "sharpe": -0.25432493064434586,
+     "trades": 540,
+     "wide_box_closed_trades": 71,
+     "wide_box_share_pct": 13.148148148148149,
+     "wide_box_share_pct_of_closed": 13.148148148148149,
+     "wide_box_trades": 71,
+     "winners": 199,
+     "winners_pct": 36.851851851851855,
+     "youngest_box_age_at_entry": 55
+    },
+    "paired_interval": [
+     -0.8751316382182981,
+     0.4944344249301545
+    ],
+    "twin": {
+     "closed": 633,
+     "days": 2464,
+     "ended_by_death": 403,
+     "ended_by_death_pct_of_closed": 63.665086887835706,
+     "interval": [
+      -1.0786306118097417,
+      0.15298003043819922
+     ],
+     "mean_move_pct": -0.5347341059684287,
+     "open": 1,
+     "sharpe": -0.45978130825038627,
+     "trades": 634,
+     "wide_box_closed_trades": 53,
+     "wide_box_share_pct": 8.3596214511041,
+     "wide_box_share_pct_of_closed": 8.372827804107425,
+     "wide_box_trades": 53,
+     "winners": 208,
+     "winners_pct": 32.859399684044234,
+     "youngest_box_age_at_entry": 55
+    },
+    "twin_minus_original": -0.2054563776060404
+   }
+  },
+  "BOX-EDGE": {
+   "17": {
+    "first_day": "2019-12-17",
+    "last_day": "2026-12-25",
+    "original": {
+     "closed": 1231,
+     "days": 2566,
+     "ended_by_death": 685,
+     "ended_by_death_pct_of_closed": 55.64581640942323,
+     "interval": [
+      -1.3657426137067867,
+      -0.19857587837909477
+     ],
+     "longer_than_100_bars": 97,
+     "longer_than_100_bars_closed": 97,
+     "longest_bars": 1846,
+     "mean_move_pct": -0.8921380346261524,
+     "open": 2,
+     "sharpe": -0.7964425033644275,
+     "trades": 1233,
+     "wide_box_closed_trades": 147,
+     "wide_box_share_pct": 11.922141119221411,
+     "wide_box_share_pct_of_closed": 11.941510966693745,
+     "wide_box_trades": 147,
+     "winners": 546,
+     "winners_pct": 44.35418359057677,
+     "youngest_box_age_at_entry": 55
+    },
+    "paired_interval": [
+     -0.5064135731709969,
+     0.565241364193632
+    ],
+    "twin": {
+     "closed": 1327,
+     "days": 2566,
+     "ended_by_death": 783,
+     "ended_by_death_pct_of_closed": 59.005275056518464,
+     "interval": [
+      -1.4253355560532457,
+      -0.16705823207015102
+     ],
+     "longer_than_100_bars": 75,
+     "longer_than_100_bars_closed": 75,
+     "longest_bars": 937,
+     "mean_move_pct": -0.9999679659192953,
+     "open": 5,
+     "sharpe": -0.748824744727376,
+     "trades": 1332,
+     "wide_box_closed_trades": 81,
+     "wide_box_share_pct": 6.081081081081081,
+     "wide_box_share_pct_of_closed": 6.103993971363979,
+     "wide_box_trades": 81,
+     "winners": 544,
+     "winners_pct": 40.994724943481536,
+     "youngest_box_age_at_entry": 55
+    },
+    "twin_minus_original": 0.04761775863705142
+   },
+   "30": {
+    "first_day": "2020-03-28",
+    "last_day": "2026-12-25",
+    "original": {
+     "closed": 2057,
+     "days": 2464,
+     "ended_by_death": 1169,
+     "ended_by_death_pct_of_closed": 56.83033543996111,
+     "interval": [
+      -1.1405096693721812,
+      -0.1350311578864796
+     ],
+     "longer_than_100_bars": 214,
+     "longer_than_100_bars_closed": 212,
+     "longest_bars": 1842,
+     "mean_move_pct": -1.1275701589541343,
+     "open": 5,
+     "sharpe": -0.6448088171454409,
+     "trades": 2062,
+     "wide_box_closed_trades": 348,
+     "wide_box_share_pct": 17.02230843840931,
+     "wide_box_share_pct_of_closed": 16.917841516771997,
+     "wide_box_trades": 351,
+     "winners": 887,
+     "winners_pct": 43.12105007292173,
+     "youngest_box_age_at_entry": 55
+    },
+    "paired_interval": [
+     -0.769005275963724,
+     -0.03229123770677827
+    ],
+    "twin": {
+     "closed": 2311,
+     "days": 2464,
+     "ended_by_death": 1396,
+     "ended_by_death_pct_of_closed": 60.40675032453483,
+     "interval": [
+      -1.5226410644989932,
+      -0.5101064976944828
+     ],
+     "longer_than_100_bars": 129,
+     "longer_than_100_bars_closed": 129,
+     "longest_bars": 1876,
+     "mean_move_pct": -1.3764529801504892,
+     "open": 8,
+     "sharpe": -1.0223349123368202,
+     "trades": 2319,
+     "wide_box_closed_trades": 182,
+     "wide_box_share_pct": 7.8482104355325575,
+     "wide_box_share_pct_of_closed": 7.875378623972306,
+     "wide_box_trades": 182,
+     "winners": 915,
+     "winners_pct": 39.59324967546517,
+     "youngest_box_age_at_entry": 55
+    },
+    "twin_minus_original": -0.37752609519137925
+   }
+  },
+  "BOX-WICK": {
+   "17": {
+    "first_day": "2019-12-17",
+    "last_day": "2026-12-25",
+    "original": {
+     "closed": 704,
+     "days": 2566,
+     "ended_by_death": 411,
+     "ended_by_death_pct_of_closed": 58.38068181818182,
+     "interval": [
+      -1.2894790467656831,
+      -0.1695073001587826
+     ],
+     "mean_move_pct": -0.6376562372693503,
+     "open": 0,
+     "sharpe": -0.7533500688229154,
+     "trades": 704,
+     "wide_box_closed_trades": 82,
+     "wide_box_share_pct": 11.647727272727273,
+     "wide_box_share_pct_of_closed": 11.647727272727273,
+     "wide_box_trades": 82,
+     "winners": 273,
+     "winners_pct": 38.77840909090909,
+     "youngest_box_age_at_entry": 55
+    },
+    "paired_interval": [
+     -0.6890169103695292,
+     0.4352657954716902
+    ],
+    "twin": {
+     "closed": 859,
+     "days": 2566,
+     "ended_by_death": 505,
+     "ended_by_death_pct_of_closed": 58.78928987194412,
+     "interval": [
+      -1.4535030099821074,
+      -0.32531681029802456
+     ],
+     "mean_move_pct": -0.8909284598289778,
+     "open": 0,
+     "sharpe": -0.8174275646783054,
+     "trades": 859,
+     "wide_box_closed_trades": 46,
+     "wide_box_share_pct": 5.355064027939465,
+     "wide_box_share_pct_of_closed": 5.355064027939465,
+     "wide_box_trades": 46,
+     "winners": 328,
+     "winners_pct": 38.18393480791618,
+     "youngest_box_age_at_entry": 55
+    },
+    "twin_minus_original": -0.06407749585538991
+   },
+   "30": {
+    "first_day": "2020-03-28",
+    "last_day": "2026-12-25",
+    "original": {
+     "closed": 1212,
+     "days": 2464,
+     "ended_by_death": 730,
+     "ended_by_death_pct_of_closed": 60.23102310231023,
+     "interval": [
+      -1.0493532396360723,
+      0.07142486471572006
+     ],
+     "mean_move_pct": -0.4065591299309336,
+     "open": 2,
+     "sharpe": -0.4698389830605561,
+     "trades": 1214,
+     "wide_box_closed_trades": 191,
+     "wide_box_share_pct": 15.733113673805601,
+     "wide_box_share_pct_of_closed": 15.75907590759076,
+     "wide_box_trades": 191,
+     "winners": 447,
+     "winners_pct": 36.881188118811885,
+     "youngest_box_age_at_entry": 55
+    },
+    "paired_interval": [
+     -0.7113216744670777,
+     0.2839982616412473
+    ],
+    "twin": {
+     "closed": 1457,
+     "days": 2464,
+     "ended_by_death": 899,
+     "ended_by_death_pct_of_closed": 61.702127659574465,
+     "interval": [
+      -1.2815044890108929,
+      -0.07878567689768959
+     ],
+     "mean_move_pct": -0.6170392088740234,
+     "open": 1,
+     "sharpe": -0.6943149014227135,
+     "trades": 1458,
+     "wide_box_closed_trades": 112,
+     "wide_box_share_pct": 7.681755829903978,
+     "wide_box_share_pct_of_closed": 7.687028140013727,
+     "wide_box_trades": 112,
+     "winners": 507,
+     "winners_pct": 34.79752916952643,
+     "youngest_box_age_at_entry": 55
+    },
+    "twin_minus_original": -0.22447591836215736
+   }
+  }
+ },
+ "the_change": "a box's bottom and top are the lowest and the highest CLOSE of the 55 bars before its birth (the program: the lowest low and the highest high); nothing else",
+ "twin_script_sha256": "f34489c799b3b827acbb11ce21daf83e05d757447cfd4f8b12eedbfec1113f6b",
+ "word": "NO BETTER"
+}

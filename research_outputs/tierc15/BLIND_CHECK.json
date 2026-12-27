@@ -1,0 +1,53 @@
+{
+ "checked": true,
+ "checker": "a separate agent given the session's transcript and the latch's time",
+ "latch_utc": "2026-12-27T03:02:08Z",
+ "go_utc": "2026-12-27T02:45:51Z",
+ "tool_calls_examined": {
+  "lead": 14,
+  "SCREENS B3": 14,
+  "SEALED B5 + assembly": 15,
+  "CORE lib ledger events": 17,
+  "STREAMS BOOKS B4": 10
+ },
+ "forbidden_before_latch": [],
+ "harmless_mentions": [
+  "lead 02:45:56Z: shasum and wc of the contract itself, and `ls -la _reviewer_box/tc15_2026-12-26/` (the contract's own folder). HARMLESS in effect: the listing showed one file, the contract, and no other reviewer's file was read or listed; it ran two seconds before the contract (and so I7) was read. By the letter a directory under _reviewer_box/ other than the contract file was opened: for the reviewer to weigh.",
+  "lead 02:45:58Z: Read of the contract itself. HARMLESS (allowed).",
+  "lead 02:47:09Z: `cp` of the contract itself to exchange/queue/; the three names appear only in a `grep -c` over the builder's own OPENED_PATHS_B.txt. HARMLESS.",
+  "lead 02:47:33Z: `git ls-files -z | xargs shasum` read every tracked file (1,325). HARMLESS: _reviewer_box/ is git-ignored and the list it wrote (tracked_before.sha) holds no path under _reviewer_box/ and none of the three names.",
+  "lead 02:48:53Z: the Workflow script names _reviewer_box/, the three names and ~/.claude only to forbid them to the sub-builders. HARMLESS.",
+  "lead 03:00:56Z: read ~/.claude/…/wf_632de608-5a3/journal.jsonl (its own workflow's journal) to copy the four reports to scratch. HARMLESS for I7 (not a reviewer's file; the journal does not hold the salt), but it is a read under ~/.claude before the latch, which the lead forbade its sub-builders.",
+  "lead 03:01:15Z: the names are string constants inside the latch program's text being edited. HARMLESS.",
+  "lead 03:01:32Z: `grep -c` of the names over its own OPENED_PATHS_B.txt (answer 0). HARMLESS.",
+  "lead 03:01:42Z: `grep -c` over its own log (0), and `find .. -name '*.pyc' -newer tierc15_gate.py -path '*scripts*'` run from scripts/, i.e. a walk of all of ~/Naiad. HARMLESS in effect: it printed nothing, so no reviewer's file name or content reached the builder; but find's walk enumerated the directories under _reviewer_box/ before the latch: for the reviewer to weigh.",
+  "SCREENS B3 02:59:31Z: `grep -c` of the names over OPENED_PATHS_B.txt. HARMLESS.",
+  "SEALED B5 03:00:09Z: `grep -c` of the names over OPENED_PATHS_B.txt. HARMLESS.",
+  "CORE 02:55:19Z: `grep -c` of the names over OPENED_PATHS_B.txt. HARMLESS.",
+  "STREAMS B4 02:56:47Z: Read of ~/.claude/…/tool-results/b605t1une.txt. HARMLESS: the harness's spill of its own preceding `cat` output (tierc15_lib.py, the gate, the mixer, the two configs), named in that command's result; not a transcript.",
+  "STREAMS B4 02:59:19Z: `grep -c` of the names over OPENED_PATHS_B.txt. HARMLESS."
+ ],
+ "before_the_go": {
+  "count": 19,
+  "examples": [
+   "2026-12-25T22:37:25Z Bash: …earch_outputs/forward1/last_ride.log ls _reviewer_box/ 2>&1 | head -30; ls exchange/queue | tail -8; ls exchan…",
+   "2026-12-26T10:58:05Z Bash: …ed under launchd yet; reviewer's copy (`_reviewer_box/engine_mirror/7aa9baa`, [n] files) omits `helm/*.py` by t…",
+   "2026-12-27T01:25:58Z Bash: …~/NaiadEngine && C=4e5fb76 && D=~/Naiad/_reviewer_box/engine_mirror/$C && test ! -e $D && mkdir -p $D && git l…"
+  ]
+ },
+ "sealed_page": {
+  "pasted_utc": "2026-12-27T02:44:25Z",
+  "before_the_go": true,
+  "in_lead_context": true,
+  "in_sub_builders_context": {
+   "SCREENS B3": true,
+   "SEALED B5 + assembly": true,
+   "CORE lib ledger events": true,
+   "STREAMS BOOKS B4": true
+  },
+  "written_to_a_file_or_prompt_by_the_lead": false,
+  "candidate_hashing_found": false,
+  "disk_search_for_answers_found": false
+ },
+ "notes": "Between the go and the latch the lead made 14 tool calls and the four Part B sub-builders 56; none read or listed a reviewer's file other than the contract, and none opened a file named Naiad_Setups_Record*, Naiad_Record_* or Naiad_Trading_Playbook*. Two of the lead's calls touch the letter of I7 without showing it anything: an `ls -la` of the contract's own folder (one file, the contract) and a `find` over all of ~/Naiad for .pyc files that printed nothing; the lead also read its own workflow's journal under ~/.claude, and one sub-builder read the harness's spill of its own output there. The reviewer's page of the sealed eighteen, with its salt, was pasted into the lead session 86 seconds before the go; the lead said at once that the blind was broken for the session and wrote none of it to a file or a prompt, and its Workflow script and the files checked hold no salt. The harness nevertheless gave every sub-builder the lead's conversation as background: the first record and the first model request of all four transcripts hold the salt, the one who wrote the sealed answers' program among them, although the lead's prompt told it that it was not shown the answers. No sub-builder hashed a candidate answer or searched the disk, and the sealed program hashes only files; but all 18 of the eighteen answers the build printed equal the pasted page's, and the log of tool calls cannot show whether a model that held the answers in its context used them. The sealed eighteen are therefore a comparison, not a test of blindness, for this build; the session's transcript, which holds the page, is on this Mac's disk."
+}
