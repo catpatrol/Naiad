@@ -1,6 +1,6 @@
 {
   "ahead_behind": {
-    "ahead": 1,
+    "ahead": 0,
     "behind": 0
   },
   "branch": "v12-v1-census",
@@ -10,8 +10,8 @@
     "gitattributes_present": true,
     "gitattributes_star_minus_text": false
   },
-  "generated_utc": "2026-12-22T10:00:06Z",
-  "head": "fb8c1e83e40278d9b884547f82818be1caa32bd4",
+  "generated_utc": "2026-12-30T10:00:01Z",
+  "head": "1219f5e5a2b4eb73f7661bb0e80724a339127d9a",
   "lane_last_commit": {
     "brief": null,
     "docs": {
@@ -20,9 +20,9 @@
       "subject": "docs: closing 11-entry memory snapshot post-redraft + phase-archive relocation pointer (ruling B, archives to D:/Naiad)"
     },
     "exchange": {
-      "committed_iso": "2026-12-20T07:53:01-03:00",
-      "sha": "fb8c1e83e40278d9b884547f82818be1caa32bd4",
-      "subject": "exchange: auto-publish 2026-12-20"
+      "committed_iso": "2026-12-30T02:52:48-03:00",
+      "sha": "1219f5e5a2b4eb73f7661bb0e80724a339127d9a",
+      "subject": "exchange: auto-publish 2026-12-29"
     },
     "ops": {
       "committed_iso": "2026-08-12T07:52:01-03:00",
@@ -38,10 +38,10 @@
   },
   "manifest_version": "1.1",
   "onedrive_running": null,
-  "origin_head": "c8715612de20601aae5377d57664c7551b29becc",
-  "queue_open": 7,
-  "queue_ratified_unbuilt": 7,
-  "queue_total": 12,
+  "origin_head": "1219f5e5a2b4eb73f7661bb0e80724a339127d9a",
+  "queue_open": 5,
+  "queue_ratified_unbuilt": 5,
+  "queue_total": 20,
   "queue_unratified": 0,
   "reviewer_box": [
     {
@@ -73,10 +73,37 @@
     },
     {
       "match_head": false,
+      "path": "exchange/status/FORWARD.md",
+      "sha256_head_blob": null,
+      "sha256_worktree": "d2fb1dc493ce989836d85df6ecd9e8b3dfd2f8c43a685dcf65da613fb0532b42",
+      "size": 2991,
+      "source_guess": null,
+      "tracked": true
+    },
+    {
+      "match_head": false,
+      "path": "exchange/status/FORWARD_BREADTH.md",
+      "sha256_head_blob": null,
+      "sha256_worktree": "399da8144c2ab3ef634c4ae38ab090bf93250a247599ed93eae821ea606d60f4",
+      "size": 3381,
+      "source_guess": null,
+      "tracked": true
+    },
+    {
+      "match_head": false,
+      "path": "exchange/status/FORWARD_SETUPS.md",
+      "sha256_head_blob": null,
+      "sha256_worktree": "fea2f8d661a2ba56a9844d7afbdb04feb254d99854835d1f55301675fd258321",
+      "size": 1016,
+      "source_guess": null,
+      "tracked": true
+    },
+    {
+      "match_head": false,
       "path": "exchange/status/HEARTBEAT.md",
       "sha256_head_blob": null,
-      "sha256_worktree": "be9c4362692d9a9992a2326d46161e5c96faef064bff8ed77a4ff811e870a62d",
-      "size": 175,
+      "sha256_worktree": "e46bb9ba22282d73f75d7d38186d7377acb9abc58f75abe198534c701d3029a0",
+      "size": 187,
       "source_guess": null,
       "tracked": true
     },
@@ -93,8 +120,8 @@
       "match_head": false,
       "path": "exchange/status/LEDGER_APOLLO.md",
       "sha256_head_blob": null,
-      "sha256_worktree": "cd6ad43a0fe4890635e6d7098d29ae52d4af1268be4466740823701014222d2c",
-      "size": 174090,
+      "sha256_worktree": "908839db785e9d6fa5fd84670b5413a2bd3d36159dae05fd99304c1f233edf30",
+      "size": 188548,
       "source_guess": null,
       "tracked": true
     },
@@ -156,8 +183,8 @@
       "match_head": false,
       "path": "exchange/status/RETENTION.md",
       "sha256_head_blob": null,
-      "sha256_worktree": "bd486fdd746a240466ea2d5dbafc84009f9ae1671806d47dbc77e1ed205ffe31",
-      "size": 2638,
+      "sha256_worktree": "0f48688440c7ec9f57a9eb3b60fba097b1720d7d92829582cf6e71baa4a54d25",
+      "size": 2687,
       "source_guess": null,
       "tracked": true
     },
@@ -181,127 +208,127 @@
     },
     {
       "match_head": false,
-      "path": "exchange/status/daily/DAILY_2026-12-14.md",
+      "path": "exchange/status/daily/DAILY_2026-12-22.md",
       "sha256_head_blob": null,
-      "sha256_worktree": "5b842e9bc36ead5a400c6d8b5f406a908b8dabf397809316269ebc940020375b",
-      "size": 7915,
+      "sha256_worktree": "ed76b90339298855d700fbff85de8d6d2ca9399fd19aeb2398e287322ea138fb",
+      "size": 7739,
       "source_guess": null,
       "tracked": true
     },
     {
       "match_head": false,
-      "path": "exchange/status/daily/DAILY_2026-12-15.md",
+      "path": "exchange/status/daily/DAILY_2026-12-24.md",
       "sha256_head_blob": null,
-      "sha256_worktree": "7836f0b1f5cb7a97cbb8e1a8b270056a03a2b5d9ed87a008bc4c6084de4df205",
-      "size": 8797,
+      "sha256_worktree": "f709e0e28cfcae7b4d5be773f5640e522432ccbc849c56c88317b9f0dc65e6e9",
+      "size": 8658,
       "source_guess": null,
       "tracked": true
     },
     {
       "match_head": false,
-      "path": "exchange/status/daily/DAILY_2026-12-16.md",
+      "path": "exchange/status/daily/DAILY_2026-12-25.md",
       "sha256_head_blob": null,
-      "sha256_worktree": "76c4e3991c5cd1c2e5def8aa573a755b7d752765ae012a699045726b38ed14cc",
-      "size": 8797,
+      "sha256_worktree": "15e6a5deab7cb4120c25ee587adfa6677cb6a5dc343cb57b00188aefedba3aa5",
+      "size": 9140,
       "source_guess": null,
       "tracked": true
     },
     {
       "match_head": false,
-      "path": "exchange/status/daily/DAILY_2026-12-17.md",
+      "path": "exchange/status/daily/DAILY_2026-12-26.md",
       "sha256_head_blob": null,
-      "sha256_worktree": "e59fbab9729afed9039761d26a5f32382aea421cef6afb7d6fe7c832be17eb33",
-      "size": 7907,
+      "sha256_worktree": "892c1b78937eefdae6d61227145fd7ce988f4df442e73f330c4ae8f6119726c3",
+      "size": 10508,
       "source_guess": null,
       "tracked": true
     },
     {
       "match_head": false,
-      "path": "exchange/status/daily/DAILY_2026-12-18.md",
+      "path": "exchange/status/daily/DAILY_2026-12-27.md",
       "sha256_head_blob": null,
-      "sha256_worktree": "6620cadc0c3143c2dfcce2fc8a2dfa176c3ff0a92ac078238665803d2e10a2ae",
-      "size": 8313,
+      "sha256_worktree": "c18467db920e681a107dea558dfb97d7c93eb4af41d1ae941d98b69ddad94773",
+      "size": 10541,
       "source_guess": null,
       "tracked": true
     },
     {
       "match_head": false,
-      "path": "exchange/status/daily/DAILY_2026-12-19.md",
+      "path": "exchange/status/daily/DAILY_2026-12-28.md",
       "sha256_head_blob": null,
-      "sha256_worktree": "2602481dcde0ba3410e67c1b6cb07553591654b6721c55f999f0f67e2daa118c",
-      "size": 8313,
+      "sha256_worktree": "b382115b423c5f4573c98e0d686c54ecca000ff411628a5f8ef4f83cbbcf27af",
+      "size": 10529,
       "source_guess": null,
       "tracked": true
     },
     {
       "match_head": false,
-      "path": "exchange/status/daily/DAILY_2026-12-20.md",
+      "path": "exchange/status/daily/DAILY_2026-12-29.md",
       "sha256_head_blob": null,
-      "sha256_worktree": "957b7d26b2723c338331f80d135e78a6d3db7b8ccd8ec525c8cba2971a86bbb5",
-      "size": 7394,
+      "sha256_worktree": "32b5b45ee4f5a01e346e99f1e5cc305de87f01c8d4548461f79b79feb7fc4059",
+      "size": 10496,
       "source_guess": null,
       "tracked": true
     },
     {
       "match_head": false,
-      "path": "exchange/status/daily/MANIFEST_2026-12-14.json",
+      "path": "exchange/status/daily/MANIFEST_2026-12-22.json",
       "sha256_head_blob": null,
-      "sha256_worktree": "37c18d8b874242ce8e9f56c3c171cafc0fe0747ea6757ef9bee1ae157b742e09",
-      "size": 26194,
-      "source_guess": null,
-      "tracked": true
-    },
-    {
-      "match_head": false,
-      "path": "exchange/status/daily/MANIFEST_2026-12-15.json",
-      "sha256_head_blob": null,
-      "sha256_worktree": "d76270505f2d45e3564f24681a772d9d16b89bca05d028f4b3f32ec0d7ed5d0c",
+      "sha256_worktree": "936dc78b580a6664d3236a6e9f22705a8a57b22f476b2419f183c99e3b8296b7",
       "size": 26246,
       "source_guess": null,
       "tracked": true
     },
     {
       "match_head": false,
-      "path": "exchange/status/daily/MANIFEST_2026-12-16.json",
+      "path": "exchange/status/daily/MANIFEST_2026-12-24.json",
       "sha256_head_blob": null,
-      "sha256_worktree": "3057bd9ca4851cabb76894ec8d68e0516ac31a7620e6fe7bc2a990b413111b22",
+      "sha256_worktree": "733d49555fead26ac005985e743a96f9eea1ee3bf713994911b62a40ac8f235a",
       "size": 26246,
       "source_guess": null,
       "tracked": true
     },
     {
       "match_head": false,
-      "path": "exchange/status/daily/MANIFEST_2026-12-17.json",
+      "path": "exchange/status/daily/MANIFEST_2026-12-25.json",
       "sha256_head_blob": null,
-      "sha256_worktree": "cc7cf74703d12517186b9356733d5393436e28e47387a34bfa8a3f1db505a6bc",
-      "size": 26246,
+      "sha256_worktree": "3ba4b85df1a89ed0b963118f546879fc61a455ef7adf4943d1e1efa90ec5553d",
+      "size": 26453,
       "source_guess": null,
       "tracked": true
     },
     {
       "match_head": false,
-      "path": "exchange/status/daily/MANIFEST_2026-12-18.json",
+      "path": "exchange/status/daily/MANIFEST_2026-12-26.json",
       "sha256_head_blob": null,
-      "sha256_worktree": "b325a5f9104d8beb846a5d1a1c853ab0b361392bc843b8f0c290cdc715c9e227",
-      "size": 26246,
+      "sha256_worktree": "894d9870a8b370489b743d4387a251b9b345747168b830e6fec9652ae00d51ef",
+      "size": 26329,
       "source_guess": null,
       "tracked": true
     },
     {
       "match_head": false,
-      "path": "exchange/status/daily/MANIFEST_2026-12-19.json",
+      "path": "exchange/status/daily/MANIFEST_2026-12-27.json",
       "sha256_head_blob": null,
-      "sha256_worktree": "0354bb3121235082b2e45e1b6d67fd895a4d511e5b9fe0306fc1907fbc70bf77",
-      "size": 26246,
+      "sha256_worktree": "b64a64993df86ed669827baeaefa99ea07f98818e0eb78084a8e8251987f8113",
+      "size": 26240,
       "source_guess": null,
       "tracked": true
     },
     {
       "match_head": false,
-      "path": "exchange/status/daily/MANIFEST_2026-12-20.json",
+      "path": "exchange/status/daily/MANIFEST_2026-12-28.json",
       "sha256_head_blob": null,
-      "sha256_worktree": "f644695be4cff7a66214273f80d6986a697ad0b5dd910192cfc480aedc2cf9b4",
-      "size": 26246,
+      "sha256_worktree": "f77c554d8af1bfe286144c07a3d657de9c4489a898e3738d730bfed12f162e79",
+      "size": 26242,
+      "source_guess": null,
+      "tracked": true
+    },
+    {
+      "match_head": false,
+      "path": "exchange/status/daily/MANIFEST_2026-12-29.json",
+      "sha256_head_blob": null,
+      "sha256_worktree": "1ab821d3428fafd15ec8f0ac07a412e9a1ebe59925d1f73106e90bb2d0911327",
+      "size": 26295,
       "source_guess": null,
       "tracked": true
     }
@@ -693,10 +720,7 @@
     }
   ],
   "status_porcelain": [
-    " M exchange/status/daily/DAILY_2026-12-20.md",
     " M research_outputs/tierc10/close/FIXTURES_CLOSE_ledger_append_root.txt",
-    " M scripts/tierc12_env_fixtures.py",
-    " M scripts/tierc12_vendor.py",
     "?? pine/SS12_ANCHOR_v12_6.pine",
     "?? pine/SS12_MANTLE_v12_6.pine",
     "?? pine/SS12_SIGNAL_v12_6.pine",
@@ -706,22 +730,7 @@
     "?? \"research_outputs/Cascade Atlas v2 \\342\\200\\224 CENSUS-1b MTF cross structure_files/\"",
     "?? \"research_outputs/Cascade Rewire.html\"",
     "?? \"research_outputs/Naiad Daily Brief v2 \\342\\200\\224 Confluence Prototype \\342\\200\\224 2026-07-27.html\"",
-    "?? research_outputs/VIZ3-4/",
-    "?? research_outputs/tierc12/closure/FIXTURES_ATTEST.txt",
-    "?? research_outputs/tierc12/closure/FIXTURES_NOT_TC12-ENV.txt",
-    "?? research_outputs/tierc12/env/FIXTURES_ENV.txt",
-    "?? research_outputs/tierc12/env/FIXTURES_TABLES.txt",
-    "?? research_outputs/tierc12/env/LEAN_BLOCK.txt",
-    "?? research_outputs/tierc12/env/SUBSTRATE_VERIFY.json",
-    "?? research_outputs/tierc12/sweep/",
-    "?? scripts/tierc12_asof.py",
-    "?? scripts/tierc12_attest_fixtures.py",
-    "?? scripts/tierc12_env.py",
-    "?? scripts/tierc12_not_fixtures.py",
-    "?? scripts/tierc12_sweep_fixtures.py",
-    "?? scripts/tierc12_tables.py",
-    "?? scripts/tierc12_tables_fixtures.py",
-    "?? scripts/tierc12_worktree_attest.py"
+    "?? research_outputs/VIZ3-4/"
   ],
   "untracked_root": []
 }
