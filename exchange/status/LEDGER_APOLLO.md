@@ -2545,3 +2545,18 @@ PENDING: the reviewer's ruling on the sealed eighteen (a fresh sealed set agains
 NEXT: the sunday test is judged by a later contract, once, on the first snapshots with sixty Sunday trades closed or at 2027-12-28; run the judge from this build's commit.
 METRICS: operator actions 1 (Sync) · files re-ingested 2 (the build document, this ledger).
 === END STATUS ===
+
+=== STATUS_APOLLO — 2026-12-29 — ENGINE-5 · THE STOP BY HAND ===
+NOW: the engine can keep a stop the operator types — on paper, watched by the desk, and resting at the venue's test network; in service at d1ffdda since 2026-12-30T05:39:57Z; the test-network book is ARMED, as found; no stop has been typed.
+LAST EVENT: ENGINE-5 built aside from c2a46ac, the build's commit 3806d13; promoted to ~/NaiadEngine at d1ffdda (from 78c40dc) at 05:39:57Z on 2026-12-30; exchange/reports/BUILD_2026-12-29_ENGINE5.md; published by publish().
+FACTS (max 6):
+  [CONFIRMED] fixtures: 19 of 19 GREEN in one pass on committed code 3806d13; 820 green legs, 112 red legs seen to fail.
+  [CONFIRMED] STOP SIGNS: the test network answered a keyless stop order by naming the throwaway key's own address.
+  [CONFIRMED] the stop moves by place-then-cancel; the venue's modify action is not used; the hand signs one new shape and no other.
+  [CONFIRMED] five blind checkers: 39 findings, 2 CRITICAL; 30 fixed, 2 partly, 7 not fixed (section 12).
+  [CONFIRMED] the test-network book ticked under the timer at 2026-12-30T00:00Z on the gate's code: desk ok, books equal, nothing frozen.
+  [CONFIRMED] restore point before-ENGINE5_78c40dc.bundle (sha256 d037a1c1…788d); verify ALL INTACT; the timer's next three runs clean; both interpreters unchanged; no fixture item left in the keychain.
+PENDING: the operator's errands (section 10): read the board's new blocks; free one coin and type probe testnet stop; a first stop by hand, moved nearer, lifted. Then a builder writes the venue's sentence for a refused second stop into the hand's table. Rulings on section 12's readings. Stage 2's flatten-once inside its window.
+NEXT: STOP PROBE: NOT YET RUN stands on the board until the probe ends flat and told; before any revert every stop is lifted first.
+METRICS: operator actions 1 (Sync) · files re-ingested 2 (the build document, this ledger).
+=== END STATUS ===
