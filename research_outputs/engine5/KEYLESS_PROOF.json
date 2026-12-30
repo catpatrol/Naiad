@@ -1,0 +1,99 @@
+{
+ "what": "ENGINE-5 Part C6(vi) \u2014 the keyless proof of one stop order",
+ "utc": "2026-12-29T22:40:53Z",
+ "net": "testnet",
+ "misplaced": false,
+ "public": {
+  "meta": {
+   "request": {
+    "type": "meta"
+   },
+   "http": 200,
+   "first_300": "{\"universe\":[{\"szDecimals\":2,\"name\":\"SOL\",\"maxLeverage\":10,\"marginTableId\":10},{\"szDecimals\":2,\"name\":\"APT\",\"maxLeverage\":3,\"marginTableId\":3},{\"szDecimals\":2,\"name\":\"ATOM\",\"maxLeverage\":10,\"marginTableId\":55},{\"szDecimals\":5,\"name\":\"BTC\",\"maxLeverage\":40,\"marginTableId\":54},{\"szDecimals\":4,\"name\":\"",
+   "bytes": 16843
+  },
+  "allMids": {
+   "request": {
+    "type": "allMids"
+   },
+   "http": 200,
+   "first_300": "{\"#102170\":\"0.5\",\"#102171\":\"0.5\",\"#102180\":\"0.02\",\"#102181\":\"0.98\",\"#102190\":\"0.601\",\"#102191\":\"0.399\",\"#102200\":\"0.4535\",\"#102201\":\"0.5465\",\"#102250\":\"0.27\",\"#102251\":\"0.73\",\"#102310\":\"0.5\",\"#102311\":\"0.5\",\"#102330\":\"0.466\",\"#102331\":\"0.534\",\"#102360\":\"0.5495\",\"#102361\":\"0.4505\",\"#102380\":\"0.593\",\"",
+   "bytes": 59661
+  },
+  "l2Book": {
+   "request": {
+    "type": "l2Book",
+    "coin": "BTC"
+   },
+   "http": 200,
+   "first_300": "{\"coin\":\"BTC\",\"time\":1798584054809,\"levels\":[[{\"px\":\"48044.0\",\"sz\":\"0.62404\",\"n\":1},{\"px\":\"48037.0\",\"sz\":\"0.01616\",\"n\":2},{\"px\":\"48030.0\",\"sz\":\"1.24871\",\"n\":1},{\"px\":\"48016.0\",\"sz\":\"0.0005\",\"n\":1},{\"px\":\"48011.0\",\"sz\":\"1.87307\",\"n\":1},{\"px\":\"48008.0\",\"sz\":\"0.03277\",\"n\":2},{\"px\":\"47993.0\",\"sz\":\"0.001",
+   "bytes": 1564
+  }
+ },
+ "requests": [
+  {
+   "kind": "order (a stop)",
+   "body": {
+    "action": {
+     "type": "order",
+     "orders": [
+      {
+       "a": 3,
+       "b": false,
+       "p": "42379",
+       "s": "0.00024",
+       "r": true,
+       "t": {
+        "trigger": {
+         "isMarket": true,
+         "triggerPx": "47088",
+         "tpsl": "sl"
+        }
+       },
+       "c": "0x4bfcd6e7f81317be24e5b7b5f5c201f7"
+      }
+     ],
+     "grouping": "na"
+    },
+    "nonce": 1798584055508,
+    "signature": {
+     "r": "0xbcab26f6e3fb46947742bbbc1b3ee3a0ac403c6661455cd682bd05a7d209c36c",
+     "s": "0x41a4042a96d1cec95b2ee4b8b6265c03d9464d73a959ffc43e286cd96db8598a",
+     "v": 27
+    },
+    "vaultAddress": null,
+    "expiresAfter": 1798584064809
+   },
+   "http": 200,
+   "words": "{\"status\":\"err\",\"response\":\"User or API Wallet 0x5499731CB8dE1409fbD0e463A732E2DacC2bdeaB does not exist.\"}",
+   "names": [
+    "0x5499731cb8de1409fbd0e463a732e2dacc2bdeab"
+   ],
+   "names_the_keys_own_address": true,
+   "verdict": "HOLDS"
+  }
+ ],
+ "verdict": "HOLDS",
+ "coin": "BTC",
+ "asset": 3,
+ "sz_decimals": 5,
+ "mid": 48049.5,
+ "side": "sell",
+ "size": "0.00024",
+ "trigger": "47088",
+ "limit": "42379",
+ "worth_at_the_worst_price": 10.17096,
+ "name": "4bfcd6e7f81317be24e5b7b5f5c201f7",
+ "key_address": "0x5499731CB8dE1409fbD0e463A732E2DacC2bdeaB",
+ "venue_clock_minus_ours_ms": -699,
+ "checked": [
+  "the question carries nothing the hand never signs, and says reduce-only, stop-loss, market, grouping na",
+  "the coin is one of the five and listed",
+  "a name of 32 hexadecimal digits",
+  "an expiry at most 15 seconds ahead of the hand's clock and of the venue's",
+  "size, trigger and worst price on the venue's grid, written alike by the library and by the hand",
+  "the worst price is the venue's ten percent beyond the trigger",
+  "the last look (rules.stop) at the very action signed"
+ ],
+ "not_checked": "the list's readings of the ACCOUNT \u2014 that it holds a position in the coin, that the stop is on its closing side and covers the whole of it, that the venue knows no order of the name, that fewer than two stops rest in the coin \u2014 cannot be made for a key that owns nothing; and the day's count is the wire log's, which a proof does not write"
+}

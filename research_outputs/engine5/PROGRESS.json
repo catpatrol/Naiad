@@ -1,0 +1,501 @@
+[
+ {
+  "part": "0",
+  "status": "gate passed: contract sha256 925b1957… as given; ENGINE-4 in service at c2a46ac (G0), verify ALL INTACT with ADD-ONS 7 of 7, code equals its commit, timer loaded (last exit code 0); LEAVE ASKED; board says ARMED; stage 1 day 3 of 14; stage 2 window not begun (L-T has not ticked at a bell since it was armed: the first bell after the arming is 2026-12-30T00:00Z); the copy made and marked; contract filed; reviewer copy of G0 written",
+  "utc": "2026-12-29T21:06:45Z"
+ },
+ {
+  "doing": "Phase 1: mapping ENGINE-4's code and reading the venue's pages on stops, before the design",
+  "files_changed_in_the_copy_in_ten_minutes": 192,
+  "utc": "2026-12-29T21:15:45Z"
+ },
+ {
+  "doing": "Phase 1: mapping ENGINE-4's code and reading the venue's pages on stops, before the design",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-29T21:24:45Z"
+ },
+ {
+  "doing": "phase 1 done: six readers mapped the desk, the hand and stand-in, the door and lists, the shadow and sizing, the fixture harness, and read the venue pages on stops (the pinned library is 0.24.1; the venue modify action cannot make a trigger order as the library sends it, so a move is place-then-cancel and the keyless proof is of one kind); rulings on the record; the shared pure modules stops/lines.py and stops/life.py and the design are written",
+  "utc": "2026-12-29T21:31:38Z"
+ },
+ {
+  "doing": "Parts A to G, first writing: eight builders side by side (hand; stand-in; desk; shadow and watch; door; board, volatility, journal, stage 2; T-3 and the lists; the probes)",
+  "files_changed_in_the_copy_in_ten_minutes": 3,
+  "utc": "2026-12-29T21:33:45Z"
+ },
+ {
+  "doing": "Parts A to G, first writing: eight builders side by side (hand; stand-in; desk; shadow and watch; door; board, volatility, journal, stage 2; T-3 and the lists; the probes)",
+  "files_changed_in_the_copy_in_ten_minutes": 32,
+  "utc": "2026-12-29T21:42:45Z"
+ },
+ {
+  "doing": "Parts A to G, first writing: eight builders side by side (hand; stand-in; desk; shadow and watch; door; board, volatility, journal, stage 2; T-3 and the lists; the probes)",
+  "files_changed_in_the_copy_in_ten_minutes": 25,
+  "utc": "2026-12-29T21:51:45Z"
+ },
+ {
+  "doing": "Parts A to G, first writing: eight builders side by side (hand; stand-in; desk; shadow and watch; door; board, volatility, journal, stage 2; T-3 and the lists; the probes)",
+  "files_changed_in_the_copy_in_ten_minutes": 23,
+  "utc": "2026-12-29T22:00:45Z"
+ },
+ {
+  "doing": "Parts A to G, first writing: eight builders side by side (hand; stand-in; desk; shadow and watch; door; board, volatility, journal, stage 2; T-3 and the lists; the probes)",
+  "files_changed_in_the_copy_in_ten_minutes": 7,
+  "utc": "2026-12-29T22:09:45Z"
+ },
+ {
+  "doing": "Parts A to G, first writing: eight builders side by side (hand; stand-in; desk; shadow and watch; door; board, volatility, journal, stage 2; T-3 and the lists; the probes)",
+  "files_changed_in_the_copy_in_ten_minutes": 7,
+  "utc": "2026-12-29T22:18:46Z"
+ },
+ {
+  "doing": "Parts A to G, first writing: eight builders side by side (hand; stand-in; desk; shadow and watch; door; board, volatility, journal, stage 2; T-3 and the lists; the probes)",
+  "files_changed_in_the_copy_in_ten_minutes": 2,
+  "utc": "2026-12-29T22:27:46Z"
+ },
+ {
+  "doing": "Parts A to G, first writing: eight builders side by side (hand; stand-in; desk; shadow and watch; door; board, volatility, journal, stage 2; T-3 and the lists; the probes)",
+  "files_changed_in_the_copy_in_ten_minutes": 1,
+  "utc": "2026-12-29T22:36:46Z"
+ },
+ {
+  "part": "A-G first writing",
+  "status": "eight builders reported; committed in the copy part by part (e28b6d4 … 0a8778a); the keyless proof of ONE stop order was sent to the test network once at 22:40:53Z and HOLDS (the venue refused it naming the throwaway key own address); T-1 and T-2 sealed sizing figures reproduce to the last digit, T-3 sized",
+  "utc": "2026-12-29T22:41:15Z"
+ },
+ {
+  "doing": "Second pass: seven builders join the sides end to end (real hand, stand-in, desk, watch, door) and write the fixtures F-E5-1 … 19; the old suite runs on the new code",
+  "files_changed_in_the_copy_in_ten_minutes": 3,
+  "utc": "2026-12-29T22:45:46Z"
+ },
+ {
+  "doing": "Second pass: seven builders join the sides end to end (real hand, stand-in, desk, watch, door) and write the fixtures F-E5-1 … 19; the old suite runs on the new code",
+  "files_changed_in_the_copy_in_ten_minutes": 21,
+  "utc": "2026-12-29T22:54:46Z"
+ },
+ {
+  "doing": "Second pass: seven builders join the sides end to end (real hand, stand-in, desk, watch, door) and write the fixtures F-E5-1 … 19; the old suite runs on the new code",
+  "files_changed_in_the_copy_in_ten_minutes": 10,
+  "utc": "2026-12-29T23:03:46Z"
+ },
+ {
+  "doing": "Second pass: seven builders join the sides end to end (real hand, stand-in, desk, watch, door) and write the fixtures F-E5-1 … 19; the old suite runs on the new code",
+  "files_changed_in_the_copy_in_ten_minutes": 1797,
+  "utc": "2026-12-29T23:12:46Z"
+ },
+ {
+  "doing": "Second pass: seven builders join the sides end to end (real hand, stand-in, desk, watch, door) and write the fixtures F-E5-1 … 19; the old suite runs on the new code",
+  "files_changed_in_the_copy_in_ten_minutes": 816,
+  "utc": "2026-12-29T23:21:46Z"
+ },
+ {
+  "doing": "Second pass: seven builders join the sides end to end (real hand, stand-in, desk, watch, door) and write the fixtures F-E5-1 … 19; the old suite runs on the new code",
+  "files_changed_in_the_copy_in_ten_minutes": 677,
+  "utc": "2026-12-29T23:30:46Z"
+ },
+ {
+  "doing": "Second pass: seven builders join the sides end to end (real hand, stand-in, desk, watch, door) and write the fixtures F-E5-1 … 19; the old suite runs on the new code",
+  "files_changed_in_the_copy_in_ten_minutes": 208,
+  "utc": "2026-12-29T23:39:46Z"
+ },
+ {
+  "doing": "Second pass: seven builders join the sides end to end (real hand, stand-in, desk, watch, door) and write the fixtures F-E5-1 … 19; the old suite runs on the new code",
+  "files_changed_in_the_copy_in_ten_minutes": 2,
+  "utc": "2026-12-29T23:48:46Z"
+ },
+ {
+  "doing": "Second pass: seven builders join the sides end to end (real hand, stand-in, desk, watch, door) and write the fixtures F-E5-1 … 19; the old suite runs on the new code",
+  "files_changed_in_the_copy_in_ten_minutes": 1,
+  "utc": "2026-12-29T23:57:46Z"
+ },
+ {
+  "doing": "Second pass: seven builders join the sides end to end (real hand, stand-in, desk, watch, door) and write the fixtures F-E5-1 … 19; the old suite runs on the new code",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-30T00:06:46Z"
+ },
+ {
+  "part": "second pass",
+  "status": "five of seven builders reported: the real hand, the stand-in, the desk, the watch and the door ran together; fixtures F-E5-2,3,4,5,6,7,8,9,10,11,12,13,14,15,17,18,19 each GREEN when run alone on the working tree; F-E5-1 (the old suite) and F-E5-16 still being finished; the engine in service ticked the test-network book ON TIME at the bell of 2026-12-30T00:00Z (books equal); Part J: five checkers reading now",
+  "utc": "2026-12-30T00:09:05Z"
+ },
+ {
+  "doing": "Part J: five checkers read the code against the contract; the old suite (F-E5-1) and the 300-bell stateless run (F-E5-16) are being finished",
+  "files_changed_in_the_copy_in_ten_minutes": 2,
+  "utc": "2026-12-30T00:15:46Z"
+ },
+ {
+  "doing": "Part J: five checkers read the code against the contract; the old suite (F-E5-1) and the 300-bell stateless run (F-E5-16) are being finished",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-30T00:24:46Z"
+ },
+ {
+  "doing": "Part J: five checkers read the code against the contract; the old suite (F-E5-1) and the 300-bell stateless run (F-E5-16) are being finished",
+  "files_changed_in_the_copy_in_ten_minutes": 3,
+  "utc": "2026-12-30T00:33:46Z"
+ },
+ {
+  "doing": "Part J: five checkers read the code against the contract; the old suite (F-E5-1) and the 300-bell stateless run (F-E5-16) are being finished",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-30T00:42:46Z"
+ },
+ {
+  "doing": "Part J: five checkers read the code against the contract; the old suite (F-E5-1) and the 300-bell stateless run (F-E5-16) are being finished",
+  "files_changed_in_the_copy_in_ten_minutes": 15,
+  "utc": "2026-12-30T00:51:46Z"
+ },
+ {
+  "doing": "Part J: five checkers read the code against the contract; the old suite (F-E5-1) and the 300-bell stateless run (F-E5-16) are being finished",
+  "files_changed_in_the_copy_in_ten_minutes": 11,
+  "utc": "2026-12-30T01:00:46Z"
+ },
+ {
+  "part": "J the checkers",
+  "status": "five blind checkers reported: two CRITICAL and several MAJOR findings at the venue desk, the door and the probe; none in I37 (byte-identical over 130 bells and over a promotion in mid-stream); five fixers repairing, each with a fixture leg; F-E5-1 and F-E5-16 still being finished",
+  "utc": "2026-12-30T01:07:45Z"
+ },
+ {
+  "doing": "Part J: five checkers read the code against the contract; the old suite (F-E5-1) and the 300-bell stateless run (F-E5-16) are being finished",
+  "files_changed_in_the_copy_in_ten_minutes": 10,
+  "utc": "2026-12-30T01:09:46Z"
+ },
+ {
+  "doing": "Part J: five checkers read the code against the contract; the old suite (F-E5-1) and the 300-bell stateless run (F-E5-16) are being finished",
+  "files_changed_in_the_copy_in_ten_minutes": 6,
+  "utc": "2026-12-30T01:18:46Z"
+ },
+ {
+  "doing": "Part J: five checkers read the code against the contract; the old suite (F-E5-1) and the 300-bell stateless run (F-E5-16) are being finished",
+  "files_changed_in_the_copy_in_ten_minutes": 3,
+  "utc": "2026-12-30T01:27:46Z"
+ },
+ {
+  "doing": "Part J: five checkers read the code against the contract; the old suite (F-E5-1) and the 300-bell stateless run (F-E5-16) are being finished",
+  "files_changed_in_the_copy_in_ten_minutes": 5,
+  "utc": "2026-12-30T01:36:46Z"
+ },
+ {
+  "doing": "Part J: five checkers read the code against the contract; the old suite (F-E5-1) and the 300-bell stateless run (F-E5-16) are being finished",
+  "files_changed_in_the_copy_in_ten_minutes": 3,
+  "utc": "2026-12-30T01:45:46Z"
+ },
+ {
+  "part": "J the checkers",
+  "status": "done: findings repaired by five fixers, each with a fixture leg; committed in the copy as 04c2d69; the one pass of the nineteen fixtures on committed code begins",
+  "utc": "2026-12-30T01:49:07Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-E5-1 begins",
+  "utc": "2026-12-30T01:49:07Z"
+ },
+ {
+  "doing": "the one pass of fixtures F-E5-1..19 on committed code 04c2d69 (expect about two hours)",
+  "files_changed_in_the_copy_in_ten_minutes": 1,
+  "utc": "2026-12-30T01:54:46Z"
+ },
+ {
+  "doing": "the one pass of fixtures F-E5-1..19 on committed code 04c2d69 (expect about two hours)",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-30T02:03:46Z"
+ },
+ {
+  "doing": "the one pass of fixtures F-E5-1..19 on committed code 04c2d69 (expect about two hours)",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-30T02:12:46Z"
+ },
+ {
+  "doing": "the one pass of fixtures F-E5-1..19 on committed code 04c2d69 (expect about two hours)",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-30T02:21:46Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-E5-2 begins",
+  "utc": "2026-12-30T02:27:33Z"
+ },
+ {
+  "doing": "the one pass of fixtures F-E5-1..19 on committed code 04c2d69 (expect about two hours)",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-30T02:30:46Z"
+ },
+ {
+  "doing": "the one pass of fixtures F-E5-1..19 on committed code 04c2d69 (expect about two hours)",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-30T02:39:46Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-E5-3 begins",
+  "utc": "2026-12-30T02:48:22Z"
+ },
+ {
+  "doing": "the one pass of fixtures F-E5-1..19 on committed code 04c2d69 (expect about two hours)",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-30T02:48:46Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-E5-4 begins",
+  "utc": "2026-12-30T02:53:25Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-E5-5 begins",
+  "utc": "2026-12-30T02:54:00Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-E5-6 begins",
+  "utc": "2026-12-30T02:56:08Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-E5-7 begins",
+  "utc": "2026-12-30T02:56:14Z"
+ },
+ {
+  "doing": "the one pass of fixtures F-E5-1..19 on committed code 04c2d69 (expect about two hours)",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-30T02:57:46Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-E5-8 begins",
+  "utc": "2026-12-30T03:02:48Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-E5-9 begins",
+  "utc": "2026-12-30T03:04:03Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-E5-10 begins",
+  "utc": "2026-12-30T03:04:21Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-E5-11 begins",
+  "utc": "2026-12-30T03:05:24Z"
+ },
+ {
+  "doing": "the one pass of fixtures F-E5-1..19 on committed code 04c2d69 (expect about two hours)",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-30T03:06:46Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-E5-12 begins",
+  "utc": "2026-12-30T03:06:48Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-E5-13 begins",
+  "utc": "2026-12-30T03:07:42Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-E5-14 begins",
+  "utc": "2026-12-30T03:09:05Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-E5-15 begins",
+  "utc": "2026-12-30T03:09:13Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-E5-16 begins",
+  "utc": "2026-12-30T03:10:07Z"
+ },
+ {
+  "doing": "the one pass of fixtures F-E5-1..19 on committed code 04c2d69 (expect about two hours)",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-30T03:15:46Z"
+ },
+ {
+  "doing": "the one pass of fixtures F-E5-1..19 on committed code 04c2d69 (expect about two hours)",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-30T03:24:46Z"
+ },
+ {
+  "doing": "the one pass of fixtures F-E5-1..19 on committed code 04c2d69 (expect about two hours)",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-30T03:33:46Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-E5-17 begins",
+  "utc": "2026-12-30T03:39:28Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-E5-18 begins",
+  "utc": "2026-12-30T03:42:37Z"
+ },
+ {
+  "doing": "the one pass of fixtures F-E5-1..19 on committed code 04c2d69 (expect about two hours)",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-30T03:42:46Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-E5-19 begins",
+  "utc": "2026-12-30T03:43:14Z"
+ },
+ {
+  "doing": "the one pass of the fixtures ended: 18 of 19 GREEN",
+  "utc": "2026-12-30T03:43:15Z"
+ },
+ {
+  "part": "fixtures",
+  "status": "first pass on 04c2d69: 18 of 19 GREEN, F-E5-18 RED — the fixture compared the operator page with the head commit, which on committed code is the page itself; mended to compare with the gate page, committed 3806d13; the one pass of all nineteen begins again",
+  "utc": "2026-12-30T03:44:38Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-E5-1 begins",
+  "utc": "2026-12-30T03:44:38Z"
+ },
+ {
+  "doing": "the one pass again, on committed code 3806d13 (the first pass: 18 of 19, F-E5-18 RED by the fixture's own comparison)",
+  "files_changed_in_the_copy_in_ten_minutes": 1,
+  "utc": "2026-12-30T03:51:46Z"
+ },
+ {
+  "doing": "the one pass again, on committed code 3806d13 (the first pass: 18 of 19, F-E5-18 RED by the fixture's own comparison)",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-30T04:00:46Z"
+ },
+ {
+  "doing": "the one pass again, on committed code 3806d13 (the first pass: 18 of 19, F-E5-18 RED by the fixture's own comparison)",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-30T04:09:46Z"
+ },
+ {
+  "doing": "the one pass again, on committed code 3806d13 (the first pass: 18 of 19, F-E5-18 RED by the fixture's own comparison)",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-30T04:18:46Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-E5-2 begins",
+  "utc": "2026-12-30T04:22:57Z"
+ },
+ {
+  "doing": "the one pass again, on committed code 3806d13 (the first pass: 18 of 19, F-E5-18 RED by the fixture's own comparison)",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-30T04:27:46Z"
+ },
+ {
+  "doing": "the one pass again, on committed code 3806d13 (the first pass: 18 of 19, F-E5-18 RED by the fixture's own comparison)",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-30T04:36:46Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-E5-3 begins",
+  "utc": "2026-12-30T04:43:50Z"
+ },
+ {
+  "doing": "the one pass again, on committed code 3806d13 (the first pass: 18 of 19, F-E5-18 RED by the fixture's own comparison)",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-30T04:45:46Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-E5-4 begins",
+  "utc": "2026-12-30T04:48:53Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-E5-5 begins",
+  "utc": "2026-12-30T04:49:27Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-E5-6 begins",
+  "utc": "2026-12-30T04:51:34Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-E5-7 begins",
+  "utc": "2026-12-30T04:51:40Z"
+ },
+ {
+  "doing": "the one pass again, on committed code 3806d13 (the first pass: 18 of 19, F-E5-18 RED by the fixture's own comparison)",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-30T04:54:46Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-E5-8 begins",
+  "utc": "2026-12-30T04:58:01Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-E5-9 begins",
+  "utc": "2026-12-30T04:59:14Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-E5-10 begins",
+  "utc": "2026-12-30T04:59:32Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-E5-11 begins",
+  "utc": "2026-12-30T05:00:36Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-E5-12 begins",
+  "utc": "2026-12-30T05:01:58Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-E5-13 begins",
+  "utc": "2026-12-30T05:02:52Z"
+ },
+ {
+  "doing": "the one pass again, on committed code 3806d13 (the first pass: 18 of 19, F-E5-18 RED by the fixture's own comparison)",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-30T05:03:47Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-E5-14 begins",
+  "utc": "2026-12-30T05:04:15Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-E5-15 begins",
+  "utc": "2026-12-30T05:04:22Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-E5-16 begins",
+  "utc": "2026-12-30T05:05:16Z"
+ },
+ {
+  "doing": "the one pass again, on committed code 3806d13 (the first pass: 18 of 19, F-E5-18 RED by the fixture's own comparison)",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-30T05:12:47Z"
+ },
+ {
+  "doing": "the one pass again, on committed code 3806d13 (the first pass: 18 of 19, F-E5-18 RED by the fixture's own comparison)",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-30T05:21:47Z"
+ },
+ {
+  "doing": "the one pass again, on committed code 3806d13 (the first pass: 18 of 19, F-E5-18 RED by the fixture's own comparison)",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-30T05:30:47Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-E5-17 begins",
+  "utc": "2026-12-30T05:34:24Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-E5-18 begins",
+  "utc": "2026-12-30T05:37:32Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-E5-19 begins",
+  "utc": "2026-12-30T05:38:09Z"
+ },
+ {
+  "doing": "the one pass of the fixtures ended: 19 of 19 GREEN",
+  "utc": "2026-12-30T05:38:10Z"
+ },
+ {
+  "part": "fixtures",
+  "status": "19 of 19 GREEN in one pass on committed code 3806d13 (820 green legs, 112 red legs shown failing); Part K begins",
+  "utc": "2026-12-30T05:39:45Z"
+ },
+ {
+  "doing": "Part K: restore point, promotion, three timer runs",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-30T05:39:47Z"
+ },
+ {
+  "doing": "Part K: restore point, promotion, three timer runs",
+  "files_changed_in_the_copy_in_ten_minutes": 112,
+  "utc": "2026-12-30T05:48:47Z"
+ },
+ {
+  "part": "K into service",
+  "status": "done: restore point before-ENGINE5_78c40dc.bundle verified; promoted by bin/promote at 2026-12-30T05:39:57Z, IN SERVICE d1ffdda, verify ALL INTACT; ARMED as found; three timer runs after it clean; no fixture item left in the keychain; reviewer copy laid; the build copy removed",
+  "utc": "2026-12-30T05:52:22Z"
+ },
+ {
+  "part": "L the build document",
+  "status": "done: exchange/reports/BUILD_2026-12-29_ENGINE5.md written, STATUS appended to the ledger, queue copy stamped BUILT; the commit of research_outputs/engine5 and the one publish follow",
+  "utc": "2026-12-30T05:52:22Z"
+ }
+]
