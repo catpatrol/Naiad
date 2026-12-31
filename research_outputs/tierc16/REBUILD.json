@@ -1,0 +1,500 @@
+{
+ "17.C.BREAK.P.add_minus_base_perbar": [
+  "-3.35",
+  "2.47"
+ ],
+ "17.C.BREAK.P.add_perbar": "5.30",
+ "17.C.BREAK.P.adds": "422",
+ "17.C.BREAK.P.base_perbar": "5.71",
+ "17.C.BREAK.P.base_sharpe": "1.75",
+ "17.C.BREAK.P.pyr_minus_base": [
+  "-0.09",
+  "0.06"
+ ],
+ "17.C.BREAK.P.pyr_sharpe": "1.73",
+ "17.C.BREAK.P.trades": "1278",
+ "17.C.BREAK.P.with_add_pct": "30.6",
+ "17.C.BREAK.PG.add_minus_base_perbar": [
+  "-3.15",
+  "5.72"
+ ],
+ "17.C.BREAK.PG.add_perbar": "7.48",
+ "17.C.BREAK.PG.adds": "138",
+ "17.C.BREAK.PG.base_perbar": "5.71",
+ "17.C.BREAK.PG.base_sharpe": "1.75",
+ "17.C.BREAK.PG.pyr_minus_base": [
+  "-0.01",
+  "0.05"
+ ],
+ "17.C.BREAK.PG.pyr_sharpe": "1.78",
+ "17.C.BREAK.PG.trades": "1278",
+ "17.C.BREAK.PG.with_add_pct": "10.2",
+ "17.C.BREAK.S.add_minus_base_perbar": [
+  "1.73",
+  "5.44"
+ ],
+ "17.C.BREAK.S.add_perbar": "9.27",
+ "17.C.BREAK.S.adds": "968",
+ "17.C.BREAK.S.base_perbar": "5.71",
+ "17.C.BREAK.S.base_sharpe": "1.75",
+ "17.C.BREAK.S.pyr_minus_base": [
+  "-0.06",
+  "0.20"
+ ],
+ "17.C.BREAK.S.pyr_sharpe": "1.82",
+ "17.C.BREAK.S.trades": "1278",
+ "17.C.BREAK.S.with_add_pct": "46.7",
+ "17.C.RUN.P.add_minus_base_perbar": [
+  "-0.63",
+  "0.97"
+ ],
+ "17.C.RUN.P.add_perbar": "2.70",
+ "17.C.RUN.P.adds": "622",
+ "17.C.RUN.P.base_perbar": "2.51",
+ "17.C.RUN.P.base_sharpe": "1.42",
+ "17.C.RUN.P.pyr_minus_base": [
+  "-0.15",
+  "0.09"
+ ],
+ "17.C.RUN.P.pyr_sharpe": "1.39",
+ "17.C.RUN.P.trades": "2520",
+ "17.C.RUN.P.with_add_pct": "17.3",
+ "17.C.RUN.PG.add_minus_base_perbar": [
+  "-0.80",
+  "1.02"
+ ],
+ "17.C.RUN.PG.add_perbar": "2.68",
+ "17.C.RUN.PG.adds": "444",
+ "17.C.RUN.PG.base_perbar": "2.51",
+ "17.C.RUN.PG.base_sharpe": "1.42",
+ "17.C.RUN.PG.pyr_minus_base": [
+  "-0.14",
+  "0.09"
+ ],
+ "17.C.RUN.PG.pyr_sharpe": "1.40",
+ "17.C.RUN.PG.trades": "2520",
+ "17.C.RUN.PG.with_add_pct": "11.8",
+ "17.C.RUN.S.add_minus_base_perbar": [
+  "0.39",
+  "1.33"
+ ],
+ "17.C.RUN.S.add_perbar": "3.35",
+ "17.C.RUN.S.adds": "871",
+ "17.C.RUN.S.base_perbar": "2.51",
+ "17.C.RUN.S.base_sharpe": "1.42",
+ "17.C.RUN.S.pyr_minus_base": [
+  "0.04",
+  "0.20"
+ ],
+ "17.C.RUN.S.pyr_sharpe": "1.54",
+ "17.C.RUN.S.trades": "2520",
+ "17.C.RUN.S.with_add_pct": "21.0",
+ "17.R1.ci": [
+  "0.74",
+  "2.05"
+ ],
+ "17.R1.perbar": "2.51",
+ "17.R1.sharpe": "1.42",
+ "17.R2.ci": [
+  "1.11",
+  "2.37"
+ ],
+ "17.R2.mean_pct": "3.19",
+ "17.R2.median_pct": "-0.05",
+ "17.R2.perbar": "5.71",
+ "17.R2.perbar_minus_null": [
+  "2.02",
+  "4.49"
+ ],
+ "17.R2.sharpe": "1.75",
+ "17.R2.trades": "1278",
+ "17.R2.winners_pct": "49.8",
+ "17.R3.ARM.mean": "0.400",
+ "17.R3.ARM.minus_upmonth": [
+  "-0.261",
+  "0.307"
+ ],
+ "17.R3.ARM.n": "1396",
+ "17.R3.BELL.mean": "0.610",
+ "17.R3.BELL.minus_upmonth": [
+  "-0.185",
+  "0.645"
+ ],
+ "17.R3.BELL.n": "269",
+ "17.R3.BREAK.mean": "1.109",
+ "17.R3.BREAK.minus_upmonth": [
+  "0.400",
+  "1.032"
+ ],
+ "17.R3.BREAK.n": "2571",
+ "17.R3.TRIGGER.mean": "0.255",
+ "17.R3.TRIGGER.minus_upmonth": [
+  "-0.347",
+  "0.102"
+ ],
+ "17.R3.TRIGGER.n": "884",
+ "17.R3.UPMONTH.mean": "0.383",
+ "17.R3.UPMONTH.n": "80712",
+ "17.R4.ci": [
+  "0.85",
+  "2.10"
+ ],
+ "17.R4.perbar": "3.27",
+ "17.R4.perbar_minus_null": [
+  "0.26",
+  "1.31"
+ ],
+ "17.R4.sharpe": "1.50",
+ "17.R5.E26.minus_clock": [
+  "-0.48",
+  "0.16"
+ ],
+ "17.R5.E26.sharpe": "1.61",
+ "17.R5.E26.trades": "987",
+ "17.R5.E89.minus_clock": [
+  "-0.56",
+  "0.15"
+ ],
+ "17.R5.E89.sharpe": "1.57",
+ "17.R5.E89.trades": "748",
+ "17.R5.ET.minus_clock": [
+  "-0.69",
+  "-0.08"
+ ],
+ "17.R5.ET.sharpe": "1.39",
+ "17.R5.ET.trades": "987",
+ "17.R6.NONE.sharpe": "1.75",
+ "17.R6.ST1.dist_atr_median": "1.77",
+ "17.R6.ST1.hit_pct": "53.8",
+ "17.R6.ST1.minus_nostop": [
+  "-0.81",
+  "-0.30"
+ ],
+ "17.R6.ST1.sharpe": "1.22",
+ "17.R6.ST1.stopped": "758",
+ "17.R6.ST1.trades": "1410",
+ "17.R6.ST2.dist_atr_median": "4.54",
+ "17.R6.ST2.hit_pct": "14.1",
+ "17.R6.ST2.minus_nostop": [
+  "-0.55",
+  "-0.11"
+ ],
+ "17.R6.ST2.sharpe": "1.43",
+ "17.R6.ST2.stopped": "184",
+ "17.R6.ST2.trades": "1305",
+ "17.R6.ST3.dist_atr_median": "4.00",
+ "17.R6.ST3.hit_pct": "20.2",
+ "17.R6.ST3.minus_nostop": [
+  "-0.53",
+  "-0.20"
+ ],
+ "17.R6.ST3.sharpe": "1.39",
+ "17.R6.ST3.stopped": "263",
+ "17.R6.ST3.trades": "1304",
+ "17.R6.ST4.dist_atr_median": "6.00",
+ "17.R6.ST4.hit_pct": "5.5",
+ "17.R6.ST4.minus_nostop": [
+  "-0.45",
+  "-0.14"
+ ],
+ "17.R6.ST4.sharpe": "1.45",
+ "17.R6.ST4.stopped": "72",
+ "17.R6.ST4.trades": "1303",
+ "17.R6.ST5.dist_atr_median": "8.00",
+ "17.R6.ST5.hit_pct": "2.0",
+ "17.R6.ST5.minus_nostop": [
+  "-0.33",
+  "-0.04"
+ ],
+ "17.R6.ST5.sharpe": "1.58",
+ "17.R6.ST5.stopped": "26",
+ "17.R6.ST5.trades": "1303",
+ "17.R7.all.le_minus1R_pct": "15.1",
+ "17.R7.all.mean_R": "0.28",
+ "17.R7.all.median_R": "-0.02",
+ "17.R7.all.n": "1284",
+ "17.R7.all.winners_pct": "49.1",
+ "17.R7.never.le_minus1R_pct": "24.9",
+ "17.R7.never.mean_R": "-0.45",
+ "17.R7.never.median_R": "-0.40",
+ "17.R7.never.n": "682",
+ "17.R7.never.winners_pct": "17.6",
+ "17.R7.reached.le_minus1R_pct": "4.0",
+ "17.R7.reached.mean_R": "1.11",
+ "17.R7.reached.median_R": "0.65",
+ "17.R7.reached.n": "602",
+ "17.R7.reached.winners_pct": "84.9",
+ "17.R7.risk_atr_median": "4.54",
+ "17.R7.share_reached_pct": "46.9",
+ "17.R8.1154.coins": "15",
+ "17.R8.1154.events": "577",
+ "17.R8.1154.minus_null": [
+  "-0.22",
+  "3.98"
+ ],
+ "17.R8.1154.null_perbar": "1.61",
+ "17.R8.1154.perbar": "3.40",
+ "17.R8.654.coins": "17",
+ "17.R8.654.events": "895",
+ "17.R8.654.minus_null": [
+  "-0.85",
+  "2.85"
+ ],
+ "17.R8.654.null_perbar": "2.26",
+ "17.R8.654.perbar": "3.24",
+ "17.R9.perbar": "2.64",
+ "17.R9.perbar_minus_null": [
+  "-1.05",
+  "1.31"
+ ],
+ "17.R9.sharpe": "1.04",
+ "30.C.BREAK.P.add_minus_base_perbar": [
+  "-2.12",
+  "2.63"
+ ],
+ "30.C.BREAK.P.add_perbar": "4.40",
+ "30.C.BREAK.P.adds": "699",
+ "30.C.BREAK.P.base_perbar": "4.20",
+ "30.C.BREAK.P.base_sharpe": "1.33",
+ "30.C.BREAK.P.pyr_minus_base": [
+  "-0.02",
+  "0.10"
+ ],
+ "30.C.BREAK.P.pyr_sharpe": "1.37",
+ "30.C.BREAK.P.trades": "1860",
+ "30.C.BREAK.P.with_add_pct": "34.5",
+ "30.C.BREAK.PG.add_minus_base_perbar": [
+  "-3.44",
+  "5.43"
+ ],
+ "30.C.BREAK.PG.add_perbar": "5.48",
+ "30.C.BREAK.PG.adds": "229",
+ "30.C.BREAK.PG.base_perbar": "4.20",
+ "30.C.BREAK.PG.base_sharpe": "1.33",
+ "30.C.BREAK.PG.pyr_minus_base": [
+  "-0.00",
+  "0.09"
+ ],
+ "30.C.BREAK.PG.pyr_sharpe": "1.38",
+ "30.C.BREAK.PG.trades": "1860",
+ "30.C.BREAK.PG.with_add_pct": "11.9",
+ "30.C.BREAK.S.add_minus_base_perbar": [
+  "0.56",
+  "3.85"
+ ],
+ "30.C.BREAK.S.add_perbar": "6.50",
+ "30.C.BREAK.S.adds": "1336",
+ "30.C.BREAK.S.base_perbar": "4.20",
+ "30.C.BREAK.S.base_sharpe": "1.33",
+ "30.C.BREAK.S.pyr_minus_base": [
+  "-0.12",
+  "0.10"
+ ],
+ "30.C.BREAK.S.pyr_sharpe": "1.32",
+ "30.C.BREAK.S.trades": "1860",
+ "30.C.BREAK.S.with_add_pct": "46.1",
+ "30.C.RUN.P.add_minus_base_perbar": [
+  "-1.01",
+  "0.91"
+ ],
+ "30.C.RUN.P.add_perbar": "1.10",
+ "30.C.RUN.P.adds": "1076",
+ "30.C.RUN.P.base_perbar": "1.19",
+ "30.C.RUN.P.base_sharpe": "0.82",
+ "30.C.RUN.P.pyr_minus_base": [
+  "-0.19",
+  "0.05"
+ ],
+ "30.C.RUN.P.pyr_sharpe": "0.74",
+ "30.C.RUN.P.trades": "4606",
+ "30.C.RUN.P.with_add_pct": "16.7",
+ "30.C.RUN.PG.add_minus_base_perbar": [
+  "-1.20",
+  "0.95"
+ ],
+ "30.C.RUN.PG.add_perbar": "1.06",
+ "30.C.RUN.PG.adds": "739",
+ "30.C.RUN.PG.base_perbar": "1.19",
+ "30.C.RUN.PG.base_sharpe": "0.82",
+ "30.C.RUN.PG.pyr_minus_base": [
+  "-0.19",
+  "0.04"
+ ],
+ "30.C.RUN.PG.pyr_sharpe": "0.74",
+ "30.C.RUN.PG.trades": "4606",
+ "30.C.RUN.PG.with_add_pct": "11.1",
+ "30.C.RUN.S.add_minus_base_perbar": [
+  "0.12",
+  "1.24"
+ ],
+ "30.C.RUN.S.add_perbar": "1.86",
+ "30.C.RUN.S.adds": "1518",
+ "30.C.RUN.S.base_perbar": "1.19",
+ "30.C.RUN.S.base_sharpe": "0.82",
+ "30.C.RUN.S.pyr_minus_base": [
+  "-0.04",
+  "0.15"
+ ],
+ "30.C.RUN.S.pyr_sharpe": "0.87",
+ "30.C.RUN.S.trades": "4606",
+ "30.C.RUN.S.with_add_pct": "20.3",
+ "30.R1.ci": [
+  "0.11",
+  "1.49"
+ ],
+ "30.R1.perbar": "1.19",
+ "30.R1.sharpe": "0.82",
+ "30.R2.ci": [
+  "0.79",
+  "1.84"
+ ],
+ "30.R2.mean_pct": "2.21",
+ "30.R2.median_pct": "-0.63",
+ "30.R2.perbar": "4.20",
+ "30.R2.perbar_minus_null": [
+  "1.85",
+  "4.39"
+ ],
+ "30.R2.sharpe": "1.33",
+ "30.R2.trades": "1860",
+ "30.R2.winners_pct": "46.8",
+ "30.R3.ARM.mean": "0.299",
+ "30.R3.ARM.minus_upmonth": [
+  "-0.194",
+  "0.470"
+ ],
+ "30.R3.ARM.n": "2610",
+ "30.R3.BELL.mean": "0.175",
+ "30.R3.BELL.minus_upmonth": [
+  "-0.319",
+  "0.339"
+ ],
+ "30.R3.BELL.n": "481",
+ "30.R3.BREAK.mean": "0.711",
+ "30.R3.BREAK.minus_upmonth": [
+  "0.345",
+  "0.758"
+ ],
+ "30.R3.BREAK.n": "3588",
+ "30.R3.TRIGGER.mean": "-0.093",
+ "30.R3.TRIGGER.minus_upmonth": [
+  "-0.493",
+  "-0.028"
+ ],
+ "30.R3.TRIGGER.n": "1223",
+ "30.R3.UPMONTH.mean": "0.168",
+ "30.R3.UPMONTH.n": "121161",
+ "30.R4.ci": [
+  "0.24",
+  "1.51"
+ ],
+ "30.R4.perbar": "1.59",
+ "30.R4.perbar_minus_null": [
+  "-0.29",
+  "1.14"
+ ],
+ "30.R4.sharpe": "0.91",
+ "30.R5.E26.minus_clock": [
+  "-0.44",
+  "0.10"
+ ],
+ "30.R5.E26.sharpe": "1.15",
+ "30.R5.E26.trades": "1515",
+ "30.R5.E89.minus_clock": [
+  "-0.63",
+  "0.03"
+ ],
+ "30.R5.E89.sharpe": "1.05",
+ "30.R5.E89.trades": "1246",
+ "30.R5.ET.minus_clock": [
+  "-0.45",
+  "0.19"
+ ],
+ "30.R5.ET.sharpe": "1.19",
+ "30.R5.ET.trades": "1489",
+ "30.R6.NONE.sharpe": "1.33",
+ "30.R6.ST1.dist_atr_median": "1.77",
+ "30.R6.ST1.hit_pct": "57.1",
+ "30.R6.ST1.minus_nostop": [
+  "-1.07",
+  "-0.43"
+ ],
+ "30.R6.ST1.sharpe": "0.59",
+ "30.R6.ST1.stopped": "1175",
+ "30.R6.ST1.trades": "2056",
+ "30.R6.ST2.dist_atr_median": "4.62",
+ "30.R6.ST2.hit_pct": "13.9",
+ "30.R6.ST2.minus_nostop": [
+  "-0.53",
+  "-0.15"
+ ],
+ "30.R6.ST2.sharpe": "0.98",
+ "30.R6.ST2.stopped": "264",
+ "30.R6.ST2.trades": "1893",
+ "30.R6.ST3.dist_atr_median": "4.00",
+ "30.R6.ST3.hit_pct": "19.5",
+ "30.R6.ST3.minus_nostop": [
+  "-0.62",
+  "-0.21"
+ ],
+ "30.R6.ST3.sharpe": "0.91",
+ "30.R6.ST3.stopped": "369",
+ "30.R6.ST3.trades": "1895",
+ "30.R6.ST4.dist_atr_median": "6.00",
+ "30.R6.ST4.hit_pct": "6.1",
+ "30.R6.ST4.minus_nostop": [
+  "-0.50",
+  "-0.12"
+ ],
+ "30.R6.ST4.sharpe": "1.02",
+ "30.R6.ST4.stopped": "114",
+ "30.R6.ST4.trades": "1884",
+ "30.R6.ST5.dist_atr_median": "8.00",
+ "30.R6.ST5.hit_pct": "1.7",
+ "30.R6.ST5.minus_nostop": [
+  "-0.14",
+  "-0.00"
+ ],
+ "30.R6.ST5.sharpe": "1.26",
+ "30.R6.ST5.stopped": "32",
+ "30.R6.ST5.trades": "1881",
+ "30.R7.all.le_minus1R_pct": "14.9",
+ "30.R7.all.mean_R": "0.14",
+ "30.R7.all.median_R": "-0.08",
+ "30.R7.all.n": "1875",
+ "30.R7.all.winners_pct": "44.9",
+ "30.R7.never.le_minus1R_pct": "23.6",
+ "30.R7.never.mean_R": "-0.44",
+ "30.R7.never.median_R": "-0.36",
+ "30.R7.never.n": "1022",
+ "30.R7.never.winners_pct": "15.7",
+ "30.R7.reached.le_minus1R_pct": "4.6",
+ "30.R7.reached.mean_R": "0.85",
+ "30.R7.reached.median_R": "0.49",
+ "30.R7.reached.n": "853",
+ "30.R7.reached.winners_pct": "80.0",
+ "30.R7.risk_atr_median": "4.62",
+ "30.R7.share_reached_pct": "45.5",
+ "30.R8.1154.coins": "30",
+ "30.R8.1154.events": "1142",
+ "30.R8.1154.minus_null": [
+  "0.05",
+  "5.82"
+ ],
+ "30.R8.1154.null_perbar": "0.69",
+ "30.R8.1154.perbar": "3.61",
+ "30.R8.654.coins": "30",
+ "30.R8.654.events": "1905",
+ "30.R8.654.minus_null": [
+  "0.35",
+  "4.38"
+ ],
+ "30.R8.654.null_perbar": "1.05",
+ "30.R8.654.perbar": "3.31",
+ "30.R9.perbar": "1.94",
+ "30.R9.perbar_minus_null": [
+  "-0.60",
+  "2.04"
+ ],
+ "30.R9.sharpe": "0.66"
+}

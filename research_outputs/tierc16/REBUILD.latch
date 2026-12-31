@@ -1,0 +1,10 @@
+{
+ "sha256": {
+  "OPENED_PATHS_B.txt": "9b02d8e71bf64f86dbd2afb76677b73ad3d08969806c7db40011020f59dbf08d",
+  "REBUILD.json": "c7cfe4a9a7765fdd931458560e23481aba8293d62be77ca40e042ce8ccb8356a",
+  "TOY.json": "a9788b148bd5e660f13f67db7e0242813a51404ead9e1a0a5202e7f0a9dc8198",
+  "scripts/tierc16_rules.py": "1b3dff78aeedf124a14ce5a4e19d1604315b53c00686be675c7471cb9257016e"
+ },
+ "utc": "2026-12-31T11:28:02Z",
+ "what": "TIER-C16 · REBUILD.latch — Parts C and D are complete; only now may after_the_latch/ be opened"
+}

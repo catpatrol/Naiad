@@ -1,0 +1,154 @@
+{
+ "mended": {
+  "first_reader_said": "This matters only for a tape with a missing (or doubled) 4-hour bar; on tapes with no hole the section is exact. Part B, step 3: 'live(g) = the number of tapes whose row at g has index >= W', and step 4: 'the sum of net' over the tapes at g'. That places a row by its own open_time. Lines 119-122 use only the tape's FIRST open_time (a = (ot[0] - lo) // MS_4H) and then put row t at grid slot a + t, never looking at ot[t] and never checking that the tape has no holes. Input on which they part: a panel of two tapes where one lacks a single bar at some row. Every later row of that tape lands 4 hours too early, so bar(g), live(g) and the per-day x, num and den differ from the text, with no error raised. B0 does not promise tapes without holes. Part B says steps 1 to 4 are what the ruler's Panel.score does, and the ruler may place rows the same way; I was not allowed to open it or the data, so whether any real tape has a hole must be checked. Side note, not a departure from the text: if every tape has W rows or fewer, line 125 raises an error (min of an empty array); the text says nothing about that case, and only the R8 rows guard against it (line 535).",
+  "mend": "panel_days now puts each row at the grid time of its own open_time; the whole toy was run again: TOY.json the same to the byte",
+  "section": "B3"
+ },
+ "reader": {
+  "items": [
+   {
+    "difference": "",
+    "section": "B1",
+    "verdict": "EXACT",
+    "what_was_checked": "Lines 44-73 and 87-100: ATR includes row t, undefined month becomes 0, and arm, trigger and bell are false at row 0. ll20 is rows t-20..t-1 (rolling then shift 1), pivots run p=5..n-6 with < before and <= after, and lastpiv takes p<=t-5."
+   },
+   {
+    "difference": "",
+    "section": "B2",
+    "verdict": "EXACT",
+    "what_was_checked": "Lines 104-106: coin_pnl(d, w) is called with default arguments, undefined net becomes 0, and held is returned as given. Every wish in rows_of_panel goes through this function (line 449, and line 272 for the stops)."
+   },
+   {
+    "difference": "",
+    "section": "B3",
+    "verdict": "EXACT",
+    "what_was_checked": "Lines 110-151: grid from lo to hi, n<=W left out, net from row W, u[t]=|w[t-1]| via w[W-1:n-1], live>=1, bar=sum/live, and UTC days from first to last counted with 0 on empty ones. Per bar and its interval are ratios of sums on one shared ix, times 10,000, then ruler.ci; every difference is taken A minus B."
+   },
+   {
+    "difference": "",
+    "section": "B4",
+    "verdict": "EXACT",
+    "what_was_checked": "Lines 155-168 and 472-482: rows WARM<=i<=n-19, v=(close[i+18]-close[i])/ATR[i], buckets of 24 hours from the panel's lo, nd as written, and the interval is event minus up-month on the same ix. Part B does not define the five events; the code's TRIGGER also requires month>0 (line 473), which I could not check from Part B."
+   },
+   {
+    "difference": "",
+    "section": "B5",
+    "verdict": "EXACT",
+    "what_was_checked": "Lines 172-190: in a trade, strong sets last=t before the test t-last>=18, and the end row has wish 0 with no new entry (elif). An open last trade is not listed but its wish stays; the move is close[exit]/close[entry]-1 (line 461)."
+   },
+   {
+    "difference": "",
+    "section": "B6",
+    "verdict": "EXACT",
+    "what_was_checked": "Lines 194-219: mx starts at the entry close and takes in row t before the test. E26 and E89 need age>=6, ET is a strict < on mx-3*ATR[t] with no age limit, the end row is 0 with no re-entry, and strong bars inside a trade are ignored."
+   },
+   {
+    "difference": "",
+    "section": "B7",
+    "verdict": "EXACT",
+    "what_was_checked": "Lines 223-277: new trade when t-last>17 or dead, the five stops, count and distance from WARM, then next row; otherwise last=t and B runs on the same row. B tests low<=stop and w[t-1]>0, fills at min(stop,open)*0.995, and the money correction applies only to stopped rows t>=WARM. w[t-1] is never read at row 0."
+   },
+   {
+    "difference": "",
+    "section": "B8",
+    "verdict": "EXACT",
+    "what_was_checked": "Lines 281-310: starts at WARM, and the inner loop runs (a) stop, (b) strong, (c) reached, (d) clock, (e) next row, in that order, so a stop row never sets reached. A trade cut by the tape's end is dropped and the walk stops; the next t is u+1 after a stop, else u."
+   },
+   {
+    "difference": "",
+    "section": "B9",
+    "verdict": "EXACT",
+    "what_was_checked": "Lines 314-326 and 529-542: month>0, low<=e, close>e and previous close > previous e, false at row 0, then hold 18. The warm-up max(1300, 3L) is passed for both the wall's wish and the up-month wish (line 536)."
+   },
+   {
+    "difference": "",
+    "section": "B10",
+    "verdict": "EXACT",
+    "what_was_checked": "Lines 330-339: NULL is 1 where month>0, CORE is 1 where win and month>0, and SPRING is ruler.hold of the spring events as 1.0 or 0.0 with 18. No warm-up is applied inside the wishes; it comes later in panel_days."
+   },
+   {
+    "difference": "",
+    "section": "B11",
+    "verdict": "EXACT",
+    "what_was_checked": "Lines 343-415 and 551-567: entry row resets, then end, gate, event, add, wishes in that order. The leg logic was checked for strict high>Hh, size test on ATR[tH], void before touch, tb moving, t-tb<=6, PG gate last, and spent only on a real add. Base, wb+wa and wa each get their own coin_pnl."
+   }
+  ],
+  "summary": "All eleven sections read as EXACT: I looked for a mistake in every comparison sign, index, range end, step order and state reset, and found none. I also found no sentence in Part B whose two honest readings would change the program's result.\n\nThis was done by reading only; nothing was run, and the ruler was not opened. It therefore assumes the ruler's functions behave as Part B describes, including that boot_index gives one draw per row and the same draws each time for the same number of days (the program caches them, lines 132-134).\n\nThree things lie outside Part B or are left open by it, and are not differences:\n- The TRIGGER event in rows R3 is trigger AND month>0 (line 473). Part B does not name the R3 events, so this needs checking against the part that does.\n- Which trades enter the R2, R5 and C counts (entry >= WARM, lines 461, 497, 557), and the R6 stopped count (stop row >= WARM, line 509), are not stated in B5, B6 or B11. In R6 a trade entered before WARM and stopped after it adds to 'stopped' but not to 'trades'.\n- Part B does not say what to do when a sum of den is 0, or when no tape is longer than the warm-up. The program prints 'none' for a per-bar with den 0, guards the no-tape case only for the walls (line 535), and would raise an error at line 125 for the other rows.",
+  "who": "a reader, step by step, on the program as latched"
+ },
+ "rules_sha256": "1b3dff78aeedf124a14ce5a4e19d1604315b53c00686be675c7471cb9257016e",
+ "twin": {
+  "first_read_on_sha256": "931372cec51ac76dd6ca78bd29defa9e3ba084be56ccc6b16fcf73d859928e53",
+  "items": [
+   {
+    "difference": "",
+    "section": "B1",
+    "verdict": "EXACT",
+    "what_was_checked": "Compared row by row on 142 made-up tapes (443,688 bars): the four averages, ATR with row t included (line 46), month with undefined set to 0 (89), strong and spring (90-91), win/up26/t89 (92-94), arm/trigger/bell false at row 0 (49-53, 95-97), ll20 without row t (98), pivot lows for 5 <= p <= n-6 with < on the left and <= on the right (56-61), and lastpiv (64-73). That covers 8,815 strong bars, 6,107 springs, 26,136 pivot lows, 3,209 arms, 2,604 triggers and 753 bells. Everything was equal; ATR differed only by floating-point rounding (at most 7e-16 relative)."
+   },
+   {
+    "difference": "",
+    "section": "B2",
+    "verdict": "EXACT",
+    "what_was_checked": "Lines 104-106: the ruler's coin_pnl with its default arguments, undefined net set to 0, and held returned as the position carried over row t. Three wishes per tape (clock, up-month and an odd one with negative and half units) were equal on every row of all 142 tapes."
+   },
+   {
+    "difference": "",
+    "section": "B3",
+    "verdict": "EXACT",
+    "what_was_checked": "Lines 110-151 on 12 made-up panels (50 tapes, different starts and ends): the grid from lo, tapes of W rows or fewer left out, |w[t-1]| from row W on, the live count, bar and day sums with 0 on empty days, num and den, the per-bar figure, and the 1,000-draw interval as step 7 writes it. Three panels hold a tape well short of the warm-up (385, 459 and 1,031 rows), six hold one of exactly 1,300 rows, and three have a stretch where no tape counts. 420 panel wishes (261,235 days) and 408 difference intervals agreed, counting those run for the later sections. The text gives no per-bar figure when nothing was held; the program returns undefined there."
+   },
+   {
+    "difference": "",
+    "section": "B4",
+    "verdict": "EXACT",
+    "what_was_checked": "Lines 155-168 with the interval at 142-147: rows from WARM to n-19, the 18-row move divided by ATR[i], 24-hour buckets counted from lo and not from midnight, the number of buckets, num, den, mean, N and the interval against the up-month bar. 42,790 event rows on 12 panels agreed (39,915 up-month, 1,644 break, 620 arm, 492 trigger, 119 bell), including panels whose shortest tape sets lo or ends last."
+   },
+   {
+    "difference": "",
+    "section": "B5",
+    "verdict": "EXACT",
+    "what_was_checked": "Lines 172-190, in the text's order: a strong bar resets last before the 18-row test, the trade ends at t - last >= 18, no trade begins on the end row, and a trade still open at the last row is not listed as closed. The wish and all 3,832 closed trades were identical; 40 tapes ended inside a trade."
+   },
+   {
+    "difference": "",
+    "section": "B6",
+    "verdict": "EXACT",
+    "what_was_checked": "Lines 194-219: mx is updated with row t before the test, age >= 6 for E26 and E89, strict < for ET, and no re-entry on the end row. Wishes and closed trades were identical (E26 2,601, E89 1,862, ET 3,183), including exact ties at 3 ATR on whole-number prices; the panel figures of the three wishes agreed too."
+   },
+   {
+    "difference": "",
+    "section": "B7",
+    "verdict": "EXACT",
+    "what_was_checked": "Lines 223-277: step A (new trade when t - last > 17 or dead, the stop of each rung, counted and distance from WARM, straight to the next row), a strong bar inside a trade falling through to step B, step B (low <= stop with w[t-1] > 0, fill, rs, dead), then the money correction on stopped rows from WARM. Wishes, stopped rows, rs, counts, distances and money agreed for all six rungs. Stops: ST1 2,639, ST2 763, ST3 1,270, ST4 486, ST5 203, NONE 0 (3,266 of them from row 1300 on)."
+   },
+   {
+    "difference": "",
+    "section": "B8",
+    "verdict": "EXACT",
+    "what_was_checked": "Lines 281-310: start at WARM, then inside the trade the order (a) stop, (b) strong, (c) reached, (d) clock, (e) next row; an unfinished trade is dropped and the walk stops; it restarts at u+1 after a stop and at u otherwise. All 2,382 trades agreed on entry, exit row, R, stopped (460), reached (1,303) and risk over ATR."
+   },
+   {
+    "difference": "",
+    "section": "B9",
+    "verdict": "EXACT",
+    "what_was_checked": "Lines 314-326: the four conditions with row 0 false, hold for 18, and the warm-up max(1300, 3L) = 1962 and 3462. 1,369 wall events at L = 654 and 933 at L = 1154 were identical on all tapes. On the 12 panels the wall wish and the up-month wish were both scored at that warm-up, and their difference intervals agreed."
+   },
+   {
+    "difference": "",
+    "section": "B10",
+    "verdict": "EXACT",
+    "what_was_checked": "Lines 330-339: NULL (month > 0), CORE (win and month > 0) and SPRING (hold of the spring event for 18). Every row agreed on all tapes (213,292 up-month bars, 170,687 core bars, 6,107 springs), as did the CORE and SPRING panel figures and their intervals against NULL."
+   },
+   {
+    "difference": "",
+    "section": "B11",
+    "verdict": "EXACT",
+    "what_was_checked": "Lines 343-415, in the text's order: entry row, 1 the end, 2 the gate, 3 the event (S at 2 then 4 ATR; P and PG with new leg, 2 ATR size test, void, touched and tb, six rows, close above ema12, PG gate last), 4 the add with spent, 5 the wishes; leg low at 352-354. wb, wa, closed trades and add rows were identical: 3,832 BREAK and 4,495 RUN trades per arm, with adds BREAK S 3,694, P 1,463, PG 537 and RUN S 2,267, P 1,334, PG 1,024. Exact ties and legs with no pivot low were included, and base, pyramid and add money agreed on the panels."
+   }
+  ],
+  "summary": "All eleven sections are EXACT: I found no departure of tierc16_rules.py from Part B, and no sentence that gave two outputs.\n\nCompared, on made-up tapes only:\n- Tapes: 142 single tapes (443,688 bars; 138 of them 1,400 to 4,992 rows, plus four of 1,300 to 1,319 rows on purpose) and 12 panels holding 50 more tapes.\n- Trades: 3,832 clock trades; 7,646 trades by the three other exits; 2,382 R trades; 24,981 cascade trades over the six base and arm pairs.\n- Stops: 5,361 (ST1 2,639, ST2 763, ST3 1,270, ST4 486, ST5 203).\n- Cascade adds: 10,319 (BREAK S 3,694, P 1,463, PG 537; RUN S 2,267, P 1,334, PG 1,024).\n- Panels: 420 panel wishes and 408 difference intervals.\nWishes and trade lists matched exactly; other figures differed only by rounding (at most 7e-13 relative).\n\nMy twin was written before I opened the program. Afterwards I changed two things in it, neither a rule: an optional trace list used to build tapes, and an undefined result instead of a crash when nothing was held.\n\nTo test the comparison itself, I ran 77 altered copies of the program in memory, one small rule change each. It caught 74, and by my reading the other 3 cannot change any output. Eleven unaltered control copies showed no difference. A first run of this test had false catches from a cache mistake of mine and gaps in my tapes; I fixed the cache, added tapes, and the figures here are from the final runs.\n\nNot covered:\n1. rows_of_panel, lists_of_tape and the rounding to text were not compared. In rows_of_panel the R3 TRIGGER row uses trigger AND month > 0 (line 473). Part B defines trigger without the month, so that condition must come from a part of the contract I was not given; please check it there.\n2. Part B does not say what B4 does when ATR[i] is zero (twenty dead rows in a row). The program would divide by zero there; no panel tape had such a row.\n\nThe program file was not touched (sha256 931372cec51ac76dd6ca78bd29defa9e3ba084be56ccc6b16fcf73d859928e53 at the start and at the end). No real tape was read. Files: /private/tmp/claude-501/s/507943291186/scratchpad/checker/twin.py, /private/tmp/claude-501/s/507943291186/scratchpad/checker/compare.py (output in /private/tmp/claude-501/s/507943291186/scratchpad/checker/compare.txt) and /private/tmp/claude-501/s/507943291186/scratchpad/checker/altered.py (output in /private/tmp/claude-501/s/507943291186/scratchpad/checker/altered.txt).",
+  "who": "a second program written from Part B's text before the first was opened, compared on made-up tapes only; its comparison was run again on the program as latched: 0 differences"
+ },
+ "what": "TIER-C16 · F-16-10 · separate checkers, each given Part B and the program (the second also the ruler) and told to use nothing else"
+}

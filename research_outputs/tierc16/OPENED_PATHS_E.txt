@@ -1,0 +1,15 @@
+/Users/luis/.local/share/uv/python/cpython-3.12.14-macos-aarch64-none/lib/python3.12/__pycache__/hashlib.cpython-312.pyc	r	tierc16_latch.py
+/Users/luis/.local/share/uv/python/cpython-3.12.14-macos-aarch64-none/lib/python3.12/json/__pycache__/__init__.cpython-312.pyc	r	tierc16_latch.py
+/Users/luis/.local/share/uv/python/cpython-3.12.14-macos-aarch64-none/lib/python3.12/json/__pycache__/decoder.cpython-312.pyc	r	tierc16_latch.py
+/Users/luis/.local/share/uv/python/cpython-3.12.14-macos-aarch64-none/lib/python3.12/json/__pycache__/scanner.cpython-312.pyc	r	tierc16_latch.py
+/Users/luis/.local/share/uv/python/cpython-3.12.14-macos-aarch64-none/lib/python3.12/json/__pycache__/encoder.cpython-312.pyc	r	tierc16_latch.py
+/Users/luis/Naiad/research_outputs/tierc16/REBUILD.latch	r	tierc16_latch.py
+/Users/luis/Naiad/research_outputs/tierc16/TOY.json	r	tierc16_latch.py
+/Users/luis/Naiad/research_outputs/tierc16/REBUILD.json	r	tierc16_latch.py
+/Users/luis/Naiad/research_outputs/tierc16/OPENED_PATHS_B.txt	r	tierc16_latch.py
+/Users/luis/Naiad/scripts/tierc16_rules.py	r	tierc16_latch.py
+/Users/luis/.local/share/uv/python/cpython-3.12.14-macos-aarch64-none/lib/python3.12/__pycache__/hashlib.cpython-312.pyc	r	tierc16_latch.py
+/Users/luis/.local/share/uv/python/cpython-3.12.14-macos-aarch64-none/lib/python3.12/json/__pycache__/__init__.cpython-312.pyc	r	tierc16_latch.py
+/Users/luis/.local/share/uv/python/cpython-3.12.14-macos-aarch64-none/lib/python3.12/json/__pycache__/decoder.cpython-312.pyc	r	tierc16_latch.py
+/Users/luis/.local/share/uv/python/cpython-3.12.14-macos-aarch64-none/lib/python3.12/json/__pycache__/scanner.cpython-312.pyc	r	tierc16_latch.py
+/Users/luis/.local/share/uv/python/cpython-3.12.14-macos-aarch64-none/lib/python3.12/json/__pycache__/encoder.cpython-312.pyc	r	tierc16_latch.py

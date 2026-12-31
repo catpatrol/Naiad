@@ -1,0 +1,52 @@
+[
+ {
+  "utc": "2026-12-31T11:15:53Z",
+  "part": "0 GATE",
+  "what": "started at 32f004c on v12-v1-census; WINDOW-1 is closed (its queue copy ends in BUILT: exchange/reports/BUILD_2026-12-30_WINDOW1.md)"
+ },
+ {
+  "utc": "2026-12-31T11:15:53Z",
+  "part": "0 GATE",
+  "what": "ended: every seal and hash holds; the queue copy and the list of tracked files are written"
+ },
+ {
+  "utc": "2026-12-31T11:17:11Z",
+  "part": "A RULINGS",
+  "what": "written: no name struck, all nine adopted"
+ },
+ {
+  "utc": "2026-12-31T11:17:11Z",
+  "part": "B THE RULES",
+  "what": "the rules program is written from Part B's text; the toy is next"
+ },
+ {
+  "utc": "2026-12-31T11:18:20Z",
+  "part": "C THE TOY",
+  "what": "first run: 29 of 29 lists and 153 of 153 figures the same, all to the last character; the breaks tried; the separate checkers of the rules (F-16-10) start"
+ },
+ {
+  "utc": "2026-12-31T11:20:35Z",
+  "part": "C THE TOY",
+  "what": "F-16-3 and F-16-4 GREEN, red legs seen to fail; the comparison and verdict programs are written and refuse without the latch; waiting for the rules' checkers before Part D"
+ },
+ {
+  "utc": "2026-12-31T11:26:11Z",
+  "part": "C THE TOY",
+  "what": "the checkers of the rules: ten of eleven sections EXACT; B3 mended (each row placed by its own open_time); the whole toy run again: GREEN, TOY.json the same to the byte"
+ },
+ {
+  "utc": "2026-12-31T11:26:46Z",
+  "part": "C THE TOY",
+  "what": "ended: TOY GREEN on the mended program; the second checker's comparison on made-up tapes: 0 differences"
+ },
+ {
+  "utc": "2026-12-31T11:26:56Z",
+  "part": "D THE 306 ROWS",
+  "what": "306 rows computed on the 47 tapes, every tape the one TAPES.txt names; F-16-1, 2, 5, 6 tried; the latch waits for the last reading of the rules"
+ },
+ {
+  "utc": "2026-12-31T11:28:02Z",
+  "part": "D THE 306 ROWS",
+  "what": "ended: a fresh checker reads all eleven sections EXACT on the mended program; the latch is written next"
+ }
+]
