@@ -2560,3 +2560,18 @@ PENDING: the operator's errands (section 10): read the board's new blocks; free 
 NEXT: STOP PROBE: NOT YET RUN stands on the board until the probe ends flat and told; before any revert every stop is lifted first.
 METRICS: operator actions 1 (Sync) · files re-ingested 2 (the build document, this ledger).
 === END STATUS ===
+
+=== STATUS_APOLLO — 2026-12-30 — WINDOW-1 · THE WINDOW AND ITS SCANNER ===
+NOW: the engine has a window (a page on this Mac alone, four tabs, three schemes), a scanner of 25 coins plus liquid stocks plus pins, and a third pause `aside` (NO NEW TRADES); in service at e29271a since 2026-12-31T03:00Z; the test-network book is ARMED, as found; no window started, no agent installed, no order typed.
+LAST EVENT: WINDOW-1 built aside from f0dd903, the build's commit d1b1b80; promoted to ~/NaiadEngine at e29271a (from ccd50e7) at 03:00Z on 2026-12-31; exchange/reports/BUILD_2026-12-30_WINDOW1.md; published by publish().
+FACTS (max 6):
+  [CONFIRMED] fixtures: 22 of 22 GREEN in one pass on committed code d1b1b80; 898 green legs, 201 red legs seen to fail.
+  [CONFIRMED] I37: 300 bells on the gate's code and the new code give 40 record files byte for byte the same; the add-ons on, off, hanging, failing change no record.
+  [CONFIRMED] what is held can be closed: a remnant under the minimum at a zero target is closed by one reduce-only order of its whole size; a refusal is asked once a bell, in every path.
+  [CONFIRMED] four blind checkers: 1 CRITICAL (a hostile state file could put any text on the clipboard) and 9 MAJOR, fixed with guarding legs but for one MAJOR left open; the open list is in section 11.
+  [CONFIRMED] NOT FIXED: any program or other account on this Mac can read the window and change its list; it reaches no order.
+  [CONFIRMED] restore point before-WINDOW1_ccd50e7.bundle (sha256 04d5bf5b…a999); verify ALL INTACT; the timer's next three runs `scanner ok`; both interpreters unchanged; the build copy removed.
+PENDING: the operator's errands (section 9): the stop probe once more; the flatten and resume of stage 2; open the window, the four tabs, the three schemes; correct the sector table and check the chart links; pin a market; one hand-off to RECORDED; then window install and the Dock. Rulings wanted: a secret for the window against other accounts; the board's test of "the code" for the stop probe; the operator's page on the two new marks.
+NEXT: a rollback is safe only while no aside line stands on the order log; window remove first, corrected tables set aside, then git revert ccd50e7..e29271a.
+METRICS: operator actions 1 (Sync) · files re-ingested 2 (the build document, this ledger).
+=== END STATUS ===
