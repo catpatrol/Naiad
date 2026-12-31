@@ -1,0 +1,483 @@
+[
+ {
+  "part": "0",
+  "status": "gate passed: contract sha256 122da0de… as given; ENGINE-5 in service at f0dd903 (G0), verify ALL INTACT with ADD-ONS 12 of 12, code equals its commit, timer loaded (last exit code 0); LEAVE ASKED (a browser without a window: Google Chrome is there); board says ARMED; every bell of the last three days ON TIME; the stop probe was run by the operator on 2026-12-30 on the code in use; the look's sums hold; the copy made and marked; contract filed; reviewer copy of G0 written",
+  "utc": "2026-12-30T17:56:27Z"
+ },
+ {
+  "doing": "Phase 1: mapping ENGINE-5's code and writing the design, before any builder starts",
+  "files_changed_in_the_copy_in_ten_minutes": 238,
+  "utc": "2026-12-30T18:05:32Z"
+ },
+ {
+  "doing": "Phase 1: the maps are read; writing the design and the builders' briefs",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-30T18:14:32Z"
+ },
+ {
+  "part": "A1",
+  "status": "done: RULINGS_2026-12-30.md written (the seven answers, the request of 30 December, what the paste adopts, the two cautions)",
+  "utc": "2026-12-30T18:17:06Z"
+ },
+ {
+  "doing": "phase 1 done: eight readers mapped ENGINE-5's code and the venue's public tables; the lead's design and eighteen rulings written; the gate's listings made; wave 1 begun — eleven builders in the copy",
+  "utc": "2026-12-30T18:17:06Z"
+ },
+ {
+  "doing": "Wave 1: eleven builders at work in the copy (the third pause and the reader's repair; the desks' close of a remnant; the door's line; the scanner's states and tapes; the window's page, its runs and Your hand; the window's server, its lens and hand-off, its page and face; the lists and the harness)",
+  "files_changed_in_the_copy_in_ten_minutes": 38,
+  "utc": "2026-12-30T18:23:32Z"
+ },
+ {
+  "doing": "Wave 1: eleven builders at work in the copy (the third pause and the reader's repair; the desks' close of a remnant; the door's line; the scanner's states and tapes; the window's page, its runs and Your hand; the window's server, its lens and hand-off, its page and face; the lists and the harness)",
+  "files_changed_in_the_copy_in_ten_minutes": 47,
+  "utc": "2026-12-30T18:32:32Z"
+ },
+ {
+  "doing": "Wave 1: eleven builders at work in the copy (the third pause and the reader's repair; the desks' close of a remnant; the door's line; the scanner's states and tapes; the window's page, its runs and Your hand; the window's server, its lens and hand-off, its page and face; the lists and the harness)",
+  "files_changed_in_the_copy_in_ten_minutes": 27,
+  "utc": "2026-12-30T18:41:33Z"
+ },
+ {
+  "doing": "Wave 1: eleven builders at work in the copy (the third pause and the reader's repair; the desks' close of a remnant; the door's line; the scanner's states and tapes; the window's page, its runs and Your hand; the window's server, its lens and hand-off, its page and face; the lists and the harness)",
+  "files_changed_in_the_copy_in_ten_minutes": 4,
+  "utc": "2026-12-30T18:50:33Z"
+ },
+ {
+  "part": "A",
+  "status": "built (first form) and committed in the copy 74d0480: the door's line, the exchanges' rule for a close under the minimum, the lists; A2(a) and A2(d) share files with Part B (e3824f3); the operator's page (A2e) follows in wave 2",
+  "utc": "2026-12-30T18:57:04Z"
+ },
+ {
+  "part": "B",
+  "status": "built and committed in the copy e3824f3: the verb aside, shrink-only in S-1, L-0 and L-T, the board's lines, stage 2's cause word; self-checks 74 + 67 legs pass",
+  "utc": "2026-12-30T18:57:04Z"
+ },
+ {
+  "part": "C",
+  "status": "built and committed in the copy 746fcd1: states by the engine's own rule code, markets, tapes, alerts, its page, the watch's hooks; self-checks 38 + 93 legs pass",
+  "utc": "2026-12-30T18:57:04Z"
+ },
+ {
+  "part": "D",
+  "status": "built and committed in the copy 6fd1150: the window's page, the runs and Your hand; self-checks 93 + 72 legs pass",
+  "utc": "2026-12-30T18:57:04Z"
+ },
+ {
+  "part": "E",
+  "status": "built and committed in the copy 8f038b5: the listener and its walls, state, lens, hand-off, preview, journal, the page in three schemes with the Cabin face; self-checks 107 + 132 + 54 legs pass",
+  "utc": "2026-12-30T18:57:04Z"
+ },
+ {
+  "doing": "Wave 1 joined and committed in the copy (42bb26d): every builder's self-check passes on the joined tree. Wave 2 next: the twenty-two fixtures, the operator's page, and the blind checkers of Part J",
+  "files_changed_in_the_copy_in_ten_minutes": 6,
+  "utc": "2026-12-30T18:59:33Z"
+ },
+ {
+  "doing": "Wave 1 joined and committed in the copy (42bb26d): every builder's self-check passes on the joined tree. Wave 2 next: the twenty-two fixtures, the operator's page, and the blind checkers of Part J",
+  "files_changed_in_the_copy_in_ten_minutes": 8,
+  "utc": "2026-12-30T19:08:33Z"
+ },
+ {
+  "doing": "Wave 1 joined and committed in the copy (42bb26d): every builder's self-check passes on the joined tree. Wave 2 next: the twenty-two fixtures, the operator's page, and the blind checkers of Part J",
+  "files_changed_in_the_copy_in_ten_minutes": 15,
+  "utc": "2026-12-30T19:17:33Z"
+ },
+ {
+  "doing": "Wave 1 joined and committed in the copy (42bb26d): every builder's self-check passes on the joined tree. Wave 2 next: the twenty-two fixtures, the operator's page, and the blind checkers of Part J",
+  "files_changed_in_the_copy_in_ten_minutes": 14,
+  "utc": "2026-12-30T19:26:34Z"
+ },
+ {
+  "doing": "Wave 1 joined and committed in the copy (42bb26d): every builder's self-check passes on the joined tree. Wave 2 next: the twenty-two fixtures, the operator's page, and the blind checkers of Part J",
+  "files_changed_in_the_copy_in_ten_minutes": 14,
+  "utc": "2026-12-30T19:35:34Z"
+ },
+ {
+  "doing": "Wave 1 joined and committed in the copy (42bb26d): every builder's self-check passes on the joined tree. Wave 2 next: the twenty-two fixtures, the operator's page, and the blind checkers of Part J",
+  "files_changed_in_the_copy_in_ten_minutes": 13,
+  "utc": "2026-12-30T19:44:34Z"
+ },
+ {
+  "doing": "Wave 1 joined and committed in the copy (42bb26d): every builder's self-check passes on the joined tree. Wave 2 next: the twenty-two fixtures, the operator's page, and the blind checkers of Part J",
+  "files_changed_in_the_copy_in_ten_minutes": 4,
+  "utc": "2026-12-30T19:53:34Z"
+ },
+ {
+  "doing": "Wave 1 joined and committed in the copy (42bb26d): every builder's self-check passes on the joined tree. Wave 2 next: the twenty-two fixtures, the operator's page, and the blind checkers of Part J",
+  "files_changed_in_the_copy_in_ten_minutes": 2,
+  "utc": "2026-12-30T20:02:34Z"
+ },
+ {
+  "doing": "Wave 1 joined and committed in the copy (42bb26d): every builder's self-check passes on the joined tree. Wave 2 next: the twenty-two fixtures, the operator's page, and the blind checkers of Part J",
+  "files_changed_in_the_copy_in_ten_minutes": 1,
+  "utc": "2026-12-30T20:11:35Z"
+ },
+ {
+  "doing": "Wave 1 joined and committed in the copy (42bb26d): every builder's self-check passes on the joined tree. Wave 2 next: the twenty-two fixtures, the operator's page, and the blind checkers of Part J",
+  "files_changed_in_the_copy_in_ten_minutes": 1,
+  "utc": "2026-12-30T20:20:35Z"
+ },
+ {
+  "doing": "Wave 1 joined and committed in the copy (42bb26d): every builder's self-check passes on the joined tree. Wave 2 next: the twenty-two fixtures, the operator's page, and the blind checkers of Part J",
+  "files_changed_in_the_copy_in_ten_minutes": 1,
+  "utc": "2026-12-30T20:29:35Z"
+ },
+ {
+  "doing": "Wave 1 joined and committed in the copy (42bb26d): every builder's self-check passes on the joined tree. Wave 2 next: the twenty-two fixtures, the operator's page, and the blind checkers of Part J",
+  "files_changed_in_the_copy_in_ten_minutes": 1,
+  "utc": "2026-12-30T20:38:35Z"
+ },
+ {
+  "doing": "Wave 1 joined and committed in the copy (42bb26d): every builder's self-check passes on the joined tree. Wave 2 next: the twenty-two fixtures, the operator's page, and the blind checkers of Part J",
+  "files_changed_in_the_copy_in_ten_minutes": 2,
+  "utc": "2026-12-30T20:47:35Z"
+ },
+ {
+  "doing": "Wave 1 joined and committed in the copy (42bb26d): every builder's self-check passes on the joined tree. Wave 2 next: the twenty-two fixtures, the operator's page, and the blind checkers of Part J",
+  "files_changed_in_the_copy_in_ten_minutes": 1,
+  "utc": "2026-12-30T20:56:36Z"
+ },
+ {
+  "doing": "Wave 1 joined and committed in the copy (42bb26d): every builder's self-check passes on the joined tree. Wave 2 next: the twenty-two fixtures, the operator's page, and the blind checkers of Part J",
+  "files_changed_in_the_copy_in_ten_minutes": 1,
+  "utc": "2026-12-30T21:05:36Z"
+ },
+ {
+  "doing": "Wave 1 joined and committed in the copy (42bb26d): every builder's self-check passes on the joined tree. Wave 2 next: the twenty-two fixtures, the operator's page, and the blind checkers of Part J",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-30T21:14:36Z"
+ },
+ {
+  "doing": "Wave 1 joined and committed in the copy (42bb26d): every builder's self-check passes on the joined tree. Wave 2 next: the twenty-two fixtures, the operator's page, and the blind checkers of Part J",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-30T21:23:36Z"
+ },
+ {
+  "doing": "Wave 1 joined and committed in the copy (42bb26d): every builder's self-check passes on the joined tree. Wave 2 next: the twenty-two fixtures, the operator's page, and the blind checkers of Part J",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-30T21:32:37Z"
+ },
+ {
+  "doing": "Wave 1 joined and committed in the copy (42bb26d): every builder's self-check passes on the joined tree. Wave 2 next: the twenty-two fixtures, the operator's page, and the blind checkers of Part J",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-30T21:41:37Z"
+ },
+ {
+  "doing": "Wave 1 joined and committed in the copy (42bb26d): every builder's self-check passes on the joined tree. Wave 2 next: the twenty-two fixtures, the operator's page, and the blind checkers of Part J",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-30T21:50:37Z"
+ },
+ {
+  "doing": "Wave 1 joined and committed in the copy (42bb26d): every builder's self-check passes on the joined tree. Wave 2 next: the twenty-two fixtures, the operator's page, and the blind checkers of Part J",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-30T21:59:38Z"
+ },
+ {
+  "doing": "Wave 1 joined and committed in the copy (42bb26d): every builder's self-check passes on the joined tree. Wave 2 next: the twenty-two fixtures, the operator's page, and the blind checkers of Part J",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-30T22:08:38Z"
+ },
+ {
+  "doing": "Wave 1 joined and committed in the copy (42bb26d): every builder's self-check passes on the joined tree. Wave 2 next: the twenty-two fixtures, the operator's page, and the blind checkers of Part J",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-30T22:17:38Z"
+ },
+ {
+  "doing": "Wave 1 joined and committed in the copy (42bb26d): every builder's self-check passes on the joined tree. Wave 2 next: the twenty-two fixtures, the operator's page, and the blind checkers of Part J",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-30T22:26:39Z"
+ },
+ {
+  "doing": "Wave 1 joined and committed in the copy (42bb26d): every builder's self-check passes on the joined tree. Wave 2 next: the twenty-two fixtures, the operator's page, and the blind checkers of Part J",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-30T22:35:39Z"
+ },
+ {
+  "doing": "Wave 1 joined and committed in the copy (42bb26d): every builder's self-check passes on the joined tree. Wave 2 next: the twenty-two fixtures, the operator's page, and the blind checkers of Part J",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-30T22:44:40Z"
+ },
+ {
+  "doing": "Wave 1 joined and committed in the copy (42bb26d): every builder's self-check passes on the joined tree. Wave 2 next: the twenty-two fixtures, the operator's page, and the blind checkers of Part J",
+  "files_changed_in_the_copy_in_ten_minutes": 1,
+  "utc": "2026-12-30T22:53:40Z"
+ },
+ {
+  "part": "F",
+  "status": "the operator's page written (three new sections); F-W1-20 GREEN by name",
+  "utc": "2026-12-30T22:56:30Z"
+ },
+ {
+  "part": "fixtures (by name, before the pass)",
+  "status": "every fixture F-W1-1 to F-W1-22 GREEN by name on the working tree of wave 2; not yet the one pass on committed code",
+  "utc": "2026-12-30T22:56:30Z"
+ },
+ {
+  "part": "J",
+  "status": "four blind checkers done: 1 critical (a hostile state file could put any text on the clipboard), 9 major, the minors; four fixers at work on them (wave 3)",
+  "utc": "2026-12-30T22:56:30Z"
+ },
+ {
+  "doing": "Wave 3: four fixers work through the blind checkers' findings (1 critical, 9 major, the minors); then the one full fixtures pass on committed code",
+  "files_changed_in_the_copy_in_ten_minutes": 14,
+  "utc": "2026-12-30T23:02:41Z"
+ },
+ {
+  "doing": "Wave 3: four fixers work through the blind checkers' findings (1 critical, 9 major, the minors); then the one full fixtures pass on committed code",
+  "files_changed_in_the_copy_in_ten_minutes": 30,
+  "utc": "2026-12-30T23:11:41Z"
+ },
+ {
+  "doing": "Wave 3: four fixers work through the blind checkers' findings (1 critical, 9 major, the minors); then the one full fixtures pass on committed code",
+  "files_changed_in_the_copy_in_ten_minutes": 11,
+  "utc": "2026-12-30T23:20:41Z"
+ },
+ {
+  "doing": "Wave 3: four fixers work through the blind checkers' findings (1 critical, 9 major, the minors); then the one full fixtures pass on committed code",
+  "files_changed_in_the_copy_in_ten_minutes": 5,
+  "utc": "2026-12-30T23:29:42Z"
+ },
+ {
+  "doing": "Wave 3: four fixers work through the blind checkers' findings (1 critical, 9 major, the minors); then the one full fixtures pass on committed code",
+  "files_changed_in_the_copy_in_ten_minutes": 3,
+  "utc": "2026-12-30T23:38:42Z"
+ },
+ {
+  "doing": "Wave 3: four fixers work through the blind checkers' findings (1 critical, 9 major, the minors); then the one full fixtures pass on committed code",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-30T23:47:42Z"
+ },
+ {
+  "doing": "Wave 3: four fixers work through the blind checkers' findings (1 critical, 9 major, the minors); then the one full fixtures pass on committed code",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-30T23:56:42Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-W1-1 begins",
+  "utc": "2026-12-31T00:02:09Z"
+ },
+ {
+  "part": "J",
+  "status": "the checkers' findings worked through by four fixers: the critical one and the majors fixed with guarding legs; not fixed and listed: the loopback carries no identity, the probe under the pause, a pin's alert uncommitted until the next run; committed in the copy d1b1b80",
+  "utc": "2026-12-31T00:02:50Z"
+ },
+ {
+  "part": "fixtures",
+  "status": "the one pass on committed code d1b1b80 started 00:02Z 31 Dec",
+  "utc": "2026-12-31T00:02:50Z"
+ },
+ {
+  "doing": "The one full fixtures pass, F-W1-1 to F-W1-22, on committed code d1b1b80 (about three and a half hours)",
+  "files_changed_in_the_copy_in_ten_minutes": 2,
+  "utc": "2026-12-31T00:05:42Z"
+ },
+ {
+  "doing": "The one full fixtures pass, F-W1-1 to F-W1-22, on committed code d1b1b80 (about three and a half hours)",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-31T00:14:43Z"
+ },
+ {
+  "doing": "The one full fixtures pass, F-W1-1 to F-W1-22, on committed code d1b1b80 (about three and a half hours)",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-31T00:23:43Z"
+ },
+ {
+  "doing": "The one full fixtures pass, F-W1-1 to F-W1-22, on committed code d1b1b80 (about three and a half hours)",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-31T00:32:44Z"
+ },
+ {
+  "doing": "The one full fixtures pass, F-W1-1 to F-W1-22, on committed code d1b1b80 (about three and a half hours)",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-31T00:41:44Z"
+ },
+ {
+  "doing": "The one full fixtures pass, F-W1-1 to F-W1-22, on committed code d1b1b80 (about three and a half hours)",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-31T00:50:44Z"
+ },
+ {
+  "doing": "The one full fixtures pass, F-W1-1 to F-W1-22, on committed code d1b1b80 (about three and a half hours)",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-31T00:59:45Z"
+ },
+ {
+  "doing": "The one full fixtures pass, F-W1-1 to F-W1-22, on committed code d1b1b80 (about three and a half hours)",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-31T01:08:45Z"
+ },
+ {
+  "doing": "The one full fixtures pass, F-W1-1 to F-W1-22, on committed code d1b1b80 (about three and a half hours)",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-31T01:17:45Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-W1-2 begins",
+  "utc": "2026-12-31T01:21:21Z"
+ },
+ {
+  "doing": "The one full fixtures pass, F-W1-1 to F-W1-22, on committed code d1b1b80 (about three and a half hours)",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-31T01:26:46Z"
+ },
+ {
+  "doing": "The one full fixtures pass, F-W1-1 to F-W1-22, on committed code d1b1b80 (about three and a half hours)",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-31T01:35:46Z"
+ },
+ {
+  "doing": "The one full fixtures pass, F-W1-1 to F-W1-22, on committed code d1b1b80 (about three and a half hours)",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-31T01:44:47Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-W1-3 begins",
+  "utc": "2026-12-31T01:53:17Z"
+ },
+ {
+  "doing": "The one full fixtures pass, F-W1-1 to F-W1-22, on committed code d1b1b80 (about three and a half hours)",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-31T01:53:47Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-W1-4 begins",
+  "utc": "2026-12-31T01:54:21Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-W1-5 begins",
+  "utc": "2026-12-31T01:55:11Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-W1-6 begins",
+  "utc": "2026-12-31T01:56:17Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-W1-7 begins",
+  "utc": "2026-12-31T01:59:48Z"
+ },
+ {
+  "doing": "The one full fixtures pass, F-W1-1 to F-W1-22, on committed code d1b1b80 (about three and a half hours)",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-31T02:02:47Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-W1-8 begins",
+  "utc": "2026-12-31T02:03:06Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-W1-9 begins",
+  "utc": "2026-12-31T02:03:18Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-W1-10 begins",
+  "utc": "2026-12-31T02:09:13Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-W1-11 begins",
+  "utc": "2026-12-31T02:09:13Z"
+ },
+ {
+  "doing": "The one full fixtures pass, F-W1-1 to F-W1-22, on committed code d1b1b80 (about three and a half hours)",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-31T02:11:48Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-W1-12 begins",
+  "utc": "2026-12-31T02:14:29Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-W1-13 begins",
+  "utc": "2026-12-31T02:15:21Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-W1-14 begins",
+  "utc": "2026-12-31T02:16:19Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-W1-15 begins",
+  "utc": "2026-12-31T02:16:35Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-W1-16 begins",
+  "utc": "2026-12-31T02:16:52Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-W1-17 begins",
+  "utc": "2026-12-31T02:16:54Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-W1-18 begins",
+  "utc": "2026-12-31T02:19:18Z"
+ },
+ {
+  "doing": "The one full fixtures pass, F-W1-1 to F-W1-22, on committed code d1b1b80 (about three and a half hours)",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-31T02:20:48Z"
+ },
+ {
+  "doing": "The one full fixtures pass, F-W1-1 to F-W1-22, on committed code d1b1b80 (about three and a half hours)",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-31T02:29:49Z"
+ },
+ {
+  "doing": "The one full fixtures pass, F-W1-1 to F-W1-22, on committed code d1b1b80 (about three and a half hours)",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-31T02:38:49Z"
+ },
+ {
+  "doing": "The one full fixtures pass, F-W1-1 to F-W1-22, on committed code d1b1b80 (about three and a half hours)",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-31T02:47:49Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-W1-19 begins",
+  "utc": "2026-12-31T02:56:01Z"
+ },
+ {
+  "doing": "The one full fixtures pass, F-W1-1 to F-W1-22, on committed code d1b1b80 (about three and a half hours)",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-31T02:56:50Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-W1-20 begins",
+  "utc": "2026-12-31T02:56:54Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-W1-21 begins",
+  "utc": "2026-12-31T02:57:50Z"
+ },
+ {
+  "doing": "the one pass of the fixtures on committed code: F-W1-22 begins",
+  "utc": "2026-12-31T02:58:16Z"
+ },
+ {
+  "doing": "the one pass of the fixtures ended: 22 of 22 GREEN",
+  "utc": "2026-12-31T03:00:04Z"
+ },
+ {
+  "doing": "The one full fixtures pass, F-W1-1 to F-W1-22, on committed code d1b1b80 (about three and a half hours)",
+  "files_changed_in_the_copy_in_ten_minutes": 119,
+  "utc": "2026-12-31T03:05:50Z"
+ },
+ {
+  "doing": "The one full fixtures pass, F-W1-1 to F-W1-22, on committed code d1b1b80 (about three and a half hours)",
+  "files_changed_in_the_copy_in_ten_minutes": 0,
+  "utc": "2026-12-31T03:14:50Z"
+ },
+ {
+  "part": "fixtures",
+  "status": "22 of 22 GREEN in one pass on committed code d1b1b80; transcript FIXTURES_WINDOW1.txt",
+  "utc": "2026-12-31T03:17:33Z"
+ },
+ {
+  "part": "K",
+  "status": "restore point before-WINDOW1_ccd50e7.bundle (sha256 04d5bf5b…a999); promoted by bin/promote at 03:00Z 31 Dec: IN SERVICE e29271a, verify ALL INTACT, SCANNER BUILT, WINDOW BUILT; ARMED as found; the timer's next three runs `scanner ok`; reviewer's copy e29271a made; the build copy removed; no window started, no agent installed",
+  "utc": "2026-12-31T03:17:33Z"
+ },
+ {
+  "part": "L",
+  "status": "build document exchange/reports/BUILD_2026-12-30_WINDOW1.md written; STATUS appended to the ledger; publish follows",
+  "utc": "2026-12-31T03:17:33Z"
+ }
+]

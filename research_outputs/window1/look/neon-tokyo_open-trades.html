@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Naiad window, Neon Tokyo, open trades</title>
+</head>
+<body>
+<style>
+body{margin:0}
+a{color:#E8F2FF;text-decoration:none}a:hover{color:#74E7F5}
+button{font:inherit;cursor:pointer}
+input::placeholder{color:#A6B6CF;opacity:1}
+.t{border-collapse:separate;border-spacing:0;overflow:clip;font-variant-numeric:tabular-nums}
+.t th,.t td{padding:13px 16px 13px 0;border-bottom:1px solid #1B2740;text-align:left;vertical-align:middle;font-weight:400}
+.t thead th{font-size:13px;color:#A6B6CF;border-bottom:1px solid #E8F2FF;padding-top:8px;padding-bottom:8px}
+.t tbody tr:last-child th,.t tbody tr:last-child td{border-bottom:0}
+</style>
+<div style="min-height: 100vh; display: flex; flex-direction: column; background: #090D16; color: #E8F2FF; font-family: 'Cabin', 'Gill Sans', 'Trebuchet MS', sans-serif; font-size: 15px; line-height: 1.4">
+
+<header style="display: flex; flex-wrap: wrap; align-items: center; gap: 14px 30px; padding: 14px 28px; border-bottom: 1px solid #22304A">
+  <div style="display: flex; align-items: baseline; gap: 12px">
+    <span style="font-size: 26px; font-weight: 700">Naiad</span>
+    <span style="font-size: 13px; color: #A6B6CF">Sample data, not your book</span>
+  </div>
+  <div style="flex: 1 1 340px; min-width: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 22px">
+    <div role="img" aria-label="Today's six bells. Five acted on time. The next is at 17:00." style="position: relative; flex: 1 1 260px; min-width: 0; height: 34px">
+      <div style="position: absolute; left: 5px; right: 5px; top: 5px; height: 1px; background: #526C99"></div>
+      <div style="position: absolute; left: 87%; top: 0; width: 2px; height: 11px; background: #21D4E8"></div>
+      <div style="position: relative; display: flex; justify-content: space-between">
+        <div style="display: flex; flex-direction: column; align-items: flex-start; gap: 5px"><span style="width: 11px; height: 11px; border-radius: 50%; background: #E8F2FF"></span><span style="font-size: 12px; color: #A6B6CF">21:00</span></div><div style="display: flex; flex-direction: column; align-items: center; gap: 5px"><span style="width: 11px; height: 11px; border-radius: 50%; background: #E8F2FF"></span><span style="font-size: 12px; color: #A6B6CF">01:00</span></div><div style="display: flex; flex-direction: column; align-items: center; gap: 5px"><span style="width: 11px; height: 11px; border-radius: 50%; background: #E8F2FF"></span><span style="font-size: 12px; color: #A6B6CF">05:00</span></div><div style="display: flex; flex-direction: column; align-items: center; gap: 5px"><span style="width: 11px; height: 11px; border-radius: 50%; background: #E8F2FF"></span><span style="font-size: 12px; color: #A6B6CF">09:00</span></div><div style="display: flex; flex-direction: column; align-items: center; gap: 5px"><span style="width: 11px; height: 11px; border-radius: 50%; background: #E8F2FF"></span><span style="font-size: 12px; color: #A6B6CF">13:00</span></div><div style="display: flex; flex-direction: column; align-items: flex-end; gap: 5px"><span style="box-sizing: border-box; width: 11px; height: 11px; border-radius: 50%; background: #090D16; border: 2px solid #E8F2FF"></span><span style="font-size: 12px; color: #E8F2FF; font-weight: 600">17:00</span></div>
+      </div>
+    </div>
+    <span style="font-size: 14px">Next bell 17:00, in 2 h 24 min</span>
+  </div>
+  <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px">
+    <span style="display: inline-flex; align-items: center; gap: 7px; padding: 5px 12px; border-radius: 999px; background: #19243B; font-size: 13px; font-weight: 600"><span aria-hidden="true" style="width: 9px; height: 9px; border-radius: 50%; background: #21D4E8"></span>Engine on time</span>
+    <span style="padding: 5px 12px; border-radius: 999px; background: #19243B; font-size: 13px; font-weight: 600">Paper</span>
+    <button style="min-height: 44px; padding: 0 16px; border: 1px solid #5FCFE0; border-radius: 6px; background: #090D16; color: #E8F2FF; font-weight: 600">No new trades</button>
+    <button style="min-height: 44px; padding: 0 16px; border: 1px solid #5FCFE0; border-radius: 6px; background: #090D16; color: #E8F2FF; font-weight: 600">Halt</button>
+    <button style="min-height: 44px; padding: 0 16px; border: 1px solid #FF4FA6; border-radius: 6px; background: #FF4FA6; color: #1B0613; font-weight: 600">Flatten all</button>
+  </div>
+</header>
+
+<div style="flex: 1 1 auto; display: flex; flex-wrap: wrap">
+  <nav aria-label="Screens" style="flex: 1 1 200px; max-width: 100%; box-sizing: border-box; padding: 22px 16px; background: #0F1626; display: flex; flex-direction: column; gap: 4px">
+    <a href="neon-tokyo_scanner.html" style="display: flex; align-items: center; min-height: 44px; padding: 0 14px; border-radius: 6px">Scanner</a>
+    <a href="neon-tokyo_setups.html" style="display: flex; align-items: center; min-height: 44px; padding: 0 14px; border-radius: 6px">Setups</a>
+    <a href="neon-tokyo_open-trades.html" aria-current="page" style="display: flex; align-items: center; justify-content: space-between; min-height: 44px; padding: 0 14px; border-radius: 6px; background: #090D16; font-weight: 700"><span>Open trades</span><span style="font-size: 13px; color: #A6B6CF">4</span></a>
+    <a href="neon-tokyo_recently-closed.html" style="display: flex; align-items: center; min-height: 44px; padding: 0 14px; border-radius: 6px">Recently closed</a>
+    <div style="margin-top: 24px; padding: 16px 14px 0; border-top: 1px solid #22304A; display: flex; flex-direction: column; gap: 5px">
+      <span style="font-size: 13px; color: #A6B6CF">My read</span>
+      <span style="font-weight: 600">Market neutral, both sides</span>
+      <span style="font-size: 13px; color: #A6B6CF">Three assets on the list. The call on NEAR ends in six days.</span>
+    </div>
+    <div style="margin-top: 18px; padding: 16px 14px 0; border-top: 1px solid #22304A; display: flex; flex-direction: column; gap: 10px">
+      <div style="display: flex; align-items: baseline; justify-content: space-between"><span style="font-size: 13px; color: #A6B6CF">Risk dial</span><span style="font-size: 22px; font-weight: 700; font-variant-numeric: tabular-nums">1.00</span></div>
+      <div style="display: flex; gap: 8px">
+        <button style="flex: 1 1 0; min-height: 44px; border: 1px solid #5FCFE0; border-radius: 6px; background: #090D16; color: #E8F2FF">Lower</button>
+        <button style="flex: 1 1 0; min-height: 44px; border: 1px solid #526C99; border-radius: 6px; background: #0F1626; color: #E8F2FF">Raise</button>
+      </div>
+      <span style="font-size: 13px; color: #A6B6CF">Lower acts at once. Raise asks for yes and waits for the bell.</span>
+    </div>
+  </nav>
+
+  <main style="flex: 999 1 560px; min-width: 0; box-sizing: border-box; padding: 26px 32px 40px; display: flex; flex-direction: column; gap: 20px">
+    <div style="display: flex; flex-direction: column; gap: 4px">
+      <h1 style="margin: 0; font-size: 32px; line-height: 1.1; font-weight: 700">Open trades</h1>
+      <p style="margin: 0; color: #A6B6CF">Four positions. Sizes are shares of the account, so no amount is ever on screen.</p>
+    </div>
+
+    <div style="display: flex; flex-wrap: wrap; align-items: flex-start; gap: 28px 36px">
+      <div style="flex: 999 1 560px; min-width: 0; overflow-x: auto">
+      <table class="t" style="width: 100%; min-width: 640px">
+        <thead><tr>
+          <th scope="col" style="width: 9%">Coin</th>
+          <th scope="col" style="width: 27%">Side, from</th>
+          <th scope="col" style="width: 8%; text-align: right">Size</th>
+          <th scope="col" style="width: 13%; padding-left: 14px">Entry, last</th>
+          <th scope="col" style="width: 10%; text-align: right">Result</th>
+          <th scope="col" style="width: 16%; padding-left: 14px">Your stop</th>
+          <th scope="col" style="width: 17%"><br></th>
+        </tr></thead>
+        <tbody>
+        <tr>
+          <th scope="row" style="font-weight: 700; font-size: 16px">SOL</th>
+          <td><div style="display: flex; flex-direction: column; gap: 2px"><span style="color: #74E7F5; font-weight: 600">Long</span><span style="font-size: 13px; color: #A6B6CF">Tide</span></div></td>
+          <td style="text-align: right">9.1 %</td>
+          <td style="padding-left: 14px"><div style="display: flex; flex-direction: column; gap: 2px"><span>61.40</span><span style="font-size: 13px; color: #A6B6CF">63.05</span></div></td>
+          <td style="text-align: right; font-weight: 600">+2.7 %</td>
+          <td style="padding-left: 14px; color: #A6B6CF">None</td>
+          <td><button onClick="" aria-pressed="false" style="min-height: 44px; width: 100%; border: 1px solid #5FCFE0; border-radius: 6px; background: #090D16; color: #E8F2FF; font-weight: 600">Set stop</button></td>
+        </tr>
+        <tr>
+          <th scope="row" style="font-weight: 700; font-size: 16px">BTC</th>
+          <td><div style="display: flex; flex-direction: column; gap: 2px"><span style="color: #74E7F5; font-weight: 600">Long</span><span style="font-size: 13px; color: #A6B6CF">Tide</span></div></td>
+          <td style="text-align: right">6.2 %</td>
+          <td style="padding-left: 14px"><div style="display: flex; flex-direction: column; gap: 2px"><span>48,950</span><span style="font-size: 13px; color: #A6B6CF">49,800</span></div></td>
+          <td style="text-align: right; font-weight: 600">+1.7 %</td>
+          <td style="padding-left: 14px"><div style="display: flex; flex-direction: column; gap: 2px"><span>47,350</span><span style="font-size: 13px; color: #A6B6CF">2.5 ATR under, at the exchange</span></div></td>
+          <td><button onClick="" aria-pressed="true" style="min-height: 44px; width: 100%; border: 1px solid #FF4FA6; border-radius: 6px; background: #FF4FA6; color: #1B0613; font-weight: 600">Move stop</button></td>
+        </tr>
+        <tr>
+          <th scope="row" style="font-weight: 700; font-size: 16px">ETH</th>
+          <td><div style="display: flex; flex-direction: column; gap: 2px"><span style="color: #74E7F5; font-weight: 600">Long</span><span style="font-size: 13px; color: #A6B6CF">Tide</span></div></td>
+          <td style="text-align: right">7.4 %</td>
+          <td style="padding-left: 14px"><div style="display: flex; flex-direction: column; gap: 2px"><span>2,310</span><span style="font-size: 13px; color: #A6B6CF">2,362</span></div></td>
+          <td style="text-align: right; font-weight: 600">+2.3 %</td>
+          <td style="padding-left: 14px; color: #A6B6CF">None</td>
+          <td><button onClick="" aria-pressed="false" style="min-height: 44px; width: 100%; border: 1px solid #5FCFE0; border-radius: 6px; background: #090D16; color: #E8F2FF; font-weight: 600">Set stop</button></td>
+        </tr>
+        <tr>
+          <th scope="row" style="font-weight: 700; font-size: 16px">NEAR</th>
+          <td><div style="display: flex; flex-direction: column; gap: 2px"><span style="color: #CDB5FF; font-weight: 600">Short</span><span style="font-size: 13px; color: #A6B6CF">Tide</span></div></td>
+          <td style="text-align: right">3.0 %</td>
+          <td style="padding-left: 14px"><div style="display: flex; flex-direction: column; gap: 2px"><span>2.310</span><span style="font-size: 13px; color: #A6B6CF">2.330</span></div></td>
+          <td style="text-align: right; font-weight: 600">−0.9 %</td>
+          <td style="padding-left: 14px; color: #A6B6CF">None</td>
+          <td><button onClick="" aria-pressed="false" style="min-height: 44px; width: 100%; border: 1px solid #5FCFE0; border-radius: 6px; background: #090D16; color: #E8F2FF; font-weight: 600">Set stop</button></td>
+        </tr>
+        </tbody>
+      </table>
+      <p style="margin: 18px 0 0; max-width: 620px; font-size: 14px; color: #A6B6CF">A stop covers the whole position that exists when you set it. A position the engine opens later has none until you set one.</p>
+      </div>
+
+      <section aria-label="Stop" style="flex: 1 1 300px; max-width: 380px; box-sizing: border-box; padding: 20px 22px 22px; background: #0F1626; border-radius: 8px; display: flex; flex-direction: column; gap: 14px">
+        <h2 style="margin: 0; font-size: 19px; font-weight: 700">Stop for BTC</h2>
+        <div style="display: flex; flex-direction: column; gap: 6px">
+          <span style="font-size: 13px; color: #A6B6CF">Distance from the price now</span>
+          <div role="group" aria-label="Distance in ATR" style="display: flex; gap: 6px">
+            <button onClick="" aria-pressed="false" style="flex: 1 1 0; min-height: 44px; border: 1px solid #5FCFE0; border-radius: 6px; background: #090D16; color: #E8F2FF; font-weight: 600">1.5 ATR</button>
+            <button onClick="" aria-pressed="true" style="flex: 1 1 0; min-height: 44px; border: 1px solid #FF4FA6; border-radius: 6px; background: #FF4FA6; color: #1B0613; font-weight: 600">2.5 ATR</button>
+            <button onClick="" aria-pressed="false" style="flex: 1 1 0; min-height: 44px; border: 1px solid #5FCFE0; border-radius: 6px; background: #090D16; color: #E8F2FF; font-weight: 600">4 ATR</button>
+          </div>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 5px">
+          <label for="stop-price" style="font-size: 13px; color: #A6B6CF">Or type a price</label>
+          <input id="stop-price" inputmode="decimal" placeholder="47,350" style="box-sizing: border-box; min-height: 44px; width: 100%; padding: 0 12px; border: 1px solid #5FCFE0; border-radius: 6px; background: #060911; color: #E8F2FF">
+        </div>
+        <div aria-live="polite" style="display: flex; flex-direction: column; gap: 8px; padding: 14px 0 2px; border-top: 1px solid #2D3E5F">
+          <div style="display: flex; align-items: baseline; justify-content: space-between; gap: 12px"><span style="font-size: 13px; color: #A6B6CF">Stop at</span><span style="font-size: 30px; line-height: 1; font-weight: 700; font-variant-numeric: tabular-nums">47,350</span></div>
+          <p style="margin: 0">2.5 ATR under the price now, 49,800.</p>
+          <p style="margin: 0">If it fires: 3.3 % lost on this position, 0.20 % of the account.</p>
+          <p style="margin: 0; color: #A6B6CF; font-size: 14px">On the record, a stop this close to a Break entry was hit 44 times in 100.</p>
+          <p style="margin: 0; color: #A6B6CF; font-size: 14px">It rests at the exchange, so it works with the Mac off. After it fires, BTC stays flat for seven days.</p>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 5px">
+          <label for="stop-why" style="font-size: 13px; color: #A6B6CF">Why, for your journal</label>
+          <input id="stop-why" placeholder="A line in your own words" style="box-sizing: border-box; min-height: 44px; width: 100%; padding: 0 12px; border: 1px solid #526C99; border-radius: 6px; background: #060911; color: #E8F2FF">
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 5px">
+          <span style="font-size: 13px; color: #A6B6CF">Goes to Terminal as</span>
+          <code style="display: block; padding: 11px 12px; border: 1px solid #526C99; border-radius: 6px; background: #060911; color: #E8F2FF; font-family: ui-monospace, 'SF Mono', Menlo, Consolas, monospace; font-size: 14px; overflow-wrap: anywhere">naiad stop BTC 2.5atr</code>
+        </div>
+        <div style="display: flex; gap: 8px">
+          <button style="flex: 2 1 0; min-height: 48px; border: 1px solid #FF4FA6; border-radius: 6px; background: #FF4FA6; color: #1B0613; font-weight: 700">Send to Terminal</button>
+          <button style="flex: 1 1 0; min-height: 48px; border: 1px solid #5FCFE0; border-radius: 6px; background: #090D16; color: #E8F2FF">Remove</button>
+        </div>
+        <span style="font-size: 13px; color: #A6B6CF">Nearer acts at once. Further away, or removing it, asks for yes. For now you press Enter in Terminal; Touch ID comes in a later build.</span>
+      </section>
+    </div>
+  </main>
+</div>
+</div>
+</body>
+</html>

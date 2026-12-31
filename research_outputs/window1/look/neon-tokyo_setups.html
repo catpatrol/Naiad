@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Naiad window, Neon Tokyo, setups</title>
+</head>
+<body>
+<style>
+body{margin:0}
+a{color:#E8F2FF;text-decoration:none}a:hover{color:#74E7F5}
+button{font:inherit;cursor:pointer}
+input::placeholder{color:#A6B6CF;opacity:1}
+.t{border-collapse:separate;border-spacing:0;overflow:clip;font-variant-numeric:tabular-nums}
+.t th,.t td{padding:13px 16px 13px 0;border-bottom:1px solid #1B2740;text-align:left;vertical-align:middle;font-weight:400}
+.t thead th{font-size:13px;color:#A6B6CF;border-bottom:1px solid #E8F2FF;padding-top:8px;padding-bottom:8px}
+.t tbody tr:last-child th,.t tbody tr:last-child td{border-bottom:0}
+</style>
+<div style="min-height: 100vh; display: flex; flex-direction: column; background: #090D16; color: #E8F2FF; font-family: 'Cabin', 'Gill Sans', 'Trebuchet MS', sans-serif; font-size: 15px; line-height: 1.4">
+
+<header style="display: flex; flex-wrap: wrap; align-items: center; gap: 14px 30px; padding: 14px 28px; border-bottom: 1px solid #22304A">
+  <div style="display: flex; align-items: baseline; gap: 12px">
+    <span style="font-size: 26px; font-weight: 700">Naiad</span>
+    <span style="font-size: 13px; color: #A6B6CF">Sample data, not your book</span>
+  </div>
+  <div style="flex: 1 1 340px; min-width: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 22px">
+    <div role="img" aria-label="Today's six bells. Five acted on time. The next is at 17:00." style="position: relative; flex: 1 1 260px; min-width: 0; height: 34px">
+      <div style="position: absolute; left: 5px; right: 5px; top: 5px; height: 1px; background: #526C99"></div>
+      <div style="position: absolute; left: 87%; top: 0; width: 2px; height: 11px; background: #21D4E8"></div>
+      <div style="position: relative; display: flex; justify-content: space-between">
+        <div style="display: flex; flex-direction: column; align-items: flex-start; gap: 5px"><span style="width: 11px; height: 11px; border-radius: 50%; background: #E8F2FF"></span><span style="font-size: 12px; color: #A6B6CF">21:00</span></div><div style="display: flex; flex-direction: column; align-items: center; gap: 5px"><span style="width: 11px; height: 11px; border-radius: 50%; background: #E8F2FF"></span><span style="font-size: 12px; color: #A6B6CF">01:00</span></div><div style="display: flex; flex-direction: column; align-items: center; gap: 5px"><span style="width: 11px; height: 11px; border-radius: 50%; background: #E8F2FF"></span><span style="font-size: 12px; color: #A6B6CF">05:00</span></div><div style="display: flex; flex-direction: column; align-items: center; gap: 5px"><span style="width: 11px; height: 11px; border-radius: 50%; background: #E8F2FF"></span><span style="font-size: 12px; color: #A6B6CF">09:00</span></div><div style="display: flex; flex-direction: column; align-items: center; gap: 5px"><span style="width: 11px; height: 11px; border-radius: 50%; background: #E8F2FF"></span><span style="font-size: 12px; color: #A6B6CF">13:00</span></div><div style="display: flex; flex-direction: column; align-items: flex-end; gap: 5px"><span style="box-sizing: border-box; width: 11px; height: 11px; border-radius: 50%; background: #090D16; border: 2px solid #E8F2FF"></span><span style="font-size: 12px; color: #E8F2FF; font-weight: 600">17:00</span></div>
+      </div>
+    </div>
+    <span style="font-size: 14px">Next bell 17:00, in 2 h 24 min</span>
+  </div>
+  <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px">
+    <span style="display: inline-flex; align-items: center; gap: 7px; padding: 5px 12px; border-radius: 999px; background: #19243B; font-size: 13px; font-weight: 600"><span aria-hidden="true" style="width: 9px; height: 9px; border-radius: 50%; background: #21D4E8"></span>Engine on time</span>
+    <span style="padding: 5px 12px; border-radius: 999px; background: #19243B; font-size: 13px; font-weight: 600">Paper</span>
+    <button style="min-height: 44px; padding: 0 16px; border: 1px solid #5FCFE0; border-radius: 6px; background: #090D16; color: #E8F2FF; font-weight: 600">No new trades</button>
+    <button style="min-height: 44px; padding: 0 16px; border: 1px solid #5FCFE0; border-radius: 6px; background: #090D16; color: #E8F2FF; font-weight: 600">Halt</button>
+    <button style="min-height: 44px; padding: 0 16px; border: 1px solid #FF4FA6; border-radius: 6px; background: #FF4FA6; color: #1B0613; font-weight: 600">Flatten all</button>
+  </div>
+</header>
+
+<div style="flex: 1 1 auto; display: flex; flex-wrap: wrap">
+  <nav aria-label="Screens" style="flex: 1 1 200px; max-width: 100%; box-sizing: border-box; padding: 22px 16px; background: #0F1626; display: flex; flex-direction: column; gap: 4px">
+    <a href="neon-tokyo_scanner.html" style="display: flex; align-items: center; min-height: 44px; padding: 0 14px; border-radius: 6px">Scanner</a>
+    <a href="neon-tokyo_setups.html" aria-current="page" style="display: flex; align-items: center; min-height: 44px; padding: 0 14px; border-radius: 6px; background: #090D16; font-weight: 700">Setups</a>
+    <a href="neon-tokyo_open-trades.html" style="display: flex; align-items: center; justify-content: space-between; min-height: 44px; padding: 0 14px; border-radius: 6px"><span>Open trades</span><span style="font-size: 13px; color: #A6B6CF">4</span></a>
+    <a href="neon-tokyo_recently-closed.html" style="display: flex; align-items: center; min-height: 44px; padding: 0 14px; border-radius: 6px">Recently closed</a>
+    <div style="margin-top: 24px; padding: 16px 14px 0; border-top: 1px solid #22304A; display: flex; flex-direction: column; gap: 5px">
+      <span style="font-size: 13px; color: #A6B6CF">My read</span>
+      <span style="font-weight: 600">Market neutral, both sides</span>
+      <span style="font-size: 13px; color: #A6B6CF">Three assets on the list. The call on NEAR ends in six days.</span>
+    </div>
+    <div style="margin-top: 18px; padding: 16px 14px 0; border-top: 1px solid #22304A; display: flex; flex-direction: column; gap: 10px">
+      <div style="display: flex; align-items: baseline; justify-content: space-between"><span style="font-size: 13px; color: #A6B6CF">Risk dial</span><span style="font-size: 22px; font-weight: 700; font-variant-numeric: tabular-nums">1.00</span></div>
+      <div style="display: flex; gap: 8px">
+        <button style="flex: 1 1 0; min-height: 44px; border: 1px solid #5FCFE0; border-radius: 6px; background: #090D16; color: #E8F2FF">Lower</button>
+        <button style="flex: 1 1 0; min-height: 44px; border: 1px solid #526C99; border-radius: 6px; background: #0F1626; color: #E8F2FF">Raise</button>
+      </div>
+      <span style="font-size: 13px; color: #A6B6CF">Lower acts at once. Raise asks for yes and waits for the bell.</span>
+    </div>
+  </nav>
+
+  <main style="flex: 999 1 560px; min-width: 0; box-sizing: border-box; padding: 26px 32px 40px; display: flex; flex-direction: column; gap: 22px">
+    <div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 14px 24px">
+      <div style="display: flex; flex-direction: column; gap: 4px; max-width: 560px">
+        <h1 style="margin: 0; font-size: 32px; line-height: 1.1; font-weight: 700">Setups</h1>
+        <p style="margin: 0; color: #A6B6CF">Six rules on two shelves. The trend shelf runs by itself. The range shelf wakes only on a coin where you call a range.</p>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 6px">
+        <span style="font-size: 13px; color: #A6B6CF">Book in service</span>
+        <div role="group" aria-label="Book in service" style="display: flex; flex-wrap: wrap; gap: 6px">
+          <button aria-pressed="true" style="min-height: 44px; padding: 0 14px; border: 1px solid #FF4FA6; border-radius: 6px; background: #FF4FA6; color: #1B0613; font-weight: 600">T-1, Tide alone</button>
+          <button aria-pressed="false" style="min-height: 44px; padding: 0 14px; border: 1px solid #526C99; border-radius: 6px; background: #090D16; color: #E8F2FF">T-2, Tide 60 and Break 40</button>
+          <button disabled style="min-height: 44px; padding: 0 14px; border: 1px solid #526C99; border-radius: 6px; background: #0F1626; color: #A6B6CF; cursor: default">T-3, Tide 40 and Break 60, watched only</button>
+        </div>
+      </div>
+    </div>
+
+    <section style="display: flex; flex-direction: column; gap: 6px">
+      <div style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 12px; height: 12px; border-radius: 3px; background: #21D4E8"></span><h2 style="margin: 0; font-size: 19px; font-weight: 700">Trend shelf</h2><span style="color: #A6B6CF">always on</span></div>
+      <div style="overflow-x: auto">
+      <table class="t" style="width: 100%; min-width: 760px">
+        <thead><tr>
+          <th scope="col" style="width: 14%">Setup</th>
+          <th scope="col" style="width: 38%">What it waits for</th>
+          <th scope="col" style="width: 32%">Now</th>
+          <th scope="col" style="width: 16%"><br></th>
+        </tr></thead>
+        <tbody>
+        <tr>
+          <th scope="row" style="font-weight: 700; font-size: 16px">Tide</th>
+          <td>Nothing. It holds a view on every coin, as large as its 42 measures of trend agree.</td>
+          <td>Long SOL, ETH and BTC. Short NEAR. Near flat on ZEC.</td>
+          <td><button style="min-height: 44px; padding: 0; border: 0; background: none; color: #74E7F5; text-decoration: underline; text-underline-offset: 3px">Its five questions</button></td>
+        </tr>
+        <tr>
+          <th scope="row" style="font-weight: 700; font-size: 16px">Break</th>
+          <td>A strong bar closing through the 20-bar high while the month is up. Held 18 bars.</td>
+          <td>Riding SOL and ETH on paper. BTC is coiling.</td>
+          <td><button style="min-height: 44px; padding: 0; border: 0; background: none; color: #74E7F5; text-decoration: underline; text-underline-offset: 3px">Its five questions</button></td>
+        </tr>
+        </tbody>
+      </table>
+      </div>
+    </section>
+
+    <section style="display: flex; flex-direction: column; gap: 6px">
+      <div style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 12px; height: 12px; border-radius: 3px; background: #FFB12F"></span><h2 style="margin: 0; font-size: 19px; font-weight: 700">Range shelf</h2><span style="color: #A6B6CF">paper only, armed by your call</span></div>
+      <div style="overflow-x: auto">
+      <table class="t" style="width: 100%; min-width: 760px">
+        <thead><tr>
+          <th scope="col" style="width: 14%">Setup</th>
+          <th scope="col" style="width: 38%">What it waits for</th>
+          <th scope="col" style="width: 32%">Now</th>
+          <th scope="col" style="width: 16%"><br></th>
+        </tr></thead>
+        <tbody>
+        <tr>
+          <th scope="row" style="font-weight: 700; font-size: 16px">Sweep</th>
+          <td>A poke through a recent high or low that closes back inside.</td>
+          <td>Armed on NEAR. No event yet.</td>
+          <td><button style="min-height: 44px; padding: 0; border: 0; background: none; color: #74E7F5; text-decoration: underline; text-underline-offset: 3px">Its five questions</button></td>
+        </tr>
+        <tr>
+          <th scope="row" style="font-weight: 700; font-size: 16px">Box-wick</th>
+          <td>A wick outside the box you named, with the close back inside.</td>
+          <td>Armed on NEAR. No event yet.</td>
+          <td><button style="min-height: 44px; padding: 0; border: 0; background: none; color: #74E7F5; text-decoration: underline; text-underline-offset: 3px">Its five questions</button></td>
+        </tr>
+        <tr>
+          <th scope="row" style="font-weight: 700; font-size: 16px">Box-deviation</th>
+          <td>A close outside the box, then a close back inside.</td>
+          <td>Armed on NEAR. No event yet.</td>
+          <td><button style="min-height: 44px; padding: 0; border: 0; background: none; color: #74E7F5; text-decoration: underline; text-underline-offset: 3px">Its five questions</button></td>
+        </tr>
+        <tr>
+          <th scope="row" style="font-weight: 700; font-size: 16px">Box-edge</th>
+          <td>Price sitting in the lowest or highest fifth of the box.</td>
+          <td>Long NEAR on paper, in the lowest fifth.</td>
+          <td><button style="min-height: 44px; padding: 0; border: 0; background: none; color: #74E7F5; text-decoration: underline; text-underline-offset: 3px">Its five questions</button></td>
+        </tr>
+        </tbody>
+      </table>
+      </div>
+    </section>
+
+    <form style="display: flex; flex-wrap: wrap; align-items: flex-end; gap: 14px 16px; padding: 18px 20px; background: #3A2A0C; color: #FFE0A6; border-radius: 8px; margin: 0">
+      <div style="flex: 1 1 100%; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px"><h2 style="margin: 0; font-size: 17px; font-weight: 700">Call a range</h2><span style="font-size: 14px">One call is in force: NEAR, 2.05 to 2.60, six days left. Setting an asset to Range in My read fills this in for you.</span></div>
+      <div style="display: flex; flex-direction: column; gap: 5px"><label for="call-coin" style="font-size: 13px">Coin</label><select id="call-coin" style="min-height: 44px; min-width: 110px; padding: 0 10px; border: 1px solid #5FCFE0; border-radius: 6px; background: #060911; color: #E8F2FF"><option>BTC</option><option>ETH</option><option>SOL</option><option>NEAR</option><option>ZEC</option><option>HYPE</option><option>SUI</option><option>XRP</option><option>LINK</option></select></div>
+      <div style="display: flex; flex-direction: column; gap: 5px"><label for="call-low" style="font-size: 13px">Bottom of the box</label><input id="call-low" inputmode="decimal" placeholder="48000" style="box-sizing: border-box; min-height: 44px; padding: 0 12px; border: 1px solid #5FCFE0; border-radius: 6px; background: #060911; color: #E8F2FF; width: 150px"></div>
+      <div style="display: flex; flex-direction: column; gap: 5px"><label for="call-high" style="font-size: 13px">Top of the box</label><input id="call-high" inputmode="decimal" placeholder="51000" style="box-sizing: border-box; min-height: 44px; padding: 0 12px; border: 1px solid #5FCFE0; border-radius: 6px; background: #060911; color: #E8F2FF; width: 150px"></div>
+      <div style="display: flex; flex-direction: column; gap: 5px"><label for="call-days" style="font-size: 13px">Days</label><input id="call-days" inputmode="numeric" value="9" style="box-sizing: border-box; min-height: 44px; padding: 0 12px; border: 1px solid #5FCFE0; border-radius: 6px; background: #060911; color: #E8F2FF; width: 80px"></div>
+      <button type="button" style="min-height: 44px; padding: 0 20px; border: 1px solid #FF4FA6; border-radius: 6px; background: #FF4FA6; color: #1B0613; font-weight: 600">Read it back</button>
+      <span style="flex: 1 1 220px; font-size: 14px">Nothing is recorded until you read the call back and press Enter in Terminal. It starts at the next bell and moves paper only.</span>
+    </form>
+  </main>
+</div>
+</div>
+</body>
+</html>
