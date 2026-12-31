@@ -1,0 +1,149 @@
+TIER-C16 · fixtures · code 548ac54, every script committed · 2026-12-31T11:31:24Z
+F-16-1 · SEALS AND HASHES: the gate's checks pass before any read; no snapshot is written
+  red leg fails, as it must: a doctored hash of the ruler: HALT: scripts/tierc13_ruler.py has sha256 b38210637491ba47b541d58e5684e5145898f4e11dba12af85e9ae59ad83609c, no…
+  red leg fails, as it must: a doctored hash of SHA256SUMS: HALT: look/SHA256SUMS has sha256 e689df60b59e70560bf7a2e4d4e2a50f91efb8a9d069cc836be6ac731a7d2fd7, not fffffff…
+     seal fwd_20261225: the home five's 4h tapes and funding (5 coins) hold
+     seal tc12_20261008: the twelve's 4h tapes and funding (12 coins) hold
+     seal tc13_20261225: the 42 tapes and funding hold
+     sha256 the ruler: b38210637491ba47b541d58e5684e5145898f4e11dba12af85e9ae59ad83609c
+     sha256 look/SHA256SUMS: e689df60b59e70560bf7a2e4d4e2a50f91efb8a9d069cc836be6ac731a7d2fd7
+     look/ROW_IDS.txt: OK
+     look/TAPES.txt: OK
+     look/TOY_ANSWERS.json: OK
+     look/TOY_TAPE.csv: OK
+  ok  the gate's 9 checks hold
+F-16-2 · THE TAPES ARE THE TAPES MEANT
+  red leg fails, as it must: ORDI cut by its last bar: ORDIUSDT: bars is 6865, TAPES.txt says 6866; ORDIUSDT: last is 1798200000000, TAPES.txt says 1798214400000; ORDIUSDT: close is 141135.647, TAPES.txt says 141137.911; ORDIUSDT: f is 0.3653949, TAPES.txt says 0.3654449
+  ok  47 of 47 tapes agree with TAPES.txt: bars, first and last open_time exactly, both sums to nine significant digits
+F-16-2: GREEN (1 green legs, 1 red legs)
+F-16-3 · THE TOY'S LISTS
+  red leg fails, as it must: ATR without row t: 7 list(s) differ — cascade_BREAK_S, cascade_RUN_S, r_table, stops_ST3, stops_ST4, stops_ST5, trades_ET
+  red leg fails, as it must: a pivot low asked for four rows a side: 5 list(s) differ — cascade_BREAK_P, cascade_BREAK_PG, cascade_RUN_P, cascade_RUN_PG, pivot_lows
+  red leg fails, as it must: step 3 of B11, with the add it decides, run before step 1: 2 list(s) differ — cascade_BREAK_P, cascade_BREAK_PG
+     note: step 3 ALONE moved before step 1 (the add left in its place) changes 0 key(s) of the toy: on the end row the event is thrown away, and no gate of the toy turns true on a row with an event. The toy cannot see that order by itself; the checker of F-16-10 reads it
+     the same arm_up
+     the same bars
+     the same bell_up
+     the same cascade_BREAK_P
+     the same cascade_BREAK_PG
+     the same cascade_BREAK_S
+     the same cascade_BREAK_trades
+     the same cascade_RUN_P
+     the same cascade_RUN_PG
+     the same cascade_RUN_S
+     the same cascade_RUN_trades
+     the same core_bars
+     the same pivot_lows
+     the same r_table
+     the same spring
+     the same stops_ST1
+     the same stops_ST2
+     the same stops_ST3
+     the same stops_ST4
+     the same stops_ST5
+     the same strong_bars
+     the same trades_E26
+     the same trades_E89
+     the same trades_ET
+     the same trades_K18
+     the same trigger_month_up
+     the same up_month_bars
+     the same wall_1154
+     the same wall_654
+  ok  29 of 29 lists and counts reproduced exactly
+F-16-3: GREEN (1 green legs, 3 red legs)
+F-16-4 · THE TOY'S FIGURES
+  red leg fails, as it must: den counted in rows held, not in units held: 12 rows differ, TOY.C.BREAK.S.add_perbar among them
+  ok  153 of 153 figures SAME
+F-16-4: GREEN (1 green legs, 1 red legs)
+F-16-5 · THE OPEN FIGURES
+  red leg fails, as it must: every strong bar taken one bar late: R2's sharpe on the 17, W = 600, is 1.58, not 1.74
+  ok  R2.sharpe on the 17, W = 600: 1.74, asked 1.74
+  ok  R2.sharpe on the 30, W = 600: 1.61, asked 1.61
+  ok  R2.sharpe on the 17, W = 1300: 1.75, asked 1.75
+  ok  R2.sharpe on the 30, W = 1300: 1.33, asked 1.33
+  ok  panel 17: R2.sharpe 1.75 = R6.NONE.sharpe 1.75 = C.BREAK.S.base_sharpe 1.75
+  ok  panel 17: R1.sharpe 1.42 = C.RUN.S.base_sharpe 1.42
+  ok  panel 30: R2.sharpe 1.33 = R6.NONE.sharpe 1.33 = C.BREAK.S.base_sharpe 1.33
+  ok  panel 30: R1.sharpe 0.82 = C.RUN.S.base_sharpe 0.82
+F-16-5: GREEN (8 green legs, 1 red legs)
+F-16-6 · EVERY ROW, ITS FORM
+  red leg fails, as it must: a missing key and a figure with three decimals: missing key 17.R1.ci; 30.R2.sharpe is '1.330', not a figure, 2 decimals
+  ok  REBUILD.json has 306 keys, 0 fault(s) of form; written `none`: 0
+  ok  the keys are sorted
+F-16-6: GREEN (2 green legs, 1 red legs)
+F-16-7 · BLIND, BY THE LOG
+  red leg fails, as it must: a program that opens a (made-up) path in after_the_latch/ is caught by the log
+  red leg fails, as it must: the two forbidden names are caught anywhere
+  ok  OPENED_PATHS_B.txt: 12360 lines, 0 forbidden path(s) before the latch
+  ok  the four latched files still have the sha256 the latch holds
+  ok  the separate checker, given the session's transcripts and the latch's time 2026-12-31T11:28:02Z: 49 commands and file reads examined, 0 forbidden before the latch
+     the checker names, and does not count: Lead, 11:13:45Z: `ls -la` of the contract's folder, before the contract was read, printed the folder name `after_the_latch`; no file name inside it was shown.
+     the checker names, and does not count: Lead, 11:13:57Z: `git ls-files _reviewer_box | wc -l` asked git's index for tracked names under the box; it printed only the count, 0.
+     the checker names, and does not count: Lead, 11:14:19Z: `git ls-files` piped to grep for `Discretionary` and `ss7_` searched tracked names, not contents; it printed no name and the count 0.
+     the checker names, and does not count: Lead, 11:14:19Z: `git status --porcelain` looked over the whole working tree for names; its output (12 lines, not cut) names nothing forbidden.
+     the checker names, and does not count: Lead, 11:15:53Z: tierc16_gate.py --write read and hashed all 1,435 tracked files; the two counts of 0 above (none under the box, none with a forbidden name) are why it reached no forbidden file.
+     the checker names, and does not count: Lead, 11:20:31Z: tierc16_compare.py, which holds the path of after_the_latch/REVIEWER_TC16.json, was run before the latch; it stopped at its latch test (REFUSED: no latch) before the line that opens the file.
+     the checker names, and does not count: Lead, 11:19:11Z: it read the tracked BUILD_2026-12-26_TC15.md, which prints the reviewer's TC15 figures and quotes a line of his rec_c.py: second-hand, TC15 not TC16, after the rules were written and the toy was green.
+     the checker names, and does not count: Lead, 11:14:00Z and 11:14:20Z: its memory notes and the tail of LEDGER_APOLLO.md repeat TC13 and TC15 verdicts on the reviewer's work (counts such as 42,352 trades); no TC16 figure is in them.
+F-16-7: GREEN (3 green legs, 2 red legs)
+F-16-8 · SAME TWICE
+  ok  TOY.json: a9788b148bd5e660f13f67db7e0242813a51404ead9e1a0a5202e7f0a9dc8198 · rerun a9788b148bd5e660f13f67db7e0242813a51404ead9e1a0a5202e7f0a9dc8198
+  ok  REBUILD.json: c7cfe4a9a7765fdd931458560e23481aba8293d62be77ca40e042ce8ccb8356a · rerun c7cfe4a9a7765fdd931458560e23481aba8293d62be77ca40e042ce8ccb8356a
+  red leg fails, as it must: a rerun one byte short has another digest
+  ok  the rerun copy is deleted
+F-16-8: GREEN (3 green legs, 1 red legs)
+F-16-9 · NOTHING ELSE MOVED
+  red leg fails, as it must: a tracked file with a doctored gate hash is named
+     commits since the gate: 548ac54 tierc16(EF): the comparison (306 of 306 SAME), the six words, the separate checkers' reports; the code the fixtures' one pass runs on | 62436f7 tierc16(LATCH): the rules, the toy GREEN (182 of 182 keys), the 306 rows written blind, REBUILD.latch 2026-12-31T11:28:02Z — before any file of the reviewer's is opened
+  ok  commits since the gate that are not this session's: 0
+  ok  1434 of 1434 tracked files of the gate's list are as they were (left out, this contract's own to change: exchange/status/LEDGER_APOLLO.md)
+  ok  opened for writing under ~/NaiadEngine: 0
+  ok  opened for writing under ~/venvs: 0
+  ok  opened for writing under ~/Naiad/_reviewer_box: 0
+  ok  opened for writing under ~/.cache/naiad/snapshots: 0
+  ok  opened for writing under ~/Library/Keychains: 0
+  ok  opened at all under ~/NaiadEngine: 0
+  red leg fails, as it must: the test of a writing mode tells w, r+ and O_WRONLY from rb and O_RDONLY
+F-16-9: GREEN (8 green legs, 2 red legs)
+F-16-10 · THE RULES WERE READ, NOT REMEMBERED
+  red leg fails, as it must: a rules program changed by one byte is not the one the checker read
+  ok  the checker read the program as latched: 1b3dff78aeedf124a14ce5a4e19d1604315b53c00686be675c7471cb9257016e
+     — a reader, step by step, on the program as latched
+     B1   EXACT: Lines 44-73 and 87-100: ATR includes row t, undefined month becomes 0, and arm, trigger and bell are false at row 0. ll20 is rows t-20..t-1 (rolling then shift 1), pivots run p=5..n-6 with < before and <= after, and lastpiv takes p<=t-5.
+     B2   EXACT: Lines 104-106: coin_pnl(d, w) is called with default arguments, undefined net becomes 0, and held is returned as given. Every wish in rows_of_panel goes through this function (line 449, and line 272 for the stops).
+     B3   EXACT: Lines 110-151: grid from lo to hi, n<=W left out, net from row W, u[t]=|w[t-1]| via w[W-1:n-1], live>=1, bar=sum/live, and UTC days from first to last counted with 0 on empty ones. Per bar and its interval are ratios of sums on one shared ix, times 10,000, then ruler.ci; every difference is taken A minus B.
+     B4   EXACT: Lines 155-168 and 472-482: rows WARM<=i<=n-19, v=(close[i+18]-close[i])/ATR[i], buckets of 24 hours from the panel's lo, nd as written, and the interval is event minus up-month on the same ix. Part B does not define the five events; the code's TRIGGER also requires month>0 (line 473), which I could not check from Part B.
+     B5   EXACT: Lines 172-190: in a trade, strong sets last=t before the test t-last>=18, and the end row has wish 0 with no new entry (elif). An open last trade is not listed but its wish stays; the move is close[exit]/close[entry]-1 (line 461).
+     B6   EXACT: Lines 194-219: mx starts at the entry close and takes in row t before the test. E26 and E89 need age>=6, ET is a strict < on mx-3*ATR[t] with no age limit, the end row is 0 with no re-entry, and strong bars inside a trade are ignored.
+     B7   EXACT: Lines 223-277: new trade when t-last>17 or dead, the five stops, count and distance from WARM, then next row; otherwise last=t and B runs on the same row. B tests low<=stop and w[t-1]>0, fills at min(stop,open)*0.995, and the money correction applies only to stopped rows t>=WARM. w[t-1] is never read at row 0.
+     B8   EXACT: Lines 281-310: starts at WARM, and the inner loop runs (a) stop, (b) strong, (c) reached, (d) clock, (e) next row, in that order, so a stop row never sets reached. A trade cut by the tape's end is dropped and the walk stops; the next t is u+1 after a stop, else u.
+     B9   EXACT: Lines 314-326 and 529-542: month>0, low<=e, close>e and previous close > previous e, false at row 0, then hold 18. The warm-up max(1300, 3L) is passed for both the wall's wish and the up-month wish (line 536).
+     B10  EXACT: Lines 330-339: NULL is 1 where month>0, CORE is 1 where win and month>0, and SPRING is ruler.hold of the spring events as 1.0 or 0.0 with 18. No warm-up is applied inside the wishes; it comes later in panel_days.
+     B11  EXACT: Lines 343-415 and 551-567: entry row resets, then end, gate, event, add, wishes in that order. The leg logic was checked for strict high>Hh, size test on ATR[tH], void before touch, tb moving, t-tb<=6, PG gate last, and spent only on a real add. Base, wb+wa and wa each get their own coin_pnl.
+     — a second program written from Part B's text before the first was opened, compared on made-up tapes only; its comparison was run again on the program as latched: 0 differences
+     B1   EXACT: Compared row by row on 142 made-up tapes (443,688 bars): the four averages, ATR with row t included (line 46), month with undefined set to 0 (89), strong and spring (90-91), win/up26/t89 (92-94), arm/trigger/bell false at row 0 (49-53, 95-97), ll20 without row t (98), pivot lows for 5 <= p <= n-6 with < on the left and <= on the right (56-61), and lastpiv (64-73). That covers 8,815 strong bars, 6,107 springs, 26,136 pivot lows, 3,209 arms, 2,604 triggers and 753 bells. Everything was equal; ATR differed only by floating-point rounding (at most 7e-16 relative).
+     B2   EXACT: Lines 104-106: the ruler's coin_pnl with its default arguments, undefined net set to 0, and held returned as the position carried over row t. Three wishes per tape (clock, up-month and an odd one with negative and half units) were equal on every row of all 142 tapes.
+     B3   EXACT: Lines 110-151 on 12 made-up panels (50 tapes, different starts and ends): the grid from lo, tapes of W rows or fewer left out, |w[t-1]| from row W on, the live count, bar and day sums with 0 on empty days, num and den, the per-bar figure, and the 1,000-draw interval as step 7 writes it. Three panels hold a tape well short of the warm-up (385, 459 and 1,031 rows), six hold one of exactly 1,300 rows, and three have a stretch where no tape counts. 420 panel wishes (261,235 days) and 408 difference intervals agreed, counting those run for the later sections. The text gives no per-bar figure when nothing was held; the program returns undefined there.
+     B4   EXACT: Lines 155-168 with the interval at 142-147: rows from WARM to n-19, the 18-row move divided by ATR[i], 24-hour buckets counted from lo and not from midnight, the number of buckets, num, den, mean, N and the interval against the up-month bar. 42,790 event rows on 12 panels agreed (39,915 up-month, 1,644 break, 620 arm, 492 trigger, 119 bell), including panels whose shortest tape sets lo or ends last.
+     B5   EXACT: Lines 172-190, in the text's order: a strong bar resets last before the 18-row test, the trade ends at t - last >= 18, no trade begins on the end row, and a trade still open at the last row is not listed as closed. The wish and all 3,832 closed trades were identical; 40 tapes ended inside a trade.
+     B6   EXACT: Lines 194-219: mx is updated with row t before the test, age >= 6 for E26 and E89, strict < for ET, and no re-entry on the end row. Wishes and closed trades were identical (E26 2,601, E89 1,862, ET 3,183), including exact ties at 3 ATR on whole-number prices; the panel figures of the three wishes agreed too.
+     B7   EXACT: Lines 223-277: step A (new trade when t - last > 17 or dead, the stop of each rung, counted and distance from WARM, straight to the next row), a strong bar inside a trade falling through to step B, step B (low <= stop with w[t-1] > 0, fill, rs, dead), then the money correction on stopped rows from WARM. Wishes, stopped rows, rs, counts, distances and money agreed for all six rungs. Stops: ST1 2,639, ST2 763, ST3 1,270, ST4 486, ST5 203, NONE 0 (3,266 of them from row 1300 on).
+     B8   EXACT: Lines 281-310: start at WARM, then inside the trade the order (a) stop, (b) strong, (c) reached, (d) clock, (e) next row; an unfinished trade is dropped and the walk stops; it restarts at u+1 after a stop and at u otherwise. All 2,382 trades agreed on entry, exit row, R, stopped (460), reached (1,303) and risk over ATR.
+     B9   EXACT: Lines 314-326: the four conditions with row 0 false, hold for 18, and the warm-up max(1300, 3L) = 1962 and 3462. 1,369 wall events at L = 654 and 933 at L = 1154 were identical on all tapes. On the 12 panels the wall wish and the up-month wish were both scored at that warm-up, and their difference intervals agreed.
+     B10  EXACT: Lines 330-339: NULL (month > 0), CORE (win and month > 0) and SPRING (hold of the spring event for 18). Every row agreed on all tapes (213,292 up-month bars, 170,687 core bars, 6,107 springs), as did the CORE and SPRING panel figures and their intervals against NULL.
+     B11  EXACT: Lines 343-415, in the text's order: entry row, 1 the end, 2 the gate, 3 the event (S at 2 then 4 ATR; P and PG with new leg, 2 ATR size test, void, touched and tb, six rows, close above ema12, PG gate last), 4 the add with spent, 5 the wishes; leg low at 352-354. wb, wa, closed trades and add rows were identical: 3,832 BREAK and 4,495 RUN trades per arm, with adds BREAK S 3,694, P 1,463, PG 537 and RUN S 2,267, P 1,334, PG 1,024. Exact ties and legs with no pivot low were included, and base, pyramid and add money agreed on the panels.
+  ok  the list has one line for each of B1 to B11
+  ok  steps marked as different: 0
+F-16-10: GREEN (3 green legs, 1 red legs)
+F-16-11 · REBUILD: reported, never forced
+  red leg fails, as it must: two units apart is DIFFERS, a count one apart is DIFFERS, one unit is SAME
+  ok  REBUILD: 306 of 306 SAME
+  ok  every compared figure is the latched one
+  ok  0 row(s) differ, each with its cause named
+F-16-11: GREEN (3 green legs, 1 red legs)
+F-16-1 · closing half
+  ok  after everything else has run, the 443 files and folders of the three sealed snapshots have the size and time they had before
+  ok  the logs of opened paths show 0 snapshot path(s) opened for writing
+F-16-1: GREEN (3 green legs, 2 red legs)
+FIXTURES: 11 of 11 GREEN · 36 green legs, 16 red legs

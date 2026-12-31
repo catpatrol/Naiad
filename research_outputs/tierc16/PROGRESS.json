@@ -68,5 +68,15 @@
   "utc": "2026-12-31T11:31:23Z",
   "part": "FIXTURES",
   "what": "the blindness checker (49 calls, none forbidden) and the recount (306 of 306, the same six words) are in; the code is committed and every fixture runs in one pass"
+ },
+ {
+  "utc": "2026-12-31T11:36:23Z",
+  "part": "FIXTURES",
+  "what": "ended: 11 of 11 GREEN in one pass on committed code 548ac54; 36 green legs, 16 red legs seen to fail"
+ },
+ {
+  "utc": "2026-12-31T11:36:23Z",
+  "part": "G REPORT",
+  "what": "ended: the build document is written and was read against the files by a separate reader (436 statements; 4 corrected); the last commit, the ledger, the queue copy and publish() follow"
  }
 ]
