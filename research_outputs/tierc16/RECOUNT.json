@@ -1,0 +1,16 @@
+{
+ "latch_holds": true,
+ "reviewer_sha256": "1f95a331ee0dbcbf78047d9ae045873796d1953994cb63cd3fd38a22270e2d01",
+ "same": 306,
+ "summary": "Nothing disagrees with COMPARISON.json or VERDICT.json.\n\nLatch: all four sha256 values in REBUILD.latch hold (TOY.json, REBUILD.json, OPENED_PATHS_B.txt, scripts/tierc16_rules.py), and it names exactly those four files.\n\nReviewer's file: its sha256 is the one the contract asks for.\n\nRows: both files hold the same 306 row names (76 counts, 166 figures, 64 intervals). 306 of 306 are SAME, and all 306 are equal to the last character. As files, the two differ only by a final newline that REBUILD.json has and the reviewer's file does not.\n\nCOMPARISON.json: its line, its sha256, its count of 306 to the last character, and the values and verdict of every one of its 306 rows match mine.\n\nVERDICT.json: all six words and all 24 intervals match mine. The words come out the same when computed from the reviewer's rows.\n\nSign hidden by rounding: one end among the 24 intervals prints as zero, the low end of 30.C.BREAK.PG.pyr_minus_base, \"-0.00\". The rule reads only the high end of that row (0.09), so the end is not used. I tried it as slightly below, at and slightly above zero, and BREAK·PG stays NOT SHOWN. No end the rule uses prints as 0.00 or -0.00, so no word can change this way.\n\nHow it was done: my program ran before I opened COMPARISON.json or VERDICT.json. I did not open or import tierc16_compare, tierc16_verdict or tierc16_toy. Importing tierc16_audit added my programs' opened paths to OPENED_PATHS_E.txt, as that module is built to do; I changed nothing else in the repository. I also looked at some files with shell commands, which that log does not record: the audit module, the latch, REBUILD.json, the reviewer's file, the B log, and, after my program had run, COMPARISON.json, VERDICT.json and PROGRESS.json.\n\nPrograms: /private/tmp/claude-501/s/507943291186/scratchpad/recount/recount.py and /private/tmp/claude-501/s/507943291186/scratchpad/recount/against.py",
+ "to_the_last_character": 306,
+ "what": "TIER-C16 · a separate recount of the comparison and of the six words, from the files alone, by a program of the checker's own",
+ "words": {
+  "BREAK·P": "NOT SHOWN",
+  "BREAK·PG": "NOT SHOWN",
+  "BREAK·S": "EARNS A PAPER BOOK",
+  "RUN·P": "NOT SHOWN",
+  "RUN·PG": "NOT SHOWN",
+  "RUN·S": "EARNS A PAPER BOOK"
+ }
+}

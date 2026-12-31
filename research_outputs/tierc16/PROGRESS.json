@@ -48,5 +48,25 @@
   "utc": "2026-12-31T11:28:02Z",
   "part": "D THE 306 ROWS",
   "what": "ended: a fresh checker reads all eleven sections EXACT on the mended program; the latch is written next"
+ },
+ {
+  "utc": "2026-12-31T11:28:12Z",
+  "part": "E THE COMPARISON",
+  "what": "started: after_the_latch/ may now be opened"
+ },
+ {
+  "utc": "2026-12-31T11:29:04Z",
+  "part": "E THE COMPARISON",
+  "what": "ended: REBUILD: 306 of 306 SAME, every one to the last character; no row to explain; the reviewer's program read after the latch"
+ },
+ {
+  "utc": "2026-12-31T11:29:04Z",
+  "part": "F THE SIX WORDS",
+  "what": "written to VERDICT.json: BREAK·S and RUN·S EARNS A PAPER BOOK, the other four NOT SHOWN; the blindness checker and an independent recount are at work"
+ },
+ {
+  "utc": "2026-12-31T11:31:23Z",
+  "part": "FIXTURES",
+  "what": "the blindness checker (49 calls, none forbidden) and the recount (306 of 306, the same six words) are in; the code is committed and every fixture runs in one pass"
  }
 ]

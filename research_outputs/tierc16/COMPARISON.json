@@ -1,0 +1,2228 @@
+{
+ "line": "REBUILD: 306 of 306 SAME",
+ "reviewer_sha256": "1f95a331ee0dbcbf78047d9ae045873796d1953994cb63cd3fd38a22270e2d01",
+ "rows": {
+  "17.C.BREAK.P.add_minus_base_perbar": {
+   "mine": [
+    "-3.35",
+    "2.47"
+   ],
+   "reviewer": [
+    "-3.35",
+    "2.47"
+   ],
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.C.BREAK.P.add_perbar": {
+   "mine": "5.30",
+   "reviewer": "5.30",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.C.BREAK.P.adds": {
+   "mine": "422",
+   "reviewer": "422",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.C.BREAK.P.base_perbar": {
+   "mine": "5.71",
+   "reviewer": "5.71",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.C.BREAK.P.base_sharpe": {
+   "mine": "1.75",
+   "reviewer": "1.75",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.C.BREAK.P.pyr_minus_base": {
+   "mine": [
+    "-0.09",
+    "0.06"
+   ],
+   "reviewer": [
+    "-0.09",
+    "0.06"
+   ],
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.C.BREAK.P.pyr_sharpe": {
+   "mine": "1.73",
+   "reviewer": "1.73",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.C.BREAK.P.trades": {
+   "mine": "1278",
+   "reviewer": "1278",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.C.BREAK.P.with_add_pct": {
+   "mine": "30.6",
+   "reviewer": "30.6",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.C.BREAK.PG.add_minus_base_perbar": {
+   "mine": [
+    "-3.15",
+    "5.72"
+   ],
+   "reviewer": [
+    "-3.15",
+    "5.72"
+   ],
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.C.BREAK.PG.add_perbar": {
+   "mine": "7.48",
+   "reviewer": "7.48",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.C.BREAK.PG.adds": {
+   "mine": "138",
+   "reviewer": "138",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.C.BREAK.PG.base_perbar": {
+   "mine": "5.71",
+   "reviewer": "5.71",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.C.BREAK.PG.base_sharpe": {
+   "mine": "1.75",
+   "reviewer": "1.75",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.C.BREAK.PG.pyr_minus_base": {
+   "mine": [
+    "-0.01",
+    "0.05"
+   ],
+   "reviewer": [
+    "-0.01",
+    "0.05"
+   ],
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.C.BREAK.PG.pyr_sharpe": {
+   "mine": "1.78",
+   "reviewer": "1.78",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.C.BREAK.PG.trades": {
+   "mine": "1278",
+   "reviewer": "1278",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.C.BREAK.PG.with_add_pct": {
+   "mine": "10.2",
+   "reviewer": "10.2",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.C.BREAK.S.add_minus_base_perbar": {
+   "mine": [
+    "1.73",
+    "5.44"
+   ],
+   "reviewer": [
+    "1.73",
+    "5.44"
+   ],
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.C.BREAK.S.add_perbar": {
+   "mine": "9.27",
+   "reviewer": "9.27",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.C.BREAK.S.adds": {
+   "mine": "968",
+   "reviewer": "968",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.C.BREAK.S.base_perbar": {
+   "mine": "5.71",
+   "reviewer": "5.71",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.C.BREAK.S.base_sharpe": {
+   "mine": "1.75",
+   "reviewer": "1.75",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.C.BREAK.S.pyr_minus_base": {
+   "mine": [
+    "-0.06",
+    "0.20"
+   ],
+   "reviewer": [
+    "-0.06",
+    "0.20"
+   ],
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.C.BREAK.S.pyr_sharpe": {
+   "mine": "1.82",
+   "reviewer": "1.82",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.C.BREAK.S.trades": {
+   "mine": "1278",
+   "reviewer": "1278",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.C.BREAK.S.with_add_pct": {
+   "mine": "46.7",
+   "reviewer": "46.7",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.C.RUN.P.add_minus_base_perbar": {
+   "mine": [
+    "-0.63",
+    "0.97"
+   ],
+   "reviewer": [
+    "-0.63",
+    "0.97"
+   ],
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.C.RUN.P.add_perbar": {
+   "mine": "2.70",
+   "reviewer": "2.70",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.C.RUN.P.adds": {
+   "mine": "622",
+   "reviewer": "622",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.C.RUN.P.base_perbar": {
+   "mine": "2.51",
+   "reviewer": "2.51",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.C.RUN.P.base_sharpe": {
+   "mine": "1.42",
+   "reviewer": "1.42",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.C.RUN.P.pyr_minus_base": {
+   "mine": [
+    "-0.15",
+    "0.09"
+   ],
+   "reviewer": [
+    "-0.15",
+    "0.09"
+   ],
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.C.RUN.P.pyr_sharpe": {
+   "mine": "1.39",
+   "reviewer": "1.39",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.C.RUN.P.trades": {
+   "mine": "2520",
+   "reviewer": "2520",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.C.RUN.P.with_add_pct": {
+   "mine": "17.3",
+   "reviewer": "17.3",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.C.RUN.PG.add_minus_base_perbar": {
+   "mine": [
+    "-0.80",
+    "1.02"
+   ],
+   "reviewer": [
+    "-0.80",
+    "1.02"
+   ],
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.C.RUN.PG.add_perbar": {
+   "mine": "2.68",
+   "reviewer": "2.68",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.C.RUN.PG.adds": {
+   "mine": "444",
+   "reviewer": "444",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.C.RUN.PG.base_perbar": {
+   "mine": "2.51",
+   "reviewer": "2.51",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.C.RUN.PG.base_sharpe": {
+   "mine": "1.42",
+   "reviewer": "1.42",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.C.RUN.PG.pyr_minus_base": {
+   "mine": [
+    "-0.14",
+    "0.09"
+   ],
+   "reviewer": [
+    "-0.14",
+    "0.09"
+   ],
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.C.RUN.PG.pyr_sharpe": {
+   "mine": "1.40",
+   "reviewer": "1.40",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.C.RUN.PG.trades": {
+   "mine": "2520",
+   "reviewer": "2520",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.C.RUN.PG.with_add_pct": {
+   "mine": "11.8",
+   "reviewer": "11.8",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.C.RUN.S.add_minus_base_perbar": {
+   "mine": [
+    "0.39",
+    "1.33"
+   ],
+   "reviewer": [
+    "0.39",
+    "1.33"
+   ],
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.C.RUN.S.add_perbar": {
+   "mine": "3.35",
+   "reviewer": "3.35",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.C.RUN.S.adds": {
+   "mine": "871",
+   "reviewer": "871",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.C.RUN.S.base_perbar": {
+   "mine": "2.51",
+   "reviewer": "2.51",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.C.RUN.S.base_sharpe": {
+   "mine": "1.42",
+   "reviewer": "1.42",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.C.RUN.S.pyr_minus_base": {
+   "mine": [
+    "0.04",
+    "0.20"
+   ],
+   "reviewer": [
+    "0.04",
+    "0.20"
+   ],
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.C.RUN.S.pyr_sharpe": {
+   "mine": "1.54",
+   "reviewer": "1.54",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.C.RUN.S.trades": {
+   "mine": "2520",
+   "reviewer": "2520",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.C.RUN.S.with_add_pct": {
+   "mine": "21.0",
+   "reviewer": "21.0",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R1.ci": {
+   "mine": [
+    "0.74",
+    "2.05"
+   ],
+   "reviewer": [
+    "0.74",
+    "2.05"
+   ],
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R1.perbar": {
+   "mine": "2.51",
+   "reviewer": "2.51",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R1.sharpe": {
+   "mine": "1.42",
+   "reviewer": "1.42",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R2.ci": {
+   "mine": [
+    "1.11",
+    "2.37"
+   ],
+   "reviewer": [
+    "1.11",
+    "2.37"
+   ],
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R2.mean_pct": {
+   "mine": "3.19",
+   "reviewer": "3.19",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R2.median_pct": {
+   "mine": "-0.05",
+   "reviewer": "-0.05",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R2.perbar": {
+   "mine": "5.71",
+   "reviewer": "5.71",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R2.perbar_minus_null": {
+   "mine": [
+    "2.02",
+    "4.49"
+   ],
+   "reviewer": [
+    "2.02",
+    "4.49"
+   ],
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R2.sharpe": {
+   "mine": "1.75",
+   "reviewer": "1.75",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R2.trades": {
+   "mine": "1278",
+   "reviewer": "1278",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R2.winners_pct": {
+   "mine": "49.8",
+   "reviewer": "49.8",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R3.ARM.mean": {
+   "mine": "0.400",
+   "reviewer": "0.400",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R3.ARM.minus_upmonth": {
+   "mine": [
+    "-0.261",
+    "0.307"
+   ],
+   "reviewer": [
+    "-0.261",
+    "0.307"
+   ],
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R3.ARM.n": {
+   "mine": "1396",
+   "reviewer": "1396",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R3.BELL.mean": {
+   "mine": "0.610",
+   "reviewer": "0.610",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R3.BELL.minus_upmonth": {
+   "mine": [
+    "-0.185",
+    "0.645"
+   ],
+   "reviewer": [
+    "-0.185",
+    "0.645"
+   ],
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R3.BELL.n": {
+   "mine": "269",
+   "reviewer": "269",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R3.BREAK.mean": {
+   "mine": "1.109",
+   "reviewer": "1.109",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R3.BREAK.minus_upmonth": {
+   "mine": [
+    "0.400",
+    "1.032"
+   ],
+   "reviewer": [
+    "0.400",
+    "1.032"
+   ],
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R3.BREAK.n": {
+   "mine": "2571",
+   "reviewer": "2571",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R3.TRIGGER.mean": {
+   "mine": "0.255",
+   "reviewer": "0.255",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R3.TRIGGER.minus_upmonth": {
+   "mine": [
+    "-0.347",
+    "0.102"
+   ],
+   "reviewer": [
+    "-0.347",
+    "0.102"
+   ],
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R3.TRIGGER.n": {
+   "mine": "884",
+   "reviewer": "884",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R3.UPMONTH.mean": {
+   "mine": "0.383",
+   "reviewer": "0.383",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R3.UPMONTH.n": {
+   "mine": "80712",
+   "reviewer": "80712",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R4.ci": {
+   "mine": [
+    "0.85",
+    "2.10"
+   ],
+   "reviewer": [
+    "0.85",
+    "2.10"
+   ],
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R4.perbar": {
+   "mine": "3.27",
+   "reviewer": "3.27",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R4.perbar_minus_null": {
+   "mine": [
+    "0.26",
+    "1.31"
+   ],
+   "reviewer": [
+    "0.26",
+    "1.31"
+   ],
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R4.sharpe": {
+   "mine": "1.50",
+   "reviewer": "1.50",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R5.E26.minus_clock": {
+   "mine": [
+    "-0.48",
+    "0.16"
+   ],
+   "reviewer": [
+    "-0.48",
+    "0.16"
+   ],
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R5.E26.sharpe": {
+   "mine": "1.61",
+   "reviewer": "1.61",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R5.E26.trades": {
+   "mine": "987",
+   "reviewer": "987",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R5.E89.minus_clock": {
+   "mine": [
+    "-0.56",
+    "0.15"
+   ],
+   "reviewer": [
+    "-0.56",
+    "0.15"
+   ],
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R5.E89.sharpe": {
+   "mine": "1.57",
+   "reviewer": "1.57",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R5.E89.trades": {
+   "mine": "748",
+   "reviewer": "748",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R5.ET.minus_clock": {
+   "mine": [
+    "-0.69",
+    "-0.08"
+   ],
+   "reviewer": [
+    "-0.69",
+    "-0.08"
+   ],
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R5.ET.sharpe": {
+   "mine": "1.39",
+   "reviewer": "1.39",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R5.ET.trades": {
+   "mine": "987",
+   "reviewer": "987",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R6.NONE.sharpe": {
+   "mine": "1.75",
+   "reviewer": "1.75",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R6.ST1.dist_atr_median": {
+   "mine": "1.77",
+   "reviewer": "1.77",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R6.ST1.hit_pct": {
+   "mine": "53.8",
+   "reviewer": "53.8",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R6.ST1.minus_nostop": {
+   "mine": [
+    "-0.81",
+    "-0.30"
+   ],
+   "reviewer": [
+    "-0.81",
+    "-0.30"
+   ],
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R6.ST1.sharpe": {
+   "mine": "1.22",
+   "reviewer": "1.22",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R6.ST1.stopped": {
+   "mine": "758",
+   "reviewer": "758",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R6.ST1.trades": {
+   "mine": "1410",
+   "reviewer": "1410",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R6.ST2.dist_atr_median": {
+   "mine": "4.54",
+   "reviewer": "4.54",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R6.ST2.hit_pct": {
+   "mine": "14.1",
+   "reviewer": "14.1",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R6.ST2.minus_nostop": {
+   "mine": [
+    "-0.55",
+    "-0.11"
+   ],
+   "reviewer": [
+    "-0.55",
+    "-0.11"
+   ],
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R6.ST2.sharpe": {
+   "mine": "1.43",
+   "reviewer": "1.43",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R6.ST2.stopped": {
+   "mine": "184",
+   "reviewer": "184",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R6.ST2.trades": {
+   "mine": "1305",
+   "reviewer": "1305",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R6.ST3.dist_atr_median": {
+   "mine": "4.00",
+   "reviewer": "4.00",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R6.ST3.hit_pct": {
+   "mine": "20.2",
+   "reviewer": "20.2",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R6.ST3.minus_nostop": {
+   "mine": [
+    "-0.53",
+    "-0.20"
+   ],
+   "reviewer": [
+    "-0.53",
+    "-0.20"
+   ],
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R6.ST3.sharpe": {
+   "mine": "1.39",
+   "reviewer": "1.39",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R6.ST3.stopped": {
+   "mine": "263",
+   "reviewer": "263",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R6.ST3.trades": {
+   "mine": "1304",
+   "reviewer": "1304",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R6.ST4.dist_atr_median": {
+   "mine": "6.00",
+   "reviewer": "6.00",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R6.ST4.hit_pct": {
+   "mine": "5.5",
+   "reviewer": "5.5",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R6.ST4.minus_nostop": {
+   "mine": [
+    "-0.45",
+    "-0.14"
+   ],
+   "reviewer": [
+    "-0.45",
+    "-0.14"
+   ],
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R6.ST4.sharpe": {
+   "mine": "1.45",
+   "reviewer": "1.45",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R6.ST4.stopped": {
+   "mine": "72",
+   "reviewer": "72",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R6.ST4.trades": {
+   "mine": "1303",
+   "reviewer": "1303",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R6.ST5.dist_atr_median": {
+   "mine": "8.00",
+   "reviewer": "8.00",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R6.ST5.hit_pct": {
+   "mine": "2.0",
+   "reviewer": "2.0",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R6.ST5.minus_nostop": {
+   "mine": [
+    "-0.33",
+    "-0.04"
+   ],
+   "reviewer": [
+    "-0.33",
+    "-0.04"
+   ],
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R6.ST5.sharpe": {
+   "mine": "1.58",
+   "reviewer": "1.58",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R6.ST5.stopped": {
+   "mine": "26",
+   "reviewer": "26",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R6.ST5.trades": {
+   "mine": "1303",
+   "reviewer": "1303",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R7.all.le_minus1R_pct": {
+   "mine": "15.1",
+   "reviewer": "15.1",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R7.all.mean_R": {
+   "mine": "0.28",
+   "reviewer": "0.28",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R7.all.median_R": {
+   "mine": "-0.02",
+   "reviewer": "-0.02",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R7.all.n": {
+   "mine": "1284",
+   "reviewer": "1284",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R7.all.winners_pct": {
+   "mine": "49.1",
+   "reviewer": "49.1",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R7.never.le_minus1R_pct": {
+   "mine": "24.9",
+   "reviewer": "24.9",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R7.never.mean_R": {
+   "mine": "-0.45",
+   "reviewer": "-0.45",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R7.never.median_R": {
+   "mine": "-0.40",
+   "reviewer": "-0.40",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R7.never.n": {
+   "mine": "682",
+   "reviewer": "682",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R7.never.winners_pct": {
+   "mine": "17.6",
+   "reviewer": "17.6",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R7.reached.le_minus1R_pct": {
+   "mine": "4.0",
+   "reviewer": "4.0",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R7.reached.mean_R": {
+   "mine": "1.11",
+   "reviewer": "1.11",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R7.reached.median_R": {
+   "mine": "0.65",
+   "reviewer": "0.65",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R7.reached.n": {
+   "mine": "602",
+   "reviewer": "602",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R7.reached.winners_pct": {
+   "mine": "84.9",
+   "reviewer": "84.9",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R7.risk_atr_median": {
+   "mine": "4.54",
+   "reviewer": "4.54",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R7.share_reached_pct": {
+   "mine": "46.9",
+   "reviewer": "46.9",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R8.1154.coins": {
+   "mine": "15",
+   "reviewer": "15",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R8.1154.events": {
+   "mine": "577",
+   "reviewer": "577",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R8.1154.minus_null": {
+   "mine": [
+    "-0.22",
+    "3.98"
+   ],
+   "reviewer": [
+    "-0.22",
+    "3.98"
+   ],
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R8.1154.null_perbar": {
+   "mine": "1.61",
+   "reviewer": "1.61",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R8.1154.perbar": {
+   "mine": "3.40",
+   "reviewer": "3.40",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R8.654.coins": {
+   "mine": "17",
+   "reviewer": "17",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R8.654.events": {
+   "mine": "895",
+   "reviewer": "895",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R8.654.minus_null": {
+   "mine": [
+    "-0.85",
+    "2.85"
+   ],
+   "reviewer": [
+    "-0.85",
+    "2.85"
+   ],
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R8.654.null_perbar": {
+   "mine": "2.26",
+   "reviewer": "2.26",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R8.654.perbar": {
+   "mine": "3.24",
+   "reviewer": "3.24",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R9.perbar": {
+   "mine": "2.64",
+   "reviewer": "2.64",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R9.perbar_minus_null": {
+   "mine": [
+    "-1.05",
+    "1.31"
+   ],
+   "reviewer": [
+    "-1.05",
+    "1.31"
+   ],
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "17.R9.sharpe": {
+   "mine": "1.04",
+   "reviewer": "1.04",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.C.BREAK.P.add_minus_base_perbar": {
+   "mine": [
+    "-2.12",
+    "2.63"
+   ],
+   "reviewer": [
+    "-2.12",
+    "2.63"
+   ],
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.C.BREAK.P.add_perbar": {
+   "mine": "4.40",
+   "reviewer": "4.40",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.C.BREAK.P.adds": {
+   "mine": "699",
+   "reviewer": "699",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.C.BREAK.P.base_perbar": {
+   "mine": "4.20",
+   "reviewer": "4.20",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.C.BREAK.P.base_sharpe": {
+   "mine": "1.33",
+   "reviewer": "1.33",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.C.BREAK.P.pyr_minus_base": {
+   "mine": [
+    "-0.02",
+    "0.10"
+   ],
+   "reviewer": [
+    "-0.02",
+    "0.10"
+   ],
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.C.BREAK.P.pyr_sharpe": {
+   "mine": "1.37",
+   "reviewer": "1.37",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.C.BREAK.P.trades": {
+   "mine": "1860",
+   "reviewer": "1860",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.C.BREAK.P.with_add_pct": {
+   "mine": "34.5",
+   "reviewer": "34.5",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.C.BREAK.PG.add_minus_base_perbar": {
+   "mine": [
+    "-3.44",
+    "5.43"
+   ],
+   "reviewer": [
+    "-3.44",
+    "5.43"
+   ],
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.C.BREAK.PG.add_perbar": {
+   "mine": "5.48",
+   "reviewer": "5.48",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.C.BREAK.PG.adds": {
+   "mine": "229",
+   "reviewer": "229",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.C.BREAK.PG.base_perbar": {
+   "mine": "4.20",
+   "reviewer": "4.20",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.C.BREAK.PG.base_sharpe": {
+   "mine": "1.33",
+   "reviewer": "1.33",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.C.BREAK.PG.pyr_minus_base": {
+   "mine": [
+    "-0.00",
+    "0.09"
+   ],
+   "reviewer": [
+    "-0.00",
+    "0.09"
+   ],
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.C.BREAK.PG.pyr_sharpe": {
+   "mine": "1.38",
+   "reviewer": "1.38",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.C.BREAK.PG.trades": {
+   "mine": "1860",
+   "reviewer": "1860",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.C.BREAK.PG.with_add_pct": {
+   "mine": "11.9",
+   "reviewer": "11.9",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.C.BREAK.S.add_minus_base_perbar": {
+   "mine": [
+    "0.56",
+    "3.85"
+   ],
+   "reviewer": [
+    "0.56",
+    "3.85"
+   ],
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.C.BREAK.S.add_perbar": {
+   "mine": "6.50",
+   "reviewer": "6.50",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.C.BREAK.S.adds": {
+   "mine": "1336",
+   "reviewer": "1336",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.C.BREAK.S.base_perbar": {
+   "mine": "4.20",
+   "reviewer": "4.20",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.C.BREAK.S.base_sharpe": {
+   "mine": "1.33",
+   "reviewer": "1.33",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.C.BREAK.S.pyr_minus_base": {
+   "mine": [
+    "-0.12",
+    "0.10"
+   ],
+   "reviewer": [
+    "-0.12",
+    "0.10"
+   ],
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.C.BREAK.S.pyr_sharpe": {
+   "mine": "1.32",
+   "reviewer": "1.32",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.C.BREAK.S.trades": {
+   "mine": "1860",
+   "reviewer": "1860",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.C.BREAK.S.with_add_pct": {
+   "mine": "46.1",
+   "reviewer": "46.1",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.C.RUN.P.add_minus_base_perbar": {
+   "mine": [
+    "-1.01",
+    "0.91"
+   ],
+   "reviewer": [
+    "-1.01",
+    "0.91"
+   ],
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.C.RUN.P.add_perbar": {
+   "mine": "1.10",
+   "reviewer": "1.10",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.C.RUN.P.adds": {
+   "mine": "1076",
+   "reviewer": "1076",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.C.RUN.P.base_perbar": {
+   "mine": "1.19",
+   "reviewer": "1.19",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.C.RUN.P.base_sharpe": {
+   "mine": "0.82",
+   "reviewer": "0.82",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.C.RUN.P.pyr_minus_base": {
+   "mine": [
+    "-0.19",
+    "0.05"
+   ],
+   "reviewer": [
+    "-0.19",
+    "0.05"
+   ],
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.C.RUN.P.pyr_sharpe": {
+   "mine": "0.74",
+   "reviewer": "0.74",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.C.RUN.P.trades": {
+   "mine": "4606",
+   "reviewer": "4606",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.C.RUN.P.with_add_pct": {
+   "mine": "16.7",
+   "reviewer": "16.7",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.C.RUN.PG.add_minus_base_perbar": {
+   "mine": [
+    "-1.20",
+    "0.95"
+   ],
+   "reviewer": [
+    "-1.20",
+    "0.95"
+   ],
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.C.RUN.PG.add_perbar": {
+   "mine": "1.06",
+   "reviewer": "1.06",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.C.RUN.PG.adds": {
+   "mine": "739",
+   "reviewer": "739",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.C.RUN.PG.base_perbar": {
+   "mine": "1.19",
+   "reviewer": "1.19",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.C.RUN.PG.base_sharpe": {
+   "mine": "0.82",
+   "reviewer": "0.82",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.C.RUN.PG.pyr_minus_base": {
+   "mine": [
+    "-0.19",
+    "0.04"
+   ],
+   "reviewer": [
+    "-0.19",
+    "0.04"
+   ],
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.C.RUN.PG.pyr_sharpe": {
+   "mine": "0.74",
+   "reviewer": "0.74",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.C.RUN.PG.trades": {
+   "mine": "4606",
+   "reviewer": "4606",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.C.RUN.PG.with_add_pct": {
+   "mine": "11.1",
+   "reviewer": "11.1",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.C.RUN.S.add_minus_base_perbar": {
+   "mine": [
+    "0.12",
+    "1.24"
+   ],
+   "reviewer": [
+    "0.12",
+    "1.24"
+   ],
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.C.RUN.S.add_perbar": {
+   "mine": "1.86",
+   "reviewer": "1.86",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.C.RUN.S.adds": {
+   "mine": "1518",
+   "reviewer": "1518",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.C.RUN.S.base_perbar": {
+   "mine": "1.19",
+   "reviewer": "1.19",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.C.RUN.S.base_sharpe": {
+   "mine": "0.82",
+   "reviewer": "0.82",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.C.RUN.S.pyr_minus_base": {
+   "mine": [
+    "-0.04",
+    "0.15"
+   ],
+   "reviewer": [
+    "-0.04",
+    "0.15"
+   ],
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.C.RUN.S.pyr_sharpe": {
+   "mine": "0.87",
+   "reviewer": "0.87",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.C.RUN.S.trades": {
+   "mine": "4606",
+   "reviewer": "4606",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.C.RUN.S.with_add_pct": {
+   "mine": "20.3",
+   "reviewer": "20.3",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R1.ci": {
+   "mine": [
+    "0.11",
+    "1.49"
+   ],
+   "reviewer": [
+    "0.11",
+    "1.49"
+   ],
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R1.perbar": {
+   "mine": "1.19",
+   "reviewer": "1.19",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R1.sharpe": {
+   "mine": "0.82",
+   "reviewer": "0.82",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R2.ci": {
+   "mine": [
+    "0.79",
+    "1.84"
+   ],
+   "reviewer": [
+    "0.79",
+    "1.84"
+   ],
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R2.mean_pct": {
+   "mine": "2.21",
+   "reviewer": "2.21",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R2.median_pct": {
+   "mine": "-0.63",
+   "reviewer": "-0.63",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R2.perbar": {
+   "mine": "4.20",
+   "reviewer": "4.20",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R2.perbar_minus_null": {
+   "mine": [
+    "1.85",
+    "4.39"
+   ],
+   "reviewer": [
+    "1.85",
+    "4.39"
+   ],
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R2.sharpe": {
+   "mine": "1.33",
+   "reviewer": "1.33",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R2.trades": {
+   "mine": "1860",
+   "reviewer": "1860",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R2.winners_pct": {
+   "mine": "46.8",
+   "reviewer": "46.8",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R3.ARM.mean": {
+   "mine": "0.299",
+   "reviewer": "0.299",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R3.ARM.minus_upmonth": {
+   "mine": [
+    "-0.194",
+    "0.470"
+   ],
+   "reviewer": [
+    "-0.194",
+    "0.470"
+   ],
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R3.ARM.n": {
+   "mine": "2610",
+   "reviewer": "2610",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R3.BELL.mean": {
+   "mine": "0.175",
+   "reviewer": "0.175",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R3.BELL.minus_upmonth": {
+   "mine": [
+    "-0.319",
+    "0.339"
+   ],
+   "reviewer": [
+    "-0.319",
+    "0.339"
+   ],
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R3.BELL.n": {
+   "mine": "481",
+   "reviewer": "481",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R3.BREAK.mean": {
+   "mine": "0.711",
+   "reviewer": "0.711",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R3.BREAK.minus_upmonth": {
+   "mine": [
+    "0.345",
+    "0.758"
+   ],
+   "reviewer": [
+    "0.345",
+    "0.758"
+   ],
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R3.BREAK.n": {
+   "mine": "3588",
+   "reviewer": "3588",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R3.TRIGGER.mean": {
+   "mine": "-0.093",
+   "reviewer": "-0.093",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R3.TRIGGER.minus_upmonth": {
+   "mine": [
+    "-0.493",
+    "-0.028"
+   ],
+   "reviewer": [
+    "-0.493",
+    "-0.028"
+   ],
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R3.TRIGGER.n": {
+   "mine": "1223",
+   "reviewer": "1223",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R3.UPMONTH.mean": {
+   "mine": "0.168",
+   "reviewer": "0.168",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R3.UPMONTH.n": {
+   "mine": "121161",
+   "reviewer": "121161",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R4.ci": {
+   "mine": [
+    "0.24",
+    "1.51"
+   ],
+   "reviewer": [
+    "0.24",
+    "1.51"
+   ],
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R4.perbar": {
+   "mine": "1.59",
+   "reviewer": "1.59",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R4.perbar_minus_null": {
+   "mine": [
+    "-0.29",
+    "1.14"
+   ],
+   "reviewer": [
+    "-0.29",
+    "1.14"
+   ],
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R4.sharpe": {
+   "mine": "0.91",
+   "reviewer": "0.91",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R5.E26.minus_clock": {
+   "mine": [
+    "-0.44",
+    "0.10"
+   ],
+   "reviewer": [
+    "-0.44",
+    "0.10"
+   ],
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R5.E26.sharpe": {
+   "mine": "1.15",
+   "reviewer": "1.15",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R5.E26.trades": {
+   "mine": "1515",
+   "reviewer": "1515",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R5.E89.minus_clock": {
+   "mine": [
+    "-0.63",
+    "0.03"
+   ],
+   "reviewer": [
+    "-0.63",
+    "0.03"
+   ],
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R5.E89.sharpe": {
+   "mine": "1.05",
+   "reviewer": "1.05",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R5.E89.trades": {
+   "mine": "1246",
+   "reviewer": "1246",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R5.ET.minus_clock": {
+   "mine": [
+    "-0.45",
+    "0.19"
+   ],
+   "reviewer": [
+    "-0.45",
+    "0.19"
+   ],
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R5.ET.sharpe": {
+   "mine": "1.19",
+   "reviewer": "1.19",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R5.ET.trades": {
+   "mine": "1489",
+   "reviewer": "1489",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R6.NONE.sharpe": {
+   "mine": "1.33",
+   "reviewer": "1.33",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R6.ST1.dist_atr_median": {
+   "mine": "1.77",
+   "reviewer": "1.77",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R6.ST1.hit_pct": {
+   "mine": "57.1",
+   "reviewer": "57.1",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R6.ST1.minus_nostop": {
+   "mine": [
+    "-1.07",
+    "-0.43"
+   ],
+   "reviewer": [
+    "-1.07",
+    "-0.43"
+   ],
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R6.ST1.sharpe": {
+   "mine": "0.59",
+   "reviewer": "0.59",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R6.ST1.stopped": {
+   "mine": "1175",
+   "reviewer": "1175",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R6.ST1.trades": {
+   "mine": "2056",
+   "reviewer": "2056",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R6.ST2.dist_atr_median": {
+   "mine": "4.62",
+   "reviewer": "4.62",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R6.ST2.hit_pct": {
+   "mine": "13.9",
+   "reviewer": "13.9",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R6.ST2.minus_nostop": {
+   "mine": [
+    "-0.53",
+    "-0.15"
+   ],
+   "reviewer": [
+    "-0.53",
+    "-0.15"
+   ],
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R6.ST2.sharpe": {
+   "mine": "0.98",
+   "reviewer": "0.98",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R6.ST2.stopped": {
+   "mine": "264",
+   "reviewer": "264",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R6.ST2.trades": {
+   "mine": "1893",
+   "reviewer": "1893",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R6.ST3.dist_atr_median": {
+   "mine": "4.00",
+   "reviewer": "4.00",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R6.ST3.hit_pct": {
+   "mine": "19.5",
+   "reviewer": "19.5",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R6.ST3.minus_nostop": {
+   "mine": [
+    "-0.62",
+    "-0.21"
+   ],
+   "reviewer": [
+    "-0.62",
+    "-0.21"
+   ],
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R6.ST3.sharpe": {
+   "mine": "0.91",
+   "reviewer": "0.91",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R6.ST3.stopped": {
+   "mine": "369",
+   "reviewer": "369",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R6.ST3.trades": {
+   "mine": "1895",
+   "reviewer": "1895",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R6.ST4.dist_atr_median": {
+   "mine": "6.00",
+   "reviewer": "6.00",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R6.ST4.hit_pct": {
+   "mine": "6.1",
+   "reviewer": "6.1",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R6.ST4.minus_nostop": {
+   "mine": [
+    "-0.50",
+    "-0.12"
+   ],
+   "reviewer": [
+    "-0.50",
+    "-0.12"
+   ],
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R6.ST4.sharpe": {
+   "mine": "1.02",
+   "reviewer": "1.02",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R6.ST4.stopped": {
+   "mine": "114",
+   "reviewer": "114",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R6.ST4.trades": {
+   "mine": "1884",
+   "reviewer": "1884",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R6.ST5.dist_atr_median": {
+   "mine": "8.00",
+   "reviewer": "8.00",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R6.ST5.hit_pct": {
+   "mine": "1.7",
+   "reviewer": "1.7",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R6.ST5.minus_nostop": {
+   "mine": [
+    "-0.14",
+    "-0.00"
+   ],
+   "reviewer": [
+    "-0.14",
+    "-0.00"
+   ],
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R6.ST5.sharpe": {
+   "mine": "1.26",
+   "reviewer": "1.26",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R6.ST5.stopped": {
+   "mine": "32",
+   "reviewer": "32",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R6.ST5.trades": {
+   "mine": "1881",
+   "reviewer": "1881",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R7.all.le_minus1R_pct": {
+   "mine": "14.9",
+   "reviewer": "14.9",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R7.all.mean_R": {
+   "mine": "0.14",
+   "reviewer": "0.14",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R7.all.median_R": {
+   "mine": "-0.08",
+   "reviewer": "-0.08",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R7.all.n": {
+   "mine": "1875",
+   "reviewer": "1875",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R7.all.winners_pct": {
+   "mine": "44.9",
+   "reviewer": "44.9",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R7.never.le_minus1R_pct": {
+   "mine": "23.6",
+   "reviewer": "23.6",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R7.never.mean_R": {
+   "mine": "-0.44",
+   "reviewer": "-0.44",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R7.never.median_R": {
+   "mine": "-0.36",
+   "reviewer": "-0.36",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R7.never.n": {
+   "mine": "1022",
+   "reviewer": "1022",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R7.never.winners_pct": {
+   "mine": "15.7",
+   "reviewer": "15.7",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R7.reached.le_minus1R_pct": {
+   "mine": "4.6",
+   "reviewer": "4.6",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R7.reached.mean_R": {
+   "mine": "0.85",
+   "reviewer": "0.85",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R7.reached.median_R": {
+   "mine": "0.49",
+   "reviewer": "0.49",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R7.reached.n": {
+   "mine": "853",
+   "reviewer": "853",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R7.reached.winners_pct": {
+   "mine": "80.0",
+   "reviewer": "80.0",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R7.risk_atr_median": {
+   "mine": "4.62",
+   "reviewer": "4.62",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R7.share_reached_pct": {
+   "mine": "45.5",
+   "reviewer": "45.5",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R8.1154.coins": {
+   "mine": "30",
+   "reviewer": "30",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R8.1154.events": {
+   "mine": "1142",
+   "reviewer": "1142",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R8.1154.minus_null": {
+   "mine": [
+    "0.05",
+    "5.82"
+   ],
+   "reviewer": [
+    "0.05",
+    "5.82"
+   ],
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R8.1154.null_perbar": {
+   "mine": "0.69",
+   "reviewer": "0.69",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R8.1154.perbar": {
+   "mine": "3.61",
+   "reviewer": "3.61",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R8.654.coins": {
+   "mine": "30",
+   "reviewer": "30",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R8.654.events": {
+   "mine": "1905",
+   "reviewer": "1905",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R8.654.minus_null": {
+   "mine": [
+    "0.35",
+    "4.38"
+   ],
+   "reviewer": [
+    "0.35",
+    "4.38"
+   ],
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R8.654.null_perbar": {
+   "mine": "1.05",
+   "reviewer": "1.05",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R8.654.perbar": {
+   "mine": "3.31",
+   "reviewer": "3.31",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R9.perbar": {
+   "mine": "1.94",
+   "reviewer": "1.94",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R9.perbar_minus_null": {
+   "mine": [
+    "-0.60",
+    "2.04"
+   ],
+   "reviewer": [
+    "-0.60",
+    "2.04"
+   ],
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  },
+  "30.R9.sharpe": {
+   "mine": "0.66",
+   "reviewer": "0.66",
+   "to_the_last_character": true,
+   "verdict": "SAME"
+  }
+ },
+ "to_the_last_character": 306,
+ "what": "TIER-C16 · Part E · the reviewer's 306 rows against the rebuild's"
+}

@@ -286,7 +286,9 @@ def fixture_9(say):
     say("     commits since the gate: " + (" | ".join(log) or "none"))
     routine = [x for x in log if not x.split(" ", 1)[1].startswith("tierc16(")]
     L.holds(not routine, f"commits since the gate that are not this session's: {len(routine)}")
-    L.holds(not moved, f"{len(gate) - len(moved)} of {len(gate)} tracked files of the gate's list, less this contract's own, are as they were"
+    own = [f for f in gate if any(fnmatch.fnmatch(f, m) for m in MANIFEST)]
+    n = len(gate) - len(own)
+    L.holds(not moved, f"{n - len(moved)} of {n} tracked files of the gate's list are as they were (left out, this contract's own to change: {', '.join(own) or 'none'})"
                        + (f"; MOVED: {moved}" if moved else ""))
     for r in NEVER_WRITTEN:
         bad = write_lines(r)
