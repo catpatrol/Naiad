@@ -1,7 +1,7 @@
 # FORWARD — the four frozen books on bars no rule saw
 
-pin: 2026-12-30T08:00:00Z · snapshot `fwd_20261230`
-generated: 2026-12-30T10:00:17Z
+pin: 2026-12-31T08:00:00Z · snapshot `fwd_20261231`
+generated: 2026-12-31T10:00:21Z
 
 Not a result. No book is scored before its own n reaches 30. R = net of fees and funding.
 
@@ -9,8 +9,8 @@ Not a result. No book is scored before its own n reaches 30. R = net of fees and
 |---|---|---:|---:|---:|---:|---|---:|---|
 | v6 | appended | 5 | +3.074 | +0.615 | -1.268 | [-0.53, +2.56] (4 assets) | 0 | **UNSCORED** |
 | v6 | unseen | 5 | +3.074 | +0.615 | -1.268 | [-0.53, +2.56] (4 assets) | 0 | **UNSCORED** |
-| trg912 | appended | 6 | +4.223 | +0.704 | -0.538 | [-0.36, +1.58] (4 assets) | 0 | **UNSCORED** |
-| trg912 | unseen | 5 | +4.306 | +0.861 | -0.455 | [-0.19, +1.56] (3 assets) | 0 | **UNSCORED** |
+| trg912 | appended | 7 | +3.466 | +0.495 | -1.295 | [-0.51, +1.40] (4 assets) | 0 | **UNSCORED** |
+| trg912 | unseen | 6 | +3.549 | +0.591 | -1.212 | [-0.83, +1.58] (4 assets) | 0 | **UNSCORED** |
 | gated-v6-oldtide | appended | 4 | +4.103 | +1.026 | -0.238 | n < 5 | 0 | **UNSCORED** |
 | gated-v6-oldtide | unseen | 4 | +4.103 | +1.026 | -0.238 | n < 5 | 0 | **UNSCORED** |
 | gated-v6-combined | appended | 2 | +3.719 | +1.859 | -0.623 | n < 5 | 0 | **UNSCORED** |
@@ -38,9 +38,10 @@ Books: v6 · 912 = trg912 · old = gated-v6-oldtide · comb = gated-v6-combined;
 | ETH | short | 2026-11-06T08 | 2026-11-23T04 | stop | +4.342 | +6.16 | -0.23 | v6* old* comb* |
 | NEAR | short | 2026-12-09T08 | 2026-12-19T04 | stop | +1.902 | +3.10 | -0.57 | 912* |
 | NEAR | short | 2026-12-21T00 | 2026-12-29T20 | stop | +0.418 | +3.39 | -0.20 | v6* old* |
+| SOL | short | 2026-12-30T20 | 2026-12-31T00 | bell_12_89 | -0.757 | +0.06 | -0.80 | 912* |
 
 ## Proof
 
-- ledger `research_outputs/forward1/LEDGER_FORWARD1.jsonl` · head `0bae9ab8a2e942c5…`
+- ledger `research_outputs/forward1/LEDGER_FORWARD1.jsonl` · head `6f7a1deb5794d71a…`
 - F1 CONTROL PASS · v6 at 2026-09-25T00:00:00Z: n 200, sum net_r 40.807566 · book shas (v6, trg912) equal TC11-X's: True
 - F4 GATE PASS · kept 110 (+56.6072 R) / refused 90 of 200
