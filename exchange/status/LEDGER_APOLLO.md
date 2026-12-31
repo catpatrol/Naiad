@@ -2575,3 +2575,18 @@ PENDING: the operator's errands (section 9): the stop probe once more; the flatt
 NEXT: a rollback is safe only while no aside line stands on the order log; window remove first, corrected tables set aside, then git revert ccd50e7..e29271a.
 METRICS: operator actions 1 (Sync) · files re-ingested 2 (the build document, this ledger).
 === END STATUS ===
+
+=== STATUS_APOLLO — 2026-12-31 — TIER-C16 · THE CASCADE ON TRIAL ===
+NOW: a second program, written without sight of the first, gives the same 306 of 306 figures as the reviewer's sealed answers; the six cascade cells have their words. Hindsight on sealed tapes; research only; the engine is untouched and nothing is adopted.
+LAST EVENT: TIER-C16 built 2026-12-31 11:13–11:36 UTC; latch 11:28:02Z; exchange/reports/BUILD_2026-12-31_TC16.md; published by publish().
+FACTS (max 6):
+  [CONFIRMED] TOY: GREEN — 29 of 29 lists and counts, 153 of 153 figures, on the first run and again after one mend.
+  [CONFIRMED] REBUILD: 306 of 306 SAME, every one to the last character; both programs call the same frozen ruler, so this says nothing new of the ruler.
+  [CONFIRMED] BREAK·S and RUN·S: EARNS A PAPER BOOK — on both panels the adds earned more per bar than the base trades' average bar (trades without an add included); a better Sharpe for the whole is shown on one of the four (RUN·S on the 17).
+  [CONFIRMED] the operator's pocket, BREAK·P, BREAK·PG, RUN·P, RUN·PG: NOT SHOWN — every interval of the add and of the Sharpe holds 0 on both panels.
+  [CONFIRMED] fixtures 11 of 11 GREEN in one pass on committed code 548ac54; 36 green legs, 16 red legs seen to fail; 1,434 of 1,434 other tracked files unchanged.
+  [CONFIRMED] blind: a separate checker examined 49 calls before the latch and found none that opened a reviewer's file but the contract and look/.
+PENDING: 1. the operator's ruling whether BREAK·S or RUN·S gets a paper book (a later contract). 2. the reviewer: a toy that can see step 3 of B11 out of order by itself (section 10). 3. close acts TC10, TC11, X stand as before.
+NEXT: APOLLO reads section 1 and section 6 with the operator before any contract for a paper book is drafted.
+METRICS: operator actions 1 (Sync) · files re-ingested 2 (the build document, this ledger).
+=== END STATUS ===
