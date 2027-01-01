@@ -1,7 +1,7 @@
 # FORWARD SETUPS — paper books, not trades
 
-pin: 2026-12-31T08:00:00Z · first day 2026-12-26 · days elapsed: 5 (through 2026-12-30)
-generated: 2026-12-31T10:00:49Z
+pin: 2027-01-01T08:00:00Z · first day 2026-12-26 · days elapsed: 6 (through 2026-12-31)
+generated: 2027-01-01T10:00:55Z
 
 Paper only: no keys, no orders. Sixteen Binance contracts. Nothing here is scored; a few days of P&L say nothing about a rule.
 
@@ -9,12 +9,12 @@ Cumulative P&L is in units of the stream's own daily sd on the sealed history: +
 
 | stream | days | cumulative P&L (sd units) | last day (sd units) | positions held at the pin |
 |---|---:|---:|---:|---|
-| TREND BASE long/short | 5 | -0.58 | -0.66 | 15 of 16 |
-| TREND BASE long/flat | 5 | -0.02 | +0.15 | 8 of 16 |
-| BREAK | 5 | +0.60 | +0.72 | 4 of 16 |
-| SPRING | 5 | +0.67 | -0.29 | 7 of 16 |
-| CARRY-FULL | 5 | -3.00 | -0.34 | 16 of 16 |
-| CARRY-TAILS | 5 | -3.22 | -0.83 | 6 of 16 |
+| TREND BASE long/short | 6 | -0.75 | -0.17 | 16 of 16 |
+| TREND BASE long/flat | 6 | -0.10 | -0.08 | 6 of 16 |
+| BREAK | 6 | +0.18 | -0.42 | 5 of 16 |
+| SPRING | 6 | +1.52 | +0.86 | 6 of 16 |
+| CARRY-FULL | 6 | -3.95 | -0.95 | 16 of 16 |
+| CARRY-TAILS | 6 | -3.96 | -0.74 | 7 of 16 |
 
-- ledger `research_outputs/forward1/LEDGER_SETUPS.jsonl` · 31 lines · head `769da45ff62d75ed…`
+- ledger `research_outputs/forward1/LEDGER_SETUPS.jsonl` · 37 lines · head `7746a94eb396250f…`
 - rules `research_outputs/tierc13/SETUP_SPECS.json` · a changed rule makes this job refuse to run

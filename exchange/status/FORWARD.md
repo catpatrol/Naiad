@@ -1,7 +1,7 @@
 # FORWARD — the four frozen books on bars no rule saw
 
-pin: 2026-12-31T08:00:00Z · snapshot `fwd_20261231`
-generated: 2026-12-31T10:00:21Z
+pin: 2027-01-01T08:00:00Z · snapshot `fwd_20270101`
+generated: 2027-01-01T10:00:27Z
 
 Not a result. No book is scored before its own n reaches 30. R = net of fees and funding.
 
@@ -42,6 +42,6 @@ Books: v6 · 912 = trg912 · old = gated-v6-oldtide · comb = gated-v6-combined;
 
 ## Proof
 
-- ledger `research_outputs/forward1/LEDGER_FORWARD1.jsonl` · head `6f7a1deb5794d71a…`
+- ledger `research_outputs/forward1/LEDGER_FORWARD1.jsonl` · head `846ef8c7415d5d0b…`
 - F1 CONTROL PASS · v6 at 2026-09-25T00:00:00Z: n 200, sum net_r 40.807566 · book shas (v6, trg912) equal TC11-X's: True
 - F4 GATE PASS · kept 110 (+56.6072 R) / refused 90 of 200
