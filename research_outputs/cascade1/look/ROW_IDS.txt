@@ -1,0 +1,154 @@
+# TC16: the 153 rows of one panel. Each row id is written <panel>.<id> with panel 17, 30 or TOY. Text exactly as the format says; a minus sign where negative; no thousands separator.
+C.BREAK.P.add_minus_base_perbar	two figures [low, high], 2 decimals each
+C.BREAK.P.add_perbar	a figure, 2 decimals
+C.BREAK.P.adds	a whole number
+C.BREAK.P.base_perbar	a figure, 2 decimals
+C.BREAK.P.base_sharpe	a figure, 2 decimals
+C.BREAK.P.pyr_minus_base	two figures [low, high], 2 decimals each
+C.BREAK.P.pyr_sharpe	a figure, 2 decimals
+C.BREAK.P.trades	a whole number
+C.BREAK.P.with_add_pct	a figure, 1 decimals
+C.BREAK.PG.add_minus_base_perbar	two figures [low, high], 2 decimals each
+C.BREAK.PG.add_perbar	a figure, 2 decimals
+C.BREAK.PG.adds	a whole number
+C.BREAK.PG.base_perbar	a figure, 2 decimals
+C.BREAK.PG.base_sharpe	a figure, 2 decimals
+C.BREAK.PG.pyr_minus_base	two figures [low, high], 2 decimals each
+C.BREAK.PG.pyr_sharpe	a figure, 2 decimals
+C.BREAK.PG.trades	a whole number
+C.BREAK.PG.with_add_pct	a figure, 1 decimals
+C.BREAK.S.add_minus_base_perbar	two figures [low, high], 2 decimals each
+C.BREAK.S.add_perbar	a figure, 2 decimals
+C.BREAK.S.adds	a whole number
+C.BREAK.S.base_perbar	a figure, 2 decimals
+C.BREAK.S.base_sharpe	a figure, 2 decimals
+C.BREAK.S.pyr_minus_base	two figures [low, high], 2 decimals each
+C.BREAK.S.pyr_sharpe	a figure, 2 decimals
+C.BREAK.S.trades	a whole number
+C.BREAK.S.with_add_pct	a figure, 1 decimals
+C.RUN.P.add_minus_base_perbar	two figures [low, high], 2 decimals each
+C.RUN.P.add_perbar	a figure, 2 decimals
+C.RUN.P.adds	a whole number
+C.RUN.P.base_perbar	a figure, 2 decimals
+C.RUN.P.base_sharpe	a figure, 2 decimals
+C.RUN.P.pyr_minus_base	two figures [low, high], 2 decimals each
+C.RUN.P.pyr_sharpe	a figure, 2 decimals
+C.RUN.P.trades	a whole number
+C.RUN.P.with_add_pct	a figure, 1 decimals
+C.RUN.PG.add_minus_base_perbar	two figures [low, high], 2 decimals each
+C.RUN.PG.add_perbar	a figure, 2 decimals
+C.RUN.PG.adds	a whole number
+C.RUN.PG.base_perbar	a figure, 2 decimals
+C.RUN.PG.base_sharpe	a figure, 2 decimals
+C.RUN.PG.pyr_minus_base	two figures [low, high], 2 decimals each
+C.RUN.PG.pyr_sharpe	a figure, 2 decimals
+C.RUN.PG.trades	a whole number
+C.RUN.PG.with_add_pct	a figure, 1 decimals
+C.RUN.S.add_minus_base_perbar	two figures [low, high], 2 decimals each
+C.RUN.S.add_perbar	a figure, 2 decimals
+C.RUN.S.adds	a whole number
+C.RUN.S.base_perbar	a figure, 2 decimals
+C.RUN.S.base_sharpe	a figure, 2 decimals
+C.RUN.S.pyr_minus_base	two figures [low, high], 2 decimals each
+C.RUN.S.pyr_sharpe	a figure, 2 decimals
+C.RUN.S.trades	a whole number
+C.RUN.S.with_add_pct	a figure, 1 decimals
+R1.ci	two figures [low, high], 2 decimals each
+R1.perbar	a figure, 2 decimals
+R1.sharpe	a figure, 2 decimals
+R2.ci	two figures [low, high], 2 decimals each
+R2.mean_pct	a figure, 2 decimals
+R2.median_pct	a figure, 2 decimals
+R2.perbar	a figure, 2 decimals
+R2.perbar_minus_null	two figures [low, high], 2 decimals each
+R2.sharpe	a figure, 2 decimals
+R2.trades	a whole number
+R2.winners_pct	a figure, 1 decimals
+R3.ARM.mean	a figure, 3 decimals
+R3.ARM.minus_upmonth	two figures [low, high], 3 decimals each
+R3.ARM.n	a whole number
+R3.BELL.mean	a figure, 3 decimals
+R3.BELL.minus_upmonth	two figures [low, high], 3 decimals each
+R3.BELL.n	a whole number
+R3.BREAK.mean	a figure, 3 decimals
+R3.BREAK.minus_upmonth	two figures [low, high], 3 decimals each
+R3.BREAK.n	a whole number
+R3.TRIGGER.mean	a figure, 3 decimals
+R3.TRIGGER.minus_upmonth	two figures [low, high], 3 decimals each
+R3.TRIGGER.n	a whole number
+R3.UPMONTH.mean	a figure, 3 decimals
+R3.UPMONTH.n	a whole number
+R4.ci	two figures [low, high], 2 decimals each
+R4.perbar	a figure, 2 decimals
+R4.perbar_minus_null	two figures [low, high], 2 decimals each
+R4.sharpe	a figure, 2 decimals
+R5.E26.minus_clock	two figures [low, high], 2 decimals each
+R5.E26.sharpe	a figure, 2 decimals
+R5.E26.trades	a whole number
+R5.E89.minus_clock	two figures [low, high], 2 decimals each
+R5.E89.sharpe	a figure, 2 decimals
+R5.E89.trades	a whole number
+R5.ET.minus_clock	two figures [low, high], 2 decimals each
+R5.ET.sharpe	a figure, 2 decimals
+R5.ET.trades	a whole number
+R6.NONE.sharpe	a figure, 2 decimals
+R6.ST1.dist_atr_median	a figure, 2 decimals
+R6.ST1.hit_pct	a figure, 1 decimals
+R6.ST1.minus_nostop	two figures [low, high], 2 decimals each
+R6.ST1.sharpe	a figure, 2 decimals
+R6.ST1.stopped	a whole number
+R6.ST1.trades	a whole number
+R6.ST2.dist_atr_median	a figure, 2 decimals
+R6.ST2.hit_pct	a figure, 1 decimals
+R6.ST2.minus_nostop	two figures [low, high], 2 decimals each
+R6.ST2.sharpe	a figure, 2 decimals
+R6.ST2.stopped	a whole number
+R6.ST2.trades	a whole number
+R6.ST3.dist_atr_median	a figure, 2 decimals
+R6.ST3.hit_pct	a figure, 1 decimals
+R6.ST3.minus_nostop	two figures [low, high], 2 decimals each
+R6.ST3.sharpe	a figure, 2 decimals
+R6.ST3.stopped	a whole number
+R6.ST3.trades	a whole number
+R6.ST4.dist_atr_median	a figure, 2 decimals
+R6.ST4.hit_pct	a figure, 1 decimals
+R6.ST4.minus_nostop	two figures [low, high], 2 decimals each
+R6.ST4.sharpe	a figure, 2 decimals
+R6.ST4.stopped	a whole number
+R6.ST4.trades	a whole number
+R6.ST5.dist_atr_median	a figure, 2 decimals
+R6.ST5.hit_pct	a figure, 1 decimals
+R6.ST5.minus_nostop	two figures [low, high], 2 decimals each
+R6.ST5.sharpe	a figure, 2 decimals
+R6.ST5.stopped	a whole number
+R6.ST5.trades	a whole number
+R7.all.le_minus1R_pct	a figure, 1 decimals
+R7.all.mean_R	a figure, 2 decimals
+R7.all.median_R	a figure, 2 decimals
+R7.all.n	a whole number
+R7.all.winners_pct	a figure, 1 decimals
+R7.never.le_minus1R_pct	a figure, 1 decimals
+R7.never.mean_R	a figure, 2 decimals
+R7.never.median_R	a figure, 2 decimals
+R7.never.n	a whole number
+R7.never.winners_pct	a figure, 1 decimals
+R7.reached.le_minus1R_pct	a figure, 1 decimals
+R7.reached.mean_R	a figure, 2 decimals
+R7.reached.median_R	a figure, 2 decimals
+R7.reached.n	a whole number
+R7.reached.winners_pct	a figure, 1 decimals
+R7.risk_atr_median	a figure, 2 decimals
+R7.share_reached_pct	a figure, 1 decimals
+R8.1154.coins	a whole number
+R8.1154.events	a whole number
+R8.1154.minus_null	two figures [low, high], 2 decimals each
+R8.1154.null_perbar	a figure, 2 decimals
+R8.1154.perbar	a figure, 2 decimals
+R8.654.coins	a whole number
+R8.654.events	a whole number
+R8.654.minus_null	two figures [low, high], 2 decimals each
+R8.654.null_perbar	a figure, 2 decimals
+R8.654.perbar	a figure, 2 decimals
+R9.perbar	a figure, 2 decimals
+R9.perbar_minus_null	two figures [low, high], 2 decimals each
+R9.sharpe	a figure, 2 decimals
