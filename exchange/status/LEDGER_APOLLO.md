@@ -2590,3 +2590,18 @@ PENDING: 1. the operator's ruling whether BREAK·S or RUN·S gets a paper book (
 NEXT: APOLLO reads section 1 and section 6 with the operator before any contract for a paper book is drafted.
 METRICS: operator actions 1 (Sync) · files re-ingested 2 (the build document, this ledger).
 === END STATUS ===
+
+=== STATUS_APOLLO — 2026-12-31 — CASCADE-1 · THE CASCADE ON PAPER, AND A REACH THAT STAYS SHUT ===
+NOW: four paper books (C-BASE, C-ALWAYS, C-HAND, C-POCKET) watch the breakout trade on 25 coins; the operator's switch `cascade <COIN>` moves C-HAND alone; the reach to S-1 and the desks is built and SHUT (REACH: PAPER); in service at 14796ef since 2027-01-01 00:10 UTC; the test-network book is ARMED, as found; no cascade line and no order typed by the builder.
+LAST EVENT: CASCADE-1 built aside from 228fac9, the build's commit ac65404; promoted to ~/NaiadEngine at 14796ef; exchange/reports/BUILD_2026-12-31_CASCADE1.md; published by publish().
+FACTS (max 6):
+  [CONFIRMED] fixtures: 13 of 13 GREEN in one pass on committed code ac65404; WINDOW-1's 22: 17 GREEN, 5 superseded, each named.
+  [CONFIRMED] the rule is TIER-C16's, copied: 300,000 made-up rows, no difference; the hand's arm is written twice and agrees.
+  [CONFIRMED] I37: no cascade line typed, 300 bells, 35 chained files byte for byte the gate's; with 38 lines typed and the reach PAPER, S-1, S-1a, S-1b, S-1s, L-0, L-T the same bytes.
+  [CONFIRMED] `cascade reach shadow` is refused until the test-network week is over (day numbers 0 to 7, and unreadable records).
+  [CONFIRMED] blind checkers: 18 findings, 1 BLOCKER (an add could outlive `off` in a desk, reach open) — fixed, and read again three times; the open list is in section 10.
+  [CONFIRMED] restore point before-CASCADE1_8f92be5.bundle (sha256 8d6d7878…8a28); verify ALL INTACT; the timer's next three runs without a refusal; both interpreters unchanged; the build copy removed.
+PENDING: the operator's errands (section 8): read the four lines; the stop probe once more; `cascade <COIN>` when a trusted coin is in a breakout trade; stage 2's one flatten and resume. None of the four books is a result.
+NEXT: a rollback is safe at any time by `git revert` of the promotion's range (section 1, e), after `cascade reach paper` if the reach was ever opened. Rulings wanted: whether the window's page should show the block `cascade`.
+METRICS: operator actions 1 (Sync) · files re-ingested 2 (the build document, this ledger).
+=== END STATUS ===
