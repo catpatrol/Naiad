@@ -2605,3 +2605,18 @@ PENDING: the operator's errands (section 8): read the four lines; the stop probe
 NEXT: a rollback is safe at any time by `git revert` of the promotion's range (section 1, e), after `cascade reach paper` if the reach was ever opened. Rulings wanted: whether the window's page should show the block `cascade`.
 METRICS: operator actions 1 (Sync) · files re-ingested 2 (the build document, this ledger).
 === END STATUS ===
+
+=== STATUS_APOLLO — 2027-01-01 — WINDOW-2 · BUTTONS THAT ACT, BEHIND A FINGERPRINT ===
+NOW: the window's buttons can file their orders behind this Mac's fingerprint, and are ASLEEP: no key is enrolled, every button hands its command to Terminal as before. A browser must be let in with a word from Terminal. In service at 6ae1aa7; ARMED as found.
+LAST EVENT: WINDOW-2 built aside from 8cc0e48, the build's commit b5610b9; promoted to ~/NaiadEngine at 6ae1aa7; exchange/reports/BUILD_2027-01-01_WINDOW2.md; published by publish().
+FACTS (max 6):
+  [CONFIRMED] fixtures: 13 of 13 GREEN in one pass on committed code b5610b9, the fourth full pass; the pass before it was 12 of 13 by one leg of F-W2-10 whose cause was NOT FOUND (section 10).
+  [CONFIRMED] I48: no order is recorded without a true, fresh, single-use proof by an enrolled key; eight checks, each shown refusing alone; five blind checkers found no way round.
+  [CONFIRMED] I50: no key enrolled, 300 bells, an order of every verb: every chained record byte for byte the gate's.
+  [CONFIRMED] I49: typed or confirmed, the same line but for `by` and `proof`, and after 50 bells the same books. DEPARTURE for a ruling: a stop's price is bound to the nearest half ATR, not to the cent.
+  [CONFIRMED] outside the contract, disclosed (section 1, h): throw-away keychain items by test programs, test browsers asking Google's update server, twelve pictures overwritten and restored; and the passes overloaded the Mac, so side runs of the engine in service were cut and made up (section 1, i) — every bell ON TIME.
+  [CONFIRMED] restore point before-WINDOW2_f406e8c.bundle (sha256 e33a2661…479e); verify ALL INTACT; the timer's next three runs without a refusal; both interpreters unchanged; the build copy removed.
+PENDING: the operator's errands (section 9): one word to let the browser in; the Dock's page made again; later, the enrolment and one button. NOT TRIED: a real finger, Safari, the Dock.
+NEXT: a rollback is safe at any time by `git revert` of the promotion's range (section 1, g); `window revoke` puts the buttons to sleep. Rulings wanted: the stop's half-ATR step (R2); the one name more that F-W1-11 may meet (section 10).
+METRICS: operator actions 1 (Sync) · files re-ingested 2 (the build document, this ledger).
+=== END STATUS ===
