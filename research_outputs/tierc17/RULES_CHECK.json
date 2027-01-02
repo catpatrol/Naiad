@@ -1,0 +1,185 @@
+{
+ "reader": {
+  "items": [
+   {
+    "difference": "",
+    "section": "B2",
+    "verdict": "SAME",
+    "what_was_checked": "Lines 44-57 and 72-150. Flat row, entry state, T = close + g x ATR, then target (high >= T, max(T, open), nothing else done on that row), half (only if not took), last / mx / reached (2 ATR) / armed, then the ends in order clock (>= 18), check (t = entry + K, strict <), stop, ratchet, trail (current ATR[t], strict <), then the wish 0.5 or 1. Traced: a strong bar on a row ended by check, stop, ratchet or trail sets last, ends the trade and begins no new one; a strong bar on a target row is ignored and begins nothing; a half and the clock on one row keeps q = 0.5 with its rs, wish 0, MOVE = 0.5 hmove + 0.5 close move; a target touched on the row after entry uses close[entry] as close[t-1]; an open trade at the last row is not in the closed list but its wish stays. ADJ uses u[t-1] and only rows t >= WARM with q > 0. All 44 ids and parameters were read one by one (12 + 16 + 16, the C cells with check (3, 0))."
+   },
+   {
+    "difference": "",
+    "section": "B3",
+    "verdict": "SAME",
+    "what_was_checked": "Lines 33-35, 68, 154-159, 412-413. The three constants agree digit by digit; tide is trend_base with undefined set to 0; the book wish is one net wish B x (0.6 kT tide + 0.4 kB wish); the money is coin_pnl of that wish (through R16.money, taken as given) plus B x 0.4 x kB x the cell's own ADJ. BOOK is built from the clock-only cell and CHECK from PX_3_0."
+   },
+   {
+    "difference": "",
+    "section": "B4",
+    "verdict": "SAME",
+    "what_was_checked": "Lines 37 and 167-206. w'[0] = w[0], loop from row 1; the stop is placed from w'[t-1], close[t-1] and ATR[t-1], re-placed if none, if the side changed, or if |ideal - rest| >= ATR[t-1]; the touch is low <= rest or high >= rest, with fills x 0.995 and x 1.005 from min / max with the open; then until = t + P and the wish is 0 while t < until. Traced: P = 1 gives zero on row t only, P = 6 on rows t to t+5, and no stop can rest until a non-zero wish has been held at a close; a sign change inside a pause leaves no trace, and the new side is simply taken at row until; an undefined ATR[t-1] clears rest and side. Stops before WARM pause but change no money. The ten variants D in 6, 8, 10, 12, 16 by P in 1, 6 all run on wCHECK."
+   },
+   {
+    "difference": "",
+    "section": "B6",
+    "verdict": "SAME",
+    "what_was_checked": "Lines 38, 210-237 and 452-467. Zero wish resets side and out; a new or flipped side starts a run with ext = close[t], out = false and the wish held on that row, even if the trail was out before the flip; while out, only a strictly better close re-enters and resets ext; while in, ext is updated first and then the strict > m x ATR[t] test makes the exit, with the wish 0 on that row. With an undefined ATR the wish is held. Rungs 3, 4, 5, 6, 8, 10, 12, BT on wBOOK and CBT on wCHECK."
+   },
+   {
+    "difference": "",
+    "section": "B7",
+    "verdict": "SAME",
+    "what_was_checked": "Lines 241-287 and 469-490. LONG and SHORT are max and min with 0; lead values are matched on equal open_time and are 0 where the lead has no such row, including past the lead's end; REG_M uses the lead's month and REG_T the sign of its tide, with g = 0 giving 0. Shocks: row j >= 20, close[j] - close[j-1] against ATR[j-1], <= -k and >= k, over the lead's whole tape and not only from WARM. The wall test is equivalent to tau <= open_time < tau + 6 x 14,400,000, so the shock's own row is walled, the seventh is not, and a shock in the lead's last rows still walls later rows of a longer tape. Longs are zeroed when down-walled and shorts when up-walled."
+   },
+   {
+    "difference": "",
+    "section": "B8",
+    "verdict": "SAME",
+    "what_was_checked": "Lines 291-301. From row WARM on, net2 = net - 0.0005 x |held[t] - held[t-1]|, with held before row 0 taken as 0, and net and held from coin_pnl through R16.money. Rows before WARM keep net unchanged. max_dd_pct is 100 x the largest of accumulate(cumsum) - cumsum, with no extra starting zero, as written."
+   },
+   {
+    "difference": "",
+    "section": "B9",
+    "verdict": "SAME",
+    "what_was_checked": "Lines 40 and 495-539. Legs over strong rows i >= WARM, leg and per formulas, medians and the 90th percentile; t0 is the latest open_time[WARM], t1 the earliest last open_time, years over 365.25 x 86,400,000. f and full with undefined set to 0, kept rows inclusive at both ends, h starting at 0, the band test >= 0.1 x full, an adjustment only where h really changes, its size the absolute change. Where full is 0 the test is true but h moves only if f differs, as the text implies. Pooling over all tapes, turnover, fees 0.00045, the strict size x A < 10, the six accounts and the fixed division by 5 all agree."
+   }
+  ],
+  "notes": "No differing step found. This was a check by reading and hand tracing only: I ran nothing and opened only the two given files. Taken as given, because their code is not in the two files: R16.Once (atr, strong, month, close as plain arrays, open_time sorted), R16.money returning (net with undefined set to 0, held), R16.panel_days, R16.share (assumed to be 100 x a / b), R16.fig / pair / mean / whole, and every ruler function. REG_M relies on R16.Once.month being ruler.month of the closes; undefined months would give 0 either way.\n\nThree remarks that are not differences. (1) B4's text does not repeat 'every undefined net 0' for the floor's money; the program gets it from R16.money, which matters only if net were undefined. (2) np.nan_to_num would also turn an infinite value into a huge number, which matters only if the ruler gave infinities. (3) The rounding, the choice to count trades by entry >= WARM (line 373), the 2191.5 divisor (line 428), and the worst-day, worst-week and leave-one-out figures belong to Parts C and D, which I was not given, so they are NOT checked here.",
+  "who": "THE READER: a separate agent given Part B and scripts/tierc17_rules.py and nothing else; it read, and ran nothing"
+ },
+ "rules_sha256": "363f992182dae60c276d9bf276e2b973b3fc2cbd95121428653bb8d7911f1125",
+ "twin": {
+  "items": [
+   {
+    "difference": "",
+    "section": "B2",
+    "verdict": "SAME",
+    "what_was_checked": "(A) The clock and the 44 cells: a trade begins on a strong bar when flat, and never on the row where another ended. Inside a trade, in order: the target, the half, then last / mx / reached / armed, then the ends on the close (clock, check, closing stop, ratchet, trail), then the wish of 0.5 or 1. Also the MOVE with its half, and ADJ from WARM on, seen through the panel's figures. Whole-number price tapes were added so that high = T and a close exactly on the check, stop, ratchet, arming, trail and reached levels occur, along with two ends true on the same row, fills at the open, trades still open at the last row, and entries at rows 1293, 1299 and 1300."
+   },
+   {
+    "difference": "",
+    "section": "B3",
+    "verdict": "SAME",
+    "what_was_checked": "(A) The book as one wish for the tape: B x (0.6 kT tide + 0.4 kB x the cell's wish), with undefined tide set to 0 and ADJ scaled by B x 0.4 x kB. This was checked for wBOOK, wCHECK and the 32 take-profit books, through sharpe, minus_book and minus_check. My panel arithmetic was written separately from TIER-C16's panel_days, and also agrees on tapes of 1,300 and 1,301 rows and on a stretch with no counted tape."
+   },
+   {
+    "difference": "",
+    "section": "B8",
+    "verdict": "SAME",
+    "what_was_checked": "(A) Cost twice: a further 0.0005 x |held[t] - held[t-1]| from row WARM on, for BOOK and CHECK and for the interval of their difference. The deepest fall: cumulative maximum minus cumulative sum, times 100. Worst day and worst 7-day sum were checked with them. Short panels of about eleven counted days made the single row WARM weigh on the figures, and it agreed there too."
+   },
+   {
+    "difference": "",
+    "section": "D",
+    "verdict": "SAME",
+    "what_was_checked": "(A) All 587 K rows: K.CLOCK, the 13 figures of each of the 44 cells (sharpe, minus_clock, cut_pct and the ten trade figures over closed trades with entry >= WARM), and the four extra figures of K.PX_3_0 (first half, second half, leave-one-out low end and its tape). Also the 93 B rows of B.BOOK, B.CHECK and the 32 take-profit books. Key names, decimals, whole numbers and the text none were compared, including a one-tape panel, a panel with no trade after WARM, and an exact leave-one-out tie, where the earlier tape is named."
+   },
+   {
+    "difference": "",
+    "section": "B3",
+    "verdict": "SAME",
+    "what_was_checked": "(B) The tide with undefined values set to 0 and the three constants. One wish for each tape, 0.6 x kT x tide plus 0.4 x kB x the cell's wish, times B. wBOOK was built on the clock and wCHECK on the clock plus check(3, 0), both from my own walk of B2 (no new trade on an ending row, clock before check, strict < in the check, with exact ties on coarse-priced tapes). The books of the 32 take-profit cells, and the ADJ term of the book money, were not in my part."
+   },
+   {
+    "difference": "",
+    "section": "B4",
+    "verdict": "SAME",
+    "what_was_checked": "(B) The order in each row: where the stop rests after row t-1 (side taken from the wish actually held, ATR of row t-1, moved only when an ATR or more away), then whether row t touches it, then the pause. Also the fill at the worse of stop and open with the 0.5 % on each side, the money correction on held[t] for stopped rows from WARM on, and all ten variants. Exact ties low = stop, high = stop and distance = ATR occurred on the coarse-priced tapes, and the program treats them as written."
+   },
+   {
+    "difference": "",
+    "section": "B6",
+    "verdict": "SAME",
+    "what_was_checked": "(B) A run begins on a change of sign and is forgotten at 0. The best close is updated before the exit test, which uses ATR of row t and a strict >. After an exit the wish stays 0 until a strictly better close, which also resets the best close. All seven rungs were run on wBOOK and on wCHECK, with exits counted from WARM on."
+   },
+   {
+    "difference": "",
+    "section": "B7",
+    "verdict": "SAME",
+    "what_was_checked": "(B) LONG and SHORT. REG_M and REG_T, with the lead's value brought over by open_time and 0 where the lead has no row. SH2, SH3 and SH4: a shock is measured against ATR of the row before, ties included, and the wall covers six rows starting with the shock's own row. Tested with the lead inside the panel (first, and not first), outside it, beginning after the other tapes' WARM, ending 3 or about 100 bars before others, and with shocks in the lead's last rows, whose walls run past its end."
+   },
+   {
+    "difference": "",
+    "section": "B8",
+    "verdict": "SAME",
+    "what_was_checked": "(B) The second cost of 0.0005 x |held[t] - held[t-1]| from row WARM on, WARM itself included, and then the panel's arithmetic. The deepest fall is taken on the running sum of the days, which starts at the first day's value and not at 0."
+   },
+   {
+    "difference": "",
+    "section": "B9",
+    "verdict": "SAME",
+    "what_was_checked": "(B) (a) leg and per over the strong rows from WARM on, medians and 90th percentile. (b) t0, t1 and years, both end rows kept. The band path starts at h = 0 on the first kept row, with 0.1 x full and full without the tide. Adjustments are pooled over the tapes, with turnover, fees and the six accounts, for BOOK and CHECK. An exact tie in the two comparisons (|f - h| = 0.1 x full, size x A = 10) never arose on my tapes, so those two boundary cases are untested."
+   },
+   {
+    "difference": "",
+    "section": "D",
+    "verdict": "SAME",
+    "what_was_checked": "(B) The 186 B rows of my part (B.BOOK, B.CHECK, ten floors, B.BT, B.CBT, B.LONG, B.SHORT, B.REG_M, B.REG_T, B.SH) and all S rows: key names, decimals, whole numbers, intervals as two texts. Counts start at WARM, span covers only tapes with more rows than WARM, flat_pct is taken over the rows with a non-zero wBOOK, and the worst week is a rolling 7 days. Tapes of 900, 1300, 1301 and 1420 rows were put inside a panel too. Where SHORT never holds anything, both programs write 'none' for the figure and ['none','none'] for the interval."
+   }
+  ],
+  "notes": {
+   "A": "COUNT: 43 made-up panels x 680 keys (587 K + 93 B) = 29,240 keys compared. All 29,240 matched to the last character; the one-unit tolerance was never used. They are 17 random five-tape panels (15 consecutive-style seeds, plus 2 picked because they hold a leave-one-out tie), 10 whole-number-price panels, 4 panels with an entry set at row 1300 or 1293, 3 eleven-day panels, 3 panels with a gap in the counted rows, 2 with twin tapes, 2 one-tape and 2 with no trades. 93 more B rows matched on a panel with only one counted tape.\n\nONE MISMATCH ON THE WAY, MINE: on a panel with no trades my twin named a tape in loo_tape beside a low end of none. By the text, the program under test was right. I fixed my twin, and the count above is after that fix.\n\nCAN THE COMPARISON FAIL: I changed one thing at a time in my own program, 33 changes in all. 32 produced differing keys on at least one panel, though the cost-at-WARM changes showed only on the eleven-day panels. The remaining one, ADJ before WARM, cannot change any row, because net before WARM is not counted.\n\nREADING TO KNOW: the text can be read two ways on a leave-one-out tie, equal as printed or equal before rounding. Both programs compare the unrounded low ends. On seeds 245 and 284 the two readings name different tapes (EEE unrounded; LEAD and AAA rounded). If two low ends print the same on the real panels, loo_tape depends on this reading.\n\nEDGE, NO EFFECT EXPECTED: rows_K stops with a ValueError when leaving one tape out leaves no tape with more than 1,300 rows. It needs a panel of several tapes with only one counted. My twin skips that case; the text does not cover it.\n\nLIMITS: both programs use the same ruler, as the text orders, so an error inside the ruler would not show here. The lead tape plays no part in these rows. I did not open the source of tierc17_rules.py, but the error trace of that edge case showed me a few of its lines, after the first comparisons had matched.\n\nProgram tested: sha256 363f992182dae60c276d9bf276e2b973b3fc2cbd95121428653bb8d7911f1125. My files: /private/tmp/claude-501/s/994242626055/scratchpad/twin_work/a/twin_a.py, /private/tmp/claude-501/s/994242626055/scratchpad/twin_work/a/tapes_a.py, /private/tmp/claude-501/s/994242626055/scratchpad/twin_work/a/cmp.py, /private/tmp/claude-501/s/994242626055/scratchpad/twin_work/a/mutants.py.",
+   "B": "RESULT: 8,175 keys compared as text, 8,175 matched exactly. None needed the one-unit allowance.\n- Ordinary tapes: 4,320 keys on five seeds (11, 22, 33, 44, 55).\n- The same tapes rounded to a coarse price lattice, so that exact ties occur: 3,636 keys on four seeds.\n- A tape that only climbs: 219 keys.\n\nPANELS: five tapes with the lead inside but not first; the lead outside; the lead alone; short tapes inside; another lead that starts late; a lead that ends early.\n\nDOES THE RULE FIRE: yes. All ten floors were touched on both sides, every trail rung exited, shocks of both signs occurred at k = 2, 3 and 4, and there were up months and down months.\n- To reach the 16-ATR floor I added a few very long wicks, 5 to 24 times the tape's usual bar range.\n- Seed 44's tape DDD has no strong bar after WARM, which exercised the text 'none' in the S rows.\n\nIS THE COMPARISON SENSITIVE: I broke my own program in 54 ways, one plausible misreading each, and compared again.\n- 52 changed at least one key.\n- The other two cannot change anything by the rule's own logic: a strong bar can never fall on an ending row, and a stop kept through a change of side is always an ATR or more from its new place.\n\nTHE PROGRAM UNDER TEST WAS NEVER READ. There was no mismatch to explain, so I can give no line numbers.\n\nWHAT WAS SHARED, NOT TWINNED: the ruler. I rewrote the panel's daily arithmetic (B3 steps 1 to 4) myself. I read /Users/luis/Naiad/scripts/tierc16_rules.py but did not call it.\n\nDEPARTURES FROM THE RUNNING RULES:\n- One run of the broken copies took 1 min 56 s, above the limit of about a minute. Later runs were 41 s or less.\n- One small edit of my own scratch file was made with plain python3, without the nice prefix or the audit import. It touched nothing else.\n- The required audit import appends to its own log of opened paths under research_outputs/tierc17. I did not open that folder myself.\n\nFILES: /private/tmp/claude-501/s/994242626055/scratchpad/twin_work/b/twin.py (my program), and in the same folder /private/tmp/claude-501/s/994242626055/scratchpad/twin_work/b/tapes.py, /private/tmp/claude-501/s/994242626055/scratchpad/twin_work/b/compare.py, /private/tmp/claude-501/s/994242626055/scratchpad/twin_work/b/ties.py, /private/tmp/claude-501/s/994242626055/scratchpad/twin_work/b/edge.py, /private/tmp/claude-501/s/994242626055/scratchpad/twin_work/b/mutants.py, /private/tmp/claude-501/s/994242626055/scratchpad/twin_work/b/mutants2.py, /private/tmp/claude-501/s/994242626055/scratchpad/twin_work/b/fires.py."
+  },
+  "who": "THE TWINS: two separate agents that wrote their own programs from the text, without reading this one, and compared as text on made-up tapes (A: 29,240 keys; B: 8,175 keys; all equal to the last character)"
+ },
+ "two_way_sentences": [
+  {
+   "plainest": "Close call; I lean to reading 1. The opening of Part D makes decimals a matter of the text written, and no rounding before the comparison is ordered. The case for reading 2 is real: the tie rule is nearly idle unless the values are rounded, and the words \"two decimals\" stand before \"if two are equal\". This is the sentence I would flag first.",
+   "program_takes": "Reading 1. tierc17_rules.py lines 343-346 compare the raw low with a strict `<`; line 391 rounds only when writing.",
+   "reading_1": "Compare the low ends as full floats. Two decimals is only how the winner is printed. The tie rule then almost never applies, because two full floats are equal only when the tapes left out carry no counted row.",
+   "reading_2": "Round each low end to two decimals first, then take the lowest. Ties are then common with 17 or 30 tapes, and the earliest tape among the equals is named.",
+   "rows_moved": "At most 2: 17.K.PX_3_0.loo_tape and 30.K.PX_3_0.loo_tape. loo_lowest_low is the same text in both readings, since rounding keeps the order.",
+   "sentence": "Part D, K.PX_3_0: \"the lowest low end (two decimals) and the symbol left out for it (the earlier in the order if two are equal)\""
+  },
+  {
+   "plainest": "Reading 1. The bracket is short for the pattern of `winners_pct` (\"100 × the share with …\"), and wherever the text means losers only it says \"over a < 0\".",
+   "program_takes": "Reading 1. Lines 328-329 divide by n, all counted trades.",
+   "reading_1": "100 × the number of trades with a ≤ −2 (or −3) ÷ ALL counted trades.",
+   "reading_2": "The same count ÷ the LOSING trades (a < 0). The divisor is not written, and the item just before it (`mean_loser_atr`) is taken over the losers.",
+   "rows_moved": "K.CLOCK and all 44 cells, le_minus2_pct and le_minus3_pct, on 17 and 30: 180 rows. Under the other reading nearly all would move, and by a lot.",
+   "sentence": "Part D, the ten trade figures: \"`le_minus2_pct` (`a ≤ −2`) · `le_minus3_pct` (`a ≤ −3`)\""
+  },
+  {
+   "plainest": "Reading 1. Both conditions stand inside \"the share with\", so the base is the same as for `winners_pct`. Reading 2 is tempting only because of the row's name.",
+   "program_takes": "Reading 1. Line 322 counts them and line 333 divides by n, all counted trades.",
+   "reading_1": "The trades that reached and lost ÷ ALL counted trades.",
+   "reading_2": "The trades that reached and lost ÷ the trades that REACHED, that is, how often a trade 2 ATR ahead gives it back.",
+   "rows_moved": "K.CLOCK and all 44 cells, gave_back_pct, on 17 and 30: 90 rows.",
+   "sentence": "Part D, the ten trade figures: \"`gave_back_pct` (100 × the share with `reached` true and `a < 0`: the trades that closed 2 ATR ahead and ended in loss)\""
+  },
+  {
+   "plainest": "Reading 1. The sentence names the lead's rows and the lead's index, and gives no time limit.",
+   "program_takes": "Reading 1. Lines 485 and 489-490 count over the whole lead tape (shocks() is at lines 267-275) and never look at the panel.",
+   "reading_1": "All shock rows j ≥ 1300 of the lead's own tape, whatever the panel. The figure is then the same on 17, 30 and 5.",
+   "reading_2": "Only the lead's shock rows that fall in the panel's own counted time, since the row belongs to a panel. This matters on panel 30, which does not hold the lead.",
+   "rows_moved": "At most 6: 30.B.SH2, SH3 and SH4, down_shocks and up_shocks. 17 and 5 hold BTC itself, so both readings agree there.",
+   "sentence": "Part D: \"`down_shocks`, `up_shocks` (the lead's shock rows `≥ WARM`)\""
+  },
+  {
+   "plainest": "Reading 1. The sentence defines walled by the tape's own open_time against τ and needs no lead row.",
+   "program_takes": "Reading 1. Lines 278-281 test times only. The same-open_time rule (from_lead, lines 249-253) is used only for REG_M and REG_T.",
+   "reading_1": "Walled by clock time alone. A tape's row after the lead's last bar is still walled if a shock fell in the lead's last five rows.",
+   "reading_2": "\"Walled\" is a value of the lead, flagged on the lead's rows and brought over by equal `open_time`. Past the lead's end there is no row, so the value is 0 and the row is not walled.",
+   "rows_moved": "B.SH2, SH3 and SH4, sharpe and minus_book, and only on a panel with a tape that ends after BTC's. At most 5 rows a tape are touched, so a change at two decimals is unlikely. If no tape outlasts BTC's (I did not see TAPES.txt), nothing moves.",
+   "sentence": "B7: \"A tape's row is DOWN-WALLED when its `open_time` lies in `[τ, τ + 6 × 14,400,000)` for the `open_time` τ of some down shock\", beside \"where the lead has no such row, the value is 0\""
+  },
+  {
+   "plainest": "Reading 1 is the literal one, but neither is wrong. They can print differently only when the true percentage sits exactly on a half of the last digit (x.x5), where one float step decides the rounding at one decimal.",
+   "program_takes": "Reading 2. Lines 325, 328, 329 and 333 call share(), which is `100 * a / b` in tierc16_rules.py lines 431-432.",
+   "reading_1": "Literal: 100 * (count / n), for example 100 * numpy.mean(a > 0).",
+   "reading_2": "(100 * count) / n. It is the same number on paper, but can be one float step away.",
+   "rows_moved": "winners_pct, le_minus2_pct, le_minus3_pct and gave_back_pct of the 45 K cells on 17 and 30 are exposed (360 rows). Expect none or a handful to differ, each by 0.1. A lone 0.1 mismatch there should be checked for this first. cut_pct and flat_pct are written as 100 × count ÷ count, so they are less open to it.",
+   "sentence": "Part D, the ten trade figures: \"100 × the share with `a > 0`\", and the other figures of that form"
+  },
+  {
+   "plainest": "Reading 1. The value is negative and the sentence names the exact Python expression.",
+   "program_takes": "Reading 1. fig() in tierc16_rules.py lines 419-420 is the bare f-string, with no clean-up of a negative zero.",
+   "reading_1": "Python's format as it stands: a value such as −0.003 is written `-0.00`.",
+   "reading_2": "The figure as written is zero, which is not negative, so the sign is dropped and it is written `0.00`.",
+   "rows_moved": "Any signed figure between −0.005 and 0. In practice these are ends of the intervals (minus_clock, minus_book, minus_check, minus_book_cost2x and the two halves), and possibly mean_atr or loo_lowest_low. Only the sign of a zero would differ.",
+   "sentence": "Part D: \"a figure has a minus sign where negative, a point, and exactly the decimals asked (Python's `f'{v:.2f}'`)\""
+  }
+ ],
+ "what": "TIER-C17 · F-17-10 · what the separate checkers found, before the latch"
+}

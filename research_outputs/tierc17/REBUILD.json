@@ -1,0 +1,3033 @@
+{
+ "17.B.BOOK.ci": [
+  "0.88",
+  "2.04"
+ ],
+ "17.B.BOOK.max_dd_pct": "14.81",
+ "17.B.BOOK.sharpe": "1.45",
+ "17.B.BOOK.sharpe_cost2x": "1.30",
+ "17.B.BOOK.worst_day_pct": "-5.31",
+ "17.B.BOOK.worst_week_pct": "-9.84",
+ "17.B.BT10.exits": "97",
+ "17.B.BT10.flat_pct": "2.4",
+ "17.B.BT10.max_dd_pct": "14.81",
+ "17.B.BT10.minus_book": [
+  "-0.04",
+  "0.03"
+ ],
+ "17.B.BT10.sharpe": "1.44",
+ "17.B.BT10.worst_day_pct": "-5.31",
+ "17.B.BT10.worst_week_pct": "-9.84",
+ "17.B.BT12.exits": "39",
+ "17.B.BT12.flat_pct": "1.0",
+ "17.B.BT12.max_dd_pct": "14.81",
+ "17.B.BT12.minus_book": [
+  "-0.04",
+  "-0.00"
+ ],
+ "17.B.BT12.sharpe": "1.43",
+ "17.B.BT12.worst_day_pct": "-5.31",
+ "17.B.BT12.worst_week_pct": "-9.84",
+ "17.B.BT3.exits": "1888",
+ "17.B.BT3.flat_pct": "40.1",
+ "17.B.BT3.max_dd_pct": "16.21",
+ "17.B.BT3.minus_book": [
+  "-0.15",
+  "0.21"
+ ],
+ "17.B.BT3.sharpe": "1.47",
+ "17.B.BT3.worst_day_pct": "-5.79",
+ "17.B.BT3.worst_week_pct": "-8.72",
+ "17.B.BT4.exits": "1299",
+ "17.B.BT4.flat_pct": "29.3",
+ "17.B.BT4.max_dd_pct": "13.70",
+ "17.B.BT4.minus_book": [
+  "-0.06",
+  "0.21"
+ ],
+ "17.B.BT4.sharpe": "1.52",
+ "17.B.BT4.worst_day_pct": "-5.79",
+ "17.B.BT4.worst_week_pct": "-9.09",
+ "17.B.BT5.exits": "933",
+ "17.B.BT5.flat_pct": "21.2",
+ "17.B.BT5.max_dd_pct": "13.79",
+ "17.B.BT5.minus_book": [
+  "-0.04",
+  "0.18"
+ ],
+ "17.B.BT5.sharpe": "1.52",
+ "17.B.BT5.worst_day_pct": "-5.31",
+ "17.B.BT5.worst_week_pct": "-6.67",
+ "17.B.BT6.exits": "639",
+ "17.B.BT6.flat_pct": "14.6",
+ "17.B.BT6.max_dd_pct": "14.73",
+ "17.B.BT6.minus_book": [
+  "-0.06",
+  "0.13"
+ ],
+ "17.B.BT6.sharpe": "1.48",
+ "17.B.BT6.worst_day_pct": "-5.31",
+ "17.B.BT6.worst_week_pct": "-6.67",
+ "17.B.BT8.exits": "265",
+ "17.B.BT8.flat_pct": "6.0",
+ "17.B.BT8.max_dd_pct": "14.81",
+ "17.B.BT8.minus_book": [
+  "-0.04",
+  "0.12"
+ ],
+ "17.B.BT8.sharpe": "1.48",
+ "17.B.BT8.worst_day_pct": "-5.31",
+ "17.B.BT8.worst_week_pct": "-6.67",
+ "17.B.CBT10.max_dd_pct": "13.52",
+ "17.B.CBT10.minus_check": [
+  "-0.04",
+  "0.03"
+ ],
+ "17.B.CBT10.sharpe": "1.39",
+ "17.B.CBT12.max_dd_pct": "13.52",
+ "17.B.CBT12.minus_check": [
+  "-0.05",
+  "-0.00"
+ ],
+ "17.B.CBT12.sharpe": "1.38",
+ "17.B.CBT3.max_dd_pct": "15.42",
+ "17.B.CBT3.minus_check": [
+  "-0.13",
+  "0.23"
+ ],
+ "17.B.CBT3.sharpe": "1.45",
+ "17.B.CBT4.max_dd_pct": "13.14",
+ "17.B.CBT4.minus_check": [
+  "-0.04",
+  "0.22"
+ ],
+ "17.B.CBT4.sharpe": "1.49",
+ "17.B.CBT5.max_dd_pct": "13.35",
+ "17.B.CBT5.minus_check": [
+  "-0.05",
+  "0.16"
+ ],
+ "17.B.CBT5.sharpe": "1.46",
+ "17.B.CBT6.max_dd_pct": "13.66",
+ "17.B.CBT6.minus_check": [
+  "-0.08",
+  "0.11"
+ ],
+ "17.B.CBT6.sharpe": "1.42",
+ "17.B.CBT8.max_dd_pct": "13.12",
+ "17.B.CBT8.minus_check": [
+  "-0.05",
+  "0.12"
+ ],
+ "17.B.CBT8.sharpe": "1.43",
+ "17.B.CHECK.max_dd_pct": "13.52",
+ "17.B.CHECK.minus_book": [
+  "-0.14",
+  "0.03"
+ ],
+ "17.B.CHECK.minus_book_cost2x": [
+  "-0.15",
+  "0.02"
+ ],
+ "17.B.CHECK.sharpe": "1.40",
+ "17.B.CHECK.sharpe_cost2x": "1.24",
+ "17.B.CHECK.worst_day_pct": "-5.31",
+ "17.B.CHECK.worst_week_pct": "-9.84",
+ "17.B.CHF_2.minus_book": [
+  "-0.28",
+  "-0.03"
+ ],
+ "17.B.CHF_2.minus_check": [
+  "-0.20",
+  "-0.01"
+ ],
+ "17.B.CHF_2.sharpe": "1.30",
+ "17.B.CHF_3.minus_book": [
+  "-0.29",
+  "-0.05"
+ ],
+ "17.B.CHF_3.minus_check": [
+  "-0.19",
+  "-0.04"
+ ],
+ "17.B.CHF_3.sharpe": "1.29",
+ "17.B.CHF_4.minus_book": [
+  "-0.28",
+  "-0.06"
+ ],
+ "17.B.CHF_4.minus_check": [
+  "-0.17",
+  "-0.06"
+ ],
+ "17.B.CHF_4.sharpe": "1.29",
+ "17.B.CR_2_0.minus_book": [
+  "-0.20",
+  "0.01"
+ ],
+ "17.B.CR_2_0.minus_check": [
+  "-0.10",
+  "0.02"
+ ],
+ "17.B.CR_2_0.sharpe": "1.36",
+ "17.B.CR_2_1.minus_book": [
+  "-0.24",
+  "0.02"
+ ],
+ "17.B.CR_2_1.minus_check": [
+  "-0.16",
+  "0.05"
+ ],
+ "17.B.CR_2_1.sharpe": "1.35",
+ "17.B.CR_3_0.minus_book": [
+  "-0.18",
+  "0.02"
+ ],
+ "17.B.CR_3_0.minus_check": [
+  "-0.07",
+  "0.03"
+ ],
+ "17.B.CR_3_0.sharpe": "1.38",
+ "17.B.CR_3_1.minus_book": [
+  "-0.19",
+  "0.03"
+ ],
+ "17.B.CR_3_1.minus_check": [
+  "-0.10",
+  "0.05"
+ ],
+ "17.B.CR_3_1.sharpe": "1.37",
+ "17.B.CR_3_2.minus_book": [
+  "-0.23",
+  "0.01"
+ ],
+ "17.B.CR_3_2.minus_check": [
+  "-0.14",
+  "0.03"
+ ],
+ "17.B.CR_3_2.sharpe": "1.34",
+ "17.B.CR_4_2.minus_book": [
+  "-0.18",
+  "0.01"
+ ],
+ "17.B.CR_4_2.minus_check": [
+  "-0.07",
+  "0.00"
+ ],
+ "17.B.CR_4_2.sharpe": "1.37",
+ "17.B.CTG_2.minus_book": [
+  "-0.51",
+  "-0.14"
+ ],
+ "17.B.CTG_2.minus_check": [
+  "-0.45",
+  "-0.11"
+ ],
+ "17.B.CTG_2.sharpe": "1.13",
+ "17.B.CTG_3.minus_book": [
+  "-0.51",
+  "-0.19"
+ ],
+ "17.B.CTG_3.minus_check": [
+  "-0.43",
+  "-0.17"
+ ],
+ "17.B.CTG_3.sharpe": "1.10",
+ "17.B.CTG_4.minus_book": [
+  "-0.45",
+  "-0.17"
+ ],
+ "17.B.CTG_4.minus_check": [
+  "-0.36",
+  "-0.15"
+ ],
+ "17.B.CTG_4.sharpe": "1.14",
+ "17.B.CTG_6.minus_book": [
+  "-0.34",
+  "-0.09"
+ ],
+ "17.B.CTG_6.minus_check": [
+  "-0.25",
+  "-0.07"
+ ],
+ "17.B.CTG_6.sharpe": "1.24",
+ "17.B.CTR_2.minus_book": [
+  "-0.30",
+  "-0.02"
+ ],
+ "17.B.CTR_2.minus_check": [
+  "-0.22",
+  "-0.00"
+ ],
+ "17.B.CTR_2.sharpe": "1.29",
+ "17.B.CTR_3.minus_book": [
+  "-0.20",
+  "0.02"
+ ],
+ "17.B.CTR_3.minus_check": [
+  "-0.10",
+  "0.03"
+ ],
+ "17.B.CTR_3.sharpe": "1.36",
+ "17.B.CTR_4.minus_book": [
+  "-0.15",
+  "0.05"
+ ],
+ "17.B.CTR_4.minus_check": [
+  "-0.03",
+  "0.06"
+ ],
+ "17.B.CTR_4.sharpe": "1.41",
+ "17.B.F10_P1.fired_per_coin_year": "0.22",
+ "17.B.F10_P1.max_dd_pct": "13.52",
+ "17.B.F10_P1.minus_check": [
+  "-0.05",
+  "-0.01"
+ ],
+ "17.B.F10_P1.sharpe": "1.37",
+ "17.B.F10_P1.stopped_long": "11",
+ "17.B.F10_P1.stopped_short": "6",
+ "17.B.F10_P1.worst_day_pct": "-5.31",
+ "17.B.F10_P1.worst_week_pct": "-9.84",
+ "17.B.F10_P6.fired_per_coin_year": "0.22",
+ "17.B.F10_P6.max_dd_pct": "13.52",
+ "17.B.F10_P6.minus_check": [
+  "-0.05",
+  "-0.01"
+ ],
+ "17.B.F10_P6.sharpe": "1.37",
+ "17.B.F10_P6.stopped_long": "11",
+ "17.B.F10_P6.stopped_short": "6",
+ "17.B.F10_P6.worst_day_pct": "-5.31",
+ "17.B.F10_P6.worst_week_pct": "-9.84",
+ "17.B.F12_P1.fired_per_coin_year": "0.10",
+ "17.B.F12_P1.max_dd_pct": "13.52",
+ "17.B.F12_P1.minus_check": [
+  "-0.05",
+  "-0.01"
+ ],
+ "17.B.F12_P1.sharpe": "1.38",
+ "17.B.F12_P1.stopped_long": "4",
+ "17.B.F12_P1.stopped_short": "4",
+ "17.B.F12_P1.worst_day_pct": "-5.31",
+ "17.B.F12_P1.worst_week_pct": "-9.84",
+ "17.B.F12_P6.fired_per_coin_year": "0.10",
+ "17.B.F12_P6.max_dd_pct": "13.52",
+ "17.B.F12_P6.minus_check": [
+  "-0.05",
+  "-0.01"
+ ],
+ "17.B.F12_P6.sharpe": "1.38",
+ "17.B.F12_P6.stopped_long": "4",
+ "17.B.F12_P6.stopped_short": "4",
+ "17.B.F12_P6.worst_day_pct": "-5.31",
+ "17.B.F12_P6.worst_week_pct": "-9.84",
+ "17.B.F16_P1.fired_per_coin_year": "0.01",
+ "17.B.F16_P1.max_dd_pct": "13.52",
+ "17.B.F16_P1.minus_check": [
+  "-0.03",
+  "0.00"
+ ],
+ "17.B.F16_P1.sharpe": "1.39",
+ "17.B.F16_P1.stopped_long": "1",
+ "17.B.F16_P1.stopped_short": "0",
+ "17.B.F16_P1.worst_day_pct": "-5.31",
+ "17.B.F16_P1.worst_week_pct": "-9.84",
+ "17.B.F16_P6.fired_per_coin_year": "0.01",
+ "17.B.F16_P6.max_dd_pct": "13.52",
+ "17.B.F16_P6.minus_check": [
+  "-0.03",
+  "0.00"
+ ],
+ "17.B.F16_P6.sharpe": "1.39",
+ "17.B.F16_P6.stopped_long": "1",
+ "17.B.F16_P6.stopped_short": "0",
+ "17.B.F16_P6.worst_day_pct": "-5.31",
+ "17.B.F16_P6.worst_week_pct": "-9.84",
+ "17.B.F6_P1.fired_per_coin_year": "1.15",
+ "17.B.F6_P1.max_dd_pct": "17.02",
+ "17.B.F6_P1.minus_check": [
+  "-0.32",
+  "-0.08"
+ ],
+ "17.B.F6_P1.sharpe": "1.20",
+ "17.B.F6_P1.stopped_long": "63",
+ "17.B.F6_P1.stopped_short": "25",
+ "17.B.F6_P1.worst_day_pct": "-9.21",
+ "17.B.F6_P1.worst_week_pct": "-10.24",
+ "17.B.F6_P6.fired_per_coin_year": "1.15",
+ "17.B.F6_P6.max_dd_pct": "17.67",
+ "17.B.F6_P6.minus_check": [
+  "-0.36",
+  "-0.10"
+ ],
+ "17.B.F6_P6.sharpe": "1.17",
+ "17.B.F6_P6.stopped_long": "63",
+ "17.B.F6_P6.stopped_short": "25",
+ "17.B.F6_P6.worst_day_pct": "-8.76",
+ "17.B.F6_P6.worst_week_pct": "-9.84",
+ "17.B.F8_P1.fired_per_coin_year": "0.42",
+ "17.B.F8_P1.max_dd_pct": "15.98",
+ "17.B.F8_P1.minus_check": [
+  "-0.18",
+  "-0.02"
+ ],
+ "17.B.F8_P1.sharpe": "1.31",
+ "17.B.F8_P1.stopped_long": "22",
+ "17.B.F8_P1.stopped_short": "10",
+ "17.B.F8_P1.worst_day_pct": "-7.89",
+ "17.B.F8_P1.worst_week_pct": "-9.84",
+ "17.B.F8_P6.fired_per_coin_year": "0.42",
+ "17.B.F8_P6.max_dd_pct": "16.79",
+ "17.B.F8_P6.minus_check": [
+  "-0.21",
+  "-0.03"
+ ],
+ "17.B.F8_P6.sharpe": "1.29",
+ "17.B.F8_P6.stopped_long": "22",
+ "17.B.F8_P6.stopped_short": "10",
+ "17.B.F8_P6.worst_day_pct": "-8.29",
+ "17.B.F8_P6.worst_week_pct": "-9.84",
+ "17.B.HF_2.minus_book": [
+  "-0.22",
+  "-0.03"
+ ],
+ "17.B.HF_2.sharpe": "1.32",
+ "17.B.HF_3.minus_book": [
+  "-0.20",
+  "-0.04"
+ ],
+ "17.B.HF_3.sharpe": "1.33",
+ "17.B.HF_4.minus_book": [
+  "-0.19",
+  "-0.08"
+ ],
+ "17.B.HF_4.sharpe": "1.31",
+ "17.B.LONG.max_dd_pct": "13.91",
+ "17.B.LONG.minus_book": [
+  "-0.12",
+  "0.38"
+ ],
+ "17.B.LONG.sharpe": "1.58",
+ "17.B.LONG.worst_day_pct": "-5.31",
+ "17.B.LONG.worst_week_pct": "-9.73",
+ "17.B.REG_M.minus_book": [
+  "-0.31",
+  "0.15"
+ ],
+ "17.B.REG_M.sharpe": "1.38",
+ "17.B.REG_T.minus_book": [
+  "-0.25",
+  "0.05"
+ ],
+ "17.B.REG_T.sharpe": "1.35",
+ "17.B.R_2_0.minus_book": [
+  "-0.08",
+  "0.02"
+ ],
+ "17.B.R_2_0.sharpe": "1.42",
+ "17.B.R_2_1.minus_book": [
+  "-0.17",
+  "-0.01"
+ ],
+ "17.B.R_2_1.sharpe": "1.35",
+ "17.B.R_3_0.minus_book": [
+  "-0.07",
+  "0.03"
+ ],
+ "17.B.R_3_0.sharpe": "1.42",
+ "17.B.R_3_1.minus_book": [
+  "-0.11",
+  "0.03"
+ ],
+ "17.B.R_3_1.sharpe": "1.41",
+ "17.B.R_3_2.minus_book": [
+  "-0.12",
+  "0.06"
+ ],
+ "17.B.R_3_2.sharpe": "1.41",
+ "17.B.R_4_2.minus_book": [
+  "-0.08",
+  "-0.00"
+ ],
+ "17.B.R_4_2.sharpe": "1.41",
+ "17.B.SH2.down_shocks": "164",
+ "17.B.SH2.minus_book": [
+  "-0.34",
+  "-0.07"
+ ],
+ "17.B.SH2.sharpe": "1.25",
+ "17.B.SH2.up_shocks": "179",
+ "17.B.SH3.down_shocks": "39",
+ "17.B.SH3.minus_book": [
+  "-0.23",
+  "-0.06"
+ ],
+ "17.B.SH3.sharpe": "1.30",
+ "17.B.SH3.up_shocks": "60",
+ "17.B.SH4.down_shocks": "14",
+ "17.B.SH4.minus_book": [
+  "-0.16",
+  "-0.02"
+ ],
+ "17.B.SH4.sharpe": "1.36",
+ "17.B.SH4.up_shocks": "10",
+ "17.B.SHORT.ci": [
+  "-0.50",
+  "0.50"
+ ],
+ "17.B.SHORT.sharpe": "0.03",
+ "17.B.TG_2.minus_book": [
+  "-0.43",
+  "-0.18"
+ ],
+ "17.B.TG_2.sharpe": "1.14",
+ "17.B.TG_3.minus_book": [
+  "-0.36",
+  "-0.16"
+ ],
+ "17.B.TG_3.sharpe": "1.19",
+ "17.B.TG_4.minus_book": [
+  "-0.33",
+  "-0.15"
+ ],
+ "17.B.TG_4.sharpe": "1.20",
+ "17.B.TG_6.minus_book": [
+  "-0.24",
+  "-0.09"
+ ],
+ "17.B.TG_6.sharpe": "1.29",
+ "17.B.TR_2.minus_book": [
+  "-0.29",
+  "-0.06"
+ ],
+ "17.B.TR_2.sharpe": "1.27",
+ "17.B.TR_3.minus_book": [
+  "-0.14",
+  "-0.00"
+ ],
+ "17.B.TR_3.sharpe": "1.38",
+ "17.B.TR_4.minus_book": [
+  "-0.06",
+  "0.04"
+ ],
+ "17.B.TR_4.sharpe": "1.44",
+ "17.K.CHF_2.bars_in_losers": "6.2",
+ "17.K.CHF_2.cut_pct": "48.5",
+ "17.K.CHF_2.gave_back_pct": "1.7",
+ "17.K.CHF_2.le_minus2_pct": "9.8",
+ "17.K.CHF_2.le_minus3_pct": "3.7",
+ "17.K.CHF_2.mean_atr": "0.65",
+ "17.K.CHF_2.mean_loser_atr": "-1.14",
+ "17.K.CHF_2.minus_clock": [
+  "-0.27",
+  "0.25"
+ ],
+ "17.K.CHF_2.p5_atr": "-2.64",
+ "17.K.CHF_2.sharpe": "1.75",
+ "17.K.CHF_2.trades": "1484",
+ "17.K.CHF_2.winners_pct": "41.3",
+ "17.K.CHF_2.worst_atr": "-8.50",
+ "17.K.CHF_3.bars_in_losers": "6.7",
+ "17.K.CHF_3.cut_pct": "48.5",
+ "17.K.CHF_3.gave_back_pct": "1.8",
+ "17.K.CHF_3.le_minus2_pct": "11.6",
+ "17.K.CHF_3.le_minus3_pct": "4.5",
+ "17.K.CHF_3.mean_atr": "0.70",
+ "17.K.CHF_3.mean_loser_atr": "-1.21",
+ "17.K.CHF_3.minus_clock": [
+  "-0.43",
+  "0.13"
+ ],
+ "17.K.CHF_3.p5_atr": "-2.85",
+ "17.K.CHF_3.sharpe": "1.61",
+ "17.K.CHF_3.trades": "1484",
+ "17.K.CHF_3.winners_pct": "38.4",
+ "17.K.CHF_3.worst_atr": "-8.50",
+ "17.K.CHF_4.bars_in_losers": "7.2",
+ "17.K.CHF_4.cut_pct": "48.5",
+ "17.K.CHF_4.gave_back_pct": "3.8",
+ "17.K.CHF_4.le_minus2_pct": "12.1",
+ "17.K.CHF_4.le_minus3_pct": "4.7",
+ "17.K.CHF_4.mean_atr": "0.74",
+ "17.K.CHF_4.mean_loser_atr": "-1.22",
+ "17.K.CHF_4.minus_clock": [
+  "-0.45",
+  "0.06"
+ ],
+ "17.K.CHF_4.p5_atr": "-2.93",
+ "17.K.CHF_4.sharpe": "1.55",
+ "17.K.CHF_4.trades": "1484",
+ "17.K.CHF_4.winners_pct": "35.9",
+ "17.K.CHF_4.worst_atr": "-9.55",
+ "17.K.CLOCK.bars_in_losers": "19.7",
+ "17.K.CLOCK.gave_back_pct": "6.9",
+ "17.K.CLOCK.le_minus2_pct": "24.3",
+ "17.K.CLOCK.le_minus3_pct": "14.2",
+ "17.K.CLOCK.mean_atr": "1.48",
+ "17.K.CLOCK.mean_loser_atr": "-2.33",
+ "17.K.CLOCK.p5_atr": "-4.64",
+ "17.K.CLOCK.sharpe": "1.75",
+ "17.K.CLOCK.trades": "1278",
+ "17.K.CLOCK.winners_pct": "49.8",
+ "17.K.CLOCK.worst_atr": "-14.41",
+ "17.K.CR_2_0.bars_in_losers": "7.2",
+ "17.K.CR_2_0.cut_pct": "56.5",
+ "17.K.CR_2_0.gave_back_pct": "8.7",
+ "17.K.CR_2_0.le_minus2_pct": "11.8",
+ "17.K.CR_2_0.le_minus3_pct": "4.6",
+ "17.K.CR_2_0.mean_atr": "1.00",
+ "17.K.CR_2_0.mean_loser_atr": "-1.15",
+ "17.K.CR_2_0.minus_clock": [
+  "-0.37",
+  "0.15"
+ ],
+ "17.K.CR_2_0.p5_atr": "-2.85",
+ "17.K.CR_2_0.sharpe": "1.65",
+ "17.K.CR_2_0.trades": "1497",
+ "17.K.CR_2_0.winners_pct": "31.1",
+ "17.K.CR_2_0.worst_atr": "-11.43",
+ "17.K.CR_2_1.bars_in_losers": "6.4",
+ "17.K.CR_2_1.cut_pct": "63.9",
+ "17.K.CR_2_1.gave_back_pct": "2.1",
+ "17.K.CR_2_1.le_minus2_pct": "11.3",
+ "17.K.CR_2_1.le_minus3_pct": "4.4",
+ "17.K.CR_2_1.mean_atr": "0.89",
+ "17.K.CR_2_1.mean_loser_atr": "-1.17",
+ "17.K.CR_2_1.minus_clock": [
+  "-0.44",
+  "0.19"
+ ],
+ "17.K.CR_2_1.p5_atr": "-2.81",
+ "17.K.CR_2_1.sharpe": "1.65",
+ "17.K.CR_2_1.trades": "1536",
+ "17.K.CR_2_1.winners_pct": "37.3",
+ "17.K.CR_2_1.worst_atr": "-8.50",
+ "17.K.CR_3_0.bars_in_losers": "7.6",
+ "17.K.CR_3_0.cut_pct": "52.5",
+ "17.K.CR_3_0.gave_back_pct": "7.4",
+ "17.K.CR_3_0.le_minus2_pct": "12.4",
+ "17.K.CR_3_0.le_minus3_pct": "4.9",
+ "17.K.CR_3_0.mean_atr": "1.03",
+ "17.K.CR_3_0.mean_loser_atr": "-1.20",
+ "17.K.CR_3_0.minus_clock": [
+  "-0.31",
+  "0.18"
+ ],
+ "17.K.CR_3_0.p5_atr": "-2.96",
+ "17.K.CR_3_0.sharpe": "1.70",
+ "17.K.CR_3_0.trades": "1489",
+ "17.K.CR_3_0.winners_pct": "32.4",
+ "17.K.CR_3_0.worst_atr": "-10.58",
+ "17.K.CR_3_1.bars_in_losers": "7.1",
+ "17.K.CR_3_1.cut_pct": "56.2",
+ "17.K.CR_3_1.gave_back_pct": "4.3",
+ "17.K.CR_3_1.le_minus2_pct": "12.1",
+ "17.K.CR_3_1.le_minus3_pct": "4.8",
+ "17.K.CR_3_1.mean_atr": "0.99",
+ "17.K.CR_3_1.mean_loser_atr": "-1.21",
+ "17.K.CR_3_1.minus_clock": [
+  "-0.35",
+  "0.19"
+ ],
+ "17.K.CR_3_1.p5_atr": "-2.95",
+ "17.K.CR_3_1.sharpe": "1.68",
+ "17.K.CR_3_1.trades": "1498",
+ "17.K.CR_3_1.winners_pct": "35.4",
+ "17.K.CR_3_1.worst_atr": "-10.58",
+ "17.K.CR_3_2.bars_in_losers": "6.9",
+ "17.K.CR_3_2.cut_pct": "61.8",
+ "17.K.CR_3_2.gave_back_pct": "3.7",
+ "17.K.CR_3_2.le_minus2_pct": "11.9",
+ "17.K.CR_3_2.le_minus3_pct": "4.7",
+ "17.K.CR_3_2.mean_atr": "0.91",
+ "17.K.CR_3_2.mean_loser_atr": "-1.21",
+ "17.K.CR_3_2.minus_clock": [
+  "-0.44",
+  "0.16"
+ ],
+ "17.K.CR_3_2.p5_atr": "-2.86",
+ "17.K.CR_3_2.sharpe": "1.62",
+ "17.K.CR_3_2.trades": "1525",
+ "17.K.CR_3_2.winners_pct": "36.1",
+ "17.K.CR_3_2.worst_atr": "-10.58",
+ "17.K.CR_4_2.bars_in_losers": "7.3",
+ "17.K.CR_4_2.cut_pct": "55.0",
+ "17.K.CR_4_2.gave_back_pct": "4.6",
+ "17.K.CR_4_2.le_minus2_pct": "12.4",
+ "17.K.CR_4_2.le_minus3_pct": "4.9",
+ "17.K.CR_4_2.mean_atr": "1.02",
+ "17.K.CR_4_2.mean_loser_atr": "-1.23",
+ "17.K.CR_4_2.minus_clock": [
+  "-0.31",
+  "0.12"
+ ],
+ "17.K.CR_4_2.p5_atr": "-2.98",
+ "17.K.CR_4_2.sharpe": "1.67",
+ "17.K.CR_4_2.trades": "1496",
+ "17.K.CR_4_2.winners_pct": "35.0",
+ "17.K.CR_4_2.worst_atr": "-10.58",
+ "17.K.CS_1p5.bars_in_losers": "9.4",
+ "17.K.CS_1p5.cut_pct": "50.6",
+ "17.K.CS_1p5.gave_back_pct": "6.5",
+ "17.K.CS_1p5.le_minus2_pct": "19.2",
+ "17.K.CS_1p5.le_minus3_pct": "3.1",
+ "17.K.CS_1p5.mean_atr": "1.18",
+ "17.K.CS_1p5.mean_loser_atr": "-1.86",
+ "17.K.CS_1p5.minus_clock": [
+  "-0.45",
+  "0.05"
+ ],
+ "17.K.CS_1p5.p5_atr": "-2.78",
+ "17.K.CS_1p5.sharpe": "1.56",
+ "17.K.CS_1p5.trades": "1366",
+ "17.K.CS_1p5.winners_pct": "40.6",
+ "17.K.CS_1p5.worst_atr": "-11.43",
+ "17.K.CS_2.bars_in_losers": "11.9",
+ "17.K.CS_2.cut_pct": "40.2",
+ "17.K.CS_2.gave_back_pct": "6.7",
+ "17.K.CS_2.le_minus2_pct": "41.8",
+ "17.K.CS_2.le_minus3_pct": "6.2",
+ "17.K.CS_2.mean_atr": "1.29",
+ "17.K.CS_2.mean_loser_atr": "-2.14",
+ "17.K.CS_2.minus_clock": [
+  "-0.30",
+  "0.01"
+ ],
+ "17.K.CS_2.p5_atr": "-3.09",
+ "17.K.CS_2.sharpe": "1.61",
+ "17.K.CS_2.trades": "1317",
+ "17.K.CS_2.winners_pct": "45.0",
+ "17.K.CS_2.worst_atr": "-11.43",
+ "17.K.CS_3.bars_in_losers": "15.8",
+ "17.K.CS_3.cut_pct": "23.9",
+ "17.K.CS_3.gave_back_pct": "6.9",
+ "17.K.CS_3.le_minus2_pct": "30.1",
+ "17.K.CS_3.le_minus3_pct": "24.9",
+ "17.K.CS_3.mean_atr": "1.40",
+ "17.K.CS_3.mean_loser_atr": "-2.38",
+ "17.K.CS_3.minus_clock": [
+  "-0.17",
+  "0.07"
+ ],
+ "17.K.CS_3.p5_atr": "-3.85",
+ "17.K.CS_3.sharpe": "1.70",
+ "17.K.CS_3.trades": "1281",
+ "17.K.CS_3.winners_pct": "48.7",
+ "17.K.CS_3.worst_atr": "-11.43",
+ "17.K.CTG_2.bars_in_losers": "5.2",
+ "17.K.CTG_2.cut_pct": "90.2",
+ "17.K.CTG_2.gave_back_pct": "0.0",
+ "17.K.CTG_2.le_minus2_pct": "9.3",
+ "17.K.CTG_2.le_minus3_pct": "3.0",
+ "17.K.CTG_2.mean_atr": "0.21",
+ "17.K.CTG_2.mean_loser_atr": "-1.15",
+ "17.K.CTG_2.minus_clock": [
+  "-1.04",
+  "-0.16"
+ ],
+ "17.K.CTG_2.p5_atr": "-2.54",
+ "17.K.CTG_2.sharpe": "1.16",
+ "17.K.CTG_2.trades": "1929",
+ "17.K.CTG_2.winners_pct": "44.1",
+ "17.K.CTG_2.worst_atr": "-8.50",
+ "17.K.CTG_3.bars_in_losers": "6.1",
+ "17.K.CTG_3.cut_pct": "82.3",
+ "17.K.CTG_3.gave_back_pct": "0.9",
+ "17.K.CTG_3.le_minus2_pct": "11.1",
+ "17.K.CTG_3.le_minus3_pct": "4.0",
+ "17.K.CTG_3.mean_atr": "0.29",
+ "17.K.CTG_3.mean_loser_atr": "-1.19",
+ "17.K.CTG_3.minus_clock": [
+  "-1.16",
+  "-0.29"
+ ],
+ "17.K.CTG_3.p5_atr": "-2.77",
+ "17.K.CTG_3.sharpe": "1.03",
+ "17.K.CTG_3.trades": "1804",
+ "17.K.CTG_3.winners_pct": "38.2",
+ "17.K.CTG_3.worst_atr": "-8.50",
+ "17.K.CTG_4.bars_in_losers": "6.7",
+ "17.K.CTG_4.cut_pct": "75.6",
+ "17.K.CTG_4.gave_back_pct": "3.1",
+ "17.K.CTG_4.le_minus2_pct": "11.6",
+ "17.K.CTG_4.le_minus3_pct": "4.3",
+ "17.K.CTG_4.mean_atr": "0.38",
+ "17.K.CTG_4.mean_loser_atr": "-1.20",
+ "17.K.CTG_4.minus_clock": [
+  "-0.98",
+  "-0.26"
+ ],
+ "17.K.CTG_4.p5_atr": "-2.82",
+ "17.K.CTG_4.sharpe": "1.12",
+ "17.K.CTG_4.trades": "1725",
+ "17.K.CTG_4.winners_pct": "35.8",
+ "17.K.CTG_4.worst_atr": "-9.55",
+ "17.K.CTG_6.bars_in_losers": "7.2",
+ "17.K.CTG_6.cut_pct": "67.0",
+ "17.K.CTG_6.gave_back_pct": "4.5",
+ "17.K.CTG_6.le_minus2_pct": "12.2",
+ "17.K.CTG_6.le_minus3_pct": "4.6",
+ "17.K.CTG_6.mean_atr": "0.56",
+ "17.K.CTG_6.mean_loser_atr": "-1.22",
+ "17.K.CTG_6.minus_clock": [
+  "-0.71",
+  "-0.09"
+ ],
+ "17.K.CTG_6.p5_atr": "-2.87",
+ "17.K.CTG_6.sharpe": "1.36",
+ "17.K.CTG_6.trades": "1641",
+ "17.K.CTG_6.winners_pct": "34.7",
+ "17.K.CTG_6.worst_atr": "-10.58",
+ "17.K.CTR_2.bars_in_losers": "5.5",
+ "17.K.CTR_2.cut_pct": "78.5",
+ "17.K.CTR_2.gave_back_pct": "4.9",
+ "17.K.CTR_2.le_minus2_pct": "10.0",
+ "17.K.CTR_2.le_minus3_pct": "2.0",
+ "17.K.CTR_2.mean_atr": "0.75",
+ "17.K.CTR_2.mean_loser_atr": "-1.09",
+ "17.K.CTR_2.minus_clock": [
+  "-0.63",
+  "0.10"
+ ],
+ "17.K.CTR_2.p5_atr": "-2.44",
+ "17.K.CTR_2.sharpe": "1.48",
+ "17.K.CTR_2.trades": "1541",
+ "17.K.CTR_2.winners_pct": "32.0",
+ "17.K.CTR_2.worst_atr": "-11.43",
+ "17.K.CTR_3.bars_in_losers": "6.6",
+ "17.K.CTR_3.cut_pct": "62.2",
+ "17.K.CTR_3.gave_back_pct": "5.9",
+ "17.K.CTR_3.le_minus2_pct": "13.9",
+ "17.K.CTR_3.le_minus3_pct": "5.1",
+ "17.K.CTR_3.mean_atr": "1.00",
+ "17.K.CTR_3.mean_loser_atr": "-1.24",
+ "17.K.CTR_3.minus_clock": [
+  "-0.37",
+  "0.16"
+ ],
+ "17.K.CTR_3.p5_atr": "-3.02",
+ "17.K.CTR_3.sharpe": "1.66",
+ "17.K.CTR_3.trades": "1493",
+ "17.K.CTR_3.winners_pct": "33.1",
+ "17.K.CTR_3.worst_atr": "-11.43",
+ "17.K.CTR_4.bars_in_losers": "7.3",
+ "17.K.CTR_4.cut_pct": "53.0",
+ "17.K.CTR_4.gave_back_pct": "5.7",
+ "17.K.CTR_4.le_minus2_pct": "13.5",
+ "17.K.CTR_4.le_minus3_pct": "5.5",
+ "17.K.CTR_4.mean_atr": "1.06",
+ "17.K.CTR_4.mean_loser_atr": "-1.25",
+ "17.K.CTR_4.minus_clock": [
+  "-0.23",
+  "0.24"
+ ],
+ "17.K.CTR_4.p5_atr": "-3.06",
+ "17.K.CTR_4.sharpe": "1.77",
+ "17.K.CTR_4.trades": "1486",
+ "17.K.CTR_4.winners_pct": "33.9",
+ "17.K.CTR_4.worst_atr": "-11.43",
+ "17.K.HF_2.bars_in_losers": "19.0",
+ "17.K.HF_2.cut_pct": "0.0",
+ "17.K.HF_2.gave_back_pct": "2.6",
+ "17.K.HF_2.le_minus2_pct": "19.2",
+ "17.K.HF_2.le_minus3_pct": "11.5",
+ "17.K.HF_2.mean_atr": "0.90",
+ "17.K.HF_2.mean_loser_atr": "-2.23",
+ "17.K.HF_2.minus_clock": [
+  "-0.25",
+  "0.10"
+ ],
+ "17.K.HF_2.p5_atr": "-4.31",
+ "17.K.HF_2.sharpe": "1.68",
+ "17.K.HF_2.trades": "1278",
+ "17.K.HF_2.winners_pct": "58.2",
+ "17.K.HF_2.worst_atr": "-14.41",
+ "17.K.HF_3.bars_in_losers": "19.2",
+ "17.K.HF_3.cut_pct": "0.0",
+ "17.K.HF_3.gave_back_pct": "2.5",
+ "17.K.HF_3.le_minus2_pct": "22.4",
+ "17.K.HF_3.le_minus3_pct": "13.1",
+ "17.K.HF_3.mean_atr": "0.94",
+ "17.K.HF_3.mean_loser_atr": "-2.34",
+ "17.K.HF_3.minus_clock": [
+  "-0.30",
+  "0.05"
+ ],
+ "17.K.HF_3.p5_atr": "-4.54",
+ "17.K.HF_3.sharpe": "1.63",
+ "17.K.HF_3.trades": "1278",
+ "17.K.HF_3.winners_pct": "54.7",
+ "17.K.HF_3.worst_atr": "-14.41",
+ "17.K.HF_4.bars_in_losers": "19.3",
+ "17.K.HF_4.cut_pct": "0.0",
+ "17.K.HF_4.gave_back_pct": "4.8",
+ "17.K.HF_4.le_minus2_pct": "23.2",
+ "17.K.HF_4.le_minus3_pct": "13.5",
+ "17.K.HF_4.mean_atr": "0.99",
+ "17.K.HF_4.mean_loser_atr": "-2.31",
+ "17.K.HF_4.minus_clock": [
+  "-0.36",
+  "-0.10"
+ ],
+ "17.K.HF_4.p5_atr": "-4.58",
+ "17.K.HF_4.sharpe": "1.52",
+ "17.K.HF_4.trades": "1278",
+ "17.K.HF_4.winners_pct": "52.0",
+ "17.K.HF_4.worst_atr": "-14.41",
+ "17.K.PX_2_0.bars_in_losers": "6.9",
+ "17.K.PX_2_0.cut_pct": "48.4",
+ "17.K.PX_2_0.gave_back_pct": "4.8",
+ "17.K.PX_2_0.le_minus2_pct": "11.0",
+ "17.K.PX_2_0.le_minus3_pct": "5.0",
+ "17.K.PX_2_0.mean_atr": "1.08",
+ "17.K.PX_2_0.mean_loser_atr": "-1.20",
+ "17.K.PX_2_0.minus_clock": [
+  "-0.16",
+  "0.29"
+ ],
+ "17.K.PX_2_0.p5_atr": "-3.01",
+ "17.K.PX_2_0.sharpe": "1.83",
+ "17.K.PX_2_0.trades": "1511",
+ "17.K.PX_2_0.winners_pct": "33.6",
+ "17.K.PX_2_0.worst_atr": "-13.35",
+ "17.K.PX_3_0.bars_in_losers": "7.6",
+ "17.K.PX_3_0.cut_pct": "48.5",
+ "17.K.PX_3_0.gave_back_pct": "5.4",
+ "17.K.PX_3_0.le_minus2_pct": "12.9",
+ "17.K.PX_3_0.le_minus3_pct": "5.3",
+ "17.K.PX_3_0.loo_lowest_low": "-0.28",
+ "17.K.PX_3_0.loo_tape": "ETHUSDT",
+ "17.K.PX_3_0.mean_atr": "1.08",
+ "17.K.PX_3_0.mean_loser_atr": "-1.25",
+ "17.K.PX_3_0.minus_clock": [
+  "-0.22",
+  "0.17"
+ ],
+ "17.K.PX_3_0.minus_clock_first_half": [
+  "-0.31",
+  "0.26"
+ ],
+ "17.K.PX_3_0.minus_clock_second_half": [
+  "-0.28",
+  "0.29"
+ ],
+ "17.K.PX_3_0.p5_atr": "-3.04",
+ "17.K.PX_3_0.sharpe": "1.73",
+ "17.K.PX_3_0.trades": "1484",
+ "17.K.PX_3_0.winners_pct": "34.4",
+ "17.K.PX_3_0.worst_atr": "-10.58",
+ "17.K.PX_3_1.bars_in_losers": "4.9",
+ "17.K.PX_3_1.cut_pct": "75.5",
+ "17.K.PX_3_1.gave_back_pct": "3.8",
+ "17.K.PX_3_1.le_minus2_pct": "8.3",
+ "17.K.PX_3_1.le_minus3_pct": "2.5",
+ "17.K.PX_3_1.mean_atr": "0.79",
+ "17.K.PX_3_1.mean_loser_atr": "-1.08",
+ "17.K.PX_3_1.minus_clock": [
+  "-0.31",
+  "0.46"
+ ],
+ "17.K.PX_3_1.p5_atr": "-2.46",
+ "17.K.PX_3_1.sharpe": "1.87",
+ "17.K.PX_3_1.trades": "1712",
+ "17.K.PX_3_1.winners_pct": "44.2",
+ "17.K.PX_3_1.worst_atr": "-11.59",
+ "17.K.PX_4_0.bars_in_losers": "8.4",
+ "17.K.PX_4_0.cut_pct": "47.5",
+ "17.K.PX_4_0.gave_back_pct": "5.7",
+ "17.K.PX_4_0.le_minus2_pct": "13.7",
+ "17.K.PX_4_0.le_minus3_pct": "5.6",
+ "17.K.PX_4_0.mean_atr": "1.17",
+ "17.K.PX_4_0.mean_loser_atr": "-1.34",
+ "17.K.PX_4_0.minus_clock": [
+  "-0.12",
+  "0.24"
+ ],
+ "17.K.PX_4_0.p5_atr": "-3.13",
+ "17.K.PX_4_0.sharpe": "1.82",
+ "17.K.PX_4_0.trades": "1441",
+ "17.K.PX_4_0.winners_pct": "35.5",
+ "17.K.PX_4_0.worst_atr": "-10.58",
+ "17.K.PX_5_0.bars_in_losers": "9.0",
+ "17.K.PX_5_0.cut_pct": "47.7",
+ "17.K.PX_5_0.gave_back_pct": "6.0",
+ "17.K.PX_5_0.le_minus2_pct": "14.6",
+ "17.K.PX_5_0.le_minus3_pct": "6.3",
+ "17.K.PX_5_0.mean_atr": "1.17",
+ "17.K.PX_5_0.mean_loser_atr": "-1.42",
+ "17.K.PX_5_0.minus_clock": [
+  "-0.32",
+  "0.14"
+ ],
+ "17.K.PX_5_0.p5_atr": "-3.31",
+ "17.K.PX_5_0.sharpe": "1.66",
+ "17.K.PX_5_0.trades": "1422",
+ "17.K.PX_5_0.winners_pct": "36.1",
+ "17.K.PX_5_0.worst_atr": "-10.58",
+ "17.K.PX_6_0.bars_in_losers": "9.3",
+ "17.K.PX_6_0.cut_pct": "49.2",
+ "17.K.PX_6_0.gave_back_pct": "6.0",
+ "17.K.PX_6_0.le_minus2_pct": "16.9",
+ "17.K.PX_6_0.le_minus3_pct": "6.8",
+ "17.K.PX_6_0.mean_atr": "1.14",
+ "17.K.PX_6_0.mean_loser_atr": "-1.49",
+ "17.K.PX_6_0.minus_clock": [
+  "-0.38",
+  "0.09"
+ ],
+ "17.K.PX_6_0.p5_atr": "-3.25",
+ "17.K.PX_6_0.sharpe": "1.62",
+ "17.K.PX_6_0.trades": "1406",
+ "17.K.PX_6_0.winners_pct": "37.0",
+ "17.K.PX_6_0.worst_atr": "-11.43",
+ "17.K.PX_6_1.bars_in_losers": "7.7",
+ "17.K.PX_6_1.cut_pct": "69.5",
+ "17.K.PX_6_1.gave_back_pct": "4.4",
+ "17.K.PX_6_1.le_minus2_pct": "14.0",
+ "17.K.PX_6_1.le_minus3_pct": "5.3",
+ "17.K.PX_6_1.mean_atr": "0.92",
+ "17.K.PX_6_1.mean_loser_atr": "-1.44",
+ "17.K.PX_6_1.minus_clock": [
+  "-0.56",
+  "0.09"
+ ],
+ "17.K.PX_6_1.p5_atr": "-3.02",
+ "17.K.PX_6_1.sharpe": "1.54",
+ "17.K.PX_6_1.trades": "1535",
+ "17.K.PX_6_1.winners_pct": "44.2",
+ "17.K.PX_6_1.worst_atr": "-11.43",
+ "17.K.PX_9_0.bars_in_losers": "11.7",
+ "17.K.PX_9_0.cut_pct": "48.5",
+ "17.K.PX_9_0.gave_back_pct": "6.9",
+ "17.K.PX_9_0.le_minus2_pct": "20.4",
+ "17.K.PX_9_0.le_minus3_pct": "9.3",
+ "17.K.PX_9_0.mean_atr": "1.22",
+ "17.K.PX_9_0.mean_loser_atr": "-1.70",
+ "17.K.PX_9_0.minus_clock": [
+  "-0.37",
+  "0.04"
+ ],
+ "17.K.PX_9_0.p5_atr": "-3.66",
+ "17.K.PX_9_0.sharpe": "1.59",
+ "17.K.PX_9_0.trades": "1362",
+ "17.K.PX_9_0.winners_pct": "38.5",
+ "17.K.PX_9_0.worst_atr": "-10.94",
+ "17.K.PX_9_1.bars_in_losers": "10.2",
+ "17.K.PX_9_1.cut_pct": "66.2",
+ "17.K.PX_9_1.gave_back_pct": "5.0",
+ "17.K.PX_9_1.le_minus2_pct": "17.4",
+ "17.K.PX_9_1.le_minus3_pct": "8.0",
+ "17.K.PX_9_1.mean_atr": "1.12",
+ "17.K.PX_9_1.mean_loser_atr": "-1.68",
+ "17.K.PX_9_1.minus_clock": [
+  "-0.33",
+  "0.17"
+ ],
+ "17.K.PX_9_1.p5_atr": "-3.45",
+ "17.K.PX_9_1.sharpe": "1.66",
+ "17.K.PX_9_1.trades": "1440",
+ "17.K.PX_9_1.winners_pct": "46.7",
+ "17.K.PX_9_1.worst_atr": "-10.94",
+ "17.K.R_2_0.bars_in_losers": "18.2",
+ "17.K.R_2_0.cut_pct": "10.8",
+ "17.K.R_2_0.gave_back_pct": "11.2",
+ "17.K.R_2_0.le_minus2_pct": "22.7",
+ "17.K.R_2_0.le_minus3_pct": "13.6",
+ "17.K.R_2_0.mean_atr": "1.39",
+ "17.K.R_2_0.mean_loser_atr": "-2.08",
+ "17.K.R_2_0.minus_clock": [
+  "-0.18",
+  "0.09"
+ ],
+ "17.K.R_2_0.p5_atr": "-4.58",
+ "17.K.R_2_0.sharpe": "1.70",
+ "17.K.R_2_0.trades": "1288",
+ "17.K.R_2_0.winners_pct": "45.7",
+ "17.K.R_2_0.worst_atr": "-14.41",
+ "17.K.R_2_1.bars_in_losers": "18.5",
+ "17.K.R_2_1.cut_pct": "20.8",
+ "17.K.R_2_1.gave_back_pct": "3.2",
+ "17.K.R_2_1.le_minus2_pct": "22.0",
+ "17.K.R_2_1.le_minus3_pct": "13.1",
+ "17.K.R_2_1.mean_atr": "1.21",
+ "17.K.R_2_1.mean_loser_atr": "-2.26",
+ "17.K.R_2_1.minus_clock": [
+  "-0.38",
+  "0.03"
+ ],
+ "17.K.R_2_1.p5_atr": "-4.53",
+ "17.K.R_2_1.sharpe": "1.57",
+ "17.K.R_2_1.trades": "1329",
+ "17.K.R_2_1.winners_pct": "53.4",
+ "17.K.R_2_1.worst_atr": "-14.41",
+ "17.K.R_3_0.bars_in_losers": "19.1",
+ "17.K.R_3_0.cut_pct": "5.3",
+ "17.K.R_3_0.gave_back_pct": "9.4",
+ "17.K.R_3_0.le_minus2_pct": "23.9",
+ "17.K.R_3_0.le_minus3_pct": "13.8",
+ "17.K.R_3_0.mean_atr": "1.41",
+ "17.K.R_3_0.mean_loser_atr": "-2.20",
+ "17.K.R_3_0.minus_clock": [
+  "-0.16",
+  "0.11"
+ ],
+ "17.K.R_3_0.p5_atr": "-4.60",
+ "17.K.R_3_0.sharpe": "1.72",
+ "17.K.R_3_0.trades": "1282",
+ "17.K.R_3_0.winners_pct": "47.3",
+ "17.K.R_3_0.worst_atr": "-14.41",
+ "17.K.R_3_1.bars_in_losers": "19.1",
+ "17.K.R_3_1.cut_pct": "10.3",
+ "17.K.R_3_1.gave_back_pct": "5.9",
+ "17.K.R_3_1.le_minus2_pct": "23.5",
+ "17.K.R_3_1.le_minus3_pct": "13.7",
+ "17.K.R_3_1.mean_atr": "1.34",
+ "17.K.R_3_1.mean_loser_atr": "-2.29",
+ "17.K.R_3_1.minus_clock": [
+  "-0.25",
+  "0.12"
+ ],
+ "17.K.R_3_1.p5_atr": "-4.59",
+ "17.K.R_3_1.sharpe": "1.68",
+ "17.K.R_3_1.trades": "1292",
+ "17.K.R_3_1.winners_pct": "50.9",
+ "17.K.R_3_1.worst_atr": "-14.41",
+ "17.K.R_3_2.bars_in_losers": "19.1",
+ "17.K.R_3_2.cut_pct": "17.8",
+ "17.K.R_3_2.gave_back_pct": "4.6",
+ "17.K.R_3_2.le_minus2_pct": "23.0",
+ "17.K.R_3_2.le_minus3_pct": "13.4",
+ "17.K.R_3_2.mean_atr": "1.24",
+ "17.K.R_3_2.mean_loser_atr": "-2.31",
+ "17.K.R_3_2.minus_clock": [
+  "-0.27",
+  "0.18"
+ ],
+ "17.K.R_3_2.p5_atr": "-4.58",
+ "17.K.R_3_2.sharpe": "1.71",
+ "17.K.R_3_2.trades": "1318",
+ "17.K.R_3_2.winners_pct": "52.5",
+ "17.K.R_3_2.worst_atr": "-14.41",
+ "17.K.R_4_2.bars_in_losers": "19.4",
+ "17.K.R_4_2.cut_pct": "8.7",
+ "17.K.R_4_2.gave_back_pct": "5.7",
+ "17.K.R_4_2.le_minus2_pct": "23.8",
+ "17.K.R_4_2.le_minus3_pct": "13.8",
+ "17.K.R_4_2.mean_atr": "1.38",
+ "17.K.R_4_2.mean_loser_atr": "-2.32",
+ "17.K.R_4_2.minus_clock": [
+  "-0.17",
+  "0.02"
+ ],
+ "17.K.R_4_2.p5_atr": "-4.63",
+ "17.K.R_4_2.sharpe": "1.68",
+ "17.K.R_4_2.trades": "1293",
+ "17.K.R_4_2.winners_pct": "51.0",
+ "17.K.R_4_2.worst_atr": "-14.41",
+ "17.K.TG_2.bars_in_losers": "18.5",
+ "17.K.TG_2.cut_pct": "59.1",
+ "17.K.TG_2.gave_back_pct": "0.0",
+ "17.K.TG_2.le_minus2_pct": "17.7",
+ "17.K.TG_2.le_minus3_pct": "10.7",
+ "17.K.TG_2.mean_atr": "0.37",
+ "17.K.TG_2.mean_loser_atr": "-2.38",
+ "17.K.TG_2.minus_clock": [
+  "-0.97",
+  "-0.34"
+ ],
+ "17.K.TG_2.p5_atr": "-4.18",
+ "17.K.TG_2.sharpe": "1.08",
+ "17.K.TG_2.trades": "1749",
+ "17.K.TG_2.winners_pct": "64.5",
+ "17.K.TG_2.worst_atr": "-14.41",
+ "17.K.TG_3.bars_in_losers": "19.0",
+ "17.K.TG_3.cut_pct": "45.4",
+ "17.K.TG_3.gave_back_pct": "1.4",
+ "17.K.TG_3.le_minus2_pct": "21.0",
+ "17.K.TG_3.le_minus3_pct": "12.5",
+ "17.K.TG_3.mean_atr": "0.47",
+ "17.K.TG_3.mean_loser_atr": "-2.32",
+ "17.K.TG_3.minus_clock": [
+  "-0.79",
+  "-0.25"
+ ],
+ "17.K.TG_3.p5_atr": "-4.47",
+ "17.K.TG_3.sharpe": "1.23",
+ "17.K.TG_3.trades": "1601",
+ "17.K.TG_3.winners_pct": "57.1",
+ "17.K.TG_3.worst_atr": "-14.41",
+ "17.K.TG_4.bars_in_losers": "19.2",
+ "17.K.TG_4.cut_pct": "35.1",
+ "17.K.TG_4.gave_back_pct": "3.9",
+ "17.K.TG_4.le_minus2_pct": "22.3",
+ "17.K.TG_4.le_minus3_pct": "13.1",
+ "17.K.TG_4.mean_atr": "0.55",
+ "17.K.TG_4.mean_loser_atr": "-2.29",
+ "17.K.TG_4.minus_clock": [
+  "-0.76",
+  "-0.29"
+ ],
+ "17.K.TG_4.p5_atr": "-4.52",
+ "17.K.TG_4.sharpe": "1.21",
+ "17.K.TG_4.trades": "1527",
+ "17.K.TG_4.winners_pct": "53.4",
+ "17.K.TG_4.worst_atr": "-14.41",
+ "17.K.TG_6.bars_in_losers": "19.7",
+ "17.K.TG_6.cut_pct": "24.1",
+ "17.K.TG_6.gave_back_pct": "6.1",
+ "17.K.TG_6.le_minus2_pct": "23.3",
+ "17.K.TG_6.le_minus3_pct": "13.6",
+ "17.K.TG_6.mean_atr": "0.76",
+ "17.K.TG_6.mean_loser_atr": "-2.31",
+ "17.K.TG_6.minus_clock": [
+  "-0.52",
+  "-0.17"
+ ],
+ "17.K.TG_6.p5_atr": "-4.62",
+ "17.K.TG_6.sharpe": "1.40",
+ "17.K.TG_6.trades": "1423",
+ "17.K.TG_6.winners_pct": "51.1",
+ "17.K.TG_6.worst_atr": "-14.41",
+ "17.K.TR_2.bars_in_losers": "10.4",
+ "17.K.TR_2.cut_pct": "66.3",
+ "17.K.TR_2.gave_back_pct": "6.6",
+ "17.K.TR_2.le_minus2_pct": "26.8",
+ "17.K.TR_2.le_minus3_pct": "5.2",
+ "17.K.TR_2.mean_atr": "0.96",
+ "17.K.TR_2.mean_loser_atr": "-1.85",
+ "17.K.TR_2.minus_clock": [
+  "-0.65",
+  "-0.07"
+ ],
+ "17.K.TR_2.p5_atr": "-3.03",
+ "17.K.TR_2.sharpe": "1.39",
+ "17.K.TR_2.trades": "1357",
+ "17.K.TR_2.winners_pct": "43.2",
+ "17.K.TR_2.worst_atr": "-11.43",
+ "17.K.TR_3.bars_in_losers": "15.4",
+ "17.K.TR_3.cut_pct": "33.0",
+ "17.K.TR_3.gave_back_pct": "7.5",
+ "17.K.TR_3.le_minus2_pct": "28.7",
+ "17.K.TR_3.le_minus3_pct": "17.6",
+ "17.K.TR_3.mean_atr": "1.33",
+ "17.K.TR_3.mean_loser_atr": "-2.30",
+ "17.K.TR_3.minus_clock": [
+  "-0.30",
+  "0.05"
+ ],
+ "17.K.TR_3.p5_atr": "-4.01",
+ "17.K.TR_3.sharpe": "1.62",
+ "17.K.TR_3.trades": "1289",
+ "17.K.TR_3.winners_pct": "47.7",
+ "17.K.TR_3.worst_atr": "-11.43",
+ "17.K.TR_4.bars_in_losers": "18.5",
+ "17.K.TR_4.cut_pct": "11.7",
+ "17.K.TR_4.gave_back_pct": "7.3",
+ "17.K.TR_4.le_minus2_pct": "25.8",
+ "17.K.TR_4.le_minus3_pct": "15.5",
+ "17.K.TR_4.mean_atr": "1.43",
+ "17.K.TR_4.mean_loser_atr": "-2.36",
+ "17.K.TR_4.minus_clock": [
+  "-0.12",
+  "0.14"
+ ],
+ "17.K.TR_4.p5_atr": "-4.64",
+ "17.K.TR_4.sharpe": "1.75",
+ "17.K.TR_4.trades": "1279",
+ "17.K.TR_4.winners_pct": "49.3",
+ "17.K.TR_4.worst_atr": "-11.43",
+ "30.B.BOOK.ci": [
+  "0.58",
+  "1.55"
+ ],
+ "30.B.BOOK.max_dd_pct": "18.45",
+ "30.B.BOOK.sharpe": "1.09",
+ "30.B.BOOK.sharpe_cost2x": "0.97",
+ "30.B.BOOK.worst_day_pct": "-6.21",
+ "30.B.BOOK.worst_week_pct": "-6.67",
+ "30.B.BT10.exits": "209",
+ "30.B.BT10.flat_pct": "2.4",
+ "30.B.BT10.max_dd_pct": "18.42",
+ "30.B.BT10.minus_book": [
+  "-0.04",
+  "0.02"
+ ],
+ "30.B.BT10.sharpe": "1.08",
+ "30.B.BT10.worst_day_pct": "-6.21",
+ "30.B.BT10.worst_week_pct": "-6.66",
+ "30.B.BT12.exits": "91",
+ "30.B.BT12.flat_pct": "1.3",
+ "30.B.BT12.max_dd_pct": "18.45",
+ "30.B.BT12.minus_book": [
+  "-0.04",
+  "0.02"
+ ],
+ "30.B.BT12.sharpe": "1.08",
+ "30.B.BT12.worst_day_pct": "-6.21",
+ "30.B.BT12.worst_week_pct": "-6.67",
+ "30.B.BT3.exits": "3408",
+ "30.B.BT3.flat_pct": "40.0",
+ "30.B.BT3.max_dd_pct": "10.81",
+ "30.B.BT3.minus_book": [
+  "-0.10",
+  "0.27"
+ ],
+ "30.B.BT3.sharpe": "1.17",
+ "30.B.BT3.worst_day_pct": "-4.37",
+ "30.B.BT3.worst_week_pct": "-6.13",
+ "30.B.BT4.exits": "2343",
+ "30.B.BT4.flat_pct": "29.9",
+ "30.B.BT4.max_dd_pct": "13.92",
+ "30.B.BT4.minus_book": [
+  "-0.12",
+  "0.16"
+ ],
+ "30.B.BT4.sharpe": "1.11",
+ "30.B.BT4.worst_day_pct": "-6.66",
+ "30.B.BT4.worst_week_pct": "-6.66",
+ "30.B.BT5.exits": "1669",
+ "30.B.BT5.flat_pct": "22.2",
+ "30.B.BT5.max_dd_pct": "12.59",
+ "30.B.BT5.minus_book": [
+  "-0.13",
+  "0.15"
+ ],
+ "30.B.BT5.sharpe": "1.10",
+ "30.B.BT5.worst_day_pct": "-6.21",
+ "30.B.BT5.worst_week_pct": "-6.70",
+ "30.B.BT6.exits": "1157",
+ "30.B.BT6.flat_pct": "15.1",
+ "30.B.BT6.max_dd_pct": "15.41",
+ "30.B.BT6.minus_book": [
+  "-0.12",
+  "0.09"
+ ],
+ "30.B.BT6.sharpe": "1.07",
+ "30.B.BT6.worst_day_pct": "-6.21",
+ "30.B.BT6.worst_week_pct": "-6.50",
+ "30.B.BT8.exits": "512",
+ "30.B.BT8.flat_pct": "6.5",
+ "30.B.BT8.max_dd_pct": "17.75",
+ "30.B.BT8.minus_book": [
+  "-0.10",
+  "0.02"
+ ],
+ "30.B.BT8.sharpe": "1.05",
+ "30.B.BT8.worst_day_pct": "-6.21",
+ "30.B.BT8.worst_week_pct": "-6.65",
+ "30.B.CBT10.max_dd_pct": "19.51",
+ "30.B.CBT10.minus_check": [
+  "-0.05",
+  "0.01"
+ ],
+ "30.B.CBT10.sharpe": "1.08",
+ "30.B.CBT12.max_dd_pct": "19.55",
+ "30.B.CBT12.minus_check": [
+  "-0.04",
+  "0.01"
+ ],
+ "30.B.CBT12.sharpe": "1.08",
+ "30.B.CBT3.max_dd_pct": "10.66",
+ "30.B.CBT3.minus_check": [
+  "-0.12",
+  "0.26"
+ ],
+ "30.B.CBT3.sharpe": "1.16",
+ "30.B.CBT4.max_dd_pct": "14.66",
+ "30.B.CBT4.minus_check": [
+  "-0.12",
+  "0.17"
+ ],
+ "30.B.CBT4.sharpe": "1.12",
+ "30.B.CBT5.max_dd_pct": "13.69",
+ "30.B.CBT5.minus_check": [
+  "-0.13",
+  "0.14"
+ ],
+ "30.B.CBT5.sharpe": "1.10",
+ "30.B.CBT6.max_dd_pct": "16.51",
+ "30.B.CBT6.minus_check": [
+  "-0.13",
+  "0.08"
+ ],
+ "30.B.CBT6.sharpe": "1.07",
+ "30.B.CBT8.max_dd_pct": "18.85",
+ "30.B.CBT8.minus_check": [
+  "-0.10",
+  "0.01"
+ ],
+ "30.B.CBT8.sharpe": "1.05",
+ "30.B.CHECK.max_dd_pct": "19.55",
+ "30.B.CHECK.minus_book": [
+  "-0.06",
+  "0.07"
+ ],
+ "30.B.CHECK.minus_book_cost2x": [
+  "-0.07",
+  "0.07"
+ ],
+ "30.B.CHECK.sharpe": "1.09",
+ "30.B.CHECK.sharpe_cost2x": "0.97",
+ "30.B.CHECK.worst_day_pct": "-6.21",
+ "30.B.CHECK.worst_week_pct": "-5.99",
+ "30.B.CHF_2.minus_book": [
+  "-0.16",
+  "0.03"
+ ],
+ "30.B.CHF_2.minus_check": [
+  "-0.13",
+  "-0.02"
+ ],
+ "30.B.CHF_2.sharpe": "1.02",
+ "30.B.CHF_3.minus_book": [
+  "-0.17",
+  "0.01"
+ ],
+ "30.B.CHF_3.minus_check": [
+  "-0.13",
+  "-0.04"
+ ],
+ "30.B.CHF_3.sharpe": "1.01",
+ "30.B.CHF_4.minus_book": [
+  "-0.14",
+  "0.02"
+ ],
+ "30.B.CHF_4.minus_check": [
+  "-0.10",
+  "-0.03"
+ ],
+ "30.B.CHF_4.sharpe": "1.03",
+ "30.B.CR_2_0.minus_book": [
+  "-0.11",
+  "0.04"
+ ],
+ "30.B.CR_2_0.minus_check": [
+  "-0.07",
+  "-0.02"
+ ],
+ "30.B.CR_2_0.sharpe": "1.05",
+ "30.B.CR_2_1.minus_book": [
+  "-0.14",
+  "0.02"
+ ],
+ "30.B.CR_2_1.minus_check": [
+  "-0.11",
+  "-0.02"
+ ],
+ "30.B.CR_2_1.sharpe": "1.03",
+ "30.B.CR_3_0.minus_book": [
+  "-0.10",
+  "0.05"
+ ],
+ "30.B.CR_3_0.minus_check": [
+  "-0.05",
+  "-0.01"
+ ],
+ "30.B.CR_3_0.sharpe": "1.06",
+ "30.B.CR_3_1.minus_book": [
+  "-0.12",
+  "0.03"
+ ],
+ "30.B.CR_3_1.minus_check": [
+  "-0.08",
+  "-0.02"
+ ],
+ "30.B.CR_3_1.sharpe": "1.05",
+ "30.B.CR_3_2.minus_book": [
+  "-0.17",
+  "0.00"
+ ],
+ "30.B.CR_3_2.minus_check": [
+  "-0.13",
+  "-0.04"
+ ],
+ "30.B.CR_3_2.sharpe": "1.00",
+ "30.B.CR_4_2.minus_book": [
+  "-0.11",
+  "0.04"
+ ],
+ "30.B.CR_4_2.minus_check": [
+  "-0.07",
+  "-0.02"
+ ],
+ "30.B.CR_4_2.sharpe": "1.05",
+ "30.B.CTG_2.minus_book": [
+  "-0.29",
+  "0.01"
+ ],
+ "30.B.CTG_2.minus_check": [
+  "-0.28",
+  "-0.02"
+ ],
+ "30.B.CTG_2.sharpe": "0.95",
+ "30.B.CTG_3.minus_book": [
+  "-0.18",
+  "0.06"
+ ],
+ "30.B.CTG_3.minus_check": [
+  "-0.16",
+  "0.03"
+ ],
+ "30.B.CTG_3.sharpe": "1.03",
+ "30.B.CTG_4.minus_book": [
+  "-0.18",
+  "0.04"
+ ],
+ "30.B.CTG_4.minus_check": [
+  "-0.16",
+  "0.01"
+ ],
+ "30.B.CTG_4.sharpe": "1.01",
+ "30.B.CTG_6.minus_book": [
+  "-0.18",
+  "0.03"
+ ],
+ "30.B.CTG_6.minus_check": [
+  "-0.15",
+  "-0.01"
+ ],
+ "30.B.CTG_6.sharpe": "1.01",
+ "30.B.CTR_2.minus_book": [
+  "-0.20",
+  "0.02"
+ ],
+ "30.B.CTR_2.minus_check": [
+  "-0.17",
+  "-0.02"
+ ],
+ "30.B.CTR_2.sharpe": "0.99",
+ "30.B.CTR_3.minus_book": [
+  "-0.09",
+  "0.06"
+ ],
+ "30.B.CTR_3.minus_check": [
+  "-0.06",
+  "0.02"
+ ],
+ "30.B.CTR_3.sharpe": "1.07",
+ "30.B.CTR_4.minus_book": [
+  "-0.06",
+  "0.07"
+ ],
+ "30.B.CTR_4.minus_check": [
+  "-0.02",
+  "0.02"
+ ],
+ "30.B.CTR_4.sharpe": "1.09",
+ "30.B.F10_P1.fired_per_coin_year": "0.18",
+ "30.B.F10_P1.max_dd_pct": "28.25",
+ "30.B.F10_P1.minus_check": [
+  "-0.26",
+  "-0.01"
+ ],
+ "30.B.F10_P1.sharpe": "0.97",
+ "30.B.F10_P1.stopped_long": "9",
+ "30.B.F10_P1.stopped_short": "16",
+ "30.B.F10_P1.worst_day_pct": "-12.38",
+ "30.B.F10_P1.worst_week_pct": "-11.97",
+ "30.B.F10_P6.fired_per_coin_year": "0.18",
+ "30.B.F10_P6.max_dd_pct": "29.37",
+ "30.B.F10_P6.minus_check": [
+  "-0.29",
+  "-0.01"
+ ],
+ "30.B.F10_P6.sharpe": "0.96",
+ "30.B.F10_P6.stopped_long": "9",
+ "30.B.F10_P6.stopped_short": "16",
+ "30.B.F10_P6.worst_day_pct": "-12.78",
+ "30.B.F10_P6.worst_week_pct": "-13.29",
+ "30.B.F12_P1.fired_per_coin_year": "0.10",
+ "30.B.F12_P1.max_dd_pct": "32.04",
+ "30.B.F12_P1.minus_check": [
+  "-0.39",
+  "-0.01"
+ ],
+ "30.B.F12_P1.sharpe": "0.92",
+ "30.B.F12_P1.stopped_long": "5",
+ "30.B.F12_P1.stopped_short": "9",
+ "30.B.F12_P1.worst_day_pct": "-15.68",
+ "30.B.F12_P1.worst_week_pct": "-15.27",
+ "30.B.F12_P6.fired_per_coin_year": "0.10",
+ "30.B.F12_P6.max_dd_pct": "33.16",
+ "30.B.F12_P6.minus_check": [
+  "-0.41",
+  "-0.01"
+ ],
+ "30.B.F12_P6.sharpe": "0.90",
+ "30.B.F12_P6.stopped_long": "5",
+ "30.B.F12_P6.stopped_short": "9",
+ "30.B.F12_P6.worst_day_pct": "-16.09",
+ "30.B.F12_P6.worst_week_pct": "-16.59",
+ "30.B.F16_P1.fired_per_coin_year": "0.04",
+ "30.B.F16_P1.max_dd_pct": "19.55",
+ "30.B.F16_P1.minus_check": [
+  "-0.02",
+  "-0.00"
+ ],
+ "30.B.F16_P1.sharpe": "1.09",
+ "30.B.F16_P1.stopped_long": "2",
+ "30.B.F16_P1.stopped_short": "4",
+ "30.B.F16_P1.worst_day_pct": "-6.21",
+ "30.B.F16_P1.worst_week_pct": "-5.99",
+ "30.B.F16_P6.fired_per_coin_year": "0.04",
+ "30.B.F16_P6.max_dd_pct": "19.55",
+ "30.B.F16_P6.minus_check": [
+  "-0.02",
+  "-0.00"
+ ],
+ "30.B.F16_P6.sharpe": "1.09",
+ "30.B.F16_P6.stopped_long": "2",
+ "30.B.F16_P6.stopped_short": "4",
+ "30.B.F16_P6.worst_day_pct": "-6.21",
+ "30.B.F16_P6.worst_week_pct": "-5.99",
+ "30.B.F6_P1.fired_per_coin_year": "1.38",
+ "30.B.F6_P1.max_dd_pct": "21.69",
+ "30.B.F6_P1.minus_check": [
+  "-0.25",
+  "-0.08"
+ ],
+ "30.B.F6_P1.sharpe": "0.94",
+ "30.B.F6_P1.stopped_long": "115",
+ "30.B.F6_P1.stopped_short": "74",
+ "30.B.F6_P1.worst_day_pct": "-7.21",
+ "30.B.F6_P1.worst_week_pct": "-7.57",
+ "30.B.F6_P6.fired_per_coin_year": "1.38",
+ "30.B.F6_P6.max_dd_pct": "22.81",
+ "30.B.F6_P6.minus_check": [
+  "-0.27",
+  "-0.10"
+ ],
+ "30.B.F6_P6.sharpe": "0.92",
+ "30.B.F6_P6.stopped_long": "115",
+ "30.B.F6_P6.stopped_short": "74",
+ "30.B.F6_P6.worst_day_pct": "-7.51",
+ "30.B.F6_P6.worst_week_pct": "-7.53",
+ "30.B.F8_P1.fired_per_coin_year": "0.50",
+ "30.B.F8_P1.max_dd_pct": "24.58",
+ "30.B.F8_P1.minus_check": [
+  "-0.19",
+  "-0.05"
+ ],
+ "30.B.F8_P1.sharpe": "0.98",
+ "30.B.F8_P1.stopped_long": "41",
+ "30.B.F8_P1.stopped_short": "28",
+ "30.B.F8_P1.worst_day_pct": "-9.08",
+ "30.B.F8_P1.worst_week_pct": "-8.67",
+ "30.B.F8_P6.fired_per_coin_year": "0.50",
+ "30.B.F8_P6.max_dd_pct": "25.70",
+ "30.B.F8_P6.minus_check": [
+  "-0.23",
+  "-0.05"
+ ],
+ "30.B.F8_P6.sharpe": "0.96",
+ "30.B.F8_P6.stopped_long": "41",
+ "30.B.F8_P6.stopped_short": "28",
+ "30.B.F8_P6.worst_day_pct": "-9.48",
+ "30.B.F8_P6.worst_week_pct": "-9.99",
+ "30.B.HF_2.minus_book": [
+  "-0.13",
+  "-0.02"
+ ],
+ "30.B.HF_2.sharpe": "1.01",
+ "30.B.HF_3.minus_book": [
+  "-0.13",
+  "-0.04"
+ ],
+ "30.B.HF_3.sharpe": "1.01",
+ "30.B.HF_4.minus_book": [
+  "-0.10",
+  "-0.02"
+ ],
+ "30.B.HF_4.sharpe": "1.02",
+ "30.B.LONG.max_dd_pct": "15.73",
+ "30.B.LONG.minus_book": [
+  "-0.33",
+  "0.31"
+ ],
+ "30.B.LONG.sharpe": "1.09",
+ "30.B.LONG.worst_day_pct": "-6.21",
+ "30.B.LONG.worst_week_pct": "-6.60",
+ "30.B.REG_M.minus_book": [
+  "-0.27",
+  "0.20"
+ ],
+ "30.B.REG_M.sharpe": "1.07",
+ "30.B.REG_T.minus_book": [
+  "-0.26",
+  "0.12"
+ ],
+ "30.B.REG_T.sharpe": "1.03",
+ "30.B.R_2_0.minus_book": [
+  "-0.07",
+  "-0.02"
+ ],
+ "30.B.R_2_0.sharpe": "1.04",
+ "30.B.R_2_1.minus_book": [
+  "-0.12",
+  "-0.03"
+ ],
+ "30.B.R_2_1.sharpe": "1.01",
+ "30.B.R_3_0.minus_book": [
+  "-0.05",
+  "-0.01"
+ ],
+ "30.B.R_3_0.sharpe": "1.05",
+ "30.B.R_3_1.minus_book": [
+  "-0.09",
+  "-0.03"
+ ],
+ "30.B.R_3_1.sharpe": "1.03",
+ "30.B.R_3_2.minus_book": [
+  "-0.14",
+  "-0.04"
+ ],
+ "30.B.R_3_2.sharpe": "0.99",
+ "30.B.R_4_2.minus_book": [
+  "-0.06",
+  "-0.02"
+ ],
+ "30.B.R_4_2.sharpe": "1.05",
+ "30.B.SH2.down_shocks": "164",
+ "30.B.SH2.minus_book": [
+  "-0.37",
+  "-0.09"
+ ],
+ "30.B.SH2.sharpe": "0.86",
+ "30.B.SH2.up_shocks": "179",
+ "30.B.SH3.down_shocks": "39",
+ "30.B.SH3.minus_book": [
+  "-0.20",
+  "-0.02"
+ ],
+ "30.B.SH3.sharpe": "0.99",
+ "30.B.SH3.up_shocks": "60",
+ "30.B.SH4.down_shocks": "14",
+ "30.B.SH4.minus_book": [
+  "-0.12",
+  "0.01"
+ ],
+ "30.B.SH4.sharpe": "1.04",
+ "30.B.SH4.up_shocks": "10",
+ "30.B.SHORT.ci": [
+  "-0.24",
+  "0.77"
+ ],
+ "30.B.SHORT.sharpe": "0.29",
+ "30.B.TG_2.minus_book": [
+  "-0.16",
+  "0.11"
+ ],
+ "30.B.TG_2.sharpe": "1.06",
+ "30.B.TG_3.minus_book": [
+  "-0.11",
+  "0.07"
+ ],
+ "30.B.TG_3.sharpe": "1.06",
+ "30.B.TG_4.minus_book": [
+  "-0.13",
+  "0.02"
+ ],
+ "30.B.TG_4.sharpe": "1.03",
+ "30.B.TG_6.minus_book": [
+  "-0.12",
+  "-0.01"
+ ],
+ "30.B.TG_6.sharpe": "1.02",
+ "30.B.TR_2.minus_book": [
+  "-0.23",
+  "-0.04"
+ ],
+ "30.B.TR_2.sharpe": "0.95",
+ "30.B.TR_3.minus_book": [
+  "-0.05",
+  "0.04"
+ ],
+ "30.B.TR_3.sharpe": "1.08",
+ "30.B.TR_4.minus_book": [
+  "-0.03",
+  "0.02"
+ ],
+ "30.B.TR_4.sharpe": "1.08",
+ "30.K.CHF_2.bars_in_losers": "6.0",
+ "30.K.CHF_2.cut_pct": "49.9",
+ "30.K.CHF_2.gave_back_pct": "2.2",
+ "30.K.CHF_2.le_minus2_pct": "8.8",
+ "30.K.CHF_2.le_minus3_pct": "3.0",
+ "30.K.CHF_2.mean_atr": "0.47",
+ "30.K.CHF_2.mean_loser_atr": "-1.12",
+ "30.K.CHF_2.minus_clock": [
+  "0.04",
+  "0.47"
+ ],
+ "30.K.CHF_2.p5_atr": "-2.46",
+ "30.K.CHF_2.sharpe": "1.57",
+ "30.K.CHF_2.trades": "2118",
+ "30.K.CHF_2.winners_pct": "40.5",
+ "30.K.CHF_2.worst_atr": "-12.52",
+ "30.K.CHF_3.bars_in_losers": "6.5",
+ "30.K.CHF_3.cut_pct": "49.9",
+ "30.K.CHF_3.gave_back_pct": "2.5",
+ "30.K.CHF_3.le_minus2_pct": "10.6",
+ "30.K.CHF_3.le_minus3_pct": "3.9",
+ "30.K.CHF_3.mean_atr": "0.49",
+ "30.K.CHF_3.mean_loser_atr": "-1.19",
+ "30.K.CHF_3.minus_clock": [
+  "-0.18",
+  "0.33"
+ ],
+ "30.K.CHF_3.p5_atr": "-2.67",
+ "30.K.CHF_3.sharpe": "1.39",
+ "30.K.CHF_3.trades": "2118",
+ "30.K.CHF_3.winners_pct": "37.1",
+ "30.K.CHF_3.worst_atr": "-12.52",
+ "30.K.CHF_4.bars_in_losers": "7.0",
+ "30.K.CHF_4.cut_pct": "49.9",
+ "30.K.CHF_4.gave_back_pct": "4.2",
+ "30.K.CHF_4.le_minus2_pct": "11.4",
+ "30.K.CHF_4.le_minus3_pct": "4.2",
+ "30.K.CHF_4.mean_atr": "0.52",
+ "30.K.CHF_4.mean_loser_atr": "-1.21",
+ "30.K.CHF_4.minus_clock": [
+  "-0.12",
+  "0.33"
+ ],
+ "30.K.CHF_4.p5_atr": "-2.79",
+ "30.K.CHF_4.sharpe": "1.42",
+ "30.K.CHF_4.trades": "2118",
+ "30.K.CHF_4.winners_pct": "34.8",
+ "30.K.CHF_4.worst_atr": "-12.52",
+ "30.K.CLOCK.bars_in_losers": "19.6",
+ "30.K.CLOCK.gave_back_pct": "8.7",
+ "30.K.CLOCK.le_minus2_pct": "25.6",
+ "30.K.CLOCK.le_minus3_pct": "15.0",
+ "30.K.CLOCK.mean_atr": "0.85",
+ "30.K.CLOCK.mean_loser_atr": "-2.31",
+ "30.K.CLOCK.p5_atr": "-4.82",
+ "30.K.CLOCK.sharpe": "1.33",
+ "30.K.CLOCK.trades": "1860",
+ "30.K.CLOCK.winners_pct": "46.8",
+ "30.K.CLOCK.worst_atr": "-18.62",
+ "30.K.CR_2_0.bars_in_losers": "7.2",
+ "30.K.CR_2_0.cut_pct": "60.8",
+ "30.K.CR_2_0.gave_back_pct": "11.7",
+ "30.K.CR_2_0.le_minus2_pct": "10.4",
+ "30.K.CR_2_0.le_minus3_pct": "3.8",
+ "30.K.CR_2_0.mean_atr": "0.63",
+ "30.K.CR_2_0.mean_loser_atr": "-1.09",
+ "30.K.CR_2_0.minus_clock": [
+  "-0.16",
+  "0.23"
+ ],
+ "30.K.CR_2_0.p5_atr": "-2.67",
+ "30.K.CR_2_0.sharpe": "1.34",
+ "30.K.CR_2_0.trades": "2133",
+ "30.K.CR_2_0.winners_pct": "27.1",
+ "30.K.CR_2_0.worst_atr": "-12.52",
+ "30.K.CR_2_1.bars_in_losers": "6.2",
+ "30.K.CR_2_1.cut_pct": "68.3",
+ "30.K.CR_2_1.gave_back_pct": "3.2",
+ "30.K.CR_2_1.le_minus2_pct": "10.1",
+ "30.K.CR_2_1.le_minus3_pct": "3.8",
+ "30.K.CR_2_1.mean_atr": "0.55",
+ "30.K.CR_2_1.mean_loser_atr": "-1.16",
+ "30.K.CR_2_1.minus_clock": [
+  "-0.23",
+  "0.17"
+ ],
+ "30.K.CR_2_1.p5_atr": "-2.65",
+ "30.K.CR_2_1.sharpe": "1.29",
+ "30.K.CR_2_1.trades": "2182",
+ "30.K.CR_2_1.winners_pct": "35.7",
+ "30.K.CR_2_1.worst_atr": "-12.52",
+ "30.K.CR_3_0.bars_in_losers": "7.5",
+ "30.K.CR_3_0.cut_pct": "54.9",
+ "30.K.CR_3_0.gave_back_pct": "9.1",
+ "30.K.CR_3_0.le_minus2_pct": "11.6",
+ "30.K.CR_3_0.le_minus3_pct": "4.3",
+ "30.K.CR_3_0.mean_atr": "0.68",
+ "30.K.CR_3_0.mean_loser_atr": "-1.17",
+ "30.K.CR_3_0.minus_clock": [
+  "-0.15",
+  "0.24"
+ ],
+ "30.K.CR_3_0.p5_atr": "-2.82",
+ "30.K.CR_3_0.sharpe": "1.36",
+ "30.K.CR_3_0.trades": "2122",
+ "30.K.CR_3_0.winners_pct": "29.6",
+ "30.K.CR_3_0.worst_atr": "-12.52",
+ "30.K.CR_3_1.bars_in_losers": "7.1",
+ "30.K.CR_3_1.cut_pct": "58.7",
+ "30.K.CR_3_1.gave_back_pct": "5.6",
+ "30.K.CR_3_1.le_minus2_pct": "11.5",
+ "30.K.CR_3_1.le_minus3_pct": "4.3",
+ "30.K.CR_3_1.mean_atr": "0.65",
+ "30.K.CR_3_1.mean_loser_atr": "-1.20",
+ "30.K.CR_3_1.minus_clock": [
+  "-0.20",
+  "0.18"
+ ],
+ "30.K.CR_3_1.p5_atr": "-2.80",
+ "30.K.CR_3_1.sharpe": "1.31",
+ "30.K.CR_3_1.trades": "2132",
+ "30.K.CR_3_1.winners_pct": "33.2",
+ "30.K.CR_3_1.worst_atr": "-12.52",
+ "30.K.CR_3_2.bars_in_losers": "6.9",
+ "30.K.CR_3_2.cut_pct": "63.1",
+ "30.K.CR_3_2.gave_back_pct": "4.7",
+ "30.K.CR_3_2.le_minus2_pct": "11.6",
+ "30.K.CR_3_2.le_minus3_pct": "4.4",
+ "30.K.CR_3_2.mean_atr": "0.60",
+ "30.K.CR_3_2.mean_loser_atr": "-1.22",
+ "30.K.CR_3_2.minus_clock": [
+  "-0.33",
+  "0.15"
+ ],
+ "30.K.CR_3_2.p5_atr": "-2.83",
+ "30.K.CR_3_2.sharpe": "1.22",
+ "30.K.CR_3_2.trades": "2150",
+ "30.K.CR_3_2.winners_pct": "34.3",
+ "30.K.CR_3_2.worst_atr": "-12.52",
+ "30.K.CR_4_2.bars_in_losers": "7.2",
+ "30.K.CR_4_2.cut_pct": "56.9",
+ "30.K.CR_4_2.gave_back_pct": "5.8",
+ "30.K.CR_4_2.le_minus2_pct": "12.0",
+ "30.K.CR_4_2.le_minus3_pct": "4.6",
+ "30.K.CR_4_2.mean_atr": "0.65",
+ "30.K.CR_4_2.mean_loser_atr": "-1.23",
+ "30.K.CR_4_2.minus_clock": [
+  "-0.17",
+  "0.21"
+ ],
+ "30.K.CR_4_2.p5_atr": "-2.89",
+ "30.K.CR_4_2.sharpe": "1.33",
+ "30.K.CR_4_2.trades": "2129",
+ "30.K.CR_4_2.winners_pct": "33.0",
+ "30.K.CR_4_2.worst_atr": "-12.52",
+ "30.K.CS_1p5.bars_in_losers": "9.5",
+ "30.K.CS_1p5.cut_pct": "53.6",
+ "30.K.CS_1p5.gave_back_pct": "8.2",
+ "30.K.CS_1p5.le_minus2_pct": "18.0",
+ "30.K.CS_1p5.le_minus3_pct": "2.1",
+ "30.K.CS_1p5.mean_atr": "0.61",
+ "30.K.CS_1p5.mean_loser_atr": "-1.79",
+ "30.K.CS_1p5.minus_clock": [
+  "-0.43",
+  "-0.05"
+ ],
+ "30.K.CS_1p5.p5_atr": "-2.59",
+ "30.K.CS_1p5.sharpe": "1.08",
+ "30.K.CS_1p5.trades": "1994",
+ "30.K.CS_1p5.winners_pct": "36.6",
+ "30.K.CS_1p5.worst_atr": "-9.36",
+ "30.K.CS_2.bars_in_losers": "12.0",
+ "30.K.CS_2.cut_pct": "41.9",
+ "30.K.CS_2.gave_back_pct": "8.2",
+ "30.K.CS_2.le_minus2_pct": "43.2",
+ "30.K.CS_2.le_minus3_pct": "4.9",
+ "30.K.CS_2.mean_atr": "0.71",
+ "30.K.CS_2.mean_loser_atr": "-2.03",
+ "30.K.CS_2.minus_clock": [
+  "-0.29",
+  "-0.01"
+ ],
+ "30.K.CS_2.p5_atr": "-2.99",
+ "30.K.CS_2.sharpe": "1.17",
+ "30.K.CS_2.trades": "1922",
+ "30.K.CS_2.winners_pct": "40.9",
+ "30.K.CS_2.worst_atr": "-9.36",
+ "30.K.CS_3.bars_in_losers": "16.0",
+ "30.K.CS_3.cut_pct": "22.1",
+ "30.K.CS_3.gave_back_pct": "8.6",
+ "30.K.CS_3.le_minus2_pct": "29.7",
+ "30.K.CS_3.le_minus3_pct": "23.2",
+ "30.K.CS_3.mean_atr": "0.84",
+ "30.K.CS_3.mean_loser_atr": "-2.20",
+ "30.K.CS_3.minus_clock": [
+  "-0.12",
+  "0.09"
+ ],
+ "30.K.CS_3.p5_atr": "-3.72",
+ "30.K.CS_3.sharpe": "1.31",
+ "30.K.CS_3.trades": "1870",
+ "30.K.CS_3.winners_pct": "45.4",
+ "30.K.CS_3.worst_atr": "-9.36",
+ "30.K.CTG_2.bars_in_losers": "5.0",
+ "30.K.CTG_2.cut_pct": "91.6",
+ "30.K.CTG_2.gave_back_pct": "0.0",
+ "30.K.CTG_2.le_minus2_pct": "8.4",
+ "30.K.CTG_2.le_minus3_pct": "3.0",
+ "30.K.CTG_2.mean_atr": "0.25",
+ "30.K.CTG_2.mean_loser_atr": "-1.17",
+ "30.K.CTG_2.minus_clock": [
+  "-0.71",
+  "0.76"
+ ],
+ "30.K.CTG_2.p5_atr": "-2.44",
+ "30.K.CTG_2.sharpe": "1.18",
+ "30.K.CTG_2.trades": "2667",
+ "30.K.CTG_2.winners_pct": "45.6",
+ "30.K.CTG_2.worst_atr": "-12.52",
+ "30.K.CTG_3.bars_in_losers": "6.2",
+ "30.K.CTG_3.cut_pct": "83.0",
+ "30.K.CTG_3.gave_back_pct": "1.7",
+ "30.K.CTG_3.le_minus2_pct": "10.5",
+ "30.K.CTG_3.le_minus3_pct": "3.9",
+ "30.K.CTG_3.mean_atr": "0.32",
+ "30.K.CTG_3.mean_loser_atr": "-1.22",
+ "30.K.CTG_3.minus_clock": [
+  "-0.16",
+  "0.51"
+ ],
+ "30.K.CTG_3.p5_atr": "-2.69",
+ "30.K.CTG_3.sharpe": "1.49",
+ "30.K.CTG_3.trades": "2506",
+ "30.K.CTG_3.winners_pct": "39.1",
+ "30.K.CTG_3.worst_atr": "-12.52",
+ "30.K.CTG_4.bars_in_losers": "6.8",
+ "30.K.CTG_4.cut_pct": "75.9",
+ "30.K.CTG_4.gave_back_pct": "4.1",
+ "30.K.CTG_4.le_minus2_pct": "11.4",
+ "30.K.CTG_4.le_minus3_pct": "4.3",
+ "30.K.CTG_4.mean_atr": "0.37",
+ "30.K.CTG_4.mean_loser_atr": "-1.22",
+ "30.K.CTG_4.minus_clock": [
+  "-0.24",
+  "0.37"
+ ],
+ "30.K.CTG_4.p5_atr": "-2.79",
+ "30.K.CTG_4.sharpe": "1.36",
+ "30.K.CTG_4.trades": "2397",
+ "30.K.CTG_4.winners_pct": "35.8",
+ "30.K.CTG_4.worst_atr": "-12.52",
+ "30.K.CTG_6.bars_in_losers": "7.3",
+ "30.K.CTG_6.cut_pct": "66.5",
+ "30.K.CTG_6.gave_back_pct": "5.9",
+ "30.K.CTG_6.le_minus2_pct": "11.8",
+ "30.K.CTG_6.le_minus3_pct": "4.6",
+ "30.K.CTG_6.mean_atr": "0.46",
+ "30.K.CTG_6.mean_loser_atr": "-1.23",
+ "30.K.CTG_6.minus_clock": [
+  "-0.37",
+  "0.37"
+ ],
+ "30.K.CTG_6.p5_atr": "-2.90",
+ "30.K.CTG_6.sharpe": "1.27",
+ "30.K.CTG_6.trades": "2305",
+ "30.K.CTG_6.winners_pct": "33.5",
+ "30.K.CTG_6.worst_atr": "-12.52",
+ "30.K.CTR_2.bars_in_losers": "5.6",
+ "30.K.CTR_2.cut_pct": "82.5",
+ "30.K.CTR_2.gave_back_pct": "7.1",
+ "30.K.CTR_2.le_minus2_pct": "9.7",
+ "30.K.CTR_2.le_minus3_pct": "1.7",
+ "30.K.CTR_2.mean_atr": "0.51",
+ "30.K.CTR_2.mean_loser_atr": "-1.10",
+ "30.K.CTR_2.minus_clock": [
+  "-0.40",
+  "0.13"
+ ],
+ "30.K.CTR_2.p5_atr": "-2.42",
+ "30.K.CTR_2.sharpe": "1.19",
+ "30.K.CTR_2.trades": "2175",
+ "30.K.CTR_2.winners_pct": "28.6",
+ "30.K.CTR_2.worst_atr": "-9.36",
+ "30.K.CTR_3.bars_in_losers": "6.9",
+ "30.K.CTR_3.cut_pct": "62.3",
+ "30.K.CTR_3.gave_back_pct": "7.8",
+ "30.K.CTR_3.le_minus2_pct": "12.6",
+ "30.K.CTR_3.le_minus3_pct": "4.3",
+ "30.K.CTR_3.mean_atr": "0.65",
+ "30.K.CTR_3.mean_loser_atr": "-1.20",
+ "30.K.CTR_3.minus_clock": [
+  "-0.10",
+  "0.28"
+ ],
+ "30.K.CTR_3.p5_atr": "-2.85",
+ "30.K.CTR_3.sharpe": "1.42",
+ "30.K.CTR_3.trades": "2128",
+ "30.K.CTR_3.winners_pct": "30.6",
+ "30.K.CTR_3.worst_atr": "-9.36",
+ "30.K.CTR_4.bars_in_losers": "7.4",
+ "30.K.CTR_4.cut_pct": "53.2",
+ "30.K.CTR_4.gave_back_pct": "6.9",
+ "30.K.CTR_4.le_minus2_pct": "12.4",
+ "30.K.CTR_4.le_minus3_pct": "5.1",
+ "30.K.CTR_4.mean_atr": "0.70",
+ "30.K.CTR_4.mean_loser_atr": "-1.23",
+ "30.K.CTR_4.minus_clock": [
+  "-0.04",
+  "0.32"
+ ],
+ "30.K.CTR_4.p5_atr": "-3.00",
+ "30.K.CTR_4.sharpe": "1.45",
+ "30.K.CTR_4.trades": "2118",
+ "30.K.CTR_4.winners_pct": "31.7",
+ "30.K.CTR_4.worst_atr": "-12.99",
+ "30.K.HF_2.bars_in_losers": "18.8",
+ "30.K.HF_2.cut_pct": "0.0",
+ "30.K.HF_2.gave_back_pct": "2.8",
+ "30.K.HF_2.le_minus2_pct": "20.5",
+ "30.K.HF_2.le_minus3_pct": "12.0",
+ "30.K.HF_2.mean_atr": "0.55",
+ "30.K.HF_2.mean_loser_atr": "-2.25",
+ "30.K.HF_2.minus_clock": [
+  "-0.10",
+  "0.12"
+ ],
+ "30.K.HF_2.p5_atr": "-4.42",
+ "30.K.HF_2.sharpe": "1.35",
+ "30.K.HF_2.trades": "1860",
+ "30.K.HF_2.winners_pct": "56.6",
+ "30.K.HF_2.worst_atr": "-12.52",
+ "30.K.HF_3.bars_in_losers": "19.0",
+ "30.K.HF_3.cut_pct": "0.0",
+ "30.K.HF_3.gave_back_pct": "3.0",
+ "30.K.HF_3.le_minus2_pct": "23.1",
+ "30.K.HF_3.le_minus3_pct": "13.6",
+ "30.K.HF_3.mean_atr": "0.59",
+ "30.K.HF_3.mean_loser_atr": "-2.33",
+ "30.K.HF_3.minus_clock": [
+  "-0.20",
+  "0.04"
+ ],
+ "30.K.HF_3.p5_atr": "-4.66",
+ "30.K.HF_3.sharpe": "1.25",
+ "30.K.HF_3.trades": "1860",
+ "30.K.HF_3.winners_pct": "53.1",
+ "30.K.HF_3.worst_atr": "-12.52",
+ "30.K.HF_4.bars_in_losers": "19.1",
+ "30.K.HF_4.cut_pct": "0.0",
+ "30.K.HF_4.gave_back_pct": "5.1",
+ "30.K.HF_4.le_minus2_pct": "24.5",
+ "30.K.HF_4.le_minus3_pct": "14.4",
+ "30.K.HF_4.mean_atr": "0.63",
+ "30.K.HF_4.mean_loser_atr": "-2.34",
+ "30.K.HF_4.minus_clock": [
+  "-0.16",
+  "0.07"
+ ],
+ "30.K.HF_4.p5_atr": "-4.77",
+ "30.K.HF_4.sharpe": "1.28",
+ "30.K.HF_4.trades": "1860",
+ "30.K.HF_4.winners_pct": "50.6",
+ "30.K.HF_4.worst_atr": "-12.52",
+ "30.K.PX_2_0.bars_in_losers": "6.6",
+ "30.K.PX_2_0.cut_pct": "51.8",
+ "30.K.PX_2_0.gave_back_pct": "5.9",
+ "30.K.PX_2_0.le_minus2_pct": "11.1",
+ "30.K.PX_2_0.le_minus3_pct": "4.3",
+ "30.K.PX_2_0.mean_atr": "0.63",
+ "30.K.PX_2_0.mean_loser_atr": "-1.15",
+ "30.K.PX_2_0.minus_clock": [
+  "-0.21",
+  "0.23"
+ ],
+ "30.K.PX_2_0.p5_atr": "-2.76",
+ "30.K.PX_2_0.sharpe": "1.33",
+ "30.K.PX_2_0.trades": "2195",
+ "30.K.PX_2_0.winners_pct": "30.4",
+ "30.K.PX_2_0.worst_atr": "-18.62",
+ "30.K.PX_3_0.bars_in_losers": "7.6",
+ "30.K.PX_3_0.cut_pct": "49.9",
+ "30.K.PX_3_0.gave_back_pct": "6.9",
+ "30.K.PX_3_0.le_minus2_pct": "12.3",
+ "30.K.PX_3_0.le_minus3_pct": "4.8",
+ "30.K.PX_3_0.loo_lowest_low": "-0.13",
+ "30.K.PX_3_0.loo_tape": "ETCUSDT",
+ "30.K.PX_3_0.mean_atr": "0.70",
+ "30.K.PX_3_0.mean_loser_atr": "-1.24",
+ "30.K.PX_3_0.minus_clock": [
+  "-0.05",
+  "0.31"
+ ],
+ "30.K.PX_3_0.minus_clock_first_half": [
+  "-0.18",
+  "0.31"
+ ],
+ "30.K.PX_3_0.minus_clock_second_half": [
+  "0.04",
+  "0.48"
+ ],
+ "30.K.PX_3_0.p5_atr": "-2.94",
+ "30.K.PX_3_0.sharpe": "1.44",
+ "30.K.PX_3_0.trades": "2118",
+ "30.K.PX_3_0.winners_pct": "31.8",
+ "30.K.PX_3_0.worst_atr": "-18.62",
+ "30.K.PX_3_1.bars_in_losers": "5.1",
+ "30.K.PX_3_1.cut_pct": "75.5",
+ "30.K.PX_3_1.gave_back_pct": "4.7",
+ "30.K.PX_3_1.le_minus2_pct": "7.9",
+ "30.K.PX_3_1.le_minus3_pct": "2.7",
+ "30.K.PX_3_1.mean_atr": "0.53",
+ "30.K.PX_3_1.mean_loser_atr": "-1.09",
+ "30.K.PX_3_1.minus_clock": [
+  "-0.15",
+  "0.44"
+ ],
+ "30.K.PX_3_1.p5_atr": "-2.34",
+ "30.K.PX_3_1.sharpe": "1.46",
+ "30.K.PX_3_1.trades": "2382",
+ "30.K.PX_3_1.winners_pct": "42.2",
+ "30.K.PX_3_1.worst_atr": "-9.53",
+ "30.K.PX_4_0.bars_in_losers": "8.3",
+ "30.K.PX_4_0.cut_pct": "50.2",
+ "30.K.PX_4_0.gave_back_pct": "7.2",
+ "30.K.PX_4_0.le_minus2_pct": "14.1",
+ "30.K.PX_4_0.le_minus3_pct": "5.2",
+ "30.K.PX_4_0.mean_atr": "0.63",
+ "30.K.PX_4_0.mean_loser_atr": "-1.33",
+ "30.K.PX_4_0.minus_clock": [
+  "-0.24",
+  "0.17"
+ ],
+ "30.K.PX_4_0.p5_atr": "-3.03",
+ "30.K.PX_4_0.sharpe": "1.28",
+ "30.K.PX_4_0.trades": "2111",
+ "30.K.PX_4_0.winners_pct": "31.5",
+ "30.K.PX_4_0.worst_atr": "-18.62",
+ "30.K.PX_5_0.bars_in_losers": "8.8",
+ "30.K.PX_5_0.cut_pct": "52.1",
+ "30.K.PX_5_0.gave_back_pct": "7.5",
+ "30.K.PX_5_0.le_minus2_pct": "14.8",
+ "30.K.PX_5_0.le_minus3_pct": "5.1",
+ "30.K.PX_5_0.mean_atr": "0.63",
+ "30.K.PX_5_0.mean_loser_atr": "-1.36",
+ "30.K.PX_5_0.minus_clock": [
+  "-0.25",
+  "0.16"
+ ],
+ "30.K.PX_5_0.p5_atr": "-3.01",
+ "30.K.PX_5_0.sharpe": "1.28",
+ "30.K.PX_5_0.trades": "2084",
+ "30.K.PX_5_0.winners_pct": "31.3",
+ "30.K.PX_5_0.worst_atr": "-18.62",
+ "30.K.PX_6_0.bars_in_losers": "9.2",
+ "30.K.PX_6_0.cut_pct": "53.9",
+ "30.K.PX_6_0.gave_back_pct": "7.6",
+ "30.K.PX_6_0.le_minus2_pct": "17.6",
+ "30.K.PX_6_0.le_minus3_pct": "6.3",
+ "30.K.PX_6_0.mean_atr": "0.59",
+ "30.K.PX_6_0.mean_loser_atr": "-1.47",
+ "30.K.PX_6_0.minus_clock": [
+  "-0.43",
+  "-0.06"
+ ],
+ "30.K.PX_6_0.p5_atr": "-3.23",
+ "30.K.PX_6_0.sharpe": "1.08",
+ "30.K.PX_6_0.trades": "2071",
+ "30.K.PX_6_0.winners_pct": "31.3",
+ "30.K.PX_6_0.worst_atr": "-18.62",
+ "30.K.PX_6_1.bars_in_losers": "7.6",
+ "30.K.PX_6_1.cut_pct": "72.0",
+ "30.K.PX_6_1.gave_back_pct": "5.4",
+ "30.K.PX_6_1.le_minus2_pct": "14.8",
+ "30.K.PX_6_1.le_minus3_pct": "5.2",
+ "30.K.PX_6_1.mean_atr": "0.51",
+ "30.K.PX_6_1.mean_loser_atr": "-1.43",
+ "30.K.PX_6_1.minus_clock": [
+  "-0.44",
+  "0.05"
+ ],
+ "30.K.PX_6_1.p5_atr": "-3.02",
+ "30.K.PX_6_1.sharpe": "1.13",
+ "30.K.PX_6_1.trades": "2192",
+ "30.K.PX_6_1.winners_pct": "39.2",
+ "30.K.PX_6_1.worst_atr": "-18.62",
+ "30.K.PX_9_0.bars_in_losers": "11.5",
+ "30.K.PX_9_0.cut_pct": "51.4",
+ "30.K.PX_9_0.gave_back_pct": "8.4",
+ "30.K.PX_9_0.le_minus2_pct": "20.1",
+ "30.K.PX_9_0.le_minus3_pct": "9.4",
+ "30.K.PX_9_0.mean_atr": "0.69",
+ "30.K.PX_9_0.mean_loser_atr": "-1.66",
+ "30.K.PX_9_0.minus_clock": [
+  "-0.25",
+  "0.10"
+ ],
+ "30.K.PX_9_0.p5_atr": "-3.69",
+ "30.K.PX_9_0.sharpe": "1.25",
+ "30.K.PX_9_0.trades": "1985",
+ "30.K.PX_9_0.winners_pct": "35.2",
+ "30.K.PX_9_0.worst_atr": "-18.62",
+ "30.K.PX_9_1.bars_in_losers": "10.4",
+ "30.K.PX_9_1.cut_pct": "68.1",
+ "30.K.PX_9_1.gave_back_pct": "7.0",
+ "30.K.PX_9_1.le_minus2_pct": "17.7",
+ "30.K.PX_9_1.le_minus3_pct": "8.6",
+ "30.K.PX_9_1.mean_atr": "0.61",
+ "30.K.PX_9_1.mean_loser_atr": "-1.69",
+ "30.K.PX_9_1.minus_clock": [
+  "-0.31",
+  "0.09"
+ ],
+ "30.K.PX_9_1.p5_atr": "-3.62",
+ "30.K.PX_9_1.sharpe": "1.21",
+ "30.K.PX_9_1.trades": "2071",
+ "30.K.PX_9_1.winners_pct": "42.7",
+ "30.K.PX_9_1.worst_atr": "-18.62",
+ "30.K.R_2_0.bars_in_losers": "17.9",
+ "30.K.R_2_0.cut_pct": "14.1",
+ "30.K.R_2_0.gave_back_pct": "14.8",
+ "30.K.R_2_0.le_minus2_pct": "23.1",
+ "30.K.R_2_0.le_minus3_pct": "13.7",
+ "30.K.R_2_0.mean_atr": "0.76",
+ "30.K.R_2_0.mean_loser_atr": "-1.96",
+ "30.K.R_2_0.minus_clock": [
+  "-0.18",
+  "-0.04"
+ ],
+ "30.K.R_2_0.p5_atr": "-4.68",
+ "30.K.R_2_0.sharpe": "1.22",
+ "30.K.R_2_0.trades": "1876",
+ "30.K.R_2_0.winners_pct": "40.7",
+ "30.K.R_2_0.worst_atr": "-12.52",
+ "30.K.R_2_1.bars_in_losers": "18.2",
+ "30.K.R_2_1.cut_pct": "23.8",
+ "30.K.R_2_1.gave_back_pct": "3.9",
+ "30.K.R_2_1.le_minus2_pct": "23.0",
+ "30.K.R_2_1.le_minus3_pct": "13.6",
+ "30.K.R_2_1.mean_atr": "0.67",
+ "30.K.R_2_1.mean_loser_atr": "-2.27",
+ "30.K.R_2_1.minus_clock": [
+  "-0.28",
+  "-0.07"
+ ],
+ "30.K.R_2_1.p5_atr": "-4.66",
+ "30.K.R_2_1.sharpe": "1.16",
+ "30.K.R_2_1.trades": "1917",
+ "30.K.R_2_1.winners_pct": "51.6",
+ "30.K.R_2_1.worst_atr": "-12.52",
+ "30.K.R_3_0.bars_in_losers": "19.0",
+ "30.K.R_3_0.cut_pct": "6.5",
+ "30.K.R_3_0.gave_back_pct": "11.4",
+ "30.K.R_3_0.le_minus2_pct": "24.6",
+ "30.K.R_3_0.le_minus3_pct": "14.5",
+ "30.K.R_3_0.mean_atr": "0.81",
+ "30.K.R_3_0.mean_loser_atr": "-2.14",
+ "30.K.R_3_0.minus_clock": [
+  "-0.13",
+  "-0.03"
+ ],
+ "30.K.R_3_0.p5_atr": "-4.78",
+ "30.K.R_3_0.sharpe": "1.25",
+ "30.K.R_3_0.trades": "1864",
+ "30.K.R_3_0.winners_pct": "44.0",
+ "30.K.R_3_0.worst_atr": "-12.52",
+ "30.K.R_3_1.bars_in_losers": "18.9",
+ "30.K.R_3_1.cut_pct": "11.9",
+ "30.K.R_3_1.gave_back_pct": "6.7",
+ "30.K.R_3_1.le_minus2_pct": "24.5",
+ "30.K.R_3_1.le_minus3_pct": "14.4",
+ "30.K.R_3_1.mean_atr": "0.77",
+ "30.K.R_3_1.mean_loser_atr": "-2.28",
+ "30.K.R_3_1.minus_clock": [
+  "-0.22",
+  "-0.06"
+ ],
+ "30.K.R_3_1.p5_atr": "-4.78",
+ "30.K.R_3_1.sharpe": "1.19",
+ "30.K.R_3_1.trades": "1873",
+ "30.K.R_3_1.winners_pct": "48.7",
+ "30.K.R_3_1.worst_atr": "-12.52",
+ "30.K.R_3_2.bars_in_losers": "19.0",
+ "30.K.R_3_2.cut_pct": "17.3",
+ "30.K.R_3_2.gave_back_pct": "5.5",
+ "30.K.R_3_2.le_minus2_pct": "24.2",
+ "30.K.R_3_2.le_minus3_pct": "14.3",
+ "30.K.R_3_2.mean_atr": "0.72",
+ "30.K.R_3_2.mean_loser_atr": "-2.32",
+ "30.K.R_3_2.minus_clock": [
+  "-0.34",
+  "-0.09"
+ ],
+ "30.K.R_3_2.p5_atr": "-4.78",
+ "30.K.R_3_2.sharpe": "1.12",
+ "30.K.R_3_2.trades": "1898",
+ "30.K.R_3_2.winners_pct": "50.1",
+ "30.K.R_3_2.worst_atr": "-12.52",
+ "30.K.R_4_2.bars_in_losers": "19.2",
+ "30.K.R_4_2.cut_pct": "8.7",
+ "30.K.R_4_2.gave_back_pct": "7.2",
+ "30.K.R_4_2.le_minus2_pct": "25.2",
+ "30.K.R_4_2.le_minus3_pct": "14.8",
+ "30.K.R_4_2.mean_atr": "0.78",
+ "30.K.R_4_2.mean_loser_atr": "-2.31",
+ "30.K.R_4_2.minus_clock": [
+  "-0.15",
+  "-0.04"
+ ],
+ "30.K.R_4_2.p5_atr": "-4.79",
+ "30.K.R_4_2.sharpe": "1.24",
+ "30.K.R_4_2.trades": "1871",
+ "30.K.R_4_2.winners_pct": "48.3",
+ "30.K.R_4_2.worst_atr": "-12.52",
+ "30.K.TG_2.bars_in_losers": "18.4",
+ "30.K.TG_2.cut_pct": "58.4",
+ "30.K.TG_2.gave_back_pct": "0.0",
+ "30.K.TG_2.le_minus2_pct": "18.7",
+ "30.K.TG_2.le_minus3_pct": "10.8",
+ "30.K.TG_2.mean_atr": "0.31",
+ "30.K.TG_2.mean_loser_atr": "-2.36",
+ "30.K.TG_2.minus_clock": [
+  "-0.11",
+  "0.56"
+ ],
+ "30.K.TG_2.p5_atr": "-4.27",
+ "30.K.TG_2.sharpe": "1.55",
+ "30.K.TG_2.trades": "2455",
+ "30.K.TG_2.winners_pct": "62.9",
+ "30.K.TG_2.worst_atr": "-12.52",
+ "30.K.TG_3.bars_in_losers": "18.9",
+ "30.K.TG_3.cut_pct": "45.3",
+ "30.K.TG_3.gave_back_pct": "1.9",
+ "30.K.TG_3.le_minus2_pct": "21.8",
+ "30.K.TG_3.le_minus3_pct": "12.9",
+ "30.K.TG_3.mean_atr": "0.41",
+ "30.K.TG_3.mean_loser_atr": "-2.33",
+ "30.K.TG_3.minus_clock": [
+  "-0.12",
+  "0.35"
+ ],
+ "30.K.TG_3.p5_atr": "-4.48",
+ "30.K.TG_3.sharpe": "1.45",
+ "30.K.TG_3.trades": "2277",
+ "30.K.TG_3.winners_pct": "55.6",
+ "30.K.TG_3.worst_atr": "-12.52",
+ "30.K.TG_4.bars_in_losers": "19.1",
+ "30.K.TG_4.cut_pct": "35.0",
+ "30.K.TG_4.gave_back_pct": "4.9",
+ "30.K.TG_4.le_minus2_pct": "23.7",
+ "30.K.TG_4.le_minus3_pct": "14.2",
+ "30.K.TG_4.mean_atr": "0.45",
+ "30.K.TG_4.mean_loser_atr": "-2.32",
+ "30.K.TG_4.minus_clock": [
+  "-0.21",
+  "0.18"
+ ],
+ "30.K.TG_4.p5_atr": "-4.66",
+ "30.K.TG_4.sharpe": "1.30",
+ "30.K.TG_4.trades": "2161",
+ "30.K.TG_4.winners_pct": "51.6",
+ "30.K.TG_4.worst_atr": "-12.52",
+ "30.K.TG_6.bars_in_losers": "19.4",
+ "30.K.TG_6.cut_pct": "22.4",
+ "30.K.TG_6.gave_back_pct": "7.4",
+ "30.K.TG_6.le_minus2_pct": "24.9",
+ "30.K.TG_6.le_minus3_pct": "14.6",
+ "30.K.TG_6.mean_atr": "0.55",
+ "30.K.TG_6.mean_loser_atr": "-2.29",
+ "30.K.TG_6.minus_clock": [
+  "-0.27",
+  "0.04"
+ ],
+ "30.K.TG_6.p5_atr": "-4.78",
+ "30.K.TG_6.sharpe": "1.20",
+ "30.K.TG_6.trades": "2055",
+ "30.K.TG_6.winners_pct": "48.6",
+ "30.K.TG_6.worst_atr": "-12.52",
+ "30.K.TR_2.bars_in_losers": "10.4",
+ "30.K.TR_2.cut_pct": "70.5",
+ "30.K.TR_2.gave_back_pct": "8.4",
+ "30.K.TR_2.le_minus2_pct": "27.5",
+ "30.K.TR_2.le_minus3_pct": "4.8",
+ "30.K.TR_2.mean_atr": "0.56",
+ "30.K.TR_2.mean_loser_atr": "-1.80",
+ "30.K.TR_2.minus_clock": [
+  "-0.56",
+  "-0.06"
+ ],
+ "30.K.TR_2.p5_atr": "-2.99",
+ "30.K.TR_2.sharpe": "1.03",
+ "30.K.TR_2.trades": "1967",
+ "30.K.TR_2.winners_pct": "39.0",
+ "30.K.TR_2.worst_atr": "-9.36",
+ "30.K.TR_3.bars_in_losers": "15.9",
+ "30.K.TR_3.cut_pct": "30.8",
+ "30.K.TR_3.gave_back_pct": "9.5",
+ "30.K.TR_3.le_minus2_pct": "28.0",
+ "30.K.TR_3.le_minus3_pct": "15.5",
+ "30.K.TR_3.mean_atr": "0.82",
+ "30.K.TR_3.mean_loser_atr": "-2.13",
+ "30.K.TR_3.minus_clock": [
+  "-0.09",
+  "0.15"
+ ],
+ "30.K.TR_3.p5_atr": "-3.95",
+ "30.K.TR_3.sharpe": "1.36",
+ "30.K.TR_3.trades": "1872",
+ "30.K.TR_3.winners_pct": "45.0",
+ "30.K.TR_3.worst_atr": "-9.36",
+ "30.K.TR_4.bars_in_losers": "18.4",
+ "30.K.TR_4.cut_pct": "11.2",
+ "30.K.TR_4.gave_back_pct": "8.5",
+ "30.K.TR_4.le_minus2_pct": "26.1",
+ "30.K.TR_4.le_minus3_pct": "16.1",
+ "30.K.TR_4.mean_atr": "0.85",
+ "30.K.TR_4.mean_loser_atr": "-2.27",
+ "30.K.TR_4.minus_clock": [
+  "-0.05",
+  "0.07"
+ ],
+ "30.K.TR_4.p5_atr": "-4.71",
+ "30.K.TR_4.sharpe": "1.33",
+ "30.K.TR_4.trades": "1861",
+ "30.K.TR_4.winners_pct": "46.7",
+ "30.K.TR_4.worst_atr": "-12.99",
+ "5.B.BOOK.ci": [
+  "0.94",
+  "2.12"
+ ],
+ "5.B.BOOK.max_dd_pct": "17.04",
+ "5.B.BOOK.sharpe": "1.54",
+ "5.B.BOOK.sharpe_cost2x": "1.41",
+ "5.B.BOOK.worst_day_pct": "-7.04",
+ "5.B.BOOK.worst_week_pct": "-12.12",
+ "5.B.BT10.exits": "33",
+ "5.B.BT10.flat_pct": "2.3",
+ "5.B.BT10.max_dd_pct": "17.04",
+ "5.B.BT10.minus_book": [
+  "-0.04",
+  "0.03"
+ ],
+ "5.B.BT10.sharpe": "1.53",
+ "5.B.BT10.worst_day_pct": "-7.04",
+ "5.B.BT10.worst_week_pct": "-12.12",
+ "5.B.BT12.exits": "7",
+ "5.B.BT12.flat_pct": "0.5",
+ "5.B.BT12.max_dd_pct": "17.04",
+ "5.B.BT12.minus_book": [
+  "-0.04",
+  "0.01"
+ ],
+ "5.B.BT12.sharpe": "1.53",
+ "5.B.BT12.worst_day_pct": "-7.04",
+ "5.B.BT12.worst_week_pct": "-12.12",
+ "5.B.BT3.exits": "760",
+ "5.B.BT3.flat_pct": "39.1",
+ "5.B.BT3.max_dd_pct": "15.48",
+ "5.B.BT3.minus_book": [
+  "-0.11",
+  "0.27"
+ ],
+ "5.B.BT3.sharpe": "1.62",
+ "5.B.BT3.worst_day_pct": "-5.79",
+ "5.B.BT3.worst_week_pct": "-8.72",
+ "5.B.BT4.exits": "529",
+ "5.B.BT4.flat_pct": "28.2",
+ "5.B.BT4.max_dd_pct": "13.70",
+ "5.B.BT4.minus_book": [
+  "-0.12",
+  "0.20"
+ ],
+ "5.B.BT4.sharpe": "1.59",
+ "5.B.BT4.worst_day_pct": "-5.79",
+ "5.B.BT4.worst_week_pct": "-9.15",
+ "5.B.BT5.exits": "372",
+ "5.B.BT5.flat_pct": "20.2",
+ "5.B.BT5.max_dd_pct": "14.78",
+ "5.B.BT5.minus_book": [
+  "-0.03",
+  "0.20"
+ ],
+ "5.B.BT5.sharpe": "1.64",
+ "5.B.BT5.worst_day_pct": "-5.31",
+ "5.B.BT5.worst_week_pct": "-6.43",
+ "5.B.BT6.exits": "250",
+ "5.B.BT6.flat_pct": "14.1",
+ "5.B.BT6.max_dd_pct": "15.11",
+ "5.B.BT6.minus_book": [
+  "-0.09",
+  "0.11"
+ ],
+ "5.B.BT6.sharpe": "1.56",
+ "5.B.BT6.worst_day_pct": "-5.31",
+ "5.B.BT6.worst_week_pct": "-6.43",
+ "5.B.BT8.exits": "90",
+ "5.B.BT8.flat_pct": "5.7",
+ "5.B.BT8.max_dd_pct": "14.81",
+ "5.B.BT8.minus_book": [
+  "-0.04",
+  "0.15"
+ ],
+ "5.B.BT8.sharpe": "1.59",
+ "5.B.BT8.worst_day_pct": "-5.31",
+ "5.B.BT8.worst_week_pct": "-6.43",
+ "5.B.CBT10.max_dd_pct": "17.04",
+ "5.B.CBT10.minus_check": [
+  "-0.04",
+  "0.03"
+ ],
+ "5.B.CBT10.sharpe": "1.50",
+ "5.B.CBT12.max_dd_pct": "17.04",
+ "5.B.CBT12.minus_check": [
+  "-0.04",
+  "0.01"
+ ],
+ "5.B.CBT12.sharpe": "1.50",
+ "5.B.CBT3.max_dd_pct": "13.52",
+ "5.B.CBT3.minus_check": [
+  "-0.09",
+  "0.30"
+ ],
+ "5.B.CBT3.sharpe": "1.62",
+ "5.B.CBT4.max_dd_pct": "12.01",
+ "5.B.CBT4.minus_check": [
+  "-0.10",
+  "0.22"
+ ],
+ "5.B.CBT4.sharpe": "1.58",
+ "5.B.CBT5.max_dd_pct": "13.19",
+ "5.B.CBT5.minus_check": [
+  "-0.04",
+  "0.18"
+ ],
+ "5.B.CBT5.sharpe": "1.59",
+ "5.B.CBT6.max_dd_pct": "13.52",
+ "5.B.CBT6.minus_check": [
+  "-0.11",
+  "0.09"
+ ],
+ "5.B.CBT6.sharpe": "1.51",
+ "5.B.CBT8.max_dd_pct": "13.12",
+ "5.B.CBT8.minus_check": [
+  "-0.04",
+  "0.16"
+ ],
+ "5.B.CBT8.sharpe": "1.56",
+ "5.B.CHECK.max_dd_pct": "17.04",
+ "5.B.CHECK.minus_book": [
+  "-0.13",
+  "0.06"
+ ],
+ "5.B.CHECK.minus_book_cost2x": [
+  "-0.14",
+  "0.05"
+ ],
+ "5.B.CHECK.sharpe": "1.51",
+ "5.B.CHECK.sharpe_cost2x": "1.36",
+ "5.B.CHECK.worst_day_pct": "-7.04",
+ "5.B.CHECK.worst_week_pct": "-12.12",
+ "5.B.CHF_2.minus_book": [
+  "-0.28",
+  "-0.01"
+ ],
+ "5.B.CHF_2.minus_check": [
+  "-0.20",
+  "-0.02"
+ ],
+ "5.B.CHF_2.sharpe": "1.40",
+ "5.B.CHF_3.minus_book": [
+  "-0.24",
+  "0.03"
+ ],
+ "5.B.CHF_3.minus_check": [
+  "-0.15",
+  "0.02"
+ ],
+ "5.B.CHF_3.sharpe": "1.44",
+ "5.B.CHF_4.minus_book": [
+  "-0.22",
+  "0.01"
+ ],
+ "5.B.CHF_4.minus_check": [
+  "-0.13",
+  "-0.01"
+ ],
+ "5.B.CHF_4.sharpe": "1.44",
+ "5.B.CR_2_0.minus_book": [
+  "-0.19",
+  "0.08"
+ ],
+ "5.B.CR_2_0.minus_check": [
+  "-0.10",
+  "0.06"
+ ],
+ "5.B.CR_2_0.sharpe": "1.49",
+ "5.B.CR_2_1.minus_book": [
+  "-0.18",
+  "0.13"
+ ],
+ "5.B.CR_2_1.minus_check": [
+  "-0.10",
+  "0.13"
+ ],
+ "5.B.CR_2_1.sharpe": "1.52",
+ "5.B.CR_3_0.minus_book": [
+  "-0.18",
+  "0.08"
+ ],
+ "5.B.CR_3_0.minus_check": [
+  "-0.09",
+  "0.06"
+ ],
+ "5.B.CR_3_0.sharpe": "1.49",
+ "5.B.CR_3_1.minus_book": [
+  "-0.18",
+  "0.11"
+ ],
+ "5.B.CR_3_1.minus_check": [
+  "-0.09",
+  "0.10"
+ ],
+ "5.B.CR_3_1.sharpe": "1.51",
+ "5.B.CR_3_2.minus_book": [
+  "-0.23",
+  "0.08"
+ ],
+ "5.B.CR_3_2.minus_check": [
+  "-0.15",
+  "0.08"
+ ],
+ "5.B.CR_3_2.sharpe": "1.47",
+ "5.B.CR_4_2.minus_book": [
+  "-0.16",
+  "0.06"
+ ],
+ "5.B.CR_4_2.minus_check": [
+  "-0.06",
+  "0.03"
+ ],
+ "5.B.CR_4_2.sharpe": "1.49",
+ "5.B.CTG_2.minus_book": [
+  "-0.56",
+  "-0.19"
+ ],
+ "5.B.CTG_2.minus_check": [
+  "-0.49",
+  "-0.19"
+ ],
+ "5.B.CTG_2.sharpe": "1.17",
+ "5.B.CTG_3.minus_book": [
+  "-0.46",
+  "-0.10"
+ ],
+ "5.B.CTG_3.minus_check": [
+  "-0.38",
+  "-0.11"
+ ],
+ "5.B.CTG_3.sharpe": "1.27",
+ "5.B.CTG_4.minus_book": [
+  "-0.38",
+  "-0.06"
+ ],
+ "5.B.CTG_4.minus_check": [
+  "-0.31",
+  "-0.06"
+ ],
+ "5.B.CTG_4.sharpe": "1.33",
+ "5.B.CTG_6.minus_book": [
+  "-0.33",
+  "-0.08"
+ ],
+ "5.B.CTG_6.minus_check": [
+  "-0.26",
+  "-0.08"
+ ],
+ "5.B.CTG_6.sharpe": "1.34",
+ "5.B.CTR_2.minus_book": [
+  "-0.25",
+  "0.09"
+ ],
+ "5.B.CTR_2.minus_check": [
+  "-0.18",
+  "0.07"
+ ],
+ "5.B.CTR_2.sharpe": "1.46",
+ "5.B.CTR_3.minus_book": [
+  "-0.15",
+  "0.13"
+ ],
+ "5.B.CTR_3.minus_check": [
+  "-0.06",
+  "0.12"
+ ],
+ "5.B.CTR_3.sharpe": "1.54",
+ "5.B.CTR_4.minus_book": [
+  "-0.13",
+  "0.12"
+ ],
+ "5.B.CTR_4.minus_check": [
+  "-0.04",
+  "0.10"
+ ],
+ "5.B.CTR_4.sharpe": "1.53",
+ "5.B.F10_P1.fired_per_coin_year": "0.13",
+ "5.B.F10_P1.max_dd_pct": "17.04",
+ "5.B.F10_P1.minus_check": [
+  "-0.06",
+  "0.00"
+ ],
+ "5.B.F10_P1.sharpe": "1.48",
+ "5.B.F10_P1.stopped_long": "3",
+ "5.B.F10_P1.stopped_short": "1",
+ "5.B.F10_P1.worst_day_pct": "-7.04",
+ "5.B.F10_P1.worst_week_pct": "-12.12",
+ "5.B.F10_P6.fired_per_coin_year": "0.13",
+ "5.B.F10_P6.max_dd_pct": "17.04",
+ "5.B.F10_P6.minus_check": [
+  "-0.07",
+  "0.00"
+ ],
+ "5.B.F10_P6.sharpe": "1.48",
+ "5.B.F10_P6.stopped_long": "3",
+ "5.B.F10_P6.stopped_short": "1",
+ "5.B.F10_P6.worst_day_pct": "-7.04",
+ "5.B.F10_P6.worst_week_pct": "-12.12",
+ "5.B.F12_P1.fired_per_coin_year": "0.07",
+ "5.B.F12_P1.max_dd_pct": "17.04",
+ "5.B.F12_P1.minus_check": [
+  "-0.08",
+  "0.00"
+ ],
+ "5.B.F12_P1.sharpe": "1.48",
+ "5.B.F12_P1.stopped_long": "1",
+ "5.B.F12_P1.stopped_short": "1",
+ "5.B.F12_P1.worst_day_pct": "-7.04",
+ "5.B.F12_P1.worst_week_pct": "-12.12",
+ "5.B.F12_P6.fired_per_coin_year": "0.07",
+ "5.B.F12_P6.max_dd_pct": "17.04",
+ "5.B.F12_P6.minus_check": [
+  "-0.08",
+  "0.00"
+ ],
+ "5.B.F12_P6.sharpe": "1.48",
+ "5.B.F12_P6.stopped_long": "1",
+ "5.B.F12_P6.stopped_short": "1",
+ "5.B.F12_P6.worst_day_pct": "-7.04",
+ "5.B.F12_P6.worst_week_pct": "-12.12",
+ "5.B.F16_P1.fired_per_coin_year": "0.00",
+ "5.B.F16_P1.max_dd_pct": "17.04",
+ "5.B.F16_P1.minus_check": [
+  "0.00",
+  "0.00"
+ ],
+ "5.B.F16_P1.sharpe": "1.51",
+ "5.B.F16_P1.stopped_long": "0",
+ "5.B.F16_P1.stopped_short": "0",
+ "5.B.F16_P1.worst_day_pct": "-7.04",
+ "5.B.F16_P1.worst_week_pct": "-12.12",
+ "5.B.F16_P6.fired_per_coin_year": "0.00",
+ "5.B.F16_P6.max_dd_pct": "17.04",
+ "5.B.F16_P6.minus_check": [
+  "0.00",
+  "0.00"
+ ],
+ "5.B.F16_P6.sharpe": "1.51",
+ "5.B.F16_P6.stopped_long": "0",
+ "5.B.F16_P6.stopped_short": "0",
+ "5.B.F16_P6.worst_day_pct": "-7.04",
+ "5.B.F16_P6.worst_week_pct": "-12.12",
+ "5.B.F6_P1.fired_per_coin_year": "1.24",
+ "5.B.F6_P1.max_dd_pct": "18.68",
+ "5.B.F6_P1.minus_check": [
+  "-0.37",
+  "-0.11"
+ ],
+ "5.B.F6_P1.sharpe": "1.27",
+ "5.B.F6_P1.stopped_long": "30",
+ "5.B.F6_P1.stopped_short": "8",
+ "5.B.F6_P1.worst_day_pct": "-9.21",
+ "5.B.F6_P1.worst_week_pct": "-12.12",
+ "5.B.F6_P6.fired_per_coin_year": "1.24",
+ "5.B.F6_P6.max_dd_pct": "19.81",
+ "5.B.F6_P6.minus_check": [
+  "-0.43",
+  "-0.13"
+ ],
+ "5.B.F6_P6.sharpe": "1.24",
+ "5.B.F6_P6.stopped_long": "30",
+ "5.B.F6_P6.stopped_short": "8",
+ "5.B.F6_P6.worst_day_pct": "-8.76",
+ "5.B.F6_P6.worst_week_pct": "-12.12",
+ "5.B.F8_P1.fired_per_coin_year": "0.39",
+ "5.B.F8_P1.max_dd_pct": "18.12",
+ "5.B.F8_P1.minus_check": [
+  "-0.18",
+  "-0.03"
+ ],
+ "5.B.F8_P1.sharpe": "1.41",
+ "5.B.F8_P1.stopped_long": "9",
+ "5.B.F8_P1.stopped_short": "3",
+ "5.B.F8_P1.worst_day_pct": "-7.89",
+ "5.B.F8_P1.worst_week_pct": "-12.12",
+ "5.B.F8_P6.fired_per_coin_year": "0.39",
+ "5.B.F8_P6.max_dd_pct": "18.93",
+ "5.B.F8_P6.minus_check": [
+  "-0.21",
+  "-0.04"
+ ],
+ "5.B.F8_P6.sharpe": "1.39",
+ "5.B.F8_P6.stopped_long": "9",
+ "5.B.F8_P6.stopped_short": "3",
+ "5.B.F8_P6.worst_day_pct": "-8.29",
+ "5.B.F8_P6.worst_week_pct": "-12.12",
+ "5.B.HF_2.minus_book": [
+  "-0.21",
+  "-0.03"
+ ],
+ "5.B.HF_2.sharpe": "1.42",
+ "5.B.HF_3.minus_book": [
+  "-0.16",
+  "0.01"
+ ],
+ "5.B.HF_3.sharpe": "1.46",
+ "5.B.HF_4.minus_book": [
+  "-0.18",
+  "-0.06"
+ ],
+ "5.B.HF_4.sharpe": "1.43",
+ "5.B.LONG.max_dd_pct": "13.91",
+ "5.B.LONG.minus_book": [
+  "-0.11",
+  "0.35"
+ ],
+ "5.B.LONG.sharpe": "1.66",
+ "5.B.LONG.worst_day_pct": "-7.04",
+ "5.B.LONG.worst_week_pct": "-12.11",
+ "5.B.REG_M.minus_book": [
+  "-0.31",
+  "0.09"
+ ],
+ "5.B.REG_M.sharpe": "1.44",
+ "5.B.REG_T.minus_book": [
+  "-0.27",
+  "0.04"
+ ],
+ "5.B.REG_T.sharpe": "1.43",
+ "5.B.R_2_0.minus_book": [
+  "-0.08",
+  "0.07"
+ ],
+ "5.B.R_2_0.sharpe": "1.53",
+ "5.B.R_2_1.minus_book": [
+  "-0.13",
+  "0.07"
+ ],
+ "5.B.R_2_1.sharpe": "1.51",
+ "5.B.R_3_0.minus_book": [
+  "-0.08",
+  "0.06"
+ ],
+ "5.B.R_3_0.sharpe": "1.53",
+ "5.B.R_3_1.minus_book": [
+  "-0.09",
+  "0.10"
+ ],
+ "5.B.R_3_1.sharpe": "1.53",
+ "5.B.R_3_2.minus_book": [
+  "-0.11",
+  "0.11"
+ ],
+ "5.B.R_3_2.sharpe": "1.53",
+ "5.B.R_4_2.minus_book": [
+  "-0.08",
+  "0.01"
+ ],
+ "5.B.R_4_2.sharpe": "1.51",
+ "5.B.SH2.down_shocks": "164",
+ "5.B.SH2.minus_book": [
+  "-0.34",
+  "-0.04"
+ ],
+ "5.B.SH2.sharpe": "1.36",
+ "5.B.SH2.up_shocks": "179",
+ "5.B.SH3.down_shocks": "39",
+ "5.B.SH3.minus_book": [
+  "-0.26",
+  "-0.07"
+ ],
+ "5.B.SH3.sharpe": "1.38",
+ "5.B.SH3.up_shocks": "60",
+ "5.B.SH4.down_shocks": "14",
+ "5.B.SH4.minus_book": [
+  "-0.20",
+  "-0.03"
+ ],
+ "5.B.SH4.sharpe": "1.43",
+ "5.B.SH4.up_shocks": "10",
+ "5.B.SHORT.ci": [
+  "-0.48",
+  "0.53"
+ ],
+ "5.B.SHORT.sharpe": "0.07",
+ "5.B.TG_2.minus_book": [
+  "-0.49",
+  "-0.22"
+ ],
+ "5.B.TG_2.sharpe": "1.18",
+ "5.B.TG_3.minus_book": [
+  "-0.32",
+  "-0.06"
+ ],
+ "5.B.TG_3.sharpe": "1.35",
+ "5.B.TG_4.minus_book": [
+  "-0.33",
+  "-0.13"
+ ],
+ "5.B.TG_4.sharpe": "1.31",
+ "5.B.TG_6.minus_book": [
+  "-0.28",
+  "-0.11"
+ ],
+ "5.B.TG_6.sharpe": "1.35",
+ "5.B.TR_2.minus_book": [
+  "-0.23",
+  "0.04"
+ ],
+ "5.B.TR_2.sharpe": "1.45",
+ "5.B.TR_3.minus_book": [
+  "-0.10",
+  "0.09"
+ ],
+ "5.B.TR_3.sharpe": "1.53",
+ "5.B.TR_4.minus_book": [
+  "-0.04",
+  "0.09"
+ ],
+ "5.B.TR_4.sharpe": "1.56",
+ "HOME.S.BOOK.A1000.under_min_pct": "13.9",
+ "HOME.S.BOOK.A1000.under_min_turnover_pct": "4.0",
+ "HOME.S.BOOK.A1400.under_min_pct": "3.4",
+ "HOME.S.BOOK.A1400.under_min_turnover_pct": "0.8",
+ "HOME.S.BOOK.A200.under_min_pct": "87.0",
+ "HOME.S.BOOK.A200.under_min_turnover_pct": "58.2",
+ "HOME.S.BOOK.A2000.under_min_pct": "0.0",
+ "HOME.S.BOOK.A2000.under_min_turnover_pct": "0.0",
+ "HOME.S.BOOK.A3000.under_min_pct": "0.0",
+ "HOME.S.BOOK.A3000.under_min_turnover_pct": "0.0",
+ "HOME.S.BOOK.A500.under_min_pct": "55.9",
+ "HOME.S.BOOK.A500.under_min_turnover_pct": "25.6",
+ "HOME.S.BOOK.adjustments_per_year": "1109.8",
+ "HOME.S.BOOK.fees_pct_per_year": "1.42",
+ "HOME.S.BOOK.turnover_x_per_year": "31.5",
+ "HOME.S.BTCUSDT.leg_pct_median": "11.43",
+ "HOME.S.BTCUSDT.pct_per_atr_median": "0.147",
+ "HOME.S.BTCUSDT.pct_per_atr_p90": "0.188",
+ "HOME.S.CHECK.A1000.under_min_pct": "13.4",
+ "HOME.S.CHECK.A1000.under_min_turnover_pct": "3.7",
+ "HOME.S.CHECK.A1400.under_min_pct": "3.4",
+ "HOME.S.CHECK.A1400.under_min_turnover_pct": "0.7",
+ "HOME.S.CHECK.A200.under_min_pct": "85.7",
+ "HOME.S.CHECK.A200.under_min_turnover_pct": "55.4",
+ "HOME.S.CHECK.A2000.under_min_pct": "0.0",
+ "HOME.S.CHECK.A2000.under_min_turnover_pct": "0.0",
+ "HOME.S.CHECK.A3000.under_min_pct": "0.0",
+ "HOME.S.CHECK.A3000.under_min_turnover_pct": "0.0",
+ "HOME.S.CHECK.A500.under_min_pct": "54.2",
+ "HOME.S.CHECK.A500.under_min_turnover_pct": "23.7",
+ "HOME.S.CHECK.adjustments_per_year": "1137.1",
+ "HOME.S.CHECK.fees_pct_per_year": "1.52",
+ "HOME.S.CHECK.turnover_x_per_year": "33.9",
+ "HOME.S.ETHUSDT.leg_pct_median": "8.06",
+ "HOME.S.ETHUSDT.pct_per_atr_median": "0.146",
+ "HOME.S.ETHUSDT.pct_per_atr_p90": "0.193",
+ "HOME.S.NEARUSDT.leg_pct_median": "4.29",
+ "HOME.S.NEARUSDT.pct_per_atr_median": "0.159",
+ "HOME.S.NEARUSDT.pct_per_atr_p90": "0.202",
+ "HOME.S.SOLUSDT.leg_pct_median": "5.75",
+ "HOME.S.SOLUSDT.pct_per_atr_median": "0.149",
+ "HOME.S.SOLUSDT.pct_per_atr_p90": "0.202",
+ "HOME.S.ZECUSDT.leg_pct_median": "4.72",
+ "HOME.S.ZECUSDT.pct_per_atr_median": "0.146",
+ "HOME.S.ZECUSDT.pct_per_atr_p90": "0.189"
+}

@@ -1,0 +1,42 @@
+[
+ {
+  "utc": "2027-01-02T06:43:31Z",
+  "part": "PART 0",
+  "what": "GATE ended: every check holds; HEAD 1aa64f4 on v12-v1-census"
+ },
+ {
+  "utc": "2027-01-02T06:43:54Z",
+  "part": "PART A",
+  "what": "RULINGS ended: twelve names, twelve adopted, none struck"
+ },
+ {
+  "utc": "2027-01-02T06:48:09Z",
+  "part": "PART B",
+  "what": "THE RULES ended: scripts/tierc17_rules.py written from the contract's text"
+ },
+ {
+  "utc": "2027-01-02T06:48:09Z",
+  "part": "PART C",
+  "what": "THE TOY ended: GREEN, 76 of 76 lists, 886 of 886 figures; F-17-3 and F-17-4 GREEN with ten red legs"
+ },
+ {
+  "utc": "2027-01-02T06:48:09Z",
+  "part": "AT WORK",
+  "what": "Part D: the rebuild and the checkers of F-17-10"
+ },
+ {
+  "utc": "2027-01-02T06:49:02Z",
+  "part": "PART D",
+  "what": "first computation of the 2,017 rows written; the checkers read the rules before the latch"
+ },
+ {
+  "utc": "2027-01-02T06:56:10Z",
+  "part": "AT WORK",
+  "what": "Part D: the rebuild and the checkers of F-17-10"
+ },
+ {
+  "utc": "2027-01-02T06:56:45Z",
+  "part": "PART D",
+  "what": "THE 2,017 ROWS ended: written; the checkers of F-17-10 mark every step SAME; the latch follows"
+ }
+]
