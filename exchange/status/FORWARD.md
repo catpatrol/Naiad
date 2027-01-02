@@ -1,14 +1,14 @@
 # FORWARD — the four frozen books on bars no rule saw
 
-pin: 2027-01-01T08:00:00Z · snapshot `fwd_20270101`
-generated: 2027-01-01T10:00:27Z
+pin: 2027-01-02T08:00:00Z · snapshot `fwd_20270102`
+generated: 2027-01-02T10:00:17Z
 
 Not a result. No book is scored before its own n reaches 30. R = net of fees and funding.
 
 | book | rows | n | Σ net R | mean | Σ without best | asset-cluster 90 % of mean | open | status |
 |---|---|---:|---:|---:|---:|---|---:|---|
-| v6 | appended | 5 | +3.074 | +0.615 | -1.268 | [-0.53, +2.56] (4 assets) | 0 | **UNSCORED** |
-| v6 | unseen | 5 | +3.074 | +0.615 | -1.268 | [-0.53, +2.56] (4 assets) | 0 | **UNSCORED** |
+| v6 | appended | 5 | +3.074 | +0.615 | -1.268 | [-0.53, +2.56] (4 assets) | 1 | **UNSCORED** |
+| v6 | unseen | 5 | +3.074 | +0.615 | -1.268 | [-0.53, +2.56] (4 assets) | 1 | **UNSCORED** |
 | trg912 | appended | 7 | +3.466 | +0.495 | -1.295 | [-0.51, +1.40] (4 assets) | 0 | **UNSCORED** |
 | trg912 | unseen | 6 | +3.549 | +0.591 | -1.212 | [-0.83, +1.58] (4 assets) | 0 | **UNSCORED** |
 | gated-v6-oldtide | appended | 4 | +4.103 | +1.026 | -0.238 | n < 5 | 0 | **UNSCORED** |
@@ -39,9 +39,10 @@ Books: v6 · 912 = trg912 · old = gated-v6-oldtide · comb = gated-v6-combined;
 | NEAR | short | 2026-12-09T08 | 2026-12-19T04 | stop | +1.902 | +3.10 | -0.57 | 912* |
 | NEAR | short | 2026-12-21T00 | 2026-12-29T20 | stop | +0.418 | +3.39 | -0.20 | v6* old* |
 | SOL | short | 2026-12-30T20 | 2026-12-31T00 | bell_12_89 | -0.757 | +0.06 | -0.80 | 912* |
+| SOL | short | 2027-01-02T04 | OPEN | marked to pin | +0.591 | +0.72 | +0.00 | v6* |
 
 ## Proof
 
-- ledger `research_outputs/forward1/LEDGER_FORWARD1.jsonl` · head `846ef8c7415d5d0b…`
+- ledger `research_outputs/forward1/LEDGER_FORWARD1.jsonl` · head `8548bf98849237b9…`
 - F1 CONTROL PASS · v6 at 2026-09-25T00:00:00Z: n 200, sum net_r 40.807566 · book shas (v6, trg912) equal TC11-X's: True
 - F4 GATE PASS · kept 110 (+56.6072 R) / refused 90 of 200
