@@ -1,0 +1,68 @@
+{
+  "files": {
+    "funding/BTCUSDT.parquet": {
+      "last": "2027-01-02T08:00:00Z",
+      "rows": 8014,
+      "rows_added": 257,
+      "sha256": "48818909ea46c324a61da86084a39f1467414301a26ca045f35a51745024932c"
+    },
+    "funding/ETHUSDT.parquet": {
+      "last": "2027-01-02T08:00:00Z",
+      "rows": 7780,
+      "rows_added": 257,
+      "sha256": "4617736e5ef1f9563cd3ba12413603dbceecbc321a5c6e9caaa0cbfc4272da60"
+    },
+    "funding/NEARUSDT.parquet": {
+      "last": "2027-01-02T08:00:00Z",
+      "rows": 6811,
+      "rows_added": 257,
+      "sha256": "7aceacd944aea3850ce30ed6603b5ec4218a1ef3960d028d21b80c90470e083d"
+    },
+    "funding/SOLUSDT.parquet": {
+      "last": "2027-01-02T08:00:00Z",
+      "rows": 6979,
+      "rows_added": 257,
+      "sha256": "8e42619f19e4bcc52abecd3a13d5113398ab8037a608d41a89b563802ec356bc"
+    },
+    "funding/ZECUSDT.parquet": {
+      "last": "2027-01-02T08:00:00Z",
+      "rows": 7570,
+      "rows_added": 257,
+      "sha256": "9f56456a3d107717a40d032a852b84ec3f6c07c440b6d5127e8ae341e6d922cf"
+    },
+    "klines/BTCUSDT_4h.parquet": {
+      "last": "2027-01-02T04:00:00Z",
+      "rows": 16036,
+      "rows_added": 513,
+      "sha256": "cfc48cf06af5c76c7c827bee74d45c71cc6f221550097eb093ea264349a3327b"
+    },
+    "klines/ETHUSDT_4h.parquet": {
+      "last": "2027-01-02T04:00:00Z",
+      "rows": 15559,
+      "rows_added": 513,
+      "sha256": "fe60cbc9390e40c9c9ae74151c37ad95cde033b1f70fe20b0bed47729fec8f1b"
+    },
+    "klines/NEARUSDT_4h.parquet": {
+      "last": "2027-01-02T04:00:00Z",
+      "rows": 13620,
+      "rows_added": 513,
+      "sha256": "7156cda5bd25658ef51a7ef9b97801603d55ee076a7770fd728b6b63f6bee217"
+    },
+    "klines/SOLUSDT_4h.parquet": {
+      "last": "2027-01-02T04:00:00Z",
+      "rows": 13807,
+      "rows_added": 513,
+      "sha256": "42625fc6d4b689b36e61103306f019c7f4cc2a5ced24589e41f772acfd74d228"
+    },
+    "klines/ZECUSDT_4h.parquet": {
+      "last": "2027-01-02T04:00:00Z",
+      "rows": 15138,
+      "rows_added": 513,
+      "sha256": "0415a1eaa48322427b5f47fc8cda4474edc6fc1f2c80d7acc25ec113b59635d4"
+    }
+  },
+  "pin": "2027-01-02T08:00:00Z",
+  "snapshot": "fwd_20270102",
+  "tapes_extended_prefix_identical": 10,
+  "tapes_identical_to_source": 165
+}
