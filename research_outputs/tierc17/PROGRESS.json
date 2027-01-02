@@ -53,5 +53,20 @@
   "utc": "2027-01-02T06:57:47Z",
   "part": "PART F",
   "what": "THE WORDS ended: 51 words in VERDICT.json"
+ },
+ {
+  "utc": "2027-01-02T07:01:11Z",
+  "part": "FIXTURES",
+  "what": "11 of 11 GREEN in one pass on a996bd0: 43 green legs, 22 red legs"
+ },
+ {
+  "utc": "2027-01-02T07:04:56Z",
+  "part": "AT WORK",
+  "what": "Parts F and G: the checkers after the latch, the fixtures, the build document"
+ },
+ {
+  "utc": "2027-01-02T07:08:42Z",
+  "part": "DOCUMENT",
+  "what": "written and read by two separate agents, every finding of theirs mended; 11 of 11 GREEN, 2017 of 2017 SAME; the last commit and publish() follow"
  }
 ]

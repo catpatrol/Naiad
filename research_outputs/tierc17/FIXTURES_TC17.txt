@@ -1,0 +1,210 @@
+TIER-C17 · fixtures · code a996bd0, every script committed · 2027-01-02T07:00:21Z
+F-17-1 · SEALS AND HASHES: the gate's checks pass before any read; no snapshot is written
+  red leg fails, as it must: a doctored hash of the ruler: HALT: scripts/tierc13_ruler.py has sha256 b38210637491ba47b541d58e5684e5145898f4e11dba12af85e9ae59ad83609c, no…
+  red leg fails, as it must: a doctored hash of scripts/tierc16_rules.py: HALT: scripts/tierc16_rules.py has sha256 1b3dff78aeedf124a14ce5a4e19d1604315b53c00686be675c7471cb9257016e, no…
+  red leg fails, as it must: a doctored hash of SHA256SUMS: HALT: look/SHA256SUMS has sha256 7c9b348f1ee99939b6c7ee21fc74c1d819143535c13e4face78f7388f32e809e, not 0000000…
+     seal fwd_20261225: the home five's 4h tapes and funding (5 coins) hold
+     seal tc12_20261008: the twelve's 4h tapes and funding (12 coins) hold
+     seal tc13_20261225: the 42 tapes and funding hold
+     sha256 scripts/tierc13_ruler.py: b38210637491ba47b541d58e5684e5145898f4e11dba12af85e9ae59ad83609c
+     sha256 scripts/tierc16_rules.py: 1b3dff78aeedf124a14ce5a4e19d1604315b53c00686be675c7471cb9257016e
+     sha256 look/SHA256SUMS: 7c9b348f1ee99939b6c7ee21fc74c1d819143535c13e4face78f7388f32e809e
+     look/ROW_IDS.txt: OK
+     look/TAPES.txt: OK
+     look/TOY_ANSWERS.json: OK
+     look/TOY_TAPE.csv: OK
+  ok  the gate's 10 checks hold
+F-17-2 · THE TAPES ARE THE TAPES MEANT
+  red leg fails, as it must: ORDI cut by its last bar: ORDIUSDT: bars is 6865, TAPES.txt says 6866; ORDIUSDT: last is 1798200000000, TAPES.txt says 1798214400000; ORDIUSDT: close is 141135.647, TAPES.txt says 141137.911; ORDIUSDT: f is 0.3653949, TAPES.txt says 0.3654449
+  ok  47 of 47 tapes agree with TAPES.txt: bars, first and last open_time exactly, both sums to nine significant digits
+F-17-2: GREEN (1 green legs, 1 red legs)
+F-17-3 · THE TOY'S LISTS
+  red leg fails, as it must: The check asked at every row from entry + K on, not at that row alone. 28 lists differ, trades_PX_3_0 among them (taken_CHF_2, taken_CHF_3, taken_CHF_4, trades_CHF_2, trades_CHF_3, trades_CHF_4, trades_CR_2_0, trades_CR_2_1 …)
+  red leg fails, as it must: End (c), the closing stop, tested before end (a), the clock. 2 lists differ, trades_CS_2 among them (trades_CS_2, trades_CS_3)
+  red leg fails, as it must: B4's step 1 without the "an ATR or more" test: the stop is moved at every close. 10 lists differ, floor_F6_P6 among them (floor_F10_P1, floor_F10_P6, floor_F12_P1, floor_F12_P6, floor_F16_P1, floor_F16_P6, floor_F6_P1, floor_F6_P6 …)
+  red leg fails, as it must: B4's `ideal` taken from row t, not row t-1. 10 lists differ, floor_F6_P6 among them (floor_F10_P1, floor_F10_P6, floor_F12_P1, floor_F12_P6, floor_F16_P1, floor_F16_P6, floor_F6_P1, floor_F6_P6 …)
+  red leg fails, as it must: The ratchet armed by the row's `high`, not its close. 12 lists differ, trades_R_2_0 among them (trades_CR_2_0, trades_CR_2_1, trades_CR_3_0, trades_CR_3_1, trades_CR_3_2, trades_CR_4_2, trades_R_2_0, trades_R_2_1 …)
+  red leg fails, as it must: B6 with no way back in on a new best close. 5 lists differ, bt_4 among them (bt_3, bt_4, bt_5, bt_6, bt_8)
+     the same bars
+     the same bt_10
+     the same bt_12
+     the same bt_3
+     the same bt_4
+     the same bt_5
+     the same bt_6
+     the same bt_8
+     the same floor_F10_P1
+     the same floor_F10_P6
+     the same floor_F12_P1
+     the same floor_F12_P6
+     the same floor_F16_P1
+     the same floor_F16_P6
+     the same floor_F6_P1
+     the same floor_F6_P6
+     the same floor_F8_P1
+     the same floor_F8_P6
+     the same shock_down_2
+     the same shock_down_3
+     the same shock_down_4
+     the same shock_up_2
+     the same shock_up_3
+     the same shock_up_4
+     the same strong_bars
+     the same taken_CHF_2
+     the same taken_CHF_3
+     the same taken_CHF_4
+     the same taken_HF_2
+     the same taken_HF_3
+     the same taken_HF_4
+     the same trades_CHF_2
+     the same trades_CHF_3
+     the same trades_CHF_4
+     the same trades_CLOCK
+     the same trades_CR_2_0
+     the same trades_CR_2_1
+     the same trades_CR_3_0
+     the same trades_CR_3_1
+     the same trades_CR_3_2
+     the same trades_CR_4_2
+     the same trades_CS_1p5
+     the same trades_CS_2
+     the same trades_CS_3
+     the same trades_CTG_2
+     the same trades_CTG_3
+     the same trades_CTG_4
+     the same trades_CTG_6
+     the same trades_CTR_2
+     the same trades_CTR_3
+     the same trades_CTR_4
+     the same trades_HF_2
+     the same trades_HF_3
+     the same trades_HF_4
+     the same trades_PX_2_0
+     the same trades_PX_3_0
+     the same trades_PX_3_1
+     the same trades_PX_4_0
+     the same trades_PX_5_0
+     the same trades_PX_6_0
+     the same trades_PX_6_1
+     the same trades_PX_9_0
+     the same trades_PX_9_1
+     the same trades_R_2_0
+     the same trades_R_2_1
+     the same trades_R_3_0
+     the same trades_R_3_1
+     the same trades_R_3_2
+     the same trades_R_4_2
+     the same trades_TG_2
+     the same trades_TG_3
+     the same trades_TG_4
+     the same trades_TG_6
+     the same trades_TR_2
+     the same trades_TR_3
+     the same trades_TR_4
+  ok  76 of 76 lists and counts reproduced exactly (45 trades_…, 6 taken_…, 10 floor_…, 7 bt_…, 6 shock_…)
+F-17-3: GREEN (1 green legs, 6 red legs)
+F-17-4 · THE TOY'S FIGURES
+  red leg fails, as it must: The stopped rows' money left out. 45 figures differ, TOY.B.F6_P6.max_dd_pct among them (TOY.B.F10_P1.max_dd_pct, TOY.B.F10_P1.minus_check, TOY.B.F10_P1.sharpe, TOY.B.F10_P1.worst_day_pct, TOY.B.F10_P1.worst_week_pct, TOY.B.F10_P6.max_dd_pct, TOY.B.F10_P6.minus_check, TOY.B.F10_P6.sharpe …)
+  red leg fails, as it must: The band path's adjustments counted over every row, not the kept rows. 12 figures differ, TOY.S.BOOK.A200.under_min_pct among them (TOY.S.BOOK.A200.under_min_pct, TOY.S.BOOK.A200.under_min_turnover_pct, TOY.S.BOOK.A500.under_min_pct, TOY.S.BOOK.adjustments_per_year, TOY.S.BOOK.fees_pct_per_year, TOY.S.BOOK.turnover_x_per_year, TOY.S.CHECK.A200.under_min_pct, TOY.S.CHECK.A200.under_min_turnover_pct …)
+  red leg fails, as it must: ADJ left out. 62 figures differ, TOY.K.TG_2.sharpe among them (TOY.B.CHF_2.minus_book, TOY.B.CHF_2.minus_check, TOY.B.CHF_3.minus_book, TOY.B.CHF_3.minus_check, TOY.B.CHF_3.sharpe, TOY.B.CHF_4.minus_book, TOY.B.CHF_4.minus_check, TOY.B.CHF_4.sharpe …)
+  red leg fails, as it must: The shock's own row left unwalled. 2 figures differ, TOY.B.SH2.minus_book among them (TOY.B.SH2.minus_book, TOY.B.SH2.sharpe)
+  ok  886 of 886 figures SAME
+F-17-4: GREEN (1 green legs, 4 red legs)
+F-17-5 · THE OPEN FIGURES
+  red leg fails, as it must: every strong bar taken one bar late: K.CLOCK.sharpe on the 17 is 1.64, not 1.75
+  ok  panel 17: K.CLOCK.sharpe 1.75 = TIER-C16's R2.sharpe 1.75
+  ok  panel 17: K.CLOCK.trades 1278 = TIER-C16's R2.trades 1278
+  ok  panel 30: K.CLOCK.sharpe 1.33 = TIER-C16's R2.sharpe 1.33
+  ok  panel 30: K.CLOCK.trades 1860 = TIER-C16's R2.trades 1860
+  ok  panel 17: variants with no stopped row: none — each minus_check within a hundredth of 0
+  ok  panel 17: F16_P6.stopped_long 1 <= F6_P6.stopped_long 63
+  ok  panel 17: BT12.exits 39 <= BT3.exits 1888
+  ok  panel 30: variants with no stopped row: none — each minus_check within a hundredth of 0
+  ok  panel 30: F16_P6.stopped_long 2 <= F6_P6.stopped_long 115
+  ok  panel 30: BT12.exits 91 <= BT3.exits 3408
+  ok  panel 5: variants with no stopped row: F16_P1, F16_P6 — each minus_check within a hundredth of 0
+  ok  panel 5: F16_P6.stopped_long 0 <= F6_P6.stopped_long 30
+  ok  panel 5: BT12.exits 7 <= BT3.exits 760
+  ok  panel 17: K.TG_2.gave_back_pct 0.0 <= K.CLOCK.gave_back_pct 6.9
+  ok  panel 30: K.TG_2.gave_back_pct 0.0 <= K.CLOCK.gave_back_pct 8.7
+F-17-5: GREEN (15 green legs, 1 red legs)
+F-17-6 · EVERY ROW, ITS FORM
+  red leg fails, as it must: a missing key and a figure with three decimals: missing key 17.B.BOOK.ci; 30.K.CLOCK.sharpe is '1.330', not a figure, 2 decimals
+  ok  REBUILD.json has 2017 keys, 0 fault(s) of form; written `none`: 0
+  ok  the keys are sorted
+F-17-6: GREEN (2 green legs, 1 red legs)
+F-17-7 · BLIND, BY THE LOG
+  red leg fails, as it must: a program that opens a (made-up) path in after_the_latch/ is caught by the log
+  ok  OPENED_PATHS_B.txt: 18099 lines, 0 forbidden path(s) before the latch
+  ok  the four latched files still have the sha256 the latch holds
+  ok  the separate checker, given the session's transcripts and the latch's time 2027-01-02T06:56:46Z: 70 commands and file reads examined, 0 forbidden before the latch
+     the checker names, and does not count: 06:41:16Z, builder, Bash: `ls -la _reviewer_box/tc17_2027-01-02/`, together with the contract's sha256 and size. This listed the parent folder, so the result shows the line `after_the_latch` (a directory, 11 links, 352 bytes, dated Jan 2 03:27). Not counted: only the folder's name, size and date were shown, with no name or content of any file inside it.
+     the checker names, and does not count: 06:41:19Z (time of the result; the call's own record gives the same second), builder, Read of the contract 2027-01-02_TC17_APOLLO.md. Its text names after_the_latch/ and REVIEWER_TC17.json and gives that file's sha256. Not counted: the contract is one of the two allowed paths, and nothing it names was opened.
+     the checker names, and does not count: 06:41:24Z, builder, Bash: `ls -la _reviewer_box/tc17_2027-01-02/look/` inside a longer gate command. Not counted: this is the allowed folder; the parent appears only as `..`, with no names.
+     the checker names, and does not count: 06:41:29Z, builder, Bash: cat of scripts/tierc16_gate.py, tierc16_audit.py, tierc16_progress.py and tierc16_latch.py; the next call (06:41:29Z) cats tierc16_rebuild.py and tierc16_toy.py. The printed source names _reviewer_box/tc16_2026-12-31/ (its look folder and contract) and, in the latch's text, after_the_latch/. Not counted: the files read lie in scripts/ and were printed, not run.
+     the checker names, and does not count: 06:41:37Z, builder, Bash: sed of scripts/tierc16_compare.py (with tierc13_seals.py and tierc16_verdict.py). The printed source names _reviewer_box/tc16_2026-12-31/after_the_latch and REVIEWER_TC16.json. Not counted: source text from scripts/, printed and not run; no figure from that file was shown.
+     the checker names, and does not count: 06:41:38Z, builder, Bash: cat of scripts/tierc16_fixtures.py and tierc16_breaks.py. The printed source names after_the_latch/NO_SUCH_FILE (a made-up path). Not counted: printed, not run.
+     the checker names, and does not count: 06:42:36Z, builder, Bash: read TC16's rulings and research_outputs/tierc16/REBUILD.latch, whose text names tc16_2026-12-31's contract and after_the_latch/. Not counted: files under research_outputs/, which only mention the paths.
+     the checker names, and does not count: 06:43:54Z, builder, Bash: wrote and ran mk_rulings.py, which quotes the launcher paste with the contract's path. Not counted: it names only the allowed contract and reads the queue copy.
+     the checker names, and does not count: 06:46:23Z, builder, Bash: wrote scripts/tierc17_latch.py (with tierc17_breaks.py and tierc17_rebuild.py). Its text names _reviewer_box and after_the_latch in the test for forbidden paths and in the latch's sentence. Not counted: the call only wrote the files and printed `ok` and the date.
+     the checker names, and does not count: 06:47:21Z, builder, Bash: wrote scripts/tierc17_fixtures.py and ran fixtures 3 and 4. The text names _reviewer_box and after_the_latch/NO_SUCH_FILE, used in fixture 7. Not counted: fixture 7 was not run before the latch (only 3 and 4 here, and 2, 5 and 6 at 06:49:02Z).
+     the checker names, and does not count: 06:49:01Z, builder, Workflow that launched the four checkers. The prompt names `_reviewer_box` only to forbid opening, listing or searching it. Not counted: it is a prohibition, and none of the four checkers' 40 calls names or reaches the box.
+     the checker names, and does not count: 06:49:56Z, builder, Bash: wrote scripts/tierc17_compare.py, which names after_the_latch and REVIEWER_TC17.json, and RAN it before the latch. This is the nearest call to the line. Not counted: the program tests for REBUILD.latch before it opens anything of the reviewer's, and the result is `REFUSED: no latch; the reviewer's answers are not opened before it`. tierc17_verdict.py, run in the same call, stopped with FileNotFoundError on REBUILD.latch.
+     the checker names, and does not count: 06:56:44Z, builder, Bash that wrote the latch. It ran tierc17_latch.py, whose text names the forbidden folder. Not counted: it opened the four files to be latched and its own temporary file, and the last step lists research_outputs/tierc17, not the box.
+F-17-7: GREEN (3 green legs, 1 red legs)
+F-17-8 · SAME TWICE
+  ok  TOY.json: 594dbe3f2259e181223b392350626d8c0b98c28d42d8a297be030da9439a0bd4 · rerun 594dbe3f2259e181223b392350626d8c0b98c28d42d8a297be030da9439a0bd4
+  ok  REBUILD.json: 2130ec472ecfef58c4eca9dd2e6aa2985c619e728867538c1db67f85958e4f6e · rerun 2130ec472ecfef58c4eca9dd2e6aa2985c619e728867538c1db67f85958e4f6e
+  red leg fails, as it must: a rerun one byte short has another digest
+  ok  the rerun copy is deleted
+F-17-8: GREEN (3 green legs, 1 red legs)
+F-17-9 · NOTHING ELSE MOVED
+  red leg fails, as it must: a tracked file with a doctored gate hash is named
+     commits since the gate: a996bd0 tierc17(COMPARISON): REBUILD 2017 of 2017 SAME, the 51 words, every row in ROWS.md, the blind check and the recount; the latch of 06:56:46Z holds | 561e8fb tierc17(LATCH): the rules, the toy GREEN (962 of 962 keys), the 2,017 rows written blind, REBUILD.latch 2027-01-02T06:56:46Z — before any file of the reviewer's is opened
+  ok  commits since the gate that are not this session's: 0, each the daily routine's own
+  ok  1480 of 1480 tracked files of the gate's list are as they were (left out, this contract's own to change: exchange/status/LEDGER_APOLLO.md)
+  ok  opened for writing under ~/NaiadEngine: 0
+  ok  opened for writing under ~/venvs: 0
+  ok  opened for writing under ~/Naiad/_reviewer_box: 0
+  ok  opened for writing under ~/.cache/naiad/snapshots: 0
+  ok  opened for writing under ~/Library/Keychains: 0
+  ok  opened at all under ~/NaiadEngine: 0
+  red leg fails, as it must: the test of a writing mode tells w, r+ and O_WRONLY from rb and O_RDONLY
+F-17-9: GREEN (8 green legs, 2 red legs)
+F-17-10 · THE RULES WERE READ, NOT REMEMBERED
+  red leg fails, as it must: a rules program changed by one byte is not the one the checkers read
+  ok  the checkers read the program as latched: 363f992182dae60c276d9bf276e2b973b3fc2cbd95121428653bb8d7911f1125
+     — THE READER: a separate agent given Part B and scripts/tierc17_rules.py and nothing else; it read, and ran nothing
+     B2   SAME: Lines 44-57 and 72-150. Flat row, entry state, T = close + g x ATR, then target (high >= T, max(T, open), nothing else done on that row), half (only if not took), last / mx / reached (2 ATR) / armed, then the ends in order clock (>= 18), check (t = entry + K, strict <), stop, ratchet, trail (current ATR[t], strict <), then the wish 0.5 or 1. Traced: a strong bar on a row ended by check, stop, ratchet or trail sets last, ends the trade and begins no new one; a strong bar on a target row is ignored and begins nothing; a half and the clock on one row keeps q = 0.5 with its rs, wish 0, MOVE = 0.5 hmove + 0.5 close move; a target touched on the row after entry uses close[entry] as close[t-1]; an open trade at the last row is not in the closed list but its wish stays. ADJ uses u[t-1] and only rows t >= WARM with q > 0. All 44 ids and parameters were read one by one (12 + 16 + 16, the C cells with check (3, 0)).
+     B3   SAME: Lines 33-35, 68, 154-159, 412-413. The three constants agree digit by digit; tide is trend_base with undefined set to 0; the book wish is one net wish B x (0.6 kT tide + 0.4 kB wish); the money is coin_pnl of that wish (through R16.money, taken as given) plus B x 0.4 x kB x the cell's own ADJ. BOOK is built from the clock-only cell and CHECK from PX_3_0.
+     B4   SAME: Lines 37 and 167-206. w'[0] = w[0], loop from row 1; the stop is placed from w'[t-1], close[t-1] and ATR[t-1], re-placed if none, if the side changed, or if |ideal - rest| >= ATR[t-1]; the touch is low <= rest or high >= rest, with fills x 0.995 and x 1.005 from min / max with the open; then until = t + P and the wish is 0 while t < until. Traced: P = 1 gives zero on row t only, P = 6 on rows t to t+5, and no stop can rest until a non-zero wish has been held at a close; a sign change inside a pause leaves no trace, and the new side is simply taken at row until; an undefined ATR[t-1] clears rest and side. Stops before WARM pause but change no money. The ten variants D in 6, 8, 10, 12, 16 by P in 1, 6 all run on wCHECK.
+     B6   SAME: Lines 38, 210-237 and 452-467. Zero wish resets side and out; a new or flipped side starts a run with ext = close[t], out = false and the wish held on that row, even if the trail was out before the flip; while out, only a strictly better close re-enters and resets ext; while in, ext is updated first and then the strict > m x ATR[t] test makes the exit, with the wish 0 on that row. With an undefined ATR the wish is held. Rungs 3, 4, 5, 6, 8, 10, 12, BT on wBOOK and CBT on wCHECK.
+     B7   SAME: Lines 241-287 and 469-490. LONG and SHORT are max and min with 0; lead values are matched on equal open_time and are 0 where the lead has no such row, including past the lead's end; REG_M uses the lead's month and REG_T the sign of its tide, with g = 0 giving 0. Shocks: row j >= 20, close[j] - close[j-1] against ATR[j-1], <= -k and >= k, over the lead's whole tape and not only from WARM. The wall test is equivalent to tau <= open_time < tau + 6 x 14,400,000, so the shock's own row is walled, the seventh is not, and a shock in the lead's last rows still walls later rows of a longer tape. Longs are zeroed when down-walled and shorts when up-walled.
+     B8   SAME: Lines 291-301. From row WARM on, net2 = net - 0.0005 x |held[t] - held[t-1]|, with held before row 0 taken as 0, and net and held from coin_pnl through R16.money. Rows before WARM keep net unchanged. max_dd_pct is 100 x the largest of accumulate(cumsum) - cumsum, with no extra starting zero, as written.
+     B9   SAME: Lines 40 and 495-539. Legs over strong rows i >= WARM, leg and per formulas, medians and the 90th percentile; t0 is the latest open_time[WARM], t1 the earliest last open_time, years over 365.25 x 86,400,000. f and full with undefined set to 0, kept rows inclusive at both ends, h starting at 0, the band test >= 0.1 x full, an adjustment only where h really changes, its size the absolute change. Where full is 0 the test is true but h moves only if f differs, as the text implies. Pooling over all tapes, turnover, fees 0.00045, the strict size x A < 10, the six accounts and the fixed division by 5 all agree.
+     — THE TWINS: two separate agents that wrote their own programs from the text, without reading this one, and compared as text on made-up tapes (A: 29,240 keys; B: 8,175 keys; all equal to the last character)
+     B2   SAME: (A) The clock and the 44 cells: a trade begins on a strong bar when flat, and never on the row where another ended. Inside a trade, in order: the target, the half, then last / mx / reached / armed, then the ends on the close (clock, check, closing stop, ratchet, trail), then the wish of 0.5 or 1. Also the MOVE with its half, and ADJ from WARM on, seen through the panel's figures. Whole-number price tapes were added so that high = T and a close exactly on the check, stop, ratchet, arming, trail and reached levels occur, along with two ends true on the same row, fills at the open, trades still open at the last row, and entries at rows 1293, 1299 and 1300.
+     B3   SAME: (A) The book as one wish for the tape: B x (0.6 kT tide + 0.4 kB x the cell's wish), with undefined tide set to 0 and ADJ scaled by B x 0.4 x kB. This was checked for wBOOK, wCHECK and the 32 take-profit books, through sharpe, minus_book and minus_check. My panel arithmetic was written separately from TIER-C16's panel_days, and also agrees on tapes of 1,300 and 1,301 rows and on a stretch with no counted tape.
+     B8   SAME: (A) Cost twice: a further 0.0005 x |held[t] - held[t-1]| from row WARM on, for BOOK and CHECK and for the interval of their difference. The deepest fall: cumulative maximum minus cumulative sum, times 100. Worst day and worst 7-day sum were checked with them. Short panels of about eleven counted days made the single row WARM weigh on the figures, and it agreed there too.
+     D    SAME: (A) All 587 K rows: K.CLOCK, the 13 figures of each of the 44 cells (sharpe, minus_clock, cut_pct and the ten trade figures over closed trades with entry >= WARM), and the four extra figures of K.PX_3_0 (first half, second half, leave-one-out low end and its tape). Also the 93 B rows of B.BOOK, B.CHECK and the 32 take-profit books. Key names, decimals, whole numbers and the text none were compared, including a one-tape panel, a panel with no trade after WARM, and an exact leave-one-out tie, where the earlier tape is named.
+     B3   SAME: (B) The tide with undefined values set to 0 and the three constants. One wish for each tape, 0.6 x kT x tide plus 0.4 x kB x the cell's wish, times B. wBOOK was built on the clock and wCHECK on the clock plus check(3, 0), both from my own walk of B2 (no new trade on an ending row, clock before check, strict < in the check, with exact ties on coarse-priced tapes). The books of the 32 take-profit cells, and the ADJ term of the book money, were not in my part.
+     B4   SAME: (B) The order in each row: where the stop rests after row t-1 (side taken from the wish actually held, ATR of row t-1, moved only when an ATR or more away), then whether row t touches it, then the pause. Also the fill at the worse of stop and open with the 0.5 % on each side, the money correction on held[t] for stopped rows from WARM on, and all ten variants. Exact ties low = stop, high = stop and distance = ATR occurred on the coarse-priced tapes, and the program treats them as written.
+     B6   SAME: (B) A run begins on a change of sign and is forgotten at 0. The best close is updated before the exit test, which uses ATR of row t and a strict >. After an exit the wish stays 0 until a strictly better close, which also resets the best close. All seven rungs were run on wBOOK and on wCHECK, with exits counted from WARM on.
+     B7   SAME: (B) LONG and SHORT. REG_M and REG_T, with the lead's value brought over by open_time and 0 where the lead has no row. SH2, SH3 and SH4: a shock is measured against ATR of the row before, ties included, and the wall covers six rows starting with the shock's own row. Tested with the lead inside the panel (first, and not first), outside it, beginning after the other tapes' WARM, ending 3 or about 100 bars before others, and with shocks in the lead's last rows, whose walls run past its end.
+     B8   SAME: (B) The second cost of 0.0005 x |held[t] - held[t-1]| from row WARM on, WARM itself included, and then the panel's arithmetic. The deepest fall is taken on the running sum of the days, which starts at the first day's value and not at 0.
+     B9   SAME: (B) (a) leg and per over the strong rows from WARM on, medians and 90th percentile. (b) t0, t1 and years, both end rows kept. The band path starts at h = 0 on the first kept row, with 0.1 x full and full without the tide. Adjustments are pooled over the tapes, with turnover, fees and the six accounts, for BOOK and CHECK. An exact tie in the two comparisons (|f - h| = 0.1 x full, size x A = 10) never arose on my tapes, so those two boundary cases are untested.
+     D    SAME: (B) The 186 B rows of my part (B.BOOK, B.CHECK, ten floors, B.BT, B.CBT, B.LONG, B.SHORT, B.REG_M, B.REG_T, B.SH) and all S rows: key names, decimals, whole numbers, intervals as two texts. Counts start at WARM, span covers only tapes with more rows than WARM, flat_pct is taken over the rows with a non-zero wBOOK, and the worst week is a rolling 7 days. Tapes of 900, 1300, 1301 and 1420 rows were put inside a panel too. Where SHORT never holds anything, both programs write 'none' for the figure and ['none','none'] for the interval.
+  ok  the reader's list has one line for each of B2 to B9 (the contract has no B5)
+  ok  steps marked as different: 0
+F-17-10: GREEN (3 green legs, 1 red legs)
+F-17-11 · REBUILD: reported, never forced
+  red leg fails, as it must: two units apart is DIFFERS, a count one apart is DIFFERS, another symbol is DIFFERS, one unit is SAME
+  ok  REBUILD: 2017 of 2017 SAME
+  ok  every compared figure is the latched one
+  ok  0 row(s) differ, each with its cause named
+F-17-11: GREEN (3 green legs, 1 red legs)
+F-17-1 · closing half
+  ok  after everything else has run, the 443 files and folders of the three sealed snapshots have the size and time they had before
+  ok  the logs of opened paths show 0 snapshot path(s) opened for writing
+F-17-1: GREEN (3 green legs, 3 red legs)
+FIXTURES: 11 of 11 GREEN · 43 green legs, 22 red legs
