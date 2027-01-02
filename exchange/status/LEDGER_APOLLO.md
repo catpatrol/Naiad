@@ -2620,3 +2620,18 @@ PENDING: the operator's errands (section 9): one word to let the browser in; the
 NEXT: a rollback is safe at any time by `git revert` of the promotion's range (section 1, g); `window revoke` puts the buttons to sleep. Rulings wanted: the stop's half-ATR step (R2); the one name more that F-W1-11 may meet (section 10).
 METRICS: operator actions 1 (Sync) · files re-ingested 2 (the build document, this ledger).
 === END STATUS ===
+
+=== STATUS_APOLLO — 2027-01-02 — TIER-C17 · THE EXITS ON TRIAL ===
+NOW: a second program, written without sight of the first, gives the same 2,017 of 2,017 figures as the reviewer's sealed answers; the check, the resting stop, the take-profits, the trail and the market-wide rules have their 51 words. Hindsight on sealed tapes; research only; the engine is untouched and nothing is adopted.
+LAST EVENT: TIER-C17 built 2027-01-02 06:41–07:08 UTC; latch 06:56:46Z; exchange/reports/BUILD_2027-01-02_TC17.md; published by publish().
+FACTS (max 6):
+  [verified] TOY: GREEN on the first run (76 lists, 886 figures). REBUILD: 2017 of 2017 SAME, every one to the last character; both programs call the same frozen ruler. Fixtures 11 of 11 GREEN on a996bd0; blind: 70 calls before the latch examined, none forbidden.
+  [verified] CHECK: KEEPS ITS PLACE — the average loser goes from about -2.3 to about -1.25 ATR on both panels; winners from about one in two to one in three; the Sharpe is not shown to change; asked once, twelve hours after entry; the worst trade of the 30 is the same.
+  [verified] FLOOR: 6, 8, 10, 12 ATR COSTS; 16 NEARLY FREE (it almost never fired). Neither the worst day nor the deepest fall was smaller with a stop at any distance, the engine awake.
+  [verified] TAKE-PROFIT: 3 FREE (TR_4, CTR_3, CTR_4), 16 COSTS, 13 NOT SHOWN. No cell was found that gives less back than its own base on both panels and is FREE: of 23 that give less back, 16 COST and 7 ratchets are NOT SHOWN.
+  [verified] TRAIL on the whole position: 3, 4, 5, 6, 8 EARNS A PAPER LINE; 10, 12 NOT SHOWN. No better Sharpe is shown at any rung; the deepest fall is lower on all three panels at 4, 5, 6.
+  [verified] LONG-ONLY: SHORTS NOT SHOWN TO PAY. REG_M, REG_T NOT SHOWN. SH2, SH3, SH4 COSTS.
+PENDING: rulings of the operator's: 1. the check. 2. a disaster stop: its distance, and what it is for. 3. a paper line for the trail. 4. close acts TC10, TC11, X stand as before.
+NEXT: APOLLO reads section 1 with the operator before any engine contract on exits is drafted.
+METRICS: operator actions 1 (Sync) · files re-ingested 2 (the build document, this ledger).
+=== END STATUS ===
